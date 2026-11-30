@@ -303,14 +303,10 @@ Lucius's expression darkened at the mention of siblings, and he stood up. His ga
 
 "It's just... I..."
 
-"Hush, darling. You don't need to say anything," she whispered sweetly, while pointing her wand at the gramophone in the corner. A melancholic song started filling the room.
-
-*Continuer à t'aimer, continuer de peindre*
+"Hush, darling. You don't need to say anything," she whispered sweetly, while pointing her wand at the gramophone in the corner. A melancholic song started filling the room. It was the old Dessendre ballad, the one they had their first dance to.
 
 "Fancy a dance?" asked Narcissa, smiling, and holding out her hand.
 
-*Tendre la main et t'implorer reviens*
-
-Lucius smiled, and took her hand.
+Lucius smiled, and took her hand, just as the two voices sang their lines about asking for their loved one to return: her, the child, he, his wife.
 
 They danced the night away.
