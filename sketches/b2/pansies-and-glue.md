@@ -279,6 +279,32 @@ From her office, Madam Pomfrey finally let out the laugh she had been holding ba
 
 ____________________________________
 
+"You should have seen it Pansy, Dracaena tore his shoulder apart like it was chicken!"
+
+Millicent could barely contain her enthusiasm as she recalled the events of the day to Daphne and Pansy, as the second year's Slytherin girls had their usual meeting before bed. The big girl was going to demonstrate Potter's fall, but Dracaena intervened before she could make a mess of the common room. Bulstrode did not have enough dexterity to avoid knocking something over in the process.
+
+"Thank your for the very colorful metaphor, Millicent."
+
+Then Dracaena took center stage, ready to share the juiciest part, the one that Millicent wasn't there for. She told of her "triumphant march" through the castle, parading Potter around and poking his shoulder to make him yelp as they walked to Pomfrey's, and how the nurse had to *diffindo* open his robes to get a look at the injury, "he's so scrawny, Pansy, so pathetic", and how she jammed the wooden stick in his mouth. She conveniently left out how he then he gripped her own arm in a vice, but include the part about the balm.
+
+"And then get this girls, *I tricked Pomfrey into letting me apply the Revinctus*!"
+
+She laughed, and she didn't notice Daphne perking up from her book, interested. She was too focused on Pansy, who was so absorbed by the tale that she was on the edge of her seat.
+
+"No way! Did you actually do it?"
+
+"Of course," puffed Dracaena, "You should have heard how he yelped while I did it. I really dug hard into his shoulder. A pity it took effect quite quickly, he shut up rather fast. I did get to clean up my hnds on his robes, though. Or, well, what remained of them."
+
+Pansy giggled, while Daphne watched the Malfoy heiress like a hawk. Before she could get bombarded with questions, she decided to call it quits for the day. She had letters to write and plots to weave. She so enjoyed messing with her father, andsharing the fun details with mama.
+
+"Well, that will be all for tonight," she said, clapping her hands once, "I'm going to bed now. Pansy, you'll have to tell me how your day went later, all right?"
+
+Without waiting for any response, she sauntered towards her dormitory, leaving the girls in a daze.
+
+She didn't see Pansy's little smile at her request, not the strange glint in Daphne's eyes.
+
+____________________________________
+
 Lucius read the letter he received from his daughter with a small smile. She appeared to be having fun at Hogwarts, if the contents were to be believed. According to her, she humiliated Harry Potter in front of the whole school, casting a Disarming charm on him after he stuck his wand to his hand, and nearly tore off his shoulder due to the force of her spell. He knew it wasn't quite what happened, as the other letters he received from her circle of friends recounted a more... modest course of events. Still, it painted a very favourable picture: his daughter proving herself to her peers by injuring the Potter boy, and with plausible deniability too, given the setting of the newly formed Duelling Club.
 
 He looked up from the parchment to look at Narcissa, who was reading her own version of the letter, giggling with her mouth behind a hand. Lucius frowned.
