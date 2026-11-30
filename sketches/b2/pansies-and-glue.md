@@ -80,3 +80,71 @@ Pansy snorted. She didn't risk offending Dracaena just to be dragged into Daphne
 "I think I'll try the Wizard Chess club now."
 
 ____________________________________
+
+Pansy may have had a point, Dracaena thought as she Disarmed one of Flitwick's dummies, bored out of her mind. Millicent, however, was having the time of her life trying to cast Expelliarmus at the armor, even if the best she could do was cause its spear to start jittering uncontrollably. Dracaena sighed, then turned to Potter, who had Disarmed his own dummy as well and was now trying to drill Longbottom on the proper wand movements, certainly to no avail. She could not figure out for the life of her why anyone even bother with Longbottom.
+
+Oh, how she longed for another bout with Potter, in front of everyone. Now *that* was fun. She beugrugdingly admitted that he was rather good at spellwork, and was more than a match for her. Their first proper duel, last year's notwithstanding, had been entertaining, but it was little more than them just flinging silly curses at each other. Like that ridiculous jinx that caused her to howl with laughter, until Uncle Severus cancelled the spell. And then there had been the snake. She smiled as she remembered how surprised she was at learning that Potter, of all people, was a Parseltongue. Yet one more clue as to his secret identity as Slytherin's Heir. It all lined up, who else would be so oafish as to go and write a threat in what turned out to be chicken blood on the walls of Hogwarts, in front of his "victims"?
+
+It was why she was so eager to face him again in a duel, so that she could prove she was the better of the famed Heir. So it came as a slap in the face when Professor Flitwick insisted on "teaching them proper duelling etiquette" before letting anyone fight again. Which was why they had been drilling the Disarming and Shield charm against enchanted practice partners. Her dummy announced "slingus maximus!", which was the signal that it was about to chuck a paper ball at her, which as of late had started to travel through weird trajectories to get beyond her Shield charm. She waited until the very last moment before tracing the glyph and repelling the projectile with a "Protego!"
+
+"Professor Flitwick, may I ask a question?"
+
+Dracaena's ears perked up. What was Potter up to? Certainly something absolutely stupid, something she was certain she should listen to. She turned slightly to him, while quietly Disarming her tin soldier.
+
+"Absolutely, Mr Potter. What is it?"
+
+Potter shuffled his feet in embarrassment, before speaking up, or rather, *down* to the tiny teacher.
+
+"I was wondering if it made sense to, ehm, *glue* a wand to one's hand. You know, to avoid being Disarmed," then, seeing Flitwick's expression, he quickly added, "I figured you can't let go of the wand if it's stuck..."
+
+Dracanea struggled so much to stifle her laughter that she completely missed the dummy hitting her square in the forehead with its dreaded Slingus Maximus, which elicited a boisterous laugh from Millicent. She turned quickly and shot her a venomous look, before focusing her attention back on Potter and the Professor, who started answering with a pleasant smile, the same he wore when he got the chance to explain the finer points of spellwork.
+
+"Ah, I was wondering who'd ask that first. You see Mr Potter, the Disarmin charm-"
+
+Flitwick stopped mid-sentence, and suddenly he took on a very serious expression. He looked deep in thought for a few seconds, but resumed speaking before Potter could open his mouth again.
+
+"No, it would be more instructive if I show you," he said, then pointed his wand at his throat and after a flick, his voice boomed across the Great Hall, "Everyone! Gather round!"
+
+Glad she had a reason to get closer, Dracaena gingerly walked up to the Professor, whose voice had returned to its usual squeaky self once he lowered his wand.
+
+"Mr Potter will assist me in demonstrating the nature of the Disarming charm. I will cast a Sticking charm to seal his wand to his hand, and then we'll see if his idea is of any import. Hand out, Mr Potter."
+
+The young wizard stuck out his hand, and a shrill "Epoximise!" later his wand was now stuck to his hand. He demonstrated opening and closing his hand, and the wand remained firmly in its place against his palm.
+
+"Now this might be a bit painful, but a practical demonstration will etch the principle in all of you. Now, who wants to try Disarming Mr Potter here?"
+
+Flitwick had not yet finished his recruitment pitch that Dracaena was already bouncing on her legs with her hand up in the air, going "Me! Me! I'll do it Professor!"
+
+She had a good idea of what was about to occur, and she wanted front row seats.
+
+"Ah, yes, Miss Malfoy will be an excellent partner. She's powerful enough to allow us to truly understand what is going on. Miss Malfoy, in front of Mr Potter, if you please."
+
+She confidently walked to the platform opposite Potter, whose expression was now showing just how much he regretted ever asking his question. He must have figured out that he was about to be subjected to something rathe painful, and he stiffened when Flitwick remarked, off-handedly, "Don't worry about Madam Pomfrey, I'll deal with her."
+
+"Why does anyone need to deal with Madam Pomfrey?" asked Potter, with a clear note of worry in his voice.
+
+"Scared, Potter?" taunted him Dracaena, with clear delight in her voice.
+
+Potter's eyes narrowed, and she now knew she had him. He would not back down once she implied he was a coward; Potter was many things, but craven was not one of those. With a sigh, he resigned to his fate and called her out with a "Do your worst, Malfoy."
+
+Dracaena did not hesitate.
+
+She elegantly traced the spell and shouted "Expelliarmus!" at the top of her lungs, and a scarlet jet of light struck Potter right in the chest.
+
+The boy's wand arm instantly snapped backwards and everyone could hear a very painful *snap* coming from his shoulder, as it left its usual place in the joint, accompanied by a very loud scream of pain. Meanwhile, his entire body spun around due to her charm's power, and he lost his balance, falling loudly to the ground where an army of pillows rushed in to cushion his fall, certianly summoned by Professor Flitwick. The class's reaction was evenly split between laughter and screams of horror, as Potter thrashed on the ground, howling in pain and holding his injured shoulder. Dracaena was among the laughing voices, her cackle so loud she sounded like a banshee.
+
+"And that, students, is why wizards don't stick their wands to their hands," Flitwick explained as he cast a silencing charm to drown the laughter, "The purpose of the Disarming charm is to get the weapon as far away from the wielder as possible, and if that is not physically feasible, the force has nowhere to go save for your own body."
+
+Then he looked around, and added, "Class dismissed, and think about what you just saw. Next time we'll try our hands at some proper Duelling. Now, who wants to accompany Mr Potter to the hospital wing?"
+
+Still fighting back laughter, Dracaena stepped up.
+
+"I'll do it Professor, I owe it to him."
+
+"Fantastic sportsmanship, Miss Malfoy! Show this to Madam Pomfrey, she'll understand," he said and he handed her a piece of parchment he just conjured with a move of his wand.
+
+Potter groaned as he saw Dracaena's beaming face appear above him, an arm reaching out.
+
+"Let's go get your arm fixed Potter!"
+
+____________________________________
