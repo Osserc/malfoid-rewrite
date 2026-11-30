@@ -77,7 +77,7 @@ Why couldn't she be like Daphne? Daphne had attended the first Duelling Club mee
 
 Pansy snorted. She hadn't risked offending Dracaena just to be dragged into Daphne's orbit the next second.
 
-"I think I'll try the Wizard's Chess club now."
+"I think it's the Wizard's Chess club's turn, then."
 
 ____________________________________
 
