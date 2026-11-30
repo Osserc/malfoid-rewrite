@@ -267,7 +267,7 @@ Harry grunted angrily and looked away. Dracaena did not move. After a few interm
 
 "Don't push your luck, Malfoy."
 
-Apparently satisfied, the girl let it go, and jumped out of her seat with a chortle. She leaned towards him, her face inches from his. She was so close he could count her eyelashes...
+Apparently satisfied, the girl let it go, and jumped out of her seat with a chortle. She leaned towards him, her face inches from his. It was unsettling how she seemed to have stopped blinking at all, and her eyes had gone so wide... was she that for what she did to him?
 
 "This was fun. Let's do it again sometime," she whispered, before straightening up and heading for the exit with a certain pep to her steps.
 
