@@ -206,3 +206,75 @@ The boy waved at her without looking back, and Pansy smiled.
 Maybe the game would do her good, if Weasley, of all people, could become a different person while playing.
 
 ____________________________________
+
+"A dislocated shoulder? It's barely connected! What was Filius even thinking?!"
+
+Madam Pomfrey's hands were shaking as she read the note that Dracaena handed her after her and Harry got to the hospital wing. The first thing the nurse did was cleave open his robes with her wand, and inspecting his wounded shoulders, muttering to herself about how irresponsible her colelague had been. Meanwhile, Dracaena was giggling while watching wince whenever Pomfrey prodded him. It was the same thing she did herself during the entire walk from the Great Hall. She seemed to take great pleasure in provoking him and making him miserable.
+
+"Listen Potter, I'm going to have to snap it back into place, and it won't be pleasant. Bite this, I don't want to also have to fix your teeth."
+
+She made him sit on a bed, and then went to her office, only to return with two objects in her hands, a small jar and what looked like a small stick of wood with two straps at its ends, which she gave him. Confused, he asked, "I'm sorry, what am I supposed to do with this?"
+
+"Give it here, Potter," said Dracaena laughing, and she snatched the device from his hands, "Open your mouth."
+
+Skeptical, Harry looked to Madam Pomfrey, who nodded impatiently. Sighing, he opened his mouth and Malfoy wasted no time jamming the stick sideways between his jaws, before tugging at the two straps, which suddenly sprang to life and wrapped around the back of his head, lodging the wooden implement firmly in place.
+
+"A bit forceful, but good work, Miss Malfoy. Now, Potter," her tone lowered as he looked him in the eye, "Try not to faint."
+
+She took out her wand, drew a little swirl and placed its tip on his injured shoulder. In an instant it snapped back into place, and Harry's vision blacked out. He bit down hard on the piece of wood, and he felt the pressure on his teeth. His free hand lashed out instinctively, grabbing onto the first thing it saw, and pressed down hard. He didn't even hear Dracaena's yelp of pain as his fingers sunk into the soft flesh of her arm.
+
+"Oh come now Miss Malfoy, it's nothing."
+
+He regained his vision and hearing enough to notice Malfoy holding her right arm and looking at him furiously.
+
+"You just curshed my arm!"
+
+"You've been jabbing my arm the entire time!"
+
+Before either could go on, Pomfrey separated them, dragging Dracaena away from the bed. She rolled up her sleeve and applied a smidge of the contents of the jar she brought earlier, rather unceremoniously.
+
+"It was supposed to go on Potter's shoulder, but I can spare some for you. It will fix up that bruise in no time."
+
+Harry looked at the yellowish cream, intrigued, "What is that going to do?"
+
+"It's an ointment that is going to fix the damage to your shoulder. It will seep into your articulation and pull everything back to where it should be."
+
+Harry caught a devious smile appearing on Dracaena's face. He knew that devilish look, and it spelled doomed for someone, usually him. Before Pomfrey could reach again into the jar, she piped up, with an innocent voice.
+
+"Madam Pomfrey?" she piped up, with an innocent voice, "Could I apply it to him myself? I feel terrible for injuring him, and it's the least I could do to make amends."
+
+*Devious little minx*, Haryr thought, while Dracaena wore her best angelic smile at the nurse. He didn't know Madam Pomfrey that well, but surely she wouldn't be fooled by her antics. But his hopes were dashed as a small smile crept on the nurse's face, and handed Dracaena the jar.
+
+"Just two scoops will suffice," then, with a whisper that only Dracaena could hear, she said, "Don't hurt him *too* much, dear."
+
+Malfoy looked like she was told Christmas had come again, and she sauntered to his side, sitting on a chair next to him.
+
+"Consider yourself lucky, Potter, that a Malfoy maiden is nursing you back to health," she declared, as she dipped her fingers into the jar.
+
+"I'd rather have a Cornish Pixie do- OUCH!" his retort was drowned by the sudden jolt of pain in his shoulder as Dracaena stabbed it with her fingers, before she started to spread the ointment with her fingers. Every once in a while she made a point of pressing down hard, but the substance appeared to have been rather fast acting, as the pain soon subsided, replaced only by a dull sensation of weight. Soon enough Dracaena lost interest, and applied the last bit of the medicine before leaving his shoulder alone and wiping her fingers on the remains of his robes and then settling on her chair. She put her elbow on the nearby nightstand and rested her head on her hands, staring at him.
+
+"Are you going to stop any time soon?" inquired Harry, after an uncomfortable amount of time.
+
+"No," replied Dracaena flatly, "Not until you thank me."
+
+"You caused this!"
+
+"I only did as Professor Flitwick asked," she said shaking her head, "Now that I think about it, you should also thank me for educating you."
+
+Harry grunted angrily and looked away. Dracaena did not move. After a few interminable seconds he relented, and grumbled a "thank you" to the girl, who giggled.
+
+"That was only one, Potter, where's the second thanks?"
+
+"Don't push your luck, Malfoy."
+
+Apparently satisfied, the girl relented, and jumped out of her seat with a chortle. She leaned towards him, her face inches from his. She was so close he could count her eyelashes...
+
+"This was fun. Let's do it again sometimes", she whispered, before straightening up and heading for the exit with a certain pep to her steps.
+
+She waved him goodbye before almost skipping out the room, leaving Harry in a state of great confusion.
+
+"Let's do what again? The dislocation or the stabbing?"
+
+From her office, Madam Pomfrey finally let out the laugh she's been holding back.
+
+____________________________________
