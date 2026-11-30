@@ -278,3 +278,39 @@ She waved him goodbye before almost skipping out the room, leaving Harry in a st
 From her office, Madam Pomfrey finally let out the laugh she's been holding back.
 
 ____________________________________
+
+Lucius read the letter he received from his daughter with a small smile. His daughter appeared to be having fun at Hogwarts, if the contents were to be believed. According to her, she humiliated Harry Potter in front of the whole school, casting a Disarming charm on him after he stuck his wand to his hand, and nearly tore off his shoulder due to the force of her spell. He knew it wasn't quite what happened, as the other letters he received from her circle of friends recounted a more... modest course of events. Still, it painted a very favorable picture: her daughter proving herself to her peers by injuring the Potter boy, and with plausible deniability too, given the environment of the newly formed Duelling Club.
+
+He looked up from the parchment to look at Narcissa, who was looking her own version of the latter, giggling with her mouth behind a hand. Lucius frowned.
+
+"What did she tell you?"
+
+Narcissa sent the letter flying towards him with a flick of her wand, before taking a sip of wine, and settled back on her armchair to watch the spectacle of her husbands face as he read the missive.
+
+"She escorted him to the infirmary and applied Revinctus Balm to him herself?!"
+
+"She seems to have greatly enjoyed the chance to further torment the poor boy," laughed Narcissa.
+
+Lucius put his hands to his face in despair, before asking, "Why is she like this, Narcissa? You were much more dignified at her age, I remember it well."
+
+"Do you now, dear?" she asked, as she got up and walked towards him, with another glass of wine, which she offered him, "I suppose growing up with plenty of siblings would do that to a young girl. Especially if she's a Black. I've had plenty of examples."
+
+Lucius's expression darkened at the mention of siblings, and he stood up. His gaze wandered to her belly, and he clenched his fists.
+
+"I'm sorry, Narcissa. I'm so sorry..."
+
+"Dear, I didn't mean it like that," she apologized, sliding gracefully up to him and wrapping an arm around his waist.
+
+"It's just... I..."
+
+"Hush, darling. You don't need to say anything," she whispered sweetly, while pointing her wand at the grammophone in the corner. A melancholic song started filling the room.
+
+*Continuer à t'aimer, continuer de peindre*
+
+"Fancy a dance?" asked Narcissa, smiling, and holding out her hand.
+
+*Tendre la main et t'implorer reviens*
+
+Lucius smiled, and took her hand.
+
+They danced the night away.
