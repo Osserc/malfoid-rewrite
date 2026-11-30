@@ -9,13 +9,13 @@ used_in:
 
 *Come on, Pansy, you can do it, you practised.*
 
-Despite the pep talk, Pansy was still dreading meeting Dracaena. She stood in the Slytherin Common Room near the entrance, wringing her white and pink handkerchief, trying to calm herself down. She startled every time she heard the door to the girls' dormitory open, fearing each time that her friend would be the one to come out. Everyone else in the Common Room was staring at her, and she could feel all their eyes on her, judging her. Only Daphne gave her a small smile of support before returning to the book in her lap.
+Despite the pep talk, Pansy was still dreading meeting Dracaena. She stood in the Slytherin common room near the entrance, wringing her white and pink handkerchief, trying to calm herself down. She jumped every time she heard the door to the girls' dormitory open, fearing each time that her friend would be the one to come out. Everyone else in the common room was staring at her, and she could feel all their eyes on her, judging her. Only Daphne gave her a small smile of support before returning to the book in her lap.
 
 She was aware of what her housemates thought of her, ever since she joined Hogwarts: Pansy Parkinson, the Malfoy hanger-on. And they were right, of course. Pansy was under no delusion that Dracaena chose her personally as her friend, as all the Malfoy scion's acquaintances had been carefully selected by her parents. And since she required friends, Pansy had been selected from among the purebloods of the Malfoy circle to serve the role. And without her, she might as well have been nothing: not as pretty, not as talented, not as smart. Always the laggard, always the afterthought.
 
 In defence of her friend, Pansy did not think Dracaena kept her around to show off. In fact, she doubted Dracaena thought of her at all. She behaved as if the whole world revolved around her and arranged itself for her convenience, and it happened to supply a devoted friend in the form of Pansy, who would always accompany her and humour her. And it wasn't like she didn't like the young Malfoy. Despite the unfavourable comparisons, she never felt that Dracaena treated her as a burden, or as someone she had to socialise with because their families willed it. Which was why Pansy was scared of what she was about to do.
 
-The door opened again, and this time a familiar face came out of it: the rather large one belonging to Millicent Bulstrode, sporting a big smile and proudly showing off her brand-new twintails. Pansy quite envied the thickset girl. She seemed entirely unbothered by the fact that compared to Dracaena or Daphne she was lacking in a great many respects, something that Pansy had always struggled with. And right behind her was Dracaena.
+The door opened again, and this time a familiar face came out of it: the rather large one belonging to Millicent Bulstrode, sporting a big smile and proudly showing off her brand-new bunches. Pansy quite envied the thickset girl. She seemed entirely unbothered by the fact that compared to Dracaena or Daphne she was lacking in a great many respects, something that Pansy had always struggled with. And right behind her was Dracaena.
 
 "Did you really need to redo your hair three times, Millicent? I will be cross if we end up being late because of it."
 
@@ -51,9 +51,9 @@ Malfoy stopped to stare at her.
 
 Dracaena looked at her with a very puzzled expression, and Pansy braced for the worst. Yet the words that came out of her mouth were not what she had expected.
 
-"I can't think of anything more entertaining than watching me humiliate Potter — but you do you, Pansy. I'll tell you all about it later."
+"I can't think of anything more entertaining than watching me humiliate Potter — but please yourself, Pansy. I'll tell you all about it later."
 
-She beckoned Millicent forward and left the Common Room.
+She beckoned Millicent forward and left the common room.
 
 Once she heard the heavy thud of the door closing, Pansy started laughing. It was a high, almost hysterical cackle, and she didn't care that everyone was staring at her with their mouths open.
 
@@ -73,15 +73,15 @@ She did not even notice Daphne getting up from her armchair to put a hand on her
 
 Why couldn't she be like Daphne? Daphne had attended the first Duelling Club meeting out of sheer curiosity, but had then wasted no time telling the group of friends that she did not intend to carry on, and that she had more interesting ways to spend her time. She just went and said her piece, and that was that.
 
-"Have you already decided what you'll do with your newly freed up agenda? I could recommend something."
+"Have you already decided what you'll do with your newly free afternoons? I could recommend something."
 
 Pansy snorted. She hadn't risked offending Dracaena just to be dragged into Daphne's orbit the next second.
 
-"I think it's the Wizard's Chess club's turn, then."
+"I think it's the wizard chess club's turn, then."
 
 ____________________________________
 
-Pansy may have had a point, Dracaena thought as she Disarmed one of Flitwick's dummies, bored out of her mind. Millicent, however, was having the time of her life trying to cast Expelliarmus at the armour, even if the best she could do was cause its spear to start jittering uncontrollably. Dracaena sighed, then turned to Potter, who had Disarmed his own dummy as well and was now trying to drill Longbottom on the proper wand movements, certainly to no avail. She could not figure out for the life of her why anyone even bothered with Longbottom.
+Pansy may have had a point, Dracaena thought as she Disarmed one of Flitwick's dummies, bored out of her mind. Millicent, however, was having the time of her life trying to cast Expelliarmus at the armour, even if the best she could do was cause its spear to start jittering uncontrollably. Dracaena sighed, then turned to Potter, who had Disarmed his own dummy as well and was now trying to drill Longbottom on the proper wand movements, certainly to no avail. She could not work out for the life of her why anyone even bothered with Longbottom.
 
 Oh, how she longed for another bout with Potter, in front of everyone. Now *that* was fun. She begrudgingly admitted that he was rather good at spellwork, and was more than a match for her. Their first proper duel, last year's notwithstanding, had been entertaining, but it was little more than them just flinging silly curses at each other. Like that ridiculous jinx that caused her to howl with laughter, until Uncle Severus cancelled the spell. And then there had been the snake. She smiled as she remembered how surprised she was at learning that Potter, of all people, was a Parselmouth. Yet one more clue as to his secret identity as Slytherin's Heir. It all lined up, who else would be so oafish as to go and write a threat in what turned out to be chicken blood on the walls of Hogwarts, in front of his "victims"?
 
@@ -95,7 +95,7 @@ Dracaena's ears perked up. What was Potter up to? Certainly something absolutely
 
 Potter shuffled his feet in embarrassment, before speaking up, or rather, *down* to the tiny teacher.
 
-"I was wondering if it made sense to, ehm, *glue* a wand to one's hand. You know, to avoid being Disarmed," then, seeing Flitwick's expression, he quickly added, "I figured you can't let go of the wand if it's stuck..."
+"I was wondering if it made sense to, er, *glue* a wand to one's hand. You know, to avoid being Disarmed," then, seeing Flitwick's expression, he quickly added, "I figured you can't let go of the wand if it's stuck..."
 
 Dracaena struggled so much to stifle her laughter that she completely missed the dummy hitting her square in the forehead with its dreaded Slingus Maximus, which elicited a boisterous laugh from Millicent. She turned quickly and shot her a venomous look, before focusing her attention back on Potter and the Professor, who started answering with a pleasant smile, the same he wore when he got the chance to explain the finer points of spellwork.
 
@@ -105,27 +105,27 @@ Flitwick stopped mid-sentence, and suddenly he took on a very serious expression
 
 "No, it would be more instructive if I showed you," he said, then pointed his wand at his throat and after a flick, his voice boomed across the Great Hall, "Everyone! Gather round!"
 
-Glad she had a reason to get closer, Dracaena gingerly walked up to the Professor, whose voice had returned to its usual squeaky self once he lowered his wand.
+Glad she had a reason to get closer, Dracaena promptly walked up to the Professor, whose voice had returned to its usual squeaky self once he lowered his wand.
 
-"Mr Potter will assist me in demonstrating the nature of the Disarming Charm. I will cast a Sticking Charm to seal his wand to his hand, and then we'll see if his idea is of any import. Hand out, Mr Potter."
+"Mr Potter will assist me in demonstrating the nature of the Disarming Charm. I will cast a Sticking Charm to seal his wand to his hand, and then we'll see if his idea is of any merit. Hand out, Mr Potter."
 
 The young wizard stuck out his hand, and a shrill "Epoximise!" later his wand was stuck to his hand. He demonstrated opening and closing his hand, and the wand remained firmly in its place against his palm.
 
 "Now, this might be a bit painful, but a practical demonstration will etch the principle in all of you. So, who wants to try Disarming Mr Potter here?"
 
-Flitwick had barely finished his recruitment pitch before Dracaena was bouncing on her toes with her hand up in the air, going "Me! Me! I'll do it, Professor!"
+Flitwick had barely finished his appeal before Dracaena was bouncing on her toes with her hand up in the air, going "Me! Me! I'll do it, Professor!"
 
 She had a good idea of what was about to occur, and she wanted a front-row seat.
 
 "Ah, yes, Miss Malfoy will be an excellent partner. She's powerful enough to allow us to truly understand what is going on. Miss Malfoy, in front of Mr Potter, if you please."
 
-She confidently walked to the platform opposite Potter, whose expression was now showing just how much he regretted ever asking his question. He must have figured out that he was about to be subjected to something rather painful, and he stiffened when Flitwick remarked, off-handedly, "Don't worry about Madam Pomfrey, I'll deal with her."
+She confidently walked to the platform opposite Potter, whose expression was now showing just how much he regretted ever asking his question. He must have worked out that he was about to be subjected to something rather painful, and he stiffened when Flitwick remarked, off-handedly, "Don't worry about Madam Pomfrey, I'll deal with her."
 
 "Why does anyone need to deal with Madam Pomfrey?" asked Potter, with a clear note of worry in his voice.
 
 "Scared, Potter?" Dracaena taunted, with clear delight in her voice.
 
-Potter's eyes narrowed, and she now knew she had him. He would not back down once she implied he was a coward; Potter was many things, but craven was not one of those. With a sigh, he resigned himself to his fate and called her out with a "Do your worst, Malfoy."
+Potter's eyes narrowed, and she now knew she had him. He would not back down once she implied he was a coward; Potter was many things, but craven was not one of those. With a sigh, he resigned himself to his fate and answered her with a "Do your worst, Malfoy."
 
 Dracaena did not hesitate.
 
@@ -149,7 +149,7 @@ Potter groaned as he saw Dracaena's beaming face appear above him, an arm reachi
 
 ____________________________________
 
-The plaque on the door bore a very simple "Wizard's Chess Club", above a rather crude animated drawing of a pawn excitedly beating up a helpless bishop, reduced to a writhing mess on the floor. Pansy giggled at the drawing, before taking a deep breath and opening the door, her other hand clutching her notebook.
+The plaque on the door bore a very simple "Wizard Chess Club", above a rather crude animated drawing of a pawn excitedly beating up a helpless bishop, reduced to a writhing mess on the floor. Pansy giggled at the drawing, before taking a deep breath and opening the door, her other hand clutching her notebook.
 
 She was greeted by the sight of a rather cramped and chaotic room, where many tiny voices hung in the air, as their owners were viciously ripped apart by other game pieces. At a quick glance, there were about fourteen people deeply immersed in their games, and no one spared Pansy even an ounce of attention. It suited her just fine, she was not keen on being the centre of attention.
 
@@ -159,7 +159,7 @@ Weasley.
 
 Ron Weasley.
 
-She knew she was supposed to snicker and just pass him, but then she remembered the year before. He was the one in Potter's gang who beat McGonagall's enchanted chess set, wasn't he? Rumours had it he even sacrificed his own piece, a knight, to allow his friends to checkmate the king. Surely it meant he was rather good. She looked at the board in front of him, but could not make any sense of it to figure out if he was winning or not. Gathering her courage, she stepped towards him and his partner, a much older boy with Hufflepuff colours.
+She knew she was supposed to snicker and just pass him, but then she remembered the year before. He was the one in Potter's gang who beat McGonagall's enchanted chess set, wasn't he? Rumours had it he even sacrificed his own piece, a knight, to allow his friends to checkmate the king. Surely it meant he was rather good. She looked at the board in front of him, but could not make any sense of it to work out if he was winning or not. Gathering her courage, she stepped towards him and his partner, a much older boy with Hufflepuff colours.
 
 "May I watch?"
 
@@ -173,13 +173,13 @@ Resisting the urge to shoot back with a quip of her own, she took a nearby chair
 
 Then, as if he had remembered who he was talking to, his eyes darkened. "What do you want, Parkinson?"
 
-Pansy felt a bit taken aback by the sudden shift in his demeanour, but she figured it was par for the course. They had never really spoken, and as far as he knew she was Dracaena's sidekick, who sneered at him whenever Dracaena made fun of him and his friends. He had no way of knowing she was actually interested in the game.
+Pansy felt a bit taken aback by the sudden shift in his demeanour, but she figured it was par for the course. They had never really spoken, and as far as he knew she was Dracaena's shadow, who sneered at him whenever Dracaena made fun of him and his friends. He had no way of knowing she was actually interested in the game.
 
 "I wanted to join the Club."
 
-"The Club? You mean the Wizard's Chess Club?"
+"The Club? You mean the Wizard Chess Club?"
 
-She rolled her eyes at him before saying, "No, the Gobstones one. Of course I mean Wizard's Chess, why would I be here otherwise?"
+She rolled her eyes at him before saying, "No, the Gobstones one. Of course I mean wizard chess, why would I be here otherwise?"
 
 He blushed and looked away, mumbling something. Feeling more confident for having managed to embarrass him, she channelled her small inner Daphne and decided to press her advantage. She made the same puppy eyes she had seen Daphne make at her parents when she really wanted something.
 
@@ -189,15 +189,15 @@ Contrary to her expectations, Weasley just laughed, heartily, at her clumsy atte
 
 "You don't need to charm me into teaching you chess. Come on, let's get started. Do you know any of the rules already?"
 
-Now it was Pansy's turn to blush, as her attempt had backfired on her spectacularly. Thankfully Weasley was enough of a gentleman to avoid ribbing her further, and suddenly she was totally engrossed in his explanation. He sounded really confident, unlike his usual self. They spent some time going over the rules, with Pansy writing down everything diligently, before Ron excused himself to accept a new challenger, a Ravenclaw boy this time.
+Now it was Pansy's turn to blush, as her attempt had backfired on her spectacularly. Thankfully Weasley was enough of a gentleman to avoid ribbing her further, and suddenly she was entirely engrossed in his explanation. He sounded quite confident, unlike his usual self. They spent some time going over the rules, with Pansy writing down everything diligently, before Ron excused himself to accept a new challenger, a Ravenclaw boy this time.
 
 "Try writing down our moves, you can go over them later, it will be useful."
 
-Pansy dutifully jotted down the game's history as the two players battled it out. Predictably, Weasley won again, and even Pansy could see he had an easier time of it than in the game with Tuttle. After shaking hands with his opponent, Weasley looked at the clock, and announced he was going to retire, as it was starting to get dark. Before leaving he turned to Pansy, and handed her a manual he fished from a nearby box.
+Pansy dutifully jotted down the game's history as the two players battled it out. Predictably, Weasley won again, and even Pansy could see he had an easier time of it than in the game with Tuttle. After shaking hands with his opponent, Weasley looked at the clock, and announced he was going to retire, as it was starting to get dark. Before leaving he turned to Pansy, and handed her a beginner's manual he fished from a nearby box.
 
-"Here, a starter magazine. Come back next time if you end up liking the game."
+"Here, a beginner's manual. Come back next time if you end up liking the game."
 
-She took the periodical and stood there, thinking. She looked up at Weasley, who just smiled at her and started walking towards the exit. Before he went, she spoke up.
+She took the manual and stood there, thinking. She looked up at Weasley, who just smiled at her and started walking towards the exit. Before he went, she spoke up.
 
 "See you next time, Weasley!"
 
@@ -253,7 +253,7 @@ Malfoy looked as though she had been told Christmas had come twice, and she saun
 
 "I'd rather have a Cornish pixie do— OUCH!" His retort was drowned by the sudden jolt of pain in his shoulder as Dracaena stabbed it with her fingers, before she started to spread the ointment. Every once in a while she made a point of pressing down hard, but the substance appeared to be rather fast-acting, as the pain soon subsided, replaced only by a dull sensation of weight. Soon enough Dracaena lost interest, and applied the last bit of the medicine before leaving his shoulder alone, wiping her fingers on the remains of his robes and then settling back in her chair. She put her elbow on the nearby nightstand and rested her head on her hands, staring at him.
 
-"Are you going to stop any time soon?" inquired Harry, after an uncomfortable amount of time.
+"Are you going to stop any time soon?" asked Harry, after an uncomfortable amount of time.
 
 "No," replied Dracaena flatly. "Not until you thank me."
 
@@ -267,7 +267,7 @@ Harry grunted angrily and looked away. Dracaena did not move. After a few interm
 
 "Don't push your luck, Malfoy."
 
-Apparently satisfied, the girl let it go, and jumped out of her seat with a chortle. She leaned towards him, her face inches from his. It was unsettling how she seemed to have stopped blinking at all, and her eyes had gone so wide... was she that for what she did to him?
+Apparently satisfied, the girl let it go, and jumped out of her seat with a chortle. She leaned towards him, her face inches from his. It was unsettling how she seemed to have stopped blinking at all, and her eyes had gone so wide... was she that pleased with what she had done to him?
 
 "This was fun. Let's do it again sometime," she whispered, before straightening up and heading for the exit with a certain pep to her steps.
 
@@ -279,29 +279,29 @@ From her office, Madam Pomfrey finally let out the laugh she had been holding ba
 
 ____________________________________
 
-"You should have seen it Pansy, Dracaena tore his shoulder apart like it was chicken!"
+"You should have seen it, Pansy, Dracaena tore his shoulder apart like it was a chicken!"
 
-Millicent could barely contain her enthusiasm as she recalled the events of the day to Daphne and Pansy, as the second year's Slytherin girls had their usual meeting before bed. The big girl was going to demonstrate Potter's fall, but Dracaena intervened before she could make a mess of the common room. Bulstrode did not have enough dexterity to avoid knocking something over in the process.
+Millicent could barely contain her enthusiasm as she recounted the events of the day to Daphne and Pansy, as the second-year Slytherin girls had their usual meeting before bed. The big girl was going to demonstrate Potter's fall, but Dracaena intervened before she could make a mess of the common room. Bulstrode did not have enough dexterity to avoid knocking something over in the process.
 
-"Thank your for the very colorful metaphor, Millicent."
+"Thank you for the very colourful comparison, Millicent."
 
-Then Dracaena took center stage, ready to share the juiciest part, the one that Millicent wasn't there for. She told of her "triumphant march" through the castle, parading Potter around and poking his shoulder to make him yelp as they walked to Pomfrey's, and how the nurse had to *diffindo* open his robes to get a look at the injury, "he's so scrawny, Pansy, so pathetic", and how she jammed the wooden stick in his mouth. She conveniently left out how he then he gripped her own arm in a vice, but include the part about the balm.
+Then Dracaena took centre stage, ready to share the juiciest part, the one that Millicent wasn't there for. She told of her "triumphant march" through the castle, parading Potter around and poking his shoulder to make him yelp as they walked to Pomfrey's, and how the nurse had to *Diffindo* open his robes to get a look at the injury, "he's so scrawny, Pansy, so pathetic", and how she jammed the wooden stick in his mouth. She conveniently left out how he then gripped her own arm in a vice, but included the part about the balm.
 
-"And then get this girls, *I tricked Pomfrey into letting me apply the Revinctus*!"
+"And then, listen to this, girls, *I tricked Pomfrey into letting me apply the Revinctus*!"
 
-She laughed, and she didn't notice Daphne perking up from her book, interested. She was too focused on Pansy, who was so absorbed by the tale that she was on the edge of her seat.
+She laughed, and she didn't notice Daphne looking up from her book, interested. She was too focused on Pansy, who was so absorbed by the tale that she was on the edge of her seat.
 
-"No way! Did you actually do it?"
+"You never! Did you actually do it?"
 
-"Of course," puffed Dracaena, "You should have heard how he yelped while I did it. I really dug hard into his shoulder. A pity it took effect quite quickly, he shut up rather fast. I did get to clean up my hnds on his robes, though. Or, well, what remained of them."
+"Of course," puffed Dracaena. "You should have heard how he yelped while I did it. I really dug hard into his shoulder. A pity it took effect quite quickly, he shut up rather fast. I did get to clean my hands on his robes, though. Or, well, what remained of them."
 
-Pansy giggled, while Daphne watched the Malfoy heiress like a hawk. Before she could get bombarded with questions, she decided to call it quits for the day. She had letters to write and plots to weave. She so enjoyed messing with her father, andsharing the fun details with mama.
+Pansy giggled, while Daphne watched the Malfoy heiress like a hawk. Before she could be bombarded with questions, she decided to call it a night. She had letters to write and plots to weave. She so enjoyed teasing her father, and sharing the good details with mama.
 
-"Well, that will be all for tonight," she said, clapping her hands once, "I'm going to bed now. Pansy, you'll have to tell me how your day went later, all right?"
+"Well, that will be all for tonight," she said, clapping her hands once. "I'm going to bed now. Pansy, you'll have to tell me how your day went later, all right?"
 
 Without waiting for any response, she sauntered towards her dormitory, leaving the girls in a daze.
 
-She didn't see Pansy's little smile at her request, not the strange glint in Daphne's eyes.
+She didn't see Pansy's little smile at her request, nor the strange glint in Daphne's eyes.
 
 ____________________________________
 
@@ -333,6 +333,6 @@ Lucius's expression darkened at the mention of siblings, and he stood up. His ga
 
 "Fancy a dance?" asked Narcissa, smiling, and holding out her hand.
 
-Lucius smiled, and took her hand, just as the two voices sang their lines about asking for their loved one to return: her, the child, he, his wife.
+Lucius smiled, and took her hand, just as the two voices sang their lines, each begging a loved one to return: she for her child, he for his wife.
 
 They danced the night away.
