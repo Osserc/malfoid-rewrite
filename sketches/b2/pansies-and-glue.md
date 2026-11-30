@@ -77,7 +77,7 @@ Why couldn't she be like Daphne? Daphne had attended the first Duelling Club mee
 
 Pansy snorted. She didn't risk offending Dracaena just to be dragged into Daphne's orbit the next second.
 
-"I think I'll try the Wizard Chess club now."
+"I think I'll try the Wizard's Chess club now."
 
 ____________________________________
 
@@ -146,5 +146,63 @@ Still fighting back laughter, Dracaena stepped up.
 Potter groaned as he saw Dracaena's beaming face appear above him, an arm reaching out.
 
 "Let's go get your arm fixed Potter!"
+
+____________________________________
+
+The plaque on the door bore a very simple "Wizard's Chess Club", above a rather crude animate drawing of a pawn excitedly beating up a helpess bishop, reduced to a writhing mess on the floor. Pansy giggle at the drawing, before drawing a big breath and opening the door, her other hand clutching her notebook.
+
+She was greeted by the sight of a rather cramped and chaotic room, where many tiny voices hang in the air, as their owners were viciously ripped apart by other game pieces. At a quick glance, there were about fourteen people deeply immersed in their games, and no one spared Pansy even an ounce of attention. It suit her just fine, she was not keen on being the center of attention.
+
+She quickly scanned the room for a familiar face, before her eyes rested on a scarlet head of hair.
+
+Weasley.
+
+Ron Weasley.
+
+She knew she was supposed to snicker and just pass him, but then she remembered the previous. He was the one in Potter's gang who beat McGonagall's enchanted chess set, wasn't he? Rumors had it he even sacrificed his own piece, a knight, to allow his friends to checkmate the king. Surely it meant he was rather good. She looked at the board he was overseeing, but could not make any sense of it to figure out if he was winning or not. Gathering her courage, she stepped towards him and his partner, a much older boy with Hufflepuff colors.
+
+"May I watch?"
+
+It was a perfectly innocent question, yet Weasley startled and looked at her, with an alarmed expression that quickly gave way to befuddlement. He exchanged a look with his opponent, who shrugged, and then he said "Suit yourself. Just don't distract us."
+
+Resisting the urge to shoot back with a quip of her own, she took a nearby chair and sat down, watching the players send their pieces to battle each other. Pansy watched fascinated as the tiny soldiers mercilessly battered each other and even willingly marched to their destruction at Weasley's behest, with nary an objection. Judging from the chatter in the room, the pieces tended to be rather unruly, as their cries deonstrated the lack of trust in their commanders. Not Weasely's, though. It wasn't long before the Hufflepuff boy sighed, and offered his hand to Weasley.
+
+"I concede, Ron. Good game, as usual."
+
+"Thank you, Oswin. You're tough as usual," he congratulated him, before turning to Pansy with a proud expression, "Tuttle's pretty strong, but he's yet to beat me."
+
+Then, as if he remembered who he was talking to, his eyes darkened, "What do you want, Parkinson?"
+
+Pansy felt a bit taken aback by the sudden shift in his demeanor, but she figured it was par for the course. They never interacted, and as far as he knew she was Dracaena's sidekick, who sneered at him whenever she made fun of him and his friends. He had no way of knowing she actually was interested in the game.
+
+"I wanted to join the Club."
+
+"The Club? You mean the Wizard's Chess Club?"
+
+She rolled her eyes at him before saying, "No, the Gobstones one. Of course I mean Wizard's Chess, why would I be here otherwise?"
+
+He blushed and turned away his eyes, mumbling something. Feeling more confident having managed to embarass him, she channeled her small inner Daphne and decided to press her advantage. She made the same puppy eyes she saw Daphne do to her parents when she really wanted something.
+
+"I was hoping you'd teach me the game. Would you?"
+
+Contrary to her expectations, Weasley just laughed, heartily, at her clumsy attempt at manipulation.
+
+"You don't need to charm me into teaching you chess. Come on, let's get started. Do you any of the rules already?"
+
+Now it was Pansy's turn to blush, as her attempt had backfired on her spectacularly. Thankfully Weasley was enough of a gentlmen to avoid ribbing her further, and suddenly she was totally engrossed in his explanation. He sounded really confident, unlike his usual self. They spent some time going over the rules, with Pansy writing down everything diligently, before Ron excused himself to accept a new challenger, a Ravenclaw boy this time.
+
+"Try writing down our moves, you can go over them later, it will be useful."
+
+Pansy dutifully jotted down the game's history as the two players battled it out. Predicatably, Weasley won again, and even Pansy could see he had an easier time compared to the game with Tuttle. After shaking hnds with his opponent, Weasley looked at the clock, and announced he was going to retire, as it was starting to get dark. Before leaving he turned to Pansy, and handed her a manual he fished from a nearby box.
+
+"Here, a starter magazine. Come back next time if you end up liking the game."
+
+She took the periodical and stood there, thinking. She looked up at Weasley, who just smiled at her and started walking towards the exit. Before he went, she spoke up.
+
+"See you next time, Weasley!"
+
+The boy waved at her without looking back, and Pansy smiled.
+
+Maybe the game would do her good, if Weasley, of all people, could become a different person while playing.
 
 ____________________________________
