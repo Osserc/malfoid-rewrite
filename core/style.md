@@ -10,6 +10,8 @@ status: draft
 
 Caution: her chapters shouldn't explain her hostility away. If we see too much of her soft side, the hostility reads as an act. Chapters from Hermione or Narcissa, seeing her from outside, help keep the balance.
 
+**And the staging rule does the rest** · DIV-131. Early on she never touches him without a pretext of cruelty, so the tenderness and the hostility arrive as one gesture and neither the reader nor she can cleanly separate them. That is what makes her warmth showable from B2 at no cost. Full entry: [dracaena-malfoy](../characters/dracaena-malfoy.md).
+
 ## Language
 
 British English spelling and terminology (canon default).

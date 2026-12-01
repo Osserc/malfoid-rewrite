@@ -35,9 +35,9 @@ Settled, from the author's sketch. The order and wording can still move.
 8. **The tsun excuse.** *(Paid off at the final: she gets her fair, no-excuses match, and loses it — DIV-069, [the-quidditch-final](the-quidditch-final.md).)* He asks why she's being nice. She sounds almost wronged: if the Dementors make him faint during their Quidditch match, how can she prove she's better than him? She wants to beat him fair and square. (Wording to polish.)
 9. He ends it. Did it work? It did *something*. She runs off, threatening to hex him if he tells anyone, with the skip in her step she has after beating him at the Duelling Club (DIV-028). He walks back touching the cheek she stroked.
 
-## Her parents
+## Her mother
 
-The scene shows both of them through her: "father" in the Boggart, "mama" in the comfort. Who they are to her: [dracaena-malfoy](../../characters/dracaena-malfoy.md). What Lucius really thinks: [lucius-malfoy](../../characters/lucius-malfoy.md).
+The scene shows Narcissa through her: **"mama" in the comfort.** The lap pillow is her mother's gesture, copied whole, because it is the only model of love she has (DIV-131). **Her father is not in this scene** — her Boggart is Harry, not him (DIV-017, [remedial-boggart](remedial-boggart.md)). Who her parents are to her: [dracaena-malfoy](../../characters/dracaena-malfoy.md).
 
 ## Why the memory waits for the lake
 

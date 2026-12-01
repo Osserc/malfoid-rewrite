@@ -301,7 +301,8 @@ Still open:
 ### Q-039 · Narcissa's curse and her alliance (DIV-030)
 
 - **Harry's ally.** It shows in B4, when she confirms Lucius's suspicions before the Ball and plays Harry's advocate (DIV-040). Where else? Candidates: the brooms and the books (DIV-010), the end-of-B4 strategy (DIV-013, Q-022), her B7 lie (Q-032).
-- *Partly answered (DIV-120):* **she first sees Harry at Flourish & Blotts in B2**, on the floor without his glasses, while she is prising her husband off Arthur Weasley — he never sees her. The alliance itself starts two years later at the World Cup (DIV-116). **What remains open is the gap:** she goes home from that shop having decided the boy is worth watching, and there are two years before the Cup in which nothing is currently written for her. Does anything show in B3, or is the silence the point?
+- *Partly answered (DIV-120):* **she first sees Harry at Flourish & Blotts in B2**, on the floor without his glasses, while she is prising her husband off Arthur Weasley — he never sees her. The alliance itself starts two years later at the World Cup (DIV-116).
+- *Further answered (DIV-130):* **the gap is the letters.** Dracaena has always written home in two versions, one for each parent, **and both parents read both.** From the bookshop onward Narcissa is reading them for one name — beside a husband reading the same pages and seeing a feud — and saying nothing. That is the whole of her B2–B4 and it needs no further staging than the one scene in B2. **Still open:** whether anything else shows in B3, and whether she ever writes back about him.
 - **Who cast the curse**, and were they caught? A Death Eater still at large could resurface after Voldemort's return.
 - **Does Dracaena know** why she's an only child? Tracked in [reveals.md](reveals.md).
 
@@ -1012,6 +1013,24 @@ Also: **where Ginny is** through all of it, what she witnesses, and what she rem
 She watches a book bleed and a boy come apart, and she has no category for any of it. Open: what she understands, what she tells Lucius — **who gave Ginny the diary** — and what the reader is allowed to know she knows. It is a [reveals](reveals.md) problem before it is a scene problem, and it reaches a long way: she is carrying an eyewitness account of a Horcrux dying, years before anybody has the word.
 
 **And who knows she was there at all.** Dumbledore's version of the night, what the school is told, and what Lucius is told.
+
+### Q-167 · Dracaena's second hand (DIV-130)
+
+She writes to her father in a drilled, flowery cursive a tutor put into her, and to her mother in her own. **What her own hand looks like is open** — the childish version was proposed and rejected by the author, and only the broad idea stands: two hands, one of them a costume.
+
+- **The useful property, whatever it is:** the hand is itself a reveal. A letter arriving in the wrong one would say something before it was read.
+- **And the live question underneath it:** does Harry ever see either hand, and which. If they ever correspond, which hand she uses is a decision about him and not about penmanship.
+
+### Q-168 · What B6 does to the touch (DIV-131)
+
+*Partly answered — the hollow weeks already are the answer, and they are written* (DIV-015, [the-breakup](../scenes/b6/the-breakup.md), [sleeping-beauty](../threads/sleeping-beauty.md)).
+
+**There is no withdrawal. There is the language with the meaning cut out of it.** In the hollow weeks she is *only* physical: **she initiates, and retreats the instant Harry matches her.** She is trying to have him on terms she can survive — she believes she is defiled and filthy and could not possibly be loved now, and she cannot leave him either — so she takes the one way she has of saying things and strips the saying out. **Anything he gives back is unbearable,** because it is addressed to a person she no longer believes exists. It ends when she explodes, and the ammunition she gathers in those weeks is what she fires afterwards: *that's all I was to you*, a charge she manufactured ([after-sectumsempra](../scenes/b6/after-sectumsempra.md)).
+
+- **So the arc is complete and inverted.** B2 wraps the touch in cruelty to make it allowable; B6 strips the love out of it to make it survivable. Same gesture, opposite surgery.
+- **Still open:** does Harry register it as a loss at the time, or only as coldness? He reads it as being used, and she builds that reading for him on purpose — whether he ever revises it, and when, is not settled.
+- **Still open:** whether Sectumsempra is ever allowed to read as the language turned inside out — the one person she ever touched, opened at a distance, by a spell neither of them knew. It may be better never stated.
+- **Still open:** whether anybody ever names the tell out loud. The rule is that nobody does and the reader assembles it; whether that holds for seven books, or whether Narcissa, Pansy or Hermione eventually gets the line.
 
 ## Answered
 

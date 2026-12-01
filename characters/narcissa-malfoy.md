@@ -6,7 +6,7 @@ status: draft
 
 **Role:** Dracaena's mother, her "mama" and her model of love. Soured on the Death Eaters, and Harry's ally inside the house.
 **Canon baseline:** Narcissa Malfoy, née Black. Anything not overridden follows canon.
-**Changes from canon:** DIV-116, DIV-120, DIV-010, DIV-030, DIV-031, DIV-040, DIV-052, DIV-053, DIV-060, DIV-064
+**Changes from canon:** DIV-116, DIV-120, DIV-010, DIV-030, DIV-031, DIV-040, DIV-052, DIV-053, DIV-060, DIV-064, DIV-130, DIV-131
 
 ## Core
 
@@ -89,12 +89,20 @@ The World Cup is where she goes to work on it. Harry calls her a queen and she g
 - **She is the model of love Dracaena learns from** ([dracaena-malfoy](dracaena-malfoy.md)), so this is the original of her daughter's tenderness, and the original is funnier and much more confident.
 - **And she is delighted for her**, from the first moment and without reservation, which is why she is choosing a dress to go with Harry three months later while Lucius is still asking questions (DIV-040).
 
+## How she loves *(settled)* · DIV-131
+
+**Her affection is physical.** When she means something warm she says it with her body rather than with a word: she takes his hand, she leans on him, she slides up against him and puts an arm round his waist. She has been doing it in public for twenty years and he has never once stepped away from it.
+
+- **It is also how she gets things done.** The bookshop is defused by a hand taken and a joke made at close range (DIV-120). The World Cup is landed leaning on her husband in front of the Minister for Magic, and finished by holding out a hand for a proper greeting (DIV-116). The weapon and the tenderness are one gesture, and she does not experience them as two things.
+- **And it is how she answers the curse.** In the drawing room his eyes go to her belly and she is against him before he has finished the sentence — an arm round his waist, a song put on, a dance asked for. **She reaches for the body the wound is about** (DIV-030). In her mind it is plainly a kindness, and he knows it is, and it does nothing whatever for his conscience.
+- **Her daughter learned it by watching,** and aims it at exactly one person. Full entry: [dracaena-malfoy](dracaena-malfoy.md).
+
 ## Arc by book
 
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B1 | Sends Dobby for Dracaena's Muggle books, asked for in front of Lucius, who lets it go because she wants it (DIV-010) | | |
-| B2 | At Flourish & Blotts she breaks up her family's brawl with the Weasleys before it comes to blows, teases Lucius in front of the whole shop, and takes her first look at Harry Potter, who never sees her (DIV-120) | | |
+| B2 | At Flourish & Blotts she breaks up her family's brawl with the Weasleys before it comes to blows, teases Lucius in front of the whole shop, and takes her first look at Harry Potter, who never sees her (DIV-120) | From then on she reads her daughter's letters for one name — the warm version, which her husband also reads and takes for swagger (DIV-130) | After the glue demonstration she hands him her copy for a laugh, and when the word *siblings* lands she answers his guilt with her whole body (DIV-030, DIV-131) |
 | B3 | | Gives Dracaena the password to the Malfoy room (DIV-060) | |
 | B4 | Finally introduced to Harry at the World Cup, two years after the bookshop (DIV-120); is charmed flat, and has a lark at her husband's and her daughter's expense (DIV-116) | Plays Harry's advocate before the Ball, and sends Lindsay Madison to Hogsmeade with a dress of her own choosing (DIV-040, DIV-115) | |
 | B5 | | | |
@@ -107,4 +115,4 @@ Tracked in [continuity/reveals.md](../continuity/reveals.md).
 
 ## Open questions
 
-Q-018, Q-019, Q-030, Q-032, Q-036, Q-039, Q-041, Q-044, Q-067, Q-072, Q-096, Q-097
+Q-018, Q-019, Q-030, Q-032, Q-036, Q-039, Q-041, Q-044, Q-067, Q-072, Q-096, Q-097, Q-168
