@@ -207,7 +207,7 @@ Maybe the game would do her good, if Weasley, of all people, could become a diff
 
 ____________________________________
 
-The long walk to Madam Pomfrey's was pure torture for Harry. The girl at his side kept jabbing at his shoulder whenever she spotted someone near, so that Harry's cries of pain could be heard by as many people as possible during the walk. He was sure this was her way of telling the entire castle that she was the one who put him in that sorry state. Once they got in front of the hospital wing's door, Malfoy stepped up and opened it for him, before one last prod at his sore arm to nudge him inside. The nurse noticed them immediately and came to them, with a resigned sigh as she spotted Harry holding back tears of pain and gripping his shoulder.
+The long walk to Madam Pomfrey's was pure torture for Harry. The girl at his side kept jabbing at his shoulder whenever she spotted someone nearby, so that his cries of pain could be heard by as many people as possible. He was sure this was her way of telling the entire castle that she was the one who had put him in that sorry state. Once they got in front of the hospital wing's door, Malfoy stepped up and opened it for him, before one last prod at his sore arm to nudge him inside. The nurse noticed them immediately and came over, with a resigned sigh as she took in Harry holding back tears of pain and gripping his shoulder.
 
 "What is it this time, Potter?" she asked in a very tired tone, while Dracaena handed her Flitwick's note with a smug grin.
 
@@ -215,11 +215,11 @@ Soon, Pomfrey's hands started shaking as she read the parchment. The first thing
 
 "A dislocated shoulder, he says? It's barely connected! What was Filius even thinking?!"
 
-She made him on a nearby bed angrily, while she went to her office. Dracaena gracefully jumped to sit next to him, and started kicking her feet. It looked like she was going to enjoy whatever Pomfrey was going to do to Harry. Soon enough she returned with two objects in her hands, a small jar and what looked like a small stick of wood with two straps at its ends, which she gave him.
+She angrily made him sit on a nearby bed, while she went to her office. Dracaena gracefully jumped up to sit next to him, and started kicking her feet. It looked as though she meant to enjoy whatever Pomfrey was about to do to Harry. Soon enough the nurse returned with two objects in her hands, a small jar and what looked like a small stick of wood with two straps at its ends, which she gave him.
 
 "Listen, Potter, I'm going to have to snap it back into place, and it won't be pleasant. Bite this, I don't want to have to fix your teeth as well."
 
-Confused and still looking at the mysterious implement he had jus been handed, he asked, "I'm sorry, what am I supposed to do with this?"
+Confused and still looking at the mysterious implement he had just been handed, he asked, "I'm sorry, what am I supposed to do with this?"
 
 "Give it here, Potter," said Dracaena laughing, and she snatched the device from his hands. "Open your mouth."
 
@@ -241,7 +241,7 @@ Before either could go on, Pomfrey separated them, dragging Dracaena away from t
 
 "It was supposed to go on Potter's shoulder, but I can spare some for you. It will fix up that bruise in no time."
 
-Harry looked at the yellowish cream, intrigued, "What is that going to do?"
+Harry looked at the yellowish cream, intrigued. "What is that going to do?"
 
 "It's Revinctus Balm, an ointment that is going to fix the damage to your shoulder. It will seep into the joint and pull everything back to where it should be."
 
