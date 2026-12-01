@@ -6,7 +6,7 @@ status: draft
 
 **Role:** Durmstrang champion, and the only other famous boy in the castle.
 **Canon baseline:** Viktor Krum. Anything not overridden follows canon.
-**Changes from canon:** DIV-066, DIV-089, DIV-090, DIV-091, DIV-124
+**Changes from canon:** DIV-066, DIV-089, DIV-090, DIV-091, DIV-124, DIV-136
 
 ## Core
 
@@ -43,7 +43,11 @@ He gets no arc of his own, and this is not a rival-suitor thread.
 
 It also means Harry's guilt rests on nothing. *If I hadn't been in it, Cedric would have won* — almost certainly not; Krum would have (DIV-092).
 
-He is formidable: seventh year, Durmstrang-trained, chosen by the Goblet out of a whole school of them. He is beaten by a fourteen-year-old, outright and hard, and it only works because Harry is the genuine article. How, exactly: **Q-123.**
+He is formidable: seventh year, Durmstrang-trained, chosen by the Goblet out of a whole school of them. He is beaten by a fourteen-year-old, outright and hard, and it only works because Harry is the genuine article.
+
+- **How** *(draft)* · DIV-136. Harry walks a shield at him until he has nowhere left, and **he does the professional thing**: he waits until the boy is visibly spent and the wall is deep enough that breaking it opens a clean line, then commits everything to one enormous spell. Harry drops the wall and hits him inside the draw. **His read is correct and he is a beat late,** and only a drilled hand loses that way — he is beaten by his own excellence, not diminished.
+- **He had already seen it and dismissed it,** at the Duelling Club in the winter, where it was a feeble prototype and a Charms master called it a worse sealing charm ([a-worse-charm](../scenes/b4/a-worse-charm.md)). He was not being unkind and he was not wrong. **That confidence is what kills him.**
+- **And it is his own move.** The Wronski Feint, in another arena, three Seekers deep: he performs it at the World Cup, the flying lesson is a game of chicken he wins (DIV-091), and the maze is where the boy who held the dive longest uses it on him. The staging: **Q-123.**
 
 He is the first person Harry has to put down, and the only one in the maze who understood him.
 

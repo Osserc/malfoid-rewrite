@@ -99,6 +99,29 @@ Canon's own rule, never stated as one: the curse that tortures does not work on 
 - **It is not a licence.** Power still runs in lines ([society](society.md)) and the Dark Arts still crack the seal and let ambient magic in, at a price (Q-027). Intent decides whether dark magic *takes*, not how strong you are.
 - **It decides what Lustrum can see.** The fire burns Dark magic present in a person, so the intent rule is what sorts a curse from a martial spell at the moment of casting — and what makes almost everybody flammable, since a curse you took leaves the same residue as one you threw (*Lustrum*, above).
 
+## Shields *(settled)* · DIV-133
+
+**A shield is two-sided, it has presence, and it costs more the further it goes from the hand.** Everything else in this cluster falls out of those three.
+
+- **Two-sided.** It refuses spells from both faces, so a caster cannot shoot through their own shield. **Every shield is a commitment:** defending and attacking are the same hand, and while it is up you are not answering anybody.
+- **Which is what makes the pin-shield brilliant,** and not merely good (DIV-109). A wall defends you and blinds you; a coin defends you and costs you nothing, because the rest of the air is still yours. Her technique is not *being better than everyone*. It is the answer to the problem every shield has.
+- **Presence.** A shield resists a body and can move one. Walk into it and it holds you; push it and you go where it goes.
+- **But presence is not mass.** It will hold a man and will do nothing whatever to the Killing Curse — the lash is not a spell arriving to be refused, and what resists it is matter (DIV-107). **The curse passes through a standing shield and leaves it standing:** the wall intact, doing exactly what it was built to do, and the man behind it dead.
+- **Cost scales with distance from the caster.** A shield is meant to be stationary. The further out it sits and the further it travels, the more unstable it becomes and the more power and attention it takes to hold — nearly free at the hand, ruinous at the other duellist's reach.
+- **So nobody uses a shield as a battering ram.** A ram is by definition a shield pushed a long way from the caster, which is precisely the expensive case. Against one opponent it is always the worse move, and you cast a hex instead. It pays only when you want somebody *somewhere* rather than down, and paying for it is its own statement (DIV-136).
+
+**What is built on this:** her bottle (DIV-134), his bounce and ricochet (DIV-135), and the travelling wall (DIV-136).
+
+## Arcs *(settled)* · DIV-137
+
+**A caster can curve a spell.** Not guided and not homing — an arc, built into the string and therefore as readable as anything else a wand does (DIV-126).
+
+- **It costs speed and accuracy, and nothing else.** A power cost would make it a strict downgrade nobody takes; a tempo cost makes it a trade in the currency this whole system already runs on.
+- **So straight lines and positioning stay king.** An arc is slow enough to be seen and stepped away from, which is why cover still works, and the counters to it are unglamorous: deform the wall, or be somewhere the other duellist cannot see you (DIV-108, Q-149).
+- **It is a group technique.** Alone, needing an arc means you are in a battle of attrition. It pays when somebody else is holding the line — which is what gives the DA and the Battle of Hogwarts their texture, what gives Voldemort's retinue a tactical reason on top of the one it already has (DIV-107), and what puts **resonance at the top of that ladder.** Two people casting as one is the final, perfect version of the thing this system has been teaching since B2 (DIV-021).
+- **And it recalibrates the Killing Curse without changing a word of it.** DIV-107 already has a plank stopping the curse *only if it is large enough and far enough from the body*, and Voldemort's lash working round the edges of cover. What changes is that this stops being a quirk of one spell and becomes a position on an axis everybody is on: **everyone pays to go round things, the curse pays almost nothing, and he pays less than it does.** One spectrum, three positions — and a reader who has watched duellists buy curves with tempo for six books knows exactly what they are seeing when the green one does it for free.
+- **It makes her harder and better.** A pin-shield now has to be placed where the spell will *end up* rather than where it was pointed, which means reading the curve out of the draw (DIV-109).
+
 ## The Killing Curse *(settled)* · DIV-107
 
 **It is not a spell the caster throws. It is the caster, thrown.** Avada Kedavra projects the caster's entire magic out of the body, which then has to come back. Every other property follows from that.
