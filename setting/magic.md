@@ -108,9 +108,11 @@ Canon's own rule, never stated as one: the curse that tortures does not work on 
 - **Presence.** A shield resists a body and can move one. Walk into it and it holds you; push it and you go where it goes.
 - **But presence is not mass.** It will hold a man and will do nothing whatever to the Killing Curse — the lash is not a spell arriving to be refused, and what resists it is matter (DIV-107). **The curse passes through a standing shield and leaves it standing:** the wall intact, doing exactly what it was built to do, and the man behind it dead.
 - **Cost scales with distance from the caster.** A shield is meant to be stationary. The further out it sits and the further it travels, the more unstable it becomes and the more power and attention it takes to hold — nearly free at the hand, ruinous at the other duellist's reach.
+- **Every bounce costs potency and never speed.** A deflected spell leaves the shield as fast as it arrived and weaker, every time. **This is the rule the whole cluster runs on.** It is Harry's ceiling — a four-bounce shot arrives as a tap, so he cannot spam angles (DIV-135). It is the entire mechanism of her snare, which is this rule run to its end (DIV-134). And it is why bouncing a curse back off a pin-shield is **how she gloats and not how she kills**: what goes back is a diminished copy of your own spell (DIV-109).
+- **Attention is the other budget, and it is the tighter one.** Holding a shield costs concentration for as long as it stands, so the number a duellist can keep placed at once is capped by attention rather than by power. It is also how a caster knows where their own shields are without looking: the attention *is* the sense (DIV-135).
 - **So nobody uses a shield as a battering ram.** A ram is by definition a shield pushed a long way from the caster, which is precisely the expensive case. Against one opponent it is always the worse move, and you cast a hex instead. It pays only when you want somebody *somewhere* rather than down, and paying for it is its own statement (DIV-136).
 
-**What is built on this:** her bottle (DIV-134), his bounce and ricochet (DIV-135), and the travelling wall (DIV-136).
+**What is built on this:** her snare (DIV-134), his bounce and ricochet (DIV-135), and the travelling wall (DIV-136).
 
 ## Arcs *(settled)* · DIV-137
 

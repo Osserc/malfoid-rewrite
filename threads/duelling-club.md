@@ -22,7 +22,7 @@ Through the clashes they come to know each other. They learn to read each other'
 
 *(draft)* Early on, Dracaena wipes the floor with Hermione: she's that much more powerful, and a talented duellist too. It puts power by blood on the page early ([society](../setting/society.md)), and casts Hermione as the brains rather than the muscle. **When: early in B2, and before the glue demonstration** — because Hermione has already quit by then, having decided duelling is barbaric and not for her, which is cope and which the reader should see as cope (Q-162).
 
-- **And quitting costs her something she will never know about** *(draft)* · DIV-134. The bottle is precision without pressure — slow, layered, prepared — and it is the one piece of this craft Hermione Granger was built for. She walks past it at twelve and never comes back. **The craft is not being lost because nobody can; it is being lost because nobody drills** (DIV-125, Q-016). Whether this ever reaches the page: Q-171.
+- **And quitting costs her four years** *(settled)* · DIV-134, DIV-138. The snare is precision without pressure — slow, layered, prepared — and it is the one piece of this craft Hermione Granger was built for. She walks past it at twelve, and the DA is where she comes back to it, taught by Dracaena at Harry's asking. **The craft is not being lost because nobody can; it is being lost because nobody drills** (DIV-125, Q-016) — and the proof is produced by a Muggle-born under Dracaena's own instruction. Full entry: [house-unity](house-unity.md).
 
 **Ron is not in the club either,** and for a better reason: his wand has been broken since the Whomping Willow and a broken wand is worse than useless (DIV-126). He has no way to take part, so he doesn't. It costs nothing and it quietly makes the wand rules load-bearing in the book where Ron's wand actually matters.
 
@@ -50,7 +50,7 @@ He drills the spells that can be cast clean — Expelliarmus, Stupefy, Protego, 
 
 She shields on the point of her wand — coin-sized Protegos placed exactly where the incoming spell will be — so she pricks curses out of the air and bounces them back, spending almost nothing. It is where the reader sees that she is the better technician, and it is the thing the Killing Curse goes straight through (DIV-107). Full entry: [dracaena-malfoy](../characters/dracaena-malfoy.md). Planting it: Q-144.
 
-**And the bottle is the same hand with time to spend** *(draft)* · DIV-134. A closed shell of many weak layers, in which a spell loses power on every bounce until there is nothing left. It is what she uses on the curse that must not land *and* must not be sent back. Full entry: [dracaena-malfoy](../characters/dracaena-malfoy.md).
+**And the snare is the same hand with time to spend** *(settled)* · DIV-134. A closed shell of many weak layers, set where the spell is going, in which it loses potency on every bounce until there is nothing left. It is what she uses on the curse that must not land *and* must not be sent back. **She places; he builds.** Full entry: [dracaena-malfoy](../characters/dracaena-malfoy.md).
 
 **The shield rules all of this runs on** are DIV-133: two-sided, so every shield is a commitment; it has presence and can move a body; and it costs more the further it travels from the hand. Full entry: [magic](../setting/magic.md).
 
@@ -90,6 +90,7 @@ At some point the bouts acquire a forfeit: the loser gives the winner a trophy, 
 | B4 | **The two best pupils ask for a ruling.** She drags Harry's travelling wall in front of Flitwick and the whole club to have it declared stupid, because she is frightened he will use it somewhere real. Flitwick calls it a worse sealing charm that travels, then teaches them both Protego *variants* — vocabulary, not form. **Krum is in the room.** She names it a Wronski Feint, as an insult (DIV-136) | [a-worse-charm](../scenes/b4/a-worse-charm.md) |
 | B4 | **The club's real payoff:** in the maze Harry beats the Durmstrang champion with what three years against her technique gave him — no shape of his own, and a reader's eye for everyone else's. He reads the draw with what she taught him, holds on with Moody's ground, and finishes with the wall (DIV-089, DIV-108, DIV-136, Q-123) | [the-third-task](../scenes/b4/the-third-task.md) |
 | B5 | Umbridge shuts it down, one of her first acts. They're both miffed — **and the DA becomes the club in exile**, with Dracaena co-teaching it (DIV-125) | [house-unity](house-unity.md) |
+| B5 | **The wall fails and Harry retires it.** She breaks the attempt in seconds; Flitwick is retroactively right from another room; and she stays behind to say what she could not say in B4 (DIV-136, DIV-138) | [the-worse-copy](../scenes/b5/the-worse-copy.md) |
 | B6 | Flitwick reopens it. Harry offers it as a date; she refuses, and they break up (DIV-015). Their next duel is Sectumsempra (DIV-043) | [the-breakup](../scenes/b6/the-breakup.md) |
 | B7 | | |
 
@@ -108,4 +109,4 @@ At some point the bouts acquire a forfeit: the loser gives the winner a trophy, 
 
 ## Open
 
-Q-028 (Flitwick and resonance) · Q-073 (planting the trophies) · Q-123 (how the club's years cash out against Krum — *answered in mechanism, open in staging*) · Q-127 (how often it meets, and whether every bout is collected) · Q-144 (planting her wand-tip shield) · Q-169 (whether Harry ever raises the wall again) · Q-170 (how far it closes) · Q-171 (whether Hermione's non-attempt reaches the page) · Q-172 (the discriminating Protego)
+Q-028 (Flitwick and resonance) · Q-073 (planting the trophies) · Q-123 (how the club's years cash out against Krum — *answered in mechanism, open in staging*) · Q-127 (how often it meets, and whether every bout is collected) · Q-144 (planting her wand-tip shield)

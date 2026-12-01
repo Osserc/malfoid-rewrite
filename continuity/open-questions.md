@@ -2,6 +2,8 @@
 
 Undecided points and ripples from decisions already made. IDs are permanent. When a question is answered, move it to **Answered** with a one-line answer and a link to where it's written out.
 
+**Retired, never reuse:** Q-172 — the discriminating Protego. Opened and struck the same day, 2026-12-01: nothing turns on which way it goes, and it does not merit a question. **The point survives** — if such a charm is ever wanted, *the caster decides who passes*, which needs no metaphysics and collides with nothing (DIV-080, DIV-084).
+
 **Retired, never reuse:** Q-145, Q-146, Q-147, Q-148, Q-150 — the graveyard procession, prophecy once defused, the forest technique, who arrives at the correct model, and the naming of the two forces. All moot with DIV-110 to DIV-114 (reverted 2026-11-19). The entries are in the git history.
 
 **Retired, never reuse:** Q-045, Q-046, Q-047, Q-049, Q-054 — all moot with the trio split (reverted 2026-10-27). The one live item carried on as Q-071. The entries are in the git history.
@@ -807,7 +809,7 @@ Settled that he wins outright and hard, that it costs him, and that his edge is 
 
 *Partly answered (DIV-108) — and it amends the constraint above.* **The finish is Moody's interposition**: Harry puts ground between himself and the spell rather than meeting it. **The split keeps the win hers.** The decisive edge is still the Duelling Club's — three years against the castle's cleanest technician are what let him read Krum's draw early enough for any of this to be possible — and Moody supplies only the tool he reaches for once he has seen it. **The eye is hers; the ground is Moody's.** *The author proposed the Krum use directly; the "rather than out of Moody's lessons" line above predates it and is superseded to exactly this extent.*
 
-***Answered in mechanism, 2026-12-01*** · DIV-136. **The legibility candidate above is the form the read takes**, three turns after it was parked — but Harry does not spoil the draw, he **pre-empts** it. He gives ground against Krum's big committed spells until he knows what the man looks like when he commits (DIV-108), then walks the travelling wall at him until Krum does the professional thing: waits until the boy is visibly spent and the wall is deep enough that breaking it opens a clean line, then commits everything to one enormous spell. **That is what the wall is for** — it lengthens the draw. Harry drops it and hits him inside the string. Krum's spell never goes off.
+***Answered in mechanism, 2026-12-01*** · DIV-136. **The legibility candidate above is the form the read takes**, three turns after it was parked — but Harry does not spoil the draw, he **pre-empts** it. He gives ground against Krum's big committed spells until he knows what the man looks like when he commits (DIV-108), then walks the travelling wall at him. **The wall is an eviction, not a weapon:** it pushes Krum away from the Cup, down a hedge corridor he cannot go round, while two other champions converge on the centre — so **waiting out a spent boy costs him the Tournament**, and he stops waiting. He commits everything to one enormous spell meant to break the wall and carry on through it, and **his belief that Harry is finished is what makes him commit fully rather than probe.** **That is what the wall is for** — it lengthens the draw. Harry drops it and hits him inside the string. Krum's spell never goes off.
 
 - **The split still keeps the win hers.** The eye is hers, three years of it. The ground that keeps him alive long enough to use it is Moody's. **The finish is his own, and nobody taught it to him** (DIV-135).
 - **It overruled a settled beat** — interposition as the finish — on the grounds that cover is defensive and wins nothing. Interposition is demoted to the reconnaissance, which is more consistent with DIV-108's own rule than the beat it replaced.
@@ -1046,36 +1048,24 @@ She writes to her father in a drilled, flowery cursive a tutor put into her, and
 - **Still open:** whether Sectumsempra is ever allowed to read as the language turned inside out — the one person she ever touched, opened at a distance, by a spell neither of them knew. It may be better never stated.
 - **Still open:** whether anybody ever names the tell out loud. The rule is that nobody does and the reader assembles it; whether that holds for seven books, or whether Narcissa, Pansy or Hermione eventually gets the line.
 
-### Q-169 · Can Harry ever raise the wall again? (DIV-136, DIV-087)
-
-The Goblet's charge is what pays for it, and the charge is drawn back out in the graveyard and leaves no mark (DIV-087). So B4 may be the only time he ever does it.
-
-**The author's lead, and the better answer:** never again, or only greatly diminished. A fourteen-year-old does an impossible thing once with borrowed power and spends three years unable to repeat it — which also means nobody ever has to explain why the world does not use the technique, and it makes the Tournament's prize something the reader has *measured* rather than been told about.
-
-- Open: whether he tries and fails, and whether anyone — Flitwick, Moody, her — ever remarks that the boy who did that in June cannot do it in September.
-- Open: whether a smaller, cheaper version survives as something he actually uses, or whether the whole technique goes with the charge.
-
-### Q-170 · How far the wall closes, and whether he can stop (DIV-136, DIV-133)
-
-He can sustain it as long as he has the power to. What happens if nobody punctures it is not decided.
-
-**Held and squeezed until they yield is a schoolboy's spell. Crushed is a different one.** Where he stops, and whether he *can* stop, is a character question and not a mechanical one — for a boy whose threshold Moody has just moved (DIV-096), and who already has Sectumsempra ahead of him (DIV-043).
-
-Also here: **whether anybody ever uses a shield as a battering ram on purpose.** DIV-133 prices it out — a ram is a shield pushed far from the caster, which is the ruinous case — so it is always the worse move against one opponent. It pays only when you want somebody *somewhere* rather than down, and paying for it is its own statement about the caster.
-
-### Q-171 · Does Hermione's non-attempt ever reach the page? (DIV-134, DIV-125)
-
-The bottle is the one piece of combat magic she was built for, and she quit the club at twelve (Q-162) and never finds out.
-
-It is strong and it is easy to overplay — the same risk as Dracaena's private failure above. Nobody should *say* it. The question is whether the reader is ever given enough to assemble it, and in whose book: B5, where Dracaena works out that nobody can copy her (DIV-125), is the obvious place, and Hermione is in that room.
-
-### Q-172 · The discriminating Protego (DIV-133)
-
-Parked, not rejected. A shield that lets some people through and not others, with **the caster deciding** who — no metaphysics, no judgement, just a charm built for the purpose, which is why it does not collide with Lustrum counting spells and judging nobody (DIV-080) or with Dark magic running on intent (DIV-084).
-
-The precedent exists in the wider canon and costs us nothing to hold. Nothing needs it yet. If something ever does — a battle, a corridor, a last stand — it is here and it is already cleared.
-
 ## Answered
+
+### Q-169 · Can Harry ever raise the wall again? — **answered**
+
+**No.** He shows the DA in B5, it does not come, and **he retires it himself, standing there, because it drained him and bought nothing** ([the-worse-copy](../scenes/b5/the-worse-copy.md), DIV-136). Dracaena breaks the attempt in seconds, in front of everyone.
+
+- **It worked precisely once,** on the Goblet's charge, in a corridor, against a man in a hurry (DIV-087) — so nobody ever has to explain why the world does not use it.
+- **And Flitwick is retroactively right**, a year late and from another room: it *is* the worse copy of a spell that already exists. The boy who has never had the correct answer to anything is told so by his own magic.
+
+### Q-170 · How far the wall closes, and whether he can stop — **answered**
+
+**It sandwiches and stops.** Past a certain pressure nothing further happens: no crush, no meat grinder. The wall is **an eviction, not a weapon** — which also makes it a worse Petrificus Totalus on top of being a worse sealing charm, and leaves Harry no ethical cliff to stand on (DIV-136).
+
+The battering ram stays priced out by DIV-133: a ram is a shield pushed far from the caster, which is the ruinous case, so it is always the worse move against one opponent.
+
+### Q-171 · Does Hermione's non-attempt reach the page? — **answered, by removing the non-attempt**
+
+**She learns it.** In the DA, taught by Dracaena, because Harry asks (DIV-138). What was a quiet cost of her quitting the club becomes the thing that makes her a fighter — and the proof that the craft is not dead turns out to be a Muggle-born working under Dracaena's own instruction, which nobody says out loud.
 
 ### Q-166 · Fawkes, the bite, and the arm (DIV-129)
 

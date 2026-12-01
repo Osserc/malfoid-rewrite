@@ -1,7 +1,7 @@
 ---
 status: draft
 book: 4
-placement:      # tentative: winter term, after the First Task — the charge is partway up and the prototype is feeble
+placement:      # tentative: winter term, after the First Task and BEFORE the Yule Ball — the charge is partway up and the prototype is feeble
 pov: Dracaena   # alternative: Harry. See Open
 characters: [dracaena-malfoy, harry-potter, viktor-krum]
 threads: [duelling-club, harry-dracaena]
@@ -18,6 +18,7 @@ Plants the travelling wall in public, three months before the maze, in the one r
 ## Beats
 
 1. **She has already lost the argument in private.** She has seen the thing, she has told him it is stupid, and he will not be told. What frightens her is not the technique. It is that he will use it somewhere that matters and be standing in the open with nothing left.
+   - **And it is before the Ball, deliberately.** She has no permission to be frightened *for* him in November — she does not admit any of it to herself until the Ball (DIV-013) — so the fear comes out as a technical objection, which is a thing a rival is allowed to have. **The same machine as the scarf and the compliment** (DIV-009): she wants the thing, so she finds terms on which she is allowed to have it. **The reader sees what it is. She does not.**
 2. **So she takes it to Flitwick, in front of everybody.** Not a question — a request for a ruling. *Professor, tell him.*
 3. **Harry demonstrates, and the prototype is feeble.** A few feet of travel and it costs him visibly: slow, wobbling, and he is winded by the end of it. **This is the point.** The charge is only partway up in the winter (DIV-087), and what the room sees is a toy. In June he walks one across a clearing.
 4. **The room has no idea what it is looking at.** It is not a shield as anyone uses a shield, and nobody present can say what it is *for*.
@@ -26,7 +27,7 @@ Plants the travelling wall in public, three months before the maze, in the one r
 7. **She names it, as an insult.** *A Wronski Feint.* A flier's gimmick, not a duellist's move. **Her best argument against it is the exact reason it will work** (DIV-136).
 8. **Krum agrees, once, in his way** — and that is what the scene is for. He has seen the real one performed by professionals and he is watching a boy do a bad version of a bad idea. He is not being unkind and he is not wrong.
 9. **None of it discourages Harry in the slightest,** and she can see that it hasn't. She has failed to stop him and has just told forty people, one of whom is the Durmstrang champion, exactly what he is working on.
-10. **She never says why she brought it.** Not in the room, not afterwards, not ever. **Harry does not work it out** — he thinks she was showing off being right, which she was, and which is not why she did it.
+10. **She never says why she brought it,** and could not: she does not have the words for it yet. **Harry does not work it out** — he thinks she was showing off being right, which she was, and which is not why she did it. **She tells him a year later**, in the DA, after she watches the thing fail him ([the-worse-copy](../b5/the-worse-copy.md), DIV-138).
 
 ## Must keep
 
@@ -38,6 +39,6 @@ Plants the travelling wall in public, three months before the maze, in the one r
 
 ## Open
 
-- **POV.** Hers makes the scene about the thing she will not say, and lets the reader see the care under the correction. Harry's makes it funnier and leaves her motive entirely to the maze. Hers is the stronger default; the other is live.
+- **POV.** Hers makes the scene about the thing she cannot yet name, and lets the reader see the care under the correction. Harry's makes it funnier and leaves her motive entirely to the maze. Hers is the stronger default; the other is live.
 - **Where exactly it sits in the winter term,** and whether the private argument in beat 1 is on the page or implied.
-- Q-144 (what else the club carries) · Q-169 (whether he ever raises the wall again) · Q-170 (how far it closes, and whether he can stop)
+- Q-144 (what else the club carries). The B5 half of this scene is [the-worse-copy](../b5/the-worse-copy.md).
