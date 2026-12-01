@@ -2,6 +2,8 @@
 
 Undecided points and ripples from decisions already made. IDs are permanent. When a question is answered, move it to **Answered** with a one-line answer and a link to where it's written out.
 
+**Retired, never reuse:** Q-172 — the discriminating Protego. Opened and struck the same day, 2026-12-01: nothing turns on which way it goes, and it does not merit a question. **The point survives** — if such a charm is ever wanted, *the caster decides who passes*, which needs no metaphysics and collides with nothing (DIV-080, DIV-084).
+
 **Retired, never reuse:** Q-145, Q-146, Q-147, Q-148, Q-150 — the graveyard procession, prophecy once defused, the forest technique, who arrives at the correct model, and the naming of the two forces. All moot with DIV-110 to DIV-114 (reverted 2026-11-19). The entries are in the git history.
 
 **Retired, never reuse:** Q-045, Q-046, Q-047, Q-049, Q-054 — all moot with the trio split (reverted 2026-10-27). The one live item carried on as Q-071. The entries are in the git history.
@@ -136,6 +138,13 @@ Fixed point: Apparition takes no wand ([magic](../setting/magic.md), DIV-054).
 
 - ~~A range limit on the Killing Curse that falls out of the mechanism~~ — a whip has a length.
 - ~~A draw long enough to be read~~ — a whip has a loading stroke, and DIV-126 makes legibility general: standardised form is public, which is what resonance runs on.
+
+**Two more discharged, 2026-12-01,** in the same mechanism-first register:
+
+- ~~What a shield is, and why the pin-shield is remarkable~~ — DIV-133. Two-sided, so every shield is a commitment; it has presence but not mass; and it costs more the further it travels from the hand.
+- ~~Whether spells travel straight~~ — DIV-137. They can be arced, at a cost in speed and accuracy and nothing else, which makes straight lines and positioning king and makes arcs a group technique.
+
+**And a constraint they add:** the biggest spell in anyone's arsenal is the longest and least recallable string they have. DIV-136 depends on it, DIV-107 already assumes it for the Killing Curse, and whatever system gets built has to make it true generally.
 
 **Still a constraint:** whatever system gets built has to leave the draw readable by anyone who knows the forms, since DIV-021, DIV-107 and DIV-108 all depend on it.
 
@@ -800,7 +809,13 @@ Settled that he wins outright and hard, that it costs him, and that his edge is 
 
 *Partly answered (DIV-108) — and it amends the constraint above.* **The finish is Moody's interposition**: Harry puts ground between himself and the spell rather than meeting it. **The split keeps the win hers.** The decisive edge is still the Duelling Club's — three years against the castle's cleanest technician are what let him read Krum's draw early enough for any of this to be possible — and Moody supplies only the tool he reaches for once he has seen it. **The eye is hers; the ground is Moody's.** *The author proposed the Krum use directly; the "rather than out of Moody's lessons" line above predates it and is superseded to exactly this extent.*
 
-Still open: the staging, and whether the legibility candidate above is the form the read takes.
+***Answered in mechanism, 2026-12-01*** · DIV-136. **The legibility candidate above is the form the read takes**, three turns after it was parked — but Harry does not spoil the draw, he **pre-empts** it. He gives ground against Krum's big committed spells until he knows what the man looks like when he commits (DIV-108), then walks the travelling wall at him. **The wall is an eviction, not a weapon, and being pinned by it is checkmate rather than stalemate:** held against the hedge Krum cannot dodge or retreat, and Harry can then cast at leisure and drop the wall at the last instant. The corridor supplies the far wall, the Cup supplies the clock, and **the shield is solid at that distance rather than flimsy (DIV-133), so tapping it spends a small spell on a hole nothing can come through.** Doing nothing is how he loses, so he picks his moment — **and the moment is a judgement about Harry.** He fires when he reads the boy as spent, which is correct and is exactly the instant Harry has been working towards; believing there is nothing left is why he commits fully instead of probing. **That is what the wall is for** — it lengthens the draw. Harry drops it and hits him inside the string. **No ricochet and nothing clever:** the whole fight bought one unguarded second.
+
+- **The split still keeps the win hers.** The eye is hers, three years of it. The ground that keeps him alive long enough to use it is Moody's. **The finish is his own, and nobody taught it to him** (DIV-135).
+- **It overruled a settled beat** — interposition as the finish — on the grounds that cover is defensive and wins nothing. Interposition is demoted to the reconnaissance, which is more consistent with DIV-108's own rule than the beat it replaced.
+- **And the setup was already on the page:** the World Cup Feint, the flying lesson where Krum is the best flier there, and that lesson's dive, where she pulls out before Harry does and minds it (DIV-091).
+
+**Still open: the staging only.** How much of the maze fight is on the page, in what order, and how beat 7 — eating a spell to save her ribbon — sits inside it. [the-third-task](../scenes/b4/the-third-task.md).
 
 ### Q-124 · What the Diggorys say (DIV-092, DIV-089)
 
@@ -842,6 +857,8 @@ Settled that she says it and roughly what it is: a wake-up call, not an instruct
 - **After the Ball** — it comes out loving, and is a smaller scene for it.
 - The badges are now settled separately: Hufflepuff makes them, an older Slytherin adds the insult, and she does not wear one (DIV-093). Whichever way the timing falls, that stands.
 
+
+**One ordering constraint, added 2026-12-01** · DIV-136. The permission speech is the **cover she reuses** at the Duelling Club when she hauls his travelling wall in front of Flitwick — *she will not have the champion of Hogwarts humiliate himself* ([a-worse-charm](../scenes/b4/a-worse-charm.md)). So it has to come before that scene, which sits in the winter term after the First Task and before the Ball.
 ### Q-129 · Naming the Slytherin who flips the badges (DIV-093, DIV-082)
 
 Settled that he exists and what he is: **a sixth year in B4**, so Balthier and Nola's year and one above Dracaena, **one of the people who made Nola Laurel's life a misery for being Muggle-born**, delighted to have a target the whole school will take off his hands. **He joins the Inquisitorial Squad in B5.** He needs a name and about three lines of presence.
@@ -944,7 +961,8 @@ Both techniques are settled; none of their appearances are placed.
   - *Partly answered: two B5 plantings in front of a crowd.* [the-only-two-of-us](../scenes/b5/the-only-two-of-us.md), where Harry names it by naming the absence of it — nobody at the club could ever copy it, and she never noticed because on that piste there were only ever two people; and [teaching-cho](../scenes/b5/teaching-cho.md), where it is simply shown working for nothing against everything Cho throws. **Neither replaces an earlier Duelling Club planting**; they are the payoff that needs one. DIV-125
 - **Her private failure** — the girl who hunted for the shape that stops the green one and found there is not one. Powerful, and easy to overplay. Whether it is ever on the page, and in whose POV.
 - **B5 and B7.** The DA drilling it, with Balthier Thynne the obvious partner (DIV-082), and the Battle of Hogwarts using the castle as ammunition.
-- **Where Harry's Protego-bounce lands** (DIV-108): his own invention, one bout won off her with it, and her loathing of it. It is a different beat from the interposition arc and may well be earlier.
+- **Where Harry's Protego-bounce lands** (DIV-108, now DIV-135): his own invention, one bout won off her with it, and her loathing of it. It is a different beat from the interposition arc and may well be earlier.
+  - *Partly answered 2026-12-01.* The bounce is no longer a stray trick: it is the first showing of **DIV-135**, *Harry builds with Protego*, and it should land in **B2–B3**, since it is cheap and needs only nerve and angles. **The wall is the late, expensive end of the same idea** and cannot be earlier than B4, because only the Goblet's charge pays for it (DIV-087, DIV-136). That splits his kit cleanly across the books: the club gets the clever Harry first and the overwhelming one afterwards.
 - **Who raises the objection** in Moody's lesson — fire that snakes around cover. **Not Harry**, who takes to the technique rather than arguing with it. Hermione is the obvious candidate and may be too obvious.
 - **Whether transparent cover is in that lesson or saved.** It is the refinement, and spending it immediately costs the later moment.
 - **Where Dracaena concedes** (DIV-109). *The clean version:* she grants the technique on her own in B4, on the evidence, and still refuses to credit Moody until his apology reaches her in B5 (DIV-100, Q-139).
@@ -1033,6 +1051,23 @@ She writes to her father in a drilled, flowery cursive a tutor put into her, and
 - **Still open:** whether anybody ever names the tell out loud. The rule is that nobody does and the reader assembles it; whether that holds for seven books, or whether Narcissa, Pansy or Hermione eventually gets the line.
 
 ## Answered
+
+### Q-169 · Can Harry ever raise the wall again? — **answered**
+
+**No.** He shows the DA in B5, it does not come, and **he retires it himself, standing there, because it drained him and bought nothing** ([the-worse-copy](../scenes/b5/the-worse-copy.md), DIV-136). Dracaena breaks the attempt in seconds, in front of everyone.
+
+- **It worked precisely once,** on the Goblet's charge, in a corridor, against a man in a hurry (DIV-087) — so nobody ever has to explain why the world does not use it.
+- **And Flitwick is retroactively right**, a year late and from another room: it *is* the worse copy of a spell that already exists. The boy who has never had the correct answer to anything is told so by his own magic.
+
+### Q-170 · How far the wall closes, and whether he can stop — **answered**
+
+**It sandwiches and stops.** Past a certain pressure nothing further happens: no crush, no meat grinder. The wall is **an eviction, not a weapon** — which also makes it a worse Petrificus Totalus on top of being a worse sealing charm, and leaves Harry no ethical cliff to stand on (DIV-136).
+
+The battering ram stays priced out by DIV-133: a ram is a shield pushed far from the caster, which is the ruinous case, so it is always the worse move against one opponent.
+
+### Q-171 · Does Hermione's non-attempt reach the page? — **answered, by removing the non-attempt**
+
+**She learns it.** In the DA, taught by Dracaena, because Harry asks (DIV-138). What was a quiet cost of her quitting the club becomes the thing that makes her a fighter — and the proof that the craft is not dead turns out to be a Muggle-born working under Dracaena's own instruction, which nobody says out loud.
 
 ### Q-166 · Fawkes, the bite, and the arm (DIV-129)
 
