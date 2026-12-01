@@ -207,13 +207,19 @@ Maybe the game would do her good, if Weasley, of all people, could become a diff
 
 ____________________________________
 
-"A dislocated shoulder? It's barely connected! What was Filius even thinking?!"
+The long walk to Madam Pomfrey's was pure torture for Harry. The girl at his side kept jabbing at his shoulder whenever she spotted someone near, so that Harry's cries of pain could be heard by as many people as possible during the walk. He was sure this was her way of telling the entire castle that she was the one who put him in that sorry state. Once they got in front of the hospital wing's door, Malfoy stepped up and opened it for him, before one last prod at his sore arm to nudge him inside. The nurse noticed them immediately and came to them, with a resigned sigh as she spotted Harry holding back tears of pain and gripping his shoulder.
 
-Madam Pomfrey's hands were shaking as she read the note that Malfoy handed her after she and Harry got to the hospital wing. The first thing the nurse did was cleave open his robes with her wand and inspect his wounded shoulder, muttering to herself about how irresponsible her colleague had been. Meanwhile, Malfoy was giggling as she watched him wince whenever Pomfrey prodded him. It was the same thing she had been doing the entire walk from the Great Hall. She seemed to take great pleasure in provoking him and making him miserable.
+"What is it this time, Potter?" she asked in a very tired tone, while Dracaena handed her Flitwick's note with a smug grin.
+
+Soon, Pomfrey's hands started shaking as she read the parchment. The first thing she did was cleave open his robes with her wand and inspect his wounded shoulder, muttering to herself about how irresponsible her colleague had been. Meanwhile, Malfoy was giggling as she watched him wince whenever Pomfrey prodded him.
+
+"A dislocated shoulder, he says? It's barely connected! What was Filius even thinking?!"
+
+She made him on a nearby bed angrily, while she went to her office. Dracaena gracefully jumped to sit next to him, and started kicking her feet. It looked like she was going to enjoy whatever Pomfrey was going to do to Harry. Soon enough she returned with two objects in her hands, a small jar and what looked like a small stick of wood with two straps at its ends, which she gave him.
 
 "Listen, Potter, I'm going to have to snap it back into place, and it won't be pleasant. Bite this, I don't want to have to fix your teeth as well."
 
-She made him sit on a bed, and then went to her office, only to return with two objects in her hands, a small jar and what looked like a small stick of wood with two straps at its ends, which she gave him. Confused, he asked, "I'm sorry, what am I supposed to do with this?"
+Confused and still looking at the mysterious implement he had jus been handed, he asked, "I'm sorry, what am I supposed to do with this?"
 
 "Give it here, Potter," said Dracaena laughing, and she snatched the device from his hands. "Open your mouth."
 
@@ -221,15 +227,15 @@ Sceptical, Harry looked to Madam Pomfrey, who nodded impatiently. Sighing, he op
 
 "A bit forceful, but good work, Miss Malfoy. Now, Potter," her tone lowered as she looked him in the eye, "try not to faint."
 
-She took out her wand, drew a little swirl and placed its tip on his injured shoulder. In an instant it snapped back into place, and Harry's vision blacked out. He bit down hard on the piece of wood, and he felt the pressure on his teeth. His free hand lashed out instinctively, grabbing the first thing it found and pressing down hard. He didn't even hear Dracaena's yelp of pain as his fingers sank into the soft flesh of her arm.
+She took out her wand, drew a little swirl and placed its tip on his injured shoulder. In an instant it snapped back into place, and Harry's vision blacked out. He bit down hard on the piece of wood, and he felt the pressure on his teeth. His free hand lashed out instinctively, grabbing the first thing it found and pressing down hard. He didn't even hear Dracaena's cry of pain as his fingers sank into the soft flesh of her arm.
 
 "Oh come now, Miss Malfoy, it's nothing."
 
 He regained his vision and hearing enough to notice Malfoy holding her right arm and looking at him furiously.
 
-"You just crushed my arm!"
+"You just crushed my arm!" she complained, while Pomfrey finally freed Harry's head from the contraption.
 
-"You've been jabbing mine the entire time!"
+"You've been jabbing mine the entire time!" he replied angrily.
 
 Before either could go on, Pomfrey separated them, dragging Dracaena away from the bed. She rolled up the girl's sleeve and applied a smidge of the contents of the jar she had brought earlier, rather unceremoniously.
 
@@ -237,9 +243,9 @@ Before either could go on, Pomfrey separated them, dragging Dracaena away from t
 
 Harry looked at the yellowish cream, intrigued, "What is that going to do?"
 
-"It's an ointment that is going to fix the damage to your shoulder. It will seep into the joint and pull everything back to where it should be."
+"It's Revinctus Balm, an ointment that is going to fix the damage to your shoulder. It will seep into the joint and pull everything back to where it should be."
 
-Harry caught a devious smile appearing on Dracaena's face. He knew that devilish look, and it spelled doom for someone, usually him.
+Harry caught a wicked smile appearing on Dracaena's face. He knew that devilish look, and it spelled doom for someone, usually him.
 
 "Madam Pomfrey?" she piped up, with an innocent voice, "could I apply it to him myself? I feel terrible for injuring him, and it's the least I could do to make amends."
 
@@ -293,7 +299,7 @@ She laughed, and she didn't notice Daphne looking up from her book, interested. 
 
 "You never! Did you actually do it?"
 
-"Of course," puffed Dracaena. "You should have heard how he yelped while I did it. I really dug hard into his shoulder. A pity it took effect quite quickly, he shut up rather fast. I did get to clean my hands on his robes, though. Or, well, what remained of them."
+"Of course," puffed Dracaena. "You should have heard how he yelped while I did it. I really dug hard into his shoulder. A pity it took effect quite quickly, he shut up rather fast. I did get to clean my hand on his robes, though. Or, well, what remained of them."
 
 Pansy giggled, while Daphne watched the Malfoy heiress like a hawk. Before she could be bombarded with questions, she decided to call it a night. She had letters to write and plots to weave. She so enjoyed teasing her father, and sharing the good details with mama.
 
