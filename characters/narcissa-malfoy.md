@@ -102,7 +102,7 @@ The World Cup is where she goes to work on it. Harry calls her a queen and she g
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B1 | Sends Dobby for Dracaena's Muggle books, asked for in front of Lucius, who lets it go because she wants it (DIV-010) | | |
-| B2 | At Flourish & Blotts she breaks up her family's brawl with the Weasleys before it comes to blows, teases Lucius in front of the whole shop, and takes her first look at Harry Potter, who never sees her (DIV-120) | From then on she reads her daughter's letters for one name — the version with the truth in it, while her husband reads the other (DIV-130) | After the glue demonstration she hands him her copy for a laugh, and when the word *siblings* lands she answers his guilt with her whole body (DIV-030, DIV-131) |
+| B2 | At Flourish & Blotts she breaks up her family's brawl with the Weasleys before it comes to blows, teases Lucius in front of the whole shop, and takes her first look at Harry Potter, who never sees her (DIV-120) | From then on she reads her daughter's letters for one name — the warm version, which her husband also reads and takes for swagger (DIV-130) | After the glue demonstration she hands him her copy for a laugh, and when the word *siblings* lands she answers his guilt with her whole body (DIV-030, DIV-131) |
 | B3 | | Gives Dracaena the password to the Malfoy room (DIV-060) | |
 | B4 | Finally introduced to Harry at the World Cup, two years after the bookshop (DIV-120); is charmed flat, and has a lark at her husband's and her daughter's expense (DIV-116) | Plays Harry's advocate before the Ball, and sends Lindsay Madison to Hogsmeade with a dress of her own choosing (DIV-040, DIV-115) | |
 | B5 | | | |
