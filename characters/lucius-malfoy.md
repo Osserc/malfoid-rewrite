@@ -6,7 +6,7 @@ status: draft
 
 **Role:** Dracaena's father. A Death Eater, and a skilled Occlumens.
 **Canon baseline:** Lucius Malfoy. Anything not overridden follows canon.
-**Changes from canon:** DIV-009, DIV-013, DIV-120, DIV-020, DIV-030, DIV-031, DIV-037, DIV-040, DIV-047, DIV-052, DIV-053, DIV-057, DIV-060, DIV-068, DIV-069
+**Changes from canon:** DIV-009, DIV-013, DIV-120, DIV-020, DIV-030, DIV-031, DIV-037, DIV-040, DIV-047, DIV-052, DIV-053, DIV-057, DIV-060, DIV-068, DIV-069, DIV-130, DIV-131
 
 ## Core
 
@@ -56,6 +56,14 @@ How his marriage works and what he knows about his daughter: Q-019 (the author h
 - **And the Top Box costs him something nobody sees.** Harry says out loud, cheerfully, to a room, that the girl will become her mother — **the thing Lucius thinks every day and has never once been able to say**, because he cannot look at his daughter without seeing Narcissa and the wound in the same glance (DIV-030, DIV-116). It is the second quiet bruise under a comic beat, after the bookshop, and costs no words either time.
 
 It is the same conflict that runs the rest of him: the Dark Lord's claim on his house against everything else he wants for it (DIV-030).
+
+### The letters *(settled)* · DIV-130
+
+**He is the only person in that house not in on the game.** His daughter writes him one version and her mother another, in two different hands, and Narcissa reads both and says nothing. Full entry: [dracaena-malfoy](dracaena-malfoy.md).
+
+- **He is not short of intelligence; he is short of the right copy.** The children of her circle write to him too — selected friends reporting on a selected friendship — so an accurate, modest account arrives alongside her heroic one, and he still gets it wrong, because what the accurate one describes is a feud.
+- **She knows about the informants and does not care,** which is the part that grinds. The surveillance works perfectly and changes nothing she does, and he spends six years thoroughly informed and comprehensively wrong.
+- **So B4 is a bill for a game,** not a surprise (DIV-040).
 
 ## Occlumency
 
@@ -107,7 +115,7 @@ Canon default.
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B1 | | Hears about a boy from a robe shop, and cannot vet what he did not arrange (DIV-009) | Learns from the train that the boy was Harry Potter, and that she lost him inside a month |
-| B2 | At Flourish & Blotts he squares up to Arthur Weasley over the children, and watches Potter catch his daughter and hold her back from a fight; Narcissa defuses him in front of the whole shop (DIV-120) | Harry tricks him into freeing Dobby; he knows what that means and does it anyway (DIV-076) | The Manor begins to go cold, and he never connects the two |
+| B2 | At Flourish & Blotts he squares up to Arthur Weasley over the children, and watches Potter catch his daughter and hold her back from a fight; Narcissa defuses him in front of the whole shop (DIV-120) | Harry tricks him into freeing Dobby; he knows what that means and does it anyway (DIV-076). **The letters begin to arrive in two versions and he never knows it** (DIV-130) | The Manor begins to go cold, and he never connects the two |
 | B3 | | Has Buckbeak condemned, fuelled by Dracaena's play-acting (DIV-017) | |
 | B4 | At the World Cup, hears a boy tell a room his daughter will become her mother, and says nothing (DIV-116, DIV-030) | Learns she's going to the Ball with Potter; Narcissa takes Harry's side (DIV-040). In the graveyard he takes back her ribbon and Stuns Avery to open Harry a way out (DIV-057) | Finds them asleep together on the train and declines to see it ([the-train-home](../scenes/b4/the-train-home.md)). Orders her to cut ties; she refuses, citing Harry's silence about him (DIV-047), and he comes up with the spy strategy (DIV-013, DIV-040) |
 | B5 | Tells Voldemort his daughter is a spy (DIV-020) | | Arrested at the Department of Mysteries (canon) |

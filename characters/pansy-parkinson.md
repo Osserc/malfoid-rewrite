@@ -6,7 +6,7 @@ status: draft
 
 **Role:** Dracaena's real friend, and the one with the most data and the least appetite for using it.
 **Canon baseline:** Pansy Parkinson. Anything not overridden follows canon.
-**Changes from canon:** DIV-055, DIV-082, DIV-093, DIV-121, DIV-122, DIV-123, DIV-125
+**Changes from canon:** DIV-055, DIV-082, DIV-093, DIV-094, DIV-121, DIV-122, DIV-123, DIV-125
 
 ## Core
 
@@ -23,6 +23,13 @@ So she has settled, by about eleven, for being Dracaena's friend, and expects no
 
 **Her safety in her own House is borrowed.** The Slytherin boys look down on her and the only reason they don't make a project of it is that she stands next to a Malfoy. She knows it exactly. It is why she will not go to a Ball on a Slytherin's arm — she would rather not spend an evening being looked sideways at by her own escort (DIV-123) — and it is what makes her refusal of the evacuation in B7 cost something: she has no standing of her own, so turning on her House gives up the only shelter she has ever had (DIV-055).
 
+### The hair *(draft)* · DIV-122
+
+**For years she did Dracaena's hair by hand** — the elaborate shapes her friend wanted — and it was the thing she was best at and the one job that made her necessary. She enjoyed it enormously. **A few weeks into second year Dracaena decided to practise her wandwork on it and took it back,** mastering in a fortnight what had taken Pansy years, and never noticing she had taken anything.
+
+- **It is why the walkout has a concrete cause.** The Duelling Club humiliates her in the abstract; losing the braid is what that feels like from the inside, and it happens in the same hour ([ron-pansy](../threads/ron-pansy.md)).
+- **And it is why her taste stops at cloth.** Nobody was ever going to let her put a wand near a Malfoy's head, so it never occurred to her to try. Clothes and accessories are what was left, and they are what she is good at (DIV-123).
+
 ## Magic *(draft)* · DIV-122
 
 **Power without skill.** She is a pureblood and she has the power that comes with it, which is not nothing ([society](../setting/society.md), DIV-008) — she is simply not very good. She has no feel for form and no patience for drilling it, and everything she casts is slightly heavier than it needs to be.
@@ -34,7 +41,8 @@ So she has settled, by about eleven, for being Dracaena's friend, and expects no
 ## The two clubs *(draft)* · DIV-121
 
 - **B2: she walks out.** Dracaena ropes her into the Duelling Club because that is what Dracaena does. Pansy goes two or three times at most, hates every minute, and tells her she isn't coming back. **She is shaking when she says it** and it costs her everything she has — it is the first preference she has ever stated out loud to anybody.
-  - **And it costs Dracaena nothing to receive.** *I can't think of anything more entertaining than watching me humiliate Potter — but you do you, Pansy. I'll tell you all about it later.* She has no use for a maidservant, she never asks what Pansy means to do instead, and **she defuses the whole thing without noticing there was anything to defuse** ([dracaena-malfoy](dracaena-malfoy.md)). Pansy walks away unharmed, having braced for a disaster that was never on the table outside her own chest.
+  - **And it costs Dracaena nothing to receive.** *I can't think of anything more entertaining than watching me humiliate Potter — but please yourself, Pansy. I'll tell you all about it later.* She reaches for no pretext to keep her — she acknowledges the preference and moves on — and **she defuses the whole thing without noticing there was anything to defuse** ([dracaena-malfoy](dracaena-malfoy.md)). Pansy walks away unharmed, having braced for a disaster that was never on the table outside her own chest.
+  - **And that evening she asks how Pansy's day went,** on her way out of the room, and leaves without waiting for the answer. Pansy smiles at having been asked. **Asking in this friendship is never answered**, which is the pattern that makes B6 hurt (DIV-121).
 - **B2: she finds the chess club.** Working through the clubs nobody ever puts on the page, she comes across Ron Weasley playing, and winning, and being someone she has never seen in their few brief encounters. She asks whether she can watch. There is nothing romantic in it: she is interested in the game, and in the change in him. Full entry: [ron-pansy](../threads/ron-pansy.md).
 
 ## What she does well *(draft)* · DIV-123
@@ -53,7 +61,11 @@ It is the one thing in her life nobody ever held up against anybody, which is ex
 
 ## She notices *(settled)* · DIV-093
 
-**The first entry in the ledger is B2 and she is not even present for it** *(settled)*. Dracaena cannot fathom why she would pass up watching her teach Potter a lesson; Pansy passes it up, misses the dislocated shoulder, and gets it recounted — **including, thrown away as nothing, that the two of them went to Pomfrey together** ([the-glue-demonstration](../scenes/b2/the-glue-demonstration.md)). She files it and does nothing. It is the first thing that will not add up, and it reaches her secondhand from Dracaena's own mouth, which is how most of them will.
+**The B2 recount is where it should have started, and it doesn't** *(settled)*. Dracaena cannot fathom why she would pass up watching her teach Potter a lesson; Pansy passes it up, misses the dislocated shoulder, and gets it recounted in the common room that evening — **including, thrown away as nothing, that she talked Pomfrey into letting her apply the balm to him herself** ([the-recounting](../scenes/b2/the-recounting.md)).
+
+**She hears it and files nothing, because she is far too happy to be watching anybody.** She has left the club she hated, stated a preference out loud and survived it, found something of her own, and been asked how her day went. **Daphne, three feet away, looks up from her book** (DIV-094). The detail goes straight past the friend who would protect her and into the hands of the rival who will sell her.
+
+Her own noticing starts in B3, and the B2 material comes back to her later, once she has reason to go looking for it. Most of it reaches her secondhand from Dracaena's own mouth, which is how most of them will.
 
 From B3 she is the one working out that the arithmetic between Harry and Dracaena does not add up, and the one who will not spend what she knows. At the Defence exam Lupin hands her a shaking Dracaena and explains nothing, **and she doesn't ask.** In B4 the Potter Stinks badge that Dracaena doesn't wear is the thread that finally will not go away.
 
@@ -100,7 +112,7 @@ She wears her hair in a bob. **She is not made pretty at any point.** There is n
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B1 | Dracaena's friend, as arranged | | |
-| B2 | Dragged to the Duelling Club | Walks out of it, and finds the chess club (DIV-121) | Learning the game off a Weasley by owl |
+| B2 | Dragged to the Duelling Club; Dracaena takes the hair back (DIV-122) | Walks out of the club, and finds the chess club the same evening (DIV-121) | Learning the game off a Weasley by owl, and too happy to have noticed the first discrepancy (DIV-094) |
 | B3 | Quillpals | Starts noticing the arithmetic (DIV-093); Lupin hands her a shaking Dracaena and she doesn't ask | "Parkinson" has become "Pansy" |
 | B4 | The missing badge won't go away (DIV-093) | **The Yule Ball on Ron's arm.** She restyles his robes, adds her flair, and is praised for something for the first time (DIV-123) | Christmas: *show me, show me* — and she refuses to touch the jumper, because it is perfect |
 | B5 | Ron tells her about the Hog's Head | **Joins the DA on his word, ahead of Dracaena** (DIV-125) | **Molly makes her a jumper.** She works out what it means, and has to decide what to say (Q-156) |

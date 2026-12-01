@@ -23,6 +23,8 @@ Keeping both is the point. Harry gets Dumbledore's warning about dwelling on dre
 
 That is the whole fence, and it costs nothing, because it is the same shape as the lesson. The reason nobody hides from Voldemort in a painted world is not a rule anyone states. It is that the people who could make one are dead.
 
+**The ballad** *(draft)*. There is a song about them — two voices, each begging a loved one to come back: she for her child, he for his wife. **It is a pureblood relic and not something just anybody has**, which means Dracaena grew up hearing it; it is the Malfoys' first-dance song, and Narcissa puts it on in B2 at the exact moment her husband breaks down about the children they do not have ([pansies-and-glue](../sketches/b2/pansies-and-glue.md), DIV-030, DIV-131). Its argument — extend a hand and ask them to come back — is B6's, with Harry in Renoir's part. **This is an aside and stays one;** it gets no further entry unless it earns one.
+
 ## Being inside *(settled)*
 
 What it costs a living person to be in a painted world, and the three rules that follow from it.

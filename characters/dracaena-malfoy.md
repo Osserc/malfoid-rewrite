@@ -6,7 +6,7 @@ status: draft
 
 **Role:** Harry's rival and his tsundere love interest. 🔒 DIV-001
 **Canon baseline:** Draco Malfoy. Anything not overridden follows canon Draco, adjusted for the knock-on effects of her being a daughter (Q-001).
-**Changes from canon:** DIV-001, DIV-003–006, DIV-009–018, DIV-020–023, DIV-027–032, DIV-038–041, DIV-043, DIV-045–047, DIV-049, DIV-052, DIV-054, DIV-058–061, DIV-064, DIV-065, DIV-069–071, DIV-095, DIV-109
+**Changes from canon:** DIV-001, DIV-003–006, DIV-009–018, DIV-020–023, DIV-027–032, DIV-038–041, DIV-043, DIV-045–047, DIV-049, DIV-052, DIV-054, DIV-058–061, DIV-064, DIV-065, DIV-069–071, DIV-095, DIV-109, DIV-130, DIV-131
 
 ## Core
 
@@ -32,9 +32,18 @@ Gifted and brave, as befits wizard royalty (DIV-011):
 
 She can work any room she chooses. It was trained into her from the cradle and it is a weapon she knows she has: the curtsy, the compliment aimed at the one vanity the mark actually has, the rival held politely in reserve. In B1 she takes the Dessendre canvas's location off Sir Nicholas inside a minute by wondering aloud whether she ought to trouble the Bloody Baron instead, and tells Harry afterwards that magic is not the only weapon in the arsenal of a witch (DIV-073).
 
-**It also works when she is not aiming it.** When Pansy comes to her shaking, in B2, to say she is not coming back to the Duelling Club — the first preference the girl has ever stated out loud — Dracaena disposes of it in one sentence and never registers that anything happened: *I can't think of anything more entertaining than watching me humiliate Potter, but you do you, Pansy. I'll tell you all about it later.* **She defuses social bombs without effort and without intent**, and it is indistinguishable from kindness from the outside (DIV-121, [ron-pansy](../threads/ron-pansy.md)).
+**It also works when she is not aiming it.** When Pansy comes to her shaking, in B2, to say she is not coming back to the Duelling Club — the first preference the girl has ever stated out loud — Dracaena disposes of it in one sentence and never registers that anything happened: *I can't think of anything more entertaining than watching me humiliate Potter, but please yourself, Pansy. I'll tell you all about it later.* **She defuses social bombs without effort and without intent**, and it is indistinguishable from kindness from the outside (DIV-121, [ron-pansy](../threads/ron-pansy.md)).
 
 **The point is the contrast.** The same girl cannot say one civil sentence to the boy she wants. Everything she has works on ghosts, adults, strangers and her own house, and none of it works where it matters, because none of it was built for wanting something. It pays off at the Yule Ball, where the trained version and the real thing arrive together (DIV-004).
+
+## The letters home *(settled)* · DIV-130
+
+**She writes to each parent separately and tells them different stories,** and she enjoys the discrepancy more than she enjoys either version.
+
+- **Her father gets the performance** — Potter humiliated, a Malfoy proving herself in front of her year — in the drilled, flowery cursive a tutor put into her. **Her mother gets the truth,** including the parts where she looks ridiculous, in her own hand (Q-167).
+- **Narcissa is in on it** and plays along, handing her husband the version she was sent whenever that is funnier than keeping it. **Lucius is the only person in that house who is not.**
+- **The informants change nothing.** Her circle write to her father as well, and she knows, and does not care. The surveillance is accurate, complete and useless: six years of it leave him with the wrong picture, because what it describes is a feud and a feud is what he wants to read ([lucius-malfoy](lucius-malfoy.md)).
+- **First on the page in B2,** where the glue demonstration is told four times in one evening and no two versions match.
 
 ## Taste · DIV-070
 
@@ -200,6 +209,15 @@ The morning after the Third Task, Harry says he should have pulled out of the To
 
 Open: how the balance shifts in B6–B7, and what keeps her a person rather than a trope.
 
+## How she touches him *(settled)* · DIV-131
+
+**Affection, to her, is physical, because it is the only kind she has ever seen.** Narcissa says warm things with her body, and Dracaena copied it whole without ever examining it ([narcissa-malfoy](narcissa-malfoy.md)).
+
+- **She aims it at exactly one person.** Pansy, Millicent, Daphne, Crabbe and Goyle get words and management and never a hand. Harry gets hands constantly. **It is a tell the reader can run in any scene with the two of them in it,** years before Harry can, and nobody in the books ever says it out loud (Q-168).
+- **Early on there is no touch without a pretext of cruelty** *(settled)*. In the B2 infirmary every contact is also an injury: a prod every twenty feet down a corridor, a stick jammed between his teeth, fingers worked into a wound he is only there because of. **The wanting is mixed into the tormenting so thoroughly that she could not separate them either,** which is the truth of her at twelve rather than a dodge.
+- **The pretexts thin out year by year.** B3's lap pillow is the first with no cruelty left in it, which is exactly why it frightens her ([lap-pillow](../scenes/b3/lap-pillow.md)). B5's arm round the waist is the first that neither of them remarks on, and that one is his ([the-only-two-of-us](../scenes/b5/the-only-two-of-us.md)).
+- **It is why her father cannot put the bookshop down.** He watched Potter take hold of her, in the one language the women of his house use instead of speaking (DIV-120).
+
 ## Dobby *(settled)* · DIV-076, Q-098
 
 She was good to him, and not out of kindness. He is her retinue, and a lady treasures her retinue — the same noblesse oblige that saves Buckbeak (Q-005). Not friendship, and she would be offended by the suggestion.
@@ -270,7 +288,7 @@ Her inner arc is the [Sleeping Beauty thread](../threads/sleeping-beauty.md).
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B1 | Wizard royalty, used to flattery | Called a princess, sincerely, by a nameless boy; reads the tale. Refused on the train (DIV-009, DIV-010). In the Dessendre corridor she is useful, expert and moved, and calls Hermione a Mudblood in the same hour (DIV-073, DIV-074) | Holds a grudge: she'll prove he's nothing special. Punished for the one afternoon she thought went well (Q-092) |
-| B2 | At Flourish & Blotts she calls Hermione his Mudblood girlfriend over the soot, Hermione charges her, and she throws Harry off to get at her — then watches her mother defuse the whole shop with one joke (DIV-120) | His feats start to repair her opinion (DIV-013). The Duelling Club under Flitwick: evenly matched with Harry (DIV-028) | Potter takes her family's elf and, as far as she knows, kills him — possibly in the same week she watches him kill a basilisk (DIV-076, Q-098, Q-101) |
+| B2 | At Flourish & Blotts she calls Hermione his Mudblood girlfriend over the soot, Hermione charges her, and she throws Harry off to get at her — then watches her mother defuse the whole shop with one joke (DIV-120) | His feats start to repair her opinion (DIV-013). The Duelling Club under Flitwick: evenly matched with Harry (DIV-028). **The glue demonstration**, where she takes his shoulder apart and then will not leave his bedside, and tells four different versions of it in one evening (DIV-127, DIV-130, DIV-131) | Potter takes her family's elf and, as far as she knows, kills him — possibly in the same week she watches him kill a basilisk (DIV-076, Q-098, Q-101) |
 | B3 | Milking the injury; her play-acting gets Buckbeak condemned (DIV-017). | The final: she plays clean, loses fairly and takes Harry's hand — proof that playing straight gets her what she wants (DIV-069). Her house sees her enjoying herself with him and turns, and Harry sees what her anger looks like aimed at someone else (DIV-070, DIV-071, Q-081). 🔒 Saves Buckbeak (DIV-003). Confesses the swarm at the lake; flies Buckbeak to Sirius (DIV-018) | Owes Harry; her prince drove off the demons for her |
 | B4 | At the World Cup she is told in public, by Harry, that she is not yet what her mother is — and is far too stung to hear that he has been thinking about what she will be like grown (DIV-116). Gives him permission to want to win the Tournament rather than survive it — there is a chance, you take it (DIV-089, Q-128) | 🔒 Accepts his invitation to the Yule Ball, the turning point (DIV-004, DIV-013). 🔒 His Second Task hostage (DIV-005); claims him in front of the school (DIV-038) | In the dream. Guards him in the hospital wing and defends him to Fudge (DIV-058); takes him into her room and finds out she's the cure for his nightmares (DIV-060, DIV-061). Runs the Diggorys' visit for him and then refuses to tell him he did nothing wrong (DIV-092). Refuses her father's order to cut ties, throwing Harry's silence about him back at him, and he comes up with the spy strategy (DIV-013, DIV-040, DIV-047) |
 | B5 | Learns Occlumency from Snape over the summer (DIV-020). Dreaming, under cover (DIV-013). Loses the first match to Harry and kisses him on the pitch; her house calls it throwing the game, and she plays the rest of the year angry (DIV-067) | Comforts him after Sirius and promises to be there (DIV-014) | Marked. Voldemort shatters her walls; faith dead (DIV-015) |
@@ -283,4 +301,4 @@ Tracked in [continuity/reveals.md](../continuity/reveals.md).
 
 ## Open questions
 
-Q-001, Q-003, Q-007, Q-008, Q-009, Q-013, Q-018–Q-023, Q-025, Q-028, Q-030–Q-032, Q-035–Q-038, Q-041–Q-044, Q-050–Q-052, Q-067–Q-069, Q-072, Q-073, Q-075, Q-081–Q-086, Q-096, Q-098, Q-101, Q-144
+Q-001, Q-003, Q-007, Q-008, Q-009, Q-013, Q-018–Q-023, Q-025, Q-028, Q-030–Q-032, Q-035–Q-038, Q-041–Q-044, Q-050–Q-052, Q-067–Q-069, Q-072, Q-073, Q-075, Q-081–Q-086, Q-096, Q-098, Q-101, Q-144, Q-167, Q-168

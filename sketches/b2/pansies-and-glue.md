@@ -1,6 +1,11 @@
 ---
-status: raw
+status: mined
 scene:
+  - ../../scenes/b2/the-walkout.md
+  - ../../scenes/b2/the-glue-demonstration.md
+  - ../../scenes/b2/the-chess-club.md
+  - ../../scenes/b2/the-recounting.md
+  - ../../scenes/b2/letters-home.md
 written: 2026-11-25
 used_in:
 ---
