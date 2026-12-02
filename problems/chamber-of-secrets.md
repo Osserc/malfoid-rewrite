@@ -198,14 +198,77 @@ She is there as Fawkes works — joining him immediately after the Expelliarmus 
 - **Salazar's remnant finding a new host as the vessel dies, and the obvious candidate in the room being Dracaena.** It is sitting right there, it would be either superb or a catastrophe, and it collides directly with [sleeping-beauty](../threads/sleeping-beauty.md) and with what B6 already does to her. Flagged, not recommended, and not to be stumbled into.
 - **Riddle must not be anyone's pupil.** He learned Horcruxes from a library book and invented only their multiplication (canon), so "a ghost taught him" is the one thing that could shrink him further. Keep the theft active: Salazar is not his teacher but his first victim and his permanent envy — the one piece of magic he could never reproduce.
 
+## Why Lucius obeys
+
+*(Author's proposal, 2026-12-02. Addresses failure 1. Nothing settled; nothing outside this file touched. **Q-130 is held open on purpose and nothing below depends on it** — where a point would, it is listed as open.)*
+
+### The arrangement
+
+- **Voldemort gave him the diary as insurance,** with canon's standing order intact: put it back into the school when the moment is right. That order was given in person, before the fall, by the Dark Lord himself — which is the only kind of instruction Lucius's fear actually answers to. **Eleven years later the splinter does not have to persuade him of anything. It only has to say that the moment is right.**
+- **He does not know what it is.** Dark, dangerous, and able to act on its own. It behaves like the Dark Lord and he was told to keep it, and that is as far as he has ever let the question go. **Incuriosity as self-protection:** asking would require him to know, and knowing is the kind of impertinence that gets a man killed. It is the third instance of his signature — *Arceo*, which he found, handed over and never thought about again (DIV-084); the sock, which he spent five years deciding did not matter (DIV-076); and now a correspondent he declines to identify.
+- **He has reported to it since the fall,** and the splinter has elected to stay hidden throughout.
+- **Why he writes: fear.** Unlike Narcissa he was a Death Eater and knows firsthand what Voldemort is capable of. His life improved after the fall — he had Dracaena, among other things — and he does not for a moment believe it is finished. When the Dark Lord comes to collect, what is his excuse? How does he keep himself, his wife and his daughter safe? **So he bides his time and keeps the book informed, and the letters are his proof.**
+  - **It is the minimum viable loyalty.** Not fighting, not recruiting, not sheltering fugitives — writing. The laziest possible service, which is exactly the bargain this man strikes with his own fear, and very much the man who sold the Ministry the method and kept the house (DIV-084).
+  - **And it is self-incriminating, which is the measure of it.** He has publicly claimed the Imperius Curse and he is writing monthly to a dark artefact. **His fear of Voldemort outranks his fear of Azkaban** ([azkaban](azkaban.md)), which in this series is not a small statement.
+  - *(Available, not taken)* **The diary is the one place Lucius Malfoy tells the truth.** The Imperius story is a cover everywhere else; in the book he can say so, because saying so is the whole point of writing. The only honest document of his life, addressed to a monster.
+- **None of this is a new motive.** DIV-030 already has him on board *only out of fear*, and [lucius-malfoy](../characters/lucius-malfoy.md) already calls it *the same reasoning Dracaena will follow in B6* (DIV-015). **B2 is where that stops being asserted and gets demonstrated.**
+- **The B6 rhyme is in the action, not the epiphany.** His own face-to-face with Voldemort is offstage and fifteen years gone, so the parallel that reaches the page is what each of them *does*: in B6 she goes along with the assassination plot to at least save her parents (DIV-015); in B2 he does Voldemort's errand to keep his family safe. **Both buy their family's safety by doing the work, and both times the work is what endangers the family.** Two books, one move.
+
+### The discipline: he reports the world and withholds the house
+
+**The boundary is the rule, not caution in general.** The Potter boy at Hogwarts, the business with the Stone, the state of the Ministry — that is the world, and the world is what he is writing *for*. His wife, his daughter and what was done to them are the house, and the house never appears. **What Voldemort does not know cannot be used against him.**
+
+- **He will not even mention Narcissa's curse.** A lesser man would reason that the Dark Lord might know a cure. **Lucius knows better:** even if he had one, the price would be unbearable and quite possibly worse than the illness. It is the one place where his habit of not asking is not cowardice but accurate judgement — and it costs him, every month, while Snape brews something that only holds the line (DIV-030, DIV-031). A permanent ache, never stated, and the clearest evidence that his fear is *informed*. That matters for a man who defects in B7 (DIV-052).
+- **The irony sitting under it:** he is a skilled Occlumens (DIV-020). His trained defence is control of what leaves his head, and it does nothing whatever for a quill. **The channel he chose because it was cheap is the one channel his expertise does not cover.**
+
+### The slip
+
+- **The splinter's horizon is 1943.** It knows nothing after its own making except what it is told, which makes everything Lucius withholds genuinely withheld.
+- **So it is available that Voldemort never knew Lucius had a child at all.** She was sixteen months old at the fall (1980-06-05, 1981-10-31) — an infant born to the logistics man in the last year of the war, to a father whose every instinct is to put her where nothing can reach her (DIV-030). **The omission is therefore twelve years old and predates the diary:** he has been hiding her since the day she was born, and it is the longest sustained act of care in his life.
+- **It ends in one sentence.** He reports that the Potter boy is at Hogwarts; the book inquires; and he lets slip that his daughter will not stop talking about him. **Why she comes up at all is already ours** — *she does not stop talking about Potter, ever, not for six years* (DIV-009, DIV-130). The thing that exposes her to the diary is the same thing that exposes her to everything else in the series.
+- ***You didn't tell me you had a daughter, Lucius.*** And there he knows he is trapped.
+- **The trap, precisely.** The line frames the silence as a lie, and his entire standing rests on being the loyal one who was only ever Imperiused for show. **The ledger he has kept for eleven years as proof of loyalty now contains, in his own hand, a concealment.** The alibi becomes the file on him. He cannot unwrite it and cannot explain it, and from that moment he is not a servant reporting in but a man with something to make up for.
+  - **It also tells him the thing tracks omissions** rather than merely receiving reports — so every prior silence is retroactively in question. Narcissa. The curse. He has to sit with that and cannot ask.
+  - **And it rhymes forward.** In B6 Voldemort shatters her Occlumency with ease and sees she was never a spy (DIV-015). **Father and daughter are both opened by Riddle: hers by force, his by a polite question.** The gentler method is the one that works on the trained man.
+- *(The author is not pressing the exchange further for now; the shape is recorded, the wording is not.)*
+
+### The year, and the two clocks
+
+- **Riddle's clock.** The remark about Potter — and about the daughter — is what sets him scheming, and he takes the year over it. The agency is his, which is better than letting events drive him.
+- **Lucius's clock.** Something came for the Stone at his daughter's school, he is a governor, and it is reasonable to read the would-be thief as Voldemort or Voldemort-adjacent. Over the same year he gets **more** obedient, not less: the return he has been bracing for since 1981 has started to look like a date rather than a dread.
+- **They meet in August 1992.**
+
+### Why the splinter never asked for more, and why that closes the cost-benefit
+
+- **He has no purchase on anything that could give him a body except the Chamber.** Everything else means recruiting Lucius as an operative, which he is not, and moving materials for very dark ritual work — most likely including human sacrifice — through a house Arthur Weasley can order searched.
+- **Which repurposes canon's raid motive.** The raids stop being Lucius's reason to dispose of the diary stupidly and become **the constraint that keeps the splinter's asks small.**
+- **So it never asked him for anything until it asked for something trivial.** A ritual demand would have broken the arrangement years earlier, because Lucius could not have met it and would have had to choose. Instead, after a decade of dread, the bill finally arrives and it is *put a book somewhere*. **A man braced for the impossible receives the cheap, and is almost relieved to pay it.**
+- **That is what kills the deranged cost-benefit of failure 1.** He is not spending an irreplaceable artefact to score a point off Arthur Weasley. He is discharging twelve years of debt for the price of an errand, on a standing order from the Dark Lord himself.
+
+### What it fixes
+
+- **Failure 1, outright,** and with a motive the bible had already settled for other reasons.
+- **It gives the splinter a source, which the climax needs.** Riddle in the Chamber says he will take the Malfoy girl as his wife — he has to know who she is and what she is worth, and a 1943 memory cannot. **Eleven years of a Death Eater's reports is how he knows,** and the slip is how her name got in at all.
+- **It softens the fifth, inherited failure.** The diary is not handed to a subordinate as a field weapon. It is lodged with the most careful, most compromised, most house-proud servant Voldemort has — a man with a family to lose, who will hide it and never open it, which is as close to a safe as a person gets.
+- **And it supplies the thesis.** He obeys out of fear of losing her, and obeying is what puts her in the castle while it happens and in the Chamber at the end of it (DIV-129). **He nearly loses her because he was afraid of losing her.** This holds whoever the diary goes to.
+
+### Open
+
+- **What Narcissa is told.** *Inclined yes on the correspondence:* he confides in her and she supports him — not because she agrees, but because she loves him and knows he is doing it for the family. **Whether she is told about the errand is open and waits on what the errand turns out to be** (Q-130). Note the exposure: if she knew a dark object was going into the school where her daughter sleeps, that is hard to square with the woman who is Harry's ally inside the house (DIV-030, DIV-040).
+- **What he thinks the diary is, finally** — and whether he ever learns he spent eleven years taking orders from a copy of a sixteen-year-old. The humiliation shape is available and matches learning about Dobby from Hermione Granger (DIV-076, DIV-075).
+- **The `Lie he believes` slot** in [lucius-malfoy](../characters/lucius-malfoy.md), currently open. The candidate this section produces: *what I do not examine cannot be charged to me* — the man who does not ask the book what it is, does not tell the book about his house, and manages everyone by controlling what is said.
+- **The double loss in June.** The diary coming back ruined is not a lost artefact but his proof destroyed and a failure to explain, in the same corridor and the same five minutes as the house-spirit he does not know he lost (DIV-076). **Parked:** what it arms depends on what B5 does with him, which may change.
+- **Recipient-dependent, and therefore not settled here:** what the August order actually instructs him to do, whether he is told anything about the attacks or reassured about his daughter's safety, the bookshop choreography (DIV-120), and what he thinks has gone wrong once the Chamber opens. **The slip's weight also varies with it** — whether it is the direct cause of a possession, or only the reason her name is in Riddle's mouth in the Chamber.
+- **Q-165 gains a charge.** What Dracaena tells her father after the Chamber now lands on a man who put the book in play, not merely on a man who owned it.
+
 ## Resolution
 
 _Open._
 
 ## Ripples
 
-Open and relevant: Q-130 (who the diary is for), Q-164 (how Dracaena is in the Chamber, and where Ginny is), Q-165 (what she takes out of it, and who knows she was there), Q-016 (the pureblood point), Q-048.
+Open and relevant: Q-130 (who the diary is for), Q-164 (how Dracaena is in the Chamber, and where Ginny is), Q-165 (what she takes out of it, and who knows she was there), Q-016 (the pureblood point), Q-048. Raised by *Why Lucius obeys*: Q-019 (how his marriage works), Q-030 (what his daughter's exposure costs him), Q-036 (how sheltering her squares with the rest of his story).
 
-Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, DIV-015, DIV-021, DIV-131, DIV-028, DIV-017, 🔒 DIV-002, 🔒 DIV-001.
+Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, DIV-015, DIV-021, DIV-131, DIV-028, DIV-017, 🔒 DIV-002, 🔒 DIV-001. Added by *Why Lucius obeys*: DIV-009, DIV-020, DIV-031, DIV-040, DIV-052, DIV-084, DIV-130.
 
 Not yet in [_index](_index.md): the row goes in when we leave this branch.
