@@ -162,6 +162,7 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
 - **Fawkes answers it, and only it.** The tears neutralise the venom and nothing else — the torn shoulder stays, and it is Pomfrey's job, exactly as settled (DIV-129). **One mythic creature against another,** which is also why no one else in the world has this remedy to hand: phoenixes are as rare as basilisks.
 - **Then Riddle has nothing left.** Every instrument has failed in order: the bait, the offer, the snake, the venom.
   - **Worth stating, or a reader will ask** why he does not simply curse two children. Because **the stolen year was spent on the hijack, not on himself.** He bought the engine with a girl's life, and when the engine dies the purchase dies with it. What is left is a boy shouting in a basement.
+- **Riddle never holds Harry's wand.** Canon has him take it and toy with it; ours cannot, because Harry needs it for the sticking charm (DIV-127). **Riddle has the snake and nothing else,** which costs him nothing as far as he is concerned: he won the moment the basilisk's jaws closed.
 - **And they stab him together, without a word.** Her motive is personal and should stay that way: **she is not saving the school, she is deleting someone who called her livestock.** Her ledger working exactly as it always does (DIV-094).
 - **The care it needs:** Harry already carries a soul fragment nobody can see (DIV-021, Q-024). Two infusions into one boy is either the series' best rhyme or a muddle, and the difference is whether the book keeps them cleanly apart — one an accident no one can detect, the other a deliberate attempt the whole room watches fail.
 
@@ -171,12 +172,26 @@ She is there as Fawkes works — joining him immediately after the Expelliarmus 
 
 - **One consequence for [reveals](../continuity/reveals.md), and so for Q-165:** if she is there for the tears, she has seen firsthand that phoenix tears neutralise basilisk venom. Small, and the sort of thing that turns out to be worth something five books later.
 
-### Snag: the hand on the hilt collides with DIV-131
+### DIV-131's calibration should defer, not elaborate *(author's call)*
 
-**Raised, not resolved — DIV-131 is settled, so it is the author's to move.** The rule is that early on there is no touch without a pretext of cruelty, that every contact in B2 is also an injury, and that **B3's lap pillow is the first with no cruelty left in it, which is exactly why it frightens her.** Her hand closing over his on the hilt injures nobody, has no cruelty in it, and happens a book early.
+**The snag raised above was wrong, and so was the two-clause repair proposed for it.** Both invented machinery for something the bible already states in one line, in the right file.
 
-- **Proposed repair, cheap:** widen the letter of the rule from *a pretext of cruelty* to **a pretext of violence or injury.** The Chamber grab is licensed by the sword — contact allowed because it is for killing something — so the meaning stays covered and she is not caught doing anything tender. The lap pillow then remains the first touch licensed by **nothing**, which is the part that does the actual work.
-- The infirmary beat after the Chamber is unaffected: his arm is wrecked, and the injury is the pretext.
+**It already has a home** — [dracaena-malfoy](../characters/dracaena-malfoy.md): *her soft side leaks when she forgets herself*, with the Potions daydream and the Duelling Club win as the exemplars (*did you see that? I won!*, DIV-028, DIV-017). **DIV-131's calibration is a second statement of the same fact and the weaker one**, and under rule 3 it should summarise that line rather than build a parallel system beside it.
+
+**How it actually runs, and it is one mechanism:**
+
+- **Composed, she plays the rival,** because that is the role she knows she is supposed to be in.
+- **Feeling runs high and the role drops,** and what is underneath comes out in whatever shape the situation allows.
+- **The infirmary is that, not a cover.** She is overexcited and wants to keep playing with him, and tormenting is the only register the scenario offers between rivals.
+- **The Chamber is that too.** They have just done something great together, she is happy, and so she hugs him with no reserve at all.
+- **And her bite comes back on the way out,** hauling him up the pipe, because by then she has calmed down. The role returning inside one scene is the tell.
+
+**Two things this fixes:**
+
+- **The infirmary needs no cover and the Chamber needs no exception.** Same event, different situation, different shape. The old wording made them two rules; this makes them one.
+- **The lap pillow gets a better reason to be the threshold.** Not *the first touch with no cruelty left in it* but **the first time she touches him while composed** — the role fully available, and she declines to use it. That is why it frightens her: there is no excitement to blame it on.
+
+**And the arc is simpler than "the pretexts thin out."** Over the books, more of her strong feeling is **shared with him** rather than **won against him**. The duel win is her happy *at* Harry; the Chamber is the first time she is happy *with* him. B4's ferret needs no special ruling either — it is the same leak.
 
 ### Available and dangerous
 
@@ -191,6 +206,6 @@ _Open._
 
 Open and relevant: Q-130 (who the diary is for), Q-164 (how Dracaena is in the Chamber, and where Ginny is), Q-165 (what she takes out of it, and who knows she was there), Q-016 (the pureblood point), Q-048.
 
-Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, DIV-015, DIV-021, DIV-094, DIV-131, 🔒 DIV-002, 🔒 DIV-001.
+Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, DIV-015, DIV-021, DIV-131, DIV-028, DIV-017, 🔒 DIV-002, 🔒 DIV-001.
 
 Not yet in [_index](_index.md): the row goes in when we leave this branch.
