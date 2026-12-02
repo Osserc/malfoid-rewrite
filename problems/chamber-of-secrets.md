@@ -120,17 +120,38 @@ Not taken, not ranked, and deliberately unexplored — the axes a fix can move o
 - **It pairs with Hufflepuff and strengthens her.** Two founders embedded something of themselves in the castle. One put a house-spirit in to keep children warm and fed; the other put himself in to last forever. One is remembered as a kindness and one as a monster, and **neither is remembered accurately** (DIV-075).
 - **Riddle's victory is thematically exact.** The creed's self-appointed immortal guardian is eaten by precisely the kind of boy the creed cannot see coming.
 
-### What it has to answer
+### The refinements *(author, 2026-12-02)*
 
-1. **What went wrong.** The load-bearing gap: get it wrong and the thousand years are arbitrary. Candidates — the line simply failed him and nobody came; the other founders sealed the room; the cult died and stopped telling its sons. **The strongest is that the engine worked exactly as designed and the design was wrong:** he got in and could not get out unaided, because the one step he could never test was the only one that mattered. **Darkest version, and the most useful to us: he did get out, once or twice, and less of him came back each time** — so what Riddle meets is a fraction that still believes it is Salazar Slytherin. That makes him pitiable rather than cartoonish, explains why he is foolish enough to teach his own escape route to a prodigy, and plays the decline (DIV-035) out inside one man.
-2. **Why it cannot be mass-produced.** If primed venom moves souls, anyone with a fang and a bottle is immortal, and B7 collapses. The lock has to be the vessel, not the venom: **a basilisk is hatched for one tenant and bonded to one soul**, over years, under a school. Riddle enslaving it makes it his servant, never his vessel. That is a real constraint, it explains why he kept the ambition and never executed it, and it protects canon's fang-kills-Horcrux without turning venom into a universal transfer medium. *(Free consequence: **Nagini is the half-measure** — the snake he could actually get, doing the job badly.)*
-3. **Is Salazar awake and audible in B2?** This decides how much weight the book can carry. If he speaks down there, **Dracaena is a Malfoy standing in the ruins of her own religion and does not know it** — and Q-165 stops being about a Horcrux dying and becomes the only first-hand account alive of what the creed was for. A seven-book asset. If he is already gone by 1992, B2 is cleaner and the metaphysics surfaces later, through other channels.
-4. **What dies when the snake dies.** If Salazar is still in it, **Harry and Dracaena kill Salazar Slytherin at twelve and never know it** — enormous, and only worth it if the reader learns much later. If Riddle already evicted or consumed him, what they kill is a snake, which is cheaper and simpler.
+- **Only Salazar's basilisk can do it.** An ordinary basilisk is canon's: a creature of legend, lost to time, that kills with a look and carries venom potent enough to destroy almost anything. **That is why he chose the species** — a beast that kills by being looked at already stands in some relation to death and the soul, and he improved on what was already there. His ritual was the first of its kind, and he left no records.
+  - **So the lock is the creature, not the venom.** A new vessel means hatching and bonding one yourself, from nothing, with no instructions. Nobody has repeated it in a thousand years, Voldemort included.
+  - **Ordinary basilisk venom still destroys Horcruxes** (canon, and B7 needs it). Salazar's does that *and* carries souls. Basilisks being effectively extinct, the Chamber's corpse is the only supply in Britain either way — which is what B7 already assumes when Ron and Hermione go back down for fangs.
+- **What went wrong: he fell victim to his own spell.** Untried magic, and it bound him into the snake almost permanently. **He can come out only if someone summons him** — so the engine cannot take a body, it has to be given one. It needs a willing participant.
+- **And he could not fully tame the venom.** It has been dissolving him for a thousand years. What is left is an echo whose one remaining trick is bartering: it offers Riddle the ritual, hoping a successful reincarnation might restore it whole.
+- **So Riddle does not beat Salazar Slytherin.** He out-talks a residue, and by then even a successful ritual might not have held.
+- **Riddle hijacks it as the diary-splinter,** with modern dark knowledge and one structural advantage: he is already more spell than man, which is the right kind of thing to put through a soul-engine.
+- **Voldemort did not invent Horcruxes.** He read about them in the Hogwarts library before Dumbledore became Headmaster and removed the books (canon). What is his is the systematic application — the idea of more than one. **This improves the design:** Salazar invented something nobody has ever reproduced; Tom read a book and did it seven times.
+- **The etching stays.** Casting marks the caster into the fabric of magic, and impure casting degrades it. Riddle can sneer at it down there — deluded, and brilliant — **in front of the Malfoy heiress**, which is the cheapest way to put the creed in front of the reader without the book endorsing a word of it.
+
+### What the refinements settle
+
+- **The thousand years** are mechanical now, not accidental.
+- **The children do not kill a founder.** They kill a beast with a residue in it, and the residue had been digested for centuries before they arrived.
+- **Riddle is nobody's pupil.** He is a boy who found a dying thing and robbed it.
+- **It cannot be mass-produced,** and the reason is a creature rather than a rule.
+- **"Heir of Slytherin" finally means something.** Not a descendant who inherits a weapon — **a candidate body**, of the right blood, who has to say yes. Riddle takes the title and refuses the role, which is the whole of him in one move.
+
+### What follows, and should be taken deliberately
+
+- **Salazar bargains; Riddle takes.** The old magic needs consent and the new magic does not. The contrast is free, it points exactly where DIV-008 wants it to, and it is worth stating as a rule rather than leaving implicit.
+- **Which motivates the year of possession.** Riddle's shortcut cannot be clean: it needs the host hollowed out slowly first. Canon's diary draining its carrier across a school year survives untouched and acquires a reason — and the carrier's suffering stops being decoration (failure 4).
+- **The attacks are a desecration, and should read as one.** The basilisk was never built to kill. Riddle using the finest soul-vessel ever made as a guard dog is a boy wasting a masterpiece on murder, because murder is all he has a use for.
+- **The offer can be aimed at Dracaena, and that is better than a hostage.** *(Proposal, not a decision.)* The machine's weapon is an argument, and the only pureblood child in the room is a Malfoy. **The strong version is that it is not even tempting** — for an entirely ignoble reason. She does not want to be a vessel for somebody else's greatness; she wants to be herself, loudly. Her vanity is the armour, the greatest soul-magic in history loses to a twelve-year-old's self-regard, and it pays DIV-030 precisely. It also loads B6, where she believes she is nothing.
+- **The crowding problem, and the one real risk here.** B2's climax already holds a failed fight, Fawkes, the sword, the glue trick, a diary stabbed by two hands and Harry nearly dying (DIV-129). A thousand-year-old echo negotiating metaphysics on top of that may be one thing too many. **Leaning: the bargaining happened earlier and offstage, with Riddle, and by the time the children arrive Salazar is spent** — so the lore arrives in the villain's gloat rather than in a second negotiation, and the climax stays a fight.
 
 ### Available and dangerous
 
 - **Salazar's remnant finding a new host as the vessel dies, and the obvious candidate in the room being Dracaena.** It is sitting right there, it would be either superb or a catastrophe, and it collides directly with [sleeping-beauty](../threads/sleeping-beauty.md) and with what B6 already does to her. Flagged, not recommended, and not to be stumbled into.
-- **Riddle must not be anyone's pupil.** Canon has him invent the Horcrux route himself, and "a ghost taught him" shrinks him. Keep the theft active: Salazar is not his teacher but his first victim and his permanent envy — the one piece of magic he could never reproduce.
+- **Riddle must not be anyone's pupil.** He learned Horcruxes from a library book and invented only their multiplication (canon), so "a ghost taught him" is the one thing that could shrink him further. Keep the theft active: Salazar is not his teacher but his first victim and his permanent envy — the one piece of magic he could never reproduce.
 
 ## Resolution
 
