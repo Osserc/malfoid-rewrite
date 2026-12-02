@@ -89,12 +89,48 @@ Worth keeping from canon because they work:
 
 Not taken, not ranked, and deliberately unexplored — the axes a fix can move on, so the author's ideas have somewhere to land:
 
-- **What the room was actually for.** Riddle found something old and repurposed it; the legend he inherited was already wrong. Our precedent for this is Hufflepuff's elf.
+- **What the room was actually for.** Riddle found something old and repurposed it; the legend he inherited was already wrong. Our precedent for this is Hufflepuff's elf. **Taken: see below.**
 - **What the monster was for.** A guardian, an instrument, a specimen, a thing the school needed and then feared, rather than an assassin kept in a cupboard.
 - **What "the heir" means.** Descent is the weakest possible key. Access, initiation, or being the sort of person the room opens for are all stronger and all cheaper.
 - **Who carries the diary,** and what the year costs them on the page rather than in summary afterwards (Q-130).
 - **How it leaves Lucius.** Taken from him, lost by him, spent on something he thought he was buying, or given to his own daughter for reasons he would defend — each implies a different Lucius, and Q-130 is where that is parked.
 - **What it costs.** Somebody dies, or the threat stays theatre.
+
+## The nature of the Chamber
+
+*(Author's proposal, 2026-12-02. Recorded as given, with what it fixes and what it still has to answer. Nothing settled; nothing outside this file touched.)*
+
+### The proposal
+
+- **The Chamber is an immortality engine, and the basilisk is the vehicle.** Not a weapon kept in a cellar — a vessel, hatched to specification to hold a soul between bodies.
+- **Salazar was the pioneer, and his technique is better than Horcruxes.** A Horcrux is a phylactery: crude, and it splits the soul to work. His moves a soul whole.
+- **The venom is the mechanism.** Canon already gives basilisk venom the power to destroy a Horcrux. His version carries souls: primed and circulating in a living host, it corrodes and annihilates the occupant and infuses his own in its place. Taking a body is what the venom is *for*. Destroying a Horcrux is the same property seen from the other end.
+- **The plan was serial reincarnation.** Something went wrong. The Chamber lay dormant for a thousand years and he slumbered inside the snake.
+- **Riddle wakes him.** Salazar is impressed with the boy and teaches him some of his secrets — preparing his own next vessel. Riddle takes the mechanism instead: enslaves the snake, steals what he can, and intends the engine for his own reincarnation. He never uses it. He returns to Hogwarts once, and there is no time.
+- **Voldemort never lets the idea go.** He has the Horcruxes already, but he resents his own blood, and what the engine offers is ever better bodies.
+- **Why Salazar built it: the original creed.** A blood cult, already fringe in his own day. The spirits of actual people run in the ancient lineages, so admitting only purebloods is how a school honours its ancestors. Possibly also: the act of casting etches the caster into the fabric of magic, so impure casting degrades it. **We never say whether any of it is true.** What matters is that he believed it. Today's purebloods both forgot it and sanded it down, because said aloud it sounds mad.
+- **And he saw the dilution coming.** His blood-soul would thin and end. The engine is his answer to that.
+- **He thinks he is the immortal guardian of wizardkind.** He loses, to a half-blood orphan, in a basement.
+
+### What it fixes
+
+- **Failure 2, outright.** The Chamber stops being a tantrum in a cellar and becomes the most ambitious piece of magic in the castle. The monster is not a weapon at all, which is why it never killed anyone properly — it was never for killing. The name stops being oversized: the room holds a technique, not a pet.
+- **It promotes the venom from trivia to the spine of the series.** Canon hands us venom that destroys Horcruxes and never asks why. Here it is the same property from the other side, and the B2 climax becomes Salazar's own machine dissolving the crude copy somebody made of it (DIV-129).
+- **It gives DIV-008 its root.** The original creed was a religion with a metaphysics, not a snobbery — and the modern ideologues kept the exclusion and lost the content. That is the same shape as the house-elves (DIV-075): custodians of something they have never examined. **Lucius Malfoy does not know what his own creed was for.**
+- **It pairs with Hufflepuff and strengthens her.** Two founders embedded something of themselves in the castle. One put a house-spirit in to keep children warm and fed; the other put himself in to last forever. One is remembered as a kindness and one as a monster, and **neither is remembered accurately** (DIV-075).
+- **Riddle's victory is thematically exact.** The creed's self-appointed immortal guardian is eaten by precisely the kind of boy the creed cannot see coming.
+
+### What it has to answer
+
+1. **What went wrong.** The load-bearing gap: get it wrong and the thousand years are arbitrary. Candidates — the line simply failed him and nobody came; the other founders sealed the room; the cult died and stopped telling its sons. **The strongest is that the engine worked exactly as designed and the design was wrong:** he got in and could not get out unaided, because the one step he could never test was the only one that mattered. **Darkest version, and the most useful to us: he did get out, once or twice, and less of him came back each time** — so what Riddle meets is a fraction that still believes it is Salazar Slytherin. That makes him pitiable rather than cartoonish, explains why he is foolish enough to teach his own escape route to a prodigy, and plays the decline (DIV-035) out inside one man.
+2. **Why it cannot be mass-produced.** If primed venom moves souls, anyone with a fang and a bottle is immortal, and B7 collapses. The lock has to be the vessel, not the venom: **a basilisk is hatched for one tenant and bonded to one soul**, over years, under a school. Riddle enslaving it makes it his servant, never his vessel. That is a real constraint, it explains why he kept the ambition and never executed it, and it protects canon's fang-kills-Horcrux without turning venom into a universal transfer medium. *(Free consequence: **Nagini is the half-measure** — the snake he could actually get, doing the job badly.)*
+3. **Is Salazar awake and audible in B2?** This decides how much weight the book can carry. If he speaks down there, **Dracaena is a Malfoy standing in the ruins of her own religion and does not know it** — and Q-165 stops being about a Horcrux dying and becomes the only first-hand account alive of what the creed was for. A seven-book asset. If he is already gone by 1992, B2 is cleaner and the metaphysics surfaces later, through other channels.
+4. **What dies when the snake dies.** If Salazar is still in it, **Harry and Dracaena kill Salazar Slytherin at twelve and never know it** — enormous, and only worth it if the reader learns much later. If Riddle already evicted or consumed him, what they kill is a snake, which is cheaper and simpler.
+
+### Available and dangerous
+
+- **Salazar's remnant finding a new host as the vessel dies, and the obvious candidate in the room being Dracaena.** It is sitting right there, it would be either superb or a catastrophe, and it collides directly with [sleeping-beauty](../threads/sleeping-beauty.md) and with what B6 already does to her. Flagged, not recommended, and not to be stumbled into.
+- **Riddle must not be anyone's pupil.** Canon has him invent the Horcrux route himself, and "a ghost taught him" shrinks him. Keep the theft active: Salazar is not his teacher but his first victim and his permanent envy — the one piece of magic he could never reproduce.
 
 ## Resolution
 
