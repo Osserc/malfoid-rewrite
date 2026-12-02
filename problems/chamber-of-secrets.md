@@ -154,16 +154,29 @@ Not taken, not ranked, and deliberately unexplored — the axes a fix can move o
 - **Consent is a convenience, not a requirement.** Riddle altered the spell enough to take a body unwilling; agreement only makes it easier, which is why he asks first. **The consent rule was Salazar's own botch** — he is stuck and must be summoned — so the contrast survives intact: the old magic bargains because it has to, the new takes because it can. *(It also prices the year: a stolen life is what forcing it costs him.)*
 - **The echo does nothing on the page.** The domination happened fifty years ago, and what is left is scenery for Riddle to sneer at. **That is a design rule rather than an omission** — it is what keeps the climax a fight. Killing the snake is arguably a mercy.
 
-### Claude's proposal: the bite is the transfer
+### The bite is the transfer *(agreed, 2026-12-02)*
 
-*(Not a decision. It needs no new beats — the settled climax already contains it.)*
+Canon's Riddle counts the bite as his win regardless: the snake is dead, the venom is in Harry, and he gets to watch him die. Ours says the same thing with the stake raised — **the venom is not killing Harry, it is replacing him.**
 
-If Salazar's venom is the medium, **Riddle needs no ritual: he needs Harry bitten.** DIV-129 already closes the jaws on Harry's shoulder. Read that as the forced transfer beginning, and three settled things start doing double work:
+- **The gloat.** Losing Salazar is a setback. The venom is already coursing, Harry will be gone soon enough, and Riddle will take his place; they can take their time watching it happen.
+- **Fawkes answers it, and only it.** The tears neutralise the venom and nothing else — the torn shoulder stays, and it is Pomfrey's job, exactly as settled (DIV-129). **One mythic creature against another,** which is also why no one else in the world has this remedy to hand: phoenixes are as rare as basilisks.
+- **Then Riddle has nothing left.** Every instrument has failed in order: the bait, the offer, the snake, the venom.
+  - **Worth stating, or a reader will ask** why he does not simply curse two children. Because **the stolen year was spent on the hijack, not on himself.** He bought the engine with a girl's life, and when the engine dies the purchase dies with it. What is left is a boy shouting in a basement.
+- **And they stab him together, without a word.** Her motive is personal and should stay that way: **she is not saving the school, she is deleting someone who called her livestock.** Her ledger working exactly as it always does (DIV-094).
+- **The care it needs:** Harry already carries a soul fragment nobody can see (DIV-021, Q-024). Two infusions into one boy is either the series' best rhyme or a muddle, and the difference is whether the book keeps them cleanly apart — one an accident no one can detect, the other a deliberate attempt the whole room watches fail.
 
-- **Harry refuses the trade, and the attack is the other method.** The fight stops being a monster fight and becomes a hostile takeover in progress.
-- **Fawkes's tears abort it** rather than conveniently curing a wound. Canon's softest save becomes the save the series turns on, and Harry is seconds from being Voldemort's body at twelve.
-- **Dracaena destroys the machine that is eating him,** with the glue trick, exactly as the beats already stand (DIV-127). A thousand-year-old soul-engine killed with a Disarming Charm and a joke from a duelling club.
-- **The care it needs:** Harry already carries a soul fragment nobody knows about (DIV-021, Q-024). A second infusion attempt into the same boy is either the series' best rhyme or a muddle, and the difference is whether the book keeps them cleanly apart — one an accident no one can see, the other a deliberate attempt the whole room watches fail.
+### Choreography *(author's lean; out of scope for now)*
+
+She is there as Fawkes works — joining him immediately after the Expelliarmus rather than arriving later. Then a look, her hand over his on the hilt, and the two of them drive it in without speaking.
+
+- **One consequence for [reveals](../continuity/reveals.md), and so for Q-165:** if she is there for the tears, she has seen firsthand that phoenix tears neutralise basilisk venom. Small, and the sort of thing that turns out to be worth something five books later.
+
+### Snag: the hand on the hilt collides with DIV-131
+
+**Raised, not resolved — DIV-131 is settled, so it is the author's to move.** The rule is that early on there is no touch without a pretext of cruelty, that every contact in B2 is also an injury, and that **B3's lap pillow is the first with no cruelty left in it, which is exactly why it frightens her.** Her hand closing over his on the hilt injures nobody, has no cruelty in it, and happens a book early.
+
+- **Proposed repair, cheap:** widen the letter of the rule from *a pretext of cruelty* to **a pretext of violence or injury.** The Chamber grab is licensed by the sword — contact allowed because it is for killing something — so the meaning stays covered and she is not caught doing anything tender. The lap pillow then remains the first touch licensed by **nothing**, which is the part that does the actual work.
+- The infirmary beat after the Chamber is unaffected: his arm is wrecked, and the injury is the pretext.
 
 ### Available and dangerous
 
@@ -178,6 +191,6 @@ _Open._
 
 Open and relevant: Q-130 (who the diary is for), Q-164 (how Dracaena is in the Chamber, and where Ginny is), Q-165 (what she takes out of it, and who knows she was there), Q-016 (the pureblood point), Q-048.
 
-Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, DIV-015, DIV-021, 🔒 DIV-002, 🔒 DIV-001.
+Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, DIV-015, DIV-021, DIV-094, DIV-131, 🔒 DIV-002, 🔒 DIV-001.
 
 Not yet in [_index](_index.md): the row goes in when we leave this branch.
