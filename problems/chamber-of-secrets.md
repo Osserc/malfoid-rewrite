@@ -114,7 +114,7 @@ Not taken, not ranked, and deliberately unexplored — the axes a fix can move o
 
 ### What it fixes
 
-- **Failure 2, outright.** The Chamber stops being a tantrum in a cellar and becomes the most ambitious piece of magic in the castle. The monster is not a weapon at all, which is why it never killed anyone properly — it was never for killing. The name stops being oversized: the room holds a technique, not a pet.
+- **Failure 2, outright.** The Chamber stops being a tantrum in a cellar and becomes the most ambitious piece of magic in the castle. The monster is a weapon — a murder snake of legend, which is why he chose it — but killing was never what it was *for*. The name stops being oversized: the room holds a technique, not a pet.
 - **It promotes the venom from trivia to the spine of the series.** Canon hands us venom that destroys Horcruxes and never asks why. Here it is the same property from the other side, and the B2 climax becomes Salazar's own machine dissolving the crude copy somebody made of it (DIV-129).
 - **It gives DIV-008 its root.** The original creed was a religion with a metaphysics, not a snobbery — and the modern ideologues kept the exclusion and lost the content. That is the same shape as the house-elves (DIV-075): custodians of something they have never examined. **Lucius Malfoy does not know what his own creed was for.**
 - **It pairs with Hufflepuff and strengthens her.** Two founders embedded something of themselves in the castle. One put a house-spirit in to keep children warm and fed; the other put himself in to last forever. One is remembered as a kindness and one as a monster, and **neither is remembered accurately** (DIV-075).
@@ -140,13 +140,30 @@ Not taken, not ranked, and deliberately unexplored — the axes a fix can move o
 - **It cannot be mass-produced,** and the reason is a creature rather than a rule.
 - **"Heir of Slytherin" finally means something.** Not a descendant who inherits a weapon — **a candidate body**, of the right blood, who has to say yes. Riddle takes the title and refuses the role, which is the whole of him in one move.
 
-### What follows, and should be taken deliberately
+### Riddle's plan *(author, 2026-12-02)*
 
-- **Salazar bargains; Riddle takes.** The old magic needs consent and the new magic does not. The contrast is free, it points exactly where DIV-008 wants it to, and it is worth stating as a rule rather than leaving implicit.
-- **Which motivates the year of possession.** Riddle's shortcut cannot be clean: it needs the host hollowed out slowly first. Canon's diary draining its carrier across a school year survives untouched and acquires a reason — and the carrier's suffering stops being decoration (failure 4).
-- **The attacks are a desecration, and should read as one.** The basilisk was never built to kill. Riddle using the finest soul-vessel ever made as a guard dog is a boy wasting a masterpiece on murder, because murder is all he has a use for.
-- **The offer can be aimed at Dracaena, and that is better than a hostage.** *(Proposal, not a decision.)* The machine's weapon is an argument, and the only pureblood child in the room is a Malfoy. **The strong version is that it is not even tempting** — for an entirely ignoble reason. She does not want to be a vessel for somebody else's greatness; she wants to be herself, loudly. Her vanity is the armour, the greatest soul-magic in history loses to a twelve-year-old's self-regard, and it pays DIV-030 precisely. It also loads B6, where she believes she is nothing.
-- **The crowding problem, and the one real risk here.** B2's climax already holds a failed fight, Fawkes, the sword, the glue trick, a diary stabbed by two hands and Harry nearly dying (DIV-129). A thousand-year-old echo negotiating metaphysics on top of that may be one thing too many. **Leaning: the bargaining happened earlier and offstage, with Riddle, and by the time the children arrive Salazar is spent** — so the lore arrives in the villain's gloat rather than in a second negotiation, and the climax stays a fight.
+- **The year of draining is for Riddle, not for the host.** Its purpose is to make the splinter strong enough to hijack Salazar's system, so he bides his time and works on whoever holds the book. *(This corrects the reading recorded above: the carrier is a battery, not a vessel being prepared. **Failure 4 therefore stands open** — the carrier's year still needs a reason of its own to be on the page.)*
+- **The target is Harry.** Salazar's criterion was purer blood; Riddle's is utility. Harry is the boy who destroyed him, which is the only proof of a body's quality he respects, and he is wizardkind's saviour, which is perfect cover for a reborn Voldemort. **He keeps the machine and discards the metaphysics** — doing in one night what the pureblood families took a thousand years to do to the creed.
+- **The long game is still Salazar's.** The present body is chosen for use; the next ones are to be bred. Which is where he says the thing.
+- **"I'll take the Malfoy girl as my wife when we leave school."** Flatly, and **explicitly not to wound Harry.** She is breeding stock for better bodies, the grand experiment continued. Possibly the carrier too, on the same grounds.
+  - **It is how Dracaena learns what Lord Voldemort is** — at twelve, from his sixteen-year-old self. Not a lord. A thief and a pillager.
+  - **And it is the B6 rhyme, planted four books early.** The splinter tells her she is a thing; in B6 the real one Marks her and says the same (DIV-015). **The splinter never rejoined him, and he cannot feel his Horcruxes die** (canon), so he does not know he has already done it. That makes the repetition constitutive rather than deliberate: not cruelty remembered, but cruelty that falls out of him identically on two occasions fourteen years apart.
+  - **Insulted the first time, defiled the second.** That distance is the whole of [sleeping-beauty](../threads/sleeping-beauty.md) in two scenes.
+- **So the year of attacks was bait, and nobody was meant to die.** Not because the basilisk is no weapon — it is a murder snake of legend, which is why he chose it, and in 1943 he was flexing a new toy. **This time he has a plan: get Harry down there alone** and offer the trade. Your body, and all of this stops. *I'll even keep the Malfoy brat.*
+- **Which closes failure 3.** The five near-misses stop being authorial mercy and become deliberate restraint — a controlled hand steering a blind animal around corners, through water and into mirrors, on purpose. **The contrivances become the clue.** A reader who notices that nobody dies is noticing the plan.
+- **Consent is a convenience, not a requirement.** Riddle altered the spell enough to take a body unwilling; agreement only makes it easier, which is why he asks first. **The consent rule was Salazar's own botch** — he is stuck and must be summoned — so the contrast survives intact: the old magic bargains because it has to, the new takes because it can. *(It also prices the year: a stolen life is what forcing it costs him.)*
+- **The echo does nothing on the page.** The domination happened fifty years ago, and what is left is scenery for Riddle to sneer at. **That is a design rule rather than an omission** — it is what keeps the climax a fight. Killing the snake is arguably a mercy.
+
+### Claude's proposal: the bite is the transfer
+
+*(Not a decision. It needs no new beats — the settled climax already contains it.)*
+
+If Salazar's venom is the medium, **Riddle needs no ritual: he needs Harry bitten.** DIV-129 already closes the jaws on Harry's shoulder. Read that as the forced transfer beginning, and three settled things start doing double work:
+
+- **Harry refuses the trade, and the attack is the other method.** The fight stops being a monster fight and becomes a hostile takeover in progress.
+- **Fawkes's tears abort it** rather than conveniently curing a wound. Canon's softest save becomes the save the series turns on, and Harry is seconds from being Voldemort's body at twelve.
+- **Dracaena destroys the machine that is eating him,** with the glue trick, exactly as the beats already stand (DIV-127). A thousand-year-old soul-engine killed with a Disarming Charm and a joke from a duelling club.
+- **The care it needs:** Harry already carries a soul fragment nobody knows about (DIV-021, Q-024). A second infusion attempt into the same boy is either the series' best rhyme or a muddle, and the difference is whether the book keeps them cleanly apart — one an accident no one can see, the other a deliberate attempt the whole room watches fail.
 
 ### Available and dangerous
 
@@ -161,6 +178,6 @@ _Open._
 
 Open and relevant: Q-130 (who the diary is for), Q-164 (how Dracaena is in the Chamber, and where Ginny is), Q-165 (what she takes out of it, and who knows she was there), Q-016 (the pureblood point), Q-048.
 
-Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, 🔒 DIV-002, 🔒 DIV-001.
+Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, DIV-015, DIV-021, 🔒 DIV-002, 🔒 DIV-001.
 
 Not yet in [_index](_index.md): the row goes in when we leave this branch.
