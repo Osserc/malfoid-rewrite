@@ -264,14 +264,175 @@ She is there as Fawkes works — joining him immediately after the Expelliarmus 
 - **Recipient-dependent, and therefore not settled here:** what the August order actually instructs him to do, whether he is told anything about the attacks or reassured about his daughter's safety, the bookshop choreography (DIV-120), and what he thinks has gone wrong once the Chamber opens. **The slip's weight also varies with it** — whether it is the direct cause of a possession, or only the reason her name is in Riddle's mouth in the Chamber.
 - **Q-165 gains a charge.** What Dracaena tells her father after the Chamber now lands on a man who put the book in play, not merely on a man who owned it.
 
+## How Dracaena is in the Chamber
+
+*(Author's proposal, 2026-12-03. Addresses Q-164 and the largest hole in [the-chamber](../scenes/b2/the-chamber.md). Recorded as given. **Carrier-independent** — nothing below names who holds the diary, and Q-130 stays parked.)*
+
+### The proposal
+
+- **She is not a captive and she is not brought. She followed him.** All year she has been running her own investigation into Harry Potter, convinced he is the Heir of Slytherin. The pretext for her presence is the investigation paying off.
+- **She is there before the door opens.** She finds him in the out-of-order girls' lavatory as he speaks Parseltongue at the basin, the wall gives, and she steps out triumphant. ***I knew it.***
+- **And she will not back down.** He explains what is actually going on; she refuses to be sent away and insists on going down with him. No power on earth will make her pass up Salazar Slytherin's own lair.
+
+### Why the investigation is in character, and why it is incoherent
+
+- **It is the year's job, finally on the page.** Her stated business in B2 is to prove to herself that he was never special ([dracaena-malfoy](../characters/dracaena-malfoy.md), *What the hurdle actually is*). Nothing in the outline currently *is* that job — the decided beats are club, letters and common room. **The investigation is the competition, moved off the piste and into the plot**, running parallel to Harry's year and colliding with it at the door.
+- **It is a pretext for proximity, at the scale of a plot rather than a touch.** DIV-131's rule is that she builds reasons to be near him that a scorned Malfoy is allowed to have. A year-long prosecution is the largest one she ever builds, and she does not know that is what it is.
+- **And catching him proves the opposite of what she set out to prove.** The Heir of Slytherin is not a fraud; he is the most special person in the castle and the inheritor of her own house's founder. **She needs him to be nothing or to be great, and cannot tolerate the middle** — because *great* is the one verdict that makes wanting him allowable. It is the Madam Malkin's laundering performed on a person instead of a story (DIV-009).
+  - **So *I knew it* is triumph and relief in the same breath,** and the reader can see the second one while she cannot.
+- **It may amend her arc rather than fit inside it,** and that is acceptable: B1 and B2 are the least settled books we have, and this is as likely to be the true plot of B2 as a fixture to be slotted into an existing one (author, 2026-12-03).
+
+### Why she tells nobody, and why that is structural
+
+**She reports her victories and nothing else** — spun, with the losses dressed to save her pride, in the two hands and the two registers DIV-130 already settles. The investigation itself never appears in a letter.
+
+- **It is not a preference; telling him breaks the bible.** Lucius is a school governor whose entire motive is her safety (DIV-030). A man like that, told his daughter is personally hunting the Heir while pupils are being petrified, *acts* — pulls her out, forbids it, leans on the Board — and all the more once he knows what he posted. Either he acts and she is off the board for the climax, or he does not and he is a worse father than the bible allows. **Her silence is load-bearing.**
+- **The gain from telling him is small and already available elsewhere.** It buys Lucius despairing that this is his own doing, which the slip and the June double loss deliver better.
+- **What he gets instead is a year of Potter-shaped triumphs,** and he reads them as a feud — which is DIV-130's thesis exactly: he has more information than his wife and gets it wrong anyway. **The slip into the diary is therefore the cleaned-up version of an obsession he has never once read correctly.**
+- **And it rhymes with the discipline above.** He reports the world and withholds the house; she withholds Potter. **Both Malfoys spend B2 keeping the same boy out of a letter**, and his failure to do it is the hinge of the year. [letters-home](../scenes/b2/letters-home.md) gains a second floor.
+
+### The informant
+
+**Luna Lovegood, coaxed** — a first year in 1992, Ginny's yearmate, and the rumours magnet the inbox already has her as. Dracaena treats her as an asset; Luna takes the arrangement for friendship.
+
+- **She is the one person in the castle who reports what she saw rather than what makes sense.** The carrier walking the corridors at night, feathers, hours unaccounted for. Nobody credits it, because it is Luna.
+- **Dracaena is the only listener, and she listens for the wrong thing.** She is mining for Potter. The carrier does not register as a person whose involvement counts — **the same blind spot the inbox already flags for B3**, two books early and with a worse bill.
+- **This is how the carrier's year reaches the page** (failure 4, partially). The reader assembles the possession all year out of reports the listener is discarding, with no POV scene and no summary-in-the-Chamber. **It works for whoever the carrier turns out to be** (Q-130).
+- **And it is a charge against her that B2 leaves unpaid.** She had what she needed months earlier and never looked.
+- **It is not an alibi for the adults** *(author's call)*. Negligence is not excused by the warning having been available in an uncredited mouth; the adults still have to be answered for on their own terms. See below.
+- **It also supplies the night without a tip-off.** Luna told her weeks ago that Potter keeps going into the out-of-order lavatory. **She has been watching that bathroom for months for the wrong reason** — canon brews the Polyjuice there, with her as its target — and she is standing in it when the wall opens. Whether the Polyjuice beat survives is a `canon-delta` question; the bathroom is where the investigation points either way.
+
+### The descent
+
+***"Sure, you can come if you shut up and hurry."***
+
+- **He does not consent; he concedes.** Arguing with Dracaena Malfoy costs more seconds than bringing her, and the carrier is already down there. That keeps him from reading as reckless and leaves her agency intact.
+- **She had an argument prepared and is denied it,** and sulks. She enjoys arguing, and he has just taken the fight away by agreeing.
+- **It inverts [the-walkout](../scenes/b2/the-walkout.md) inside one book.** There *she* concedes instantly and never registers that a person stated a preference in front of her; here *he* concedes instantly and she minds enormously. Same move, opposite end, and what gets skipped both times is the argument she was counting on.
+- **And it is the first thing anyone ever hands her with no contest attached** — the lap-pillow effect in miniature, a year early (DIV-131). Nothing to launder, so she cannot enjoy it.
+
+### What it fixes
+
+- **Q-164's three tests, together.** She arrives under her own steam, she is told nothing she could not know, and she is not the hostage — so the carrier can be the hostage and she can be the fighter, which failure 4 otherwise forbids.
+- **Canon's best device gets a character attached to it.** The school turning on Harry as a Parselmouth stops being weather: the one person who never stopped watching him is the one who gets the proof, and keeps it.
+- **It gives her a spine in B2** and a reason to be in the plot rather than beside it.
+- **It extends *Riddle's plan* to the adults** *(added here, belongs with that section)*. The calibration has a second constraint nobody has stated: **he needs the school to stay open.** A closure sends Harry back to Privet Drive and the plan dies. So the restraint is doubly motivated — under the threshold that kills anyone, and under the threshold that evacuates the castle. **The adults are not asleep, they are being managed**, which is a far better answer to failure 3's negligence than any amount of excusing.
+
+### Closed, and not to be reopened
+
+- **Dracaena is not the carrier** *(author, 2026-12-03)*. Tried and rejected: neither she nor Harry can be possessed without tainting everything downstream. The investigator-who-is-unknowingly-investigating-herself is a real idea and it is dead — it cannot coexist with her being the fighter in the Chamber. **Q-130 remains open on every other recipient.**
+
+### Open
+
+- **Where the carrier is through the descent and the fight,** what they witness, and what they remember (Q-164, second half).
+- **Whether she is ever credited with the investigation by anyone** — whether the castle learns she worked it out, or only that she was down there.
+- **How much Luna understands afterwards,** and whether the arrangement survives into B3 as the inbox proposes.
+
+## What Dracaena takes out of the Chamber
+
+*(Author's proposal, 2026-12-03. Addresses Q-165, and is the largest single contribution to Q-016 and DIV-008 anywhere in the bible. Recorded as given.)*
+
+### The creed, as she receives it
+
+**Riddle sneers it at her** — the Chamber's design rule, unchanged: the creed reaches the page in the villain's mouth, as mockery of a mad old man, and the book endorses not a word of it. **She does the rest herself, over weeks and years rather than in the room.** The Chamber is not where she processes it; the book does not stop there.
+
+**What she hears, and keeps:** the original creed was about *passing down beautiful things and improving one's line* — not about holding on to what you were handed. **Descent is a debt, not a credit.** You owe the line something better than you received.
+
+- **It is permission from the most esteemed Slytherin who ever lived to want something of her own.**
+- **And it is the exit from the script that costs her nothing she loves.** [sleeping-beauty](../threads/sleeping-beauty.md) insists the script is not her family and not her name but *inheritance as the only source of worth*. This is the one formulation of the pureblood creed that is itself the door out: she gets to keep the house, the line and the nobility, and walk out of the cage, on the founder's own authority.
+- **Forward-looking, not contrite.** *Go and be great; you owe it to those who came before.*
+
+### The critique of her own side
+
+**The purists are not wrong about the decline. They are cowards about it.**
+
+- The diagnosis is real and the bible has already granted it (DIV-035, DIV-008, and the Azkaban material under Q-016). **What she cannot forgive is that they have no proposal** — a decaying noble class shouting from the wayside and wallowing, doing nothing about the thing it complains of.
+- **Salazar failed, and built something repulsive, but he dared.** He wanted more and tried to fix it himself. That is the comparison that damns her own table.
+- **So she comes out a radical of her own side, not a moderate.** Nobody will ever read her correctly again: Harry's side sees a bigot, her own side sees a traitor, and she thinks both are insufficiently ambitious.
+- **It gives Q-016 its answer in one word.** The pureblood point is not a grievance. **It is an abdication.**
+
+### The irony that keeps the book honest
+
+**Salazar's own answer to the decline was to make himself permanent.** The man who said *you owe the line something better* spent a thousand years in a snake trying not to end — the ultimate version of holding on. **He betrayed the creed before anyone else did.** She takes the words and not the deed, and the text never has to point at it.
+
+### Where it lands later
+
+- **Buckbeak is the first failure against it** *(author's correction, and the right one)*. The unworthiness does not begin as a given at the end of B3; it begins when she is careless with her words, gets her father to demand the execution of a beast that acted according to its nature, and knows it was her own doing (DIV-017). **She has held a standard of her own choosing for one year and failed it.**
+  - **And it explains the shape of the fix.** The creed is a debt to the dead and the unborn; **it has no mechanism for apologising to someone standing in front of you.** Neither does the ledger (*there is no entry for amends*). Two forward-facing systems, neither with a form for *sorry* — which is exactly why she can architect a rescue (🔒 DIV-003) and cannot own up, and why Hermione takes until B7 (Q-096).
+- **It is what makes the Mark unsurvivable** (DIV-015). If worth is what you make of yourself, being Marked does not merely shame her — **by her own creed it invalidates her**: the line using her instead of her improving the line. The creed she takes at twelve is why she is finished at sixteen.
+  - **And the inversion was said to her first, in the same room.** *I'll take the Malfoy girl as my wife* is the creed with the obligation stripped out and the breeding left in, from the boy who kept the machine and discarded the metaphysics. She kills him for it at twelve; at sixteen it comes back in the original voice and wins ([sleeping-beauty](../threads/sleeping-beauty.md)).
+- **It sharpens her rather than softening her.** *You owe the line something better* is one sentence from *and that lot owe it nothing, look at them* — Crabbe, Goyle, her own House (DIV-070, DIV-071). The beautiful version has teeth, and they are pointed at her own table first.
+
+### The exclusion clause, and who overrules it
+
+**The etching stays in the creed and she does not resolve it.** Casting marks the caster into the fabric of magic; impure casting degrades it. *(Whether any of it is true is never stated — the file's rule, unchanged.)*
+
+- **Salazar's version and the modern one are not meaningfully different in result** *(author)*. *Muggle-borns are destroying magic* and *Muggle-borns are stealing our inheritance* arrive at the same door. The original creed is not the kind version; it is the ambitious one.
+- **And under our own metaphysics the claim is not absurd** — Q-016's standing lead has power running in magical lines, so some things may be genuinely out of reach. **The book must not adjudicate it.** The answer the series gives is not that the claim is false but that the politics does not follow from it, and the proof is a person rather than an argument.
+- **She exempts Harry by fiat, and that is the whole of it.** Salazar would not have approved of a half-blood; she does not care what a dead snake man thinks. **She does, and that is enough.** It is Madam Malkin's run on the founder himself — the thing she wants is not allowed, so the authority that forbids it is interrogated and overruled (DIV-009).
+- **She is not less of a bigot for it.** *The rules apply to everyone except the one I want* is the most damning form of the thing and the honest one. DIV-070 already has her exits running on her snobbery rather than against it.
+- **The delayed second beat.** She cannot notice the exemption until she is honest about wanting him, which is B3's end at the earliest. **B2 she receives the creed; B3–B4 she works out that it would have thrown Harry out of the castle, and keeps it anyway, with herself as the authority.** She fulfils the creed by amending it, and would be appalled to hear it put that way.
+- **Her register, not the book's claim.** What she would *rather* say is that the degradation is sloth — a charge she can level at her own lazy table, where it stings. That is a preference about what to talk about, not a thesis about training.
+- **So the snare disproves nothing** (DIV-134, DIV-138). In B5 she teaches a Muggle-born a piece of precision craft at Harry's asking and never has occasion to say the sentence again. **Displacement, not refutation** — which is also what DIV-125 already has her concluding from the DA, where the decline turns out to be a failure to drill.
+
+### The Imperius story *(author's decision, 2026-12-03)*
+
+**Dracaena believes her father was Imperiused.** It is the official line, he has never corrected it to her, and shielding her from the truth of his past is the same instinct as everything else he does with her (DIV-030, DIV-084).
+
+- **It is what makes hating Voldemort free at home.** She does not have to defend her father; in her mind he is a victim. So after the Chamber she can despise the Dark Lord without it costing her anything inside her own house.
+- **It has a detonation date nobody has set.** Canon outs Lucius publicly as a Death Eater at the Ministry in June 1996, and she is Marked that summer (DIV-015). **The lie dies and the Mark arrives within weeks of each other:** she learns her father chose it, and is then handed the same thing, for his sake. What B5 does with him may move this; the collision is free either way.
+- **To be recorded properly when we leave this branch** — it is a divergence (canon's Draco knows and is proud), and it touches [lucius-malfoy](../characters/lucius-malfoy.md), [dracaena-malfoy](../characters/dracaena-malfoy.md), Q-022, Q-030 and [reveals](../continuity/reveals.md).
+
+### Souring on Voldemort
+
+**This is where it starts, and it is the opposite of canon.** Canon's Draco has no quarrel with the Dark Lord. Ours hates him from the age of twelve, having met what he was at sixteen: not a lord — a thief, a pillager, and a boy who proposed to breed her.
+
+- **It makes DIV-015 pure conscription.** If she had ever believed, B6 would read as disappointment. Hating him for four years makes the Mark an abduction, and the despair is about Harry's chances rather than about a cause.
+- **It pairs her with her father exactly as the thesis above wants.** He writes the letters out of fear for his family; she takes the Mark to save her parents. **Neither of them believes in anything**, and the problem file's line — *he nearly loses her because he was afraid of losing her* — gets its matching half.
+- **It makes the B4 cover story workable** (DIV-040, Q-022, Q-030). Lucius is not asking her to pretend to be something she is; he is handing a girl who already despises the Dark Lord a reason to keep the boy.
+- **One prose discipline it imposes:** every pureblood line she speaks from B3 on has to be audibly *not about the Dark Lord*. The creed is hers; he is a thief who stole it — which in this design is literally true, and she is the only living person who knows.
+- **There are further ideas here on what no love lost between the Malfoys and Voldemort buys the spy story.** Parked by the author for its own session.
+
+### What she tells, and the one thing she doesn't
+
+**She tells everyone, loudly.** The castle, her House, both parents. She killed a basilisk; Potter helped. There is no reason to hide any of it and every reason to be proud of it, and in canon the business is the talk of the school regardless.
+
+- **So the "who knows she was there" half of Q-165 is answered: everyone does.** There is no secret version of the night to manage.
+- **And Gryffindor does not want to hear it.** A Malfoy publicly claiming half the Chamber, and telling the truth, is B2's contribution to [house-unity](../threads/house-unity.md).
+- **It is the loudest public instance of the tell so far** (DIV-094, [reveals](../continuity/reveals.md)). She now has an epic to talk about, and still nobody reads it correctly. It arrives in the same week Potter kills her family's elf — the best and worst thing he has ever done to her, in that order (Q-098, Q-101).
+- **She tells them about the creed too,** with enthusiasm, as a discovery.
+
+**Except one thing.** Being called breeding stock by a sixteen-year-old ghost is precisely what never goes in the letter, because the letters exist to save her pride (DIV-130).
+
+- **The one detail she withholds to save face is the only one that would have told her father what he had done.** He hears the adventure, the creed and the triumph, and never learns that the book knew her name. **His slip stays unaccounted for — by his daughter's vanity, which he gave her.**
+- **It also settles the slip's weight** where *Why Lucius obeys* left it recipient-dependent: her name is in Riddle's mouth in the Chamber, and the only witness does not report it.
+
+### What the parents do with it *(sketched, for another session)*
+
+- **Narcissa barely cares.** She is checked out — a purist by taste and inertia at this point — and what pleases her is her daughter being on fire about something, not the doctrine. The small sadness is that the one thing Dracaena brings home that could have been shared lands on a woman who has stopped having opinions about it.
+- **Lucius is a different beast,** and the scene is awful for him in four ways at once: the thing he put in play nearly killed her; she is enthusing about the original creed, which he cannot argue with without exposing himself; he is a man who does not examine what he believes being lectured on it by a twelve-year-old; and the diary comes back ruined in the same fortnight (DIV-076). **He cannot react to any of it.**
+
+### Open
+
+- **B2's theme and logline,** both still open ([core/themes.md](../core/themes.md), [books/b2/outline.md](../books/b2/outline.md)). *(Claude's offer, not the author's:)* **birth is a debt, not a credit** — Harry inherits a tongue and a suspicion, Dracaena a name and a creed, Riddle nothing and takes, Salazar tried to inherit himself forever, and the elves are custodians of something never examined (DIV-075). Canon's *choices over birth*, demonstrated instead of argued by Dumbledore.
+- **Whether the creed ever gets named on the page as hers,** or stays something the reader assembles from what she does.
+- **When and how she learns the truth about her father,** and what it costs — see the Imperius entry above.
+- **What Lucius does with the creed**, which is where DIV-008's modern doctrine gets written.
+
 ## Resolution
 
 _Open._
 
 ## Ripples
 
-Open and relevant: Q-130 (who the diary is for), Q-164 (how Dracaena is in the Chamber, and where Ginny is), Q-165 (what she takes out of it, and who knows she was there), Q-016 (the pureblood point), Q-048. Raised by *Why Lucius obeys*: Q-019 (how his marriage works), Q-030 (what his daughter's exposure costs him), Q-036 (how sheltering her squares with the rest of his story).
+Open and relevant: Q-130 (who the diary is for), Q-164 (how Dracaena is in the Chamber, and where Ginny is), Q-165 (what she takes out of it, and who knows she was there), Q-016 (the pureblood point), Q-048. Raised by *Why Lucius obeys*: Q-019 (how his marriage works), Q-030 (what his daughter's exposure costs him), Q-036 (how sheltering her squares with the rest of his story). Raised by the two 2026-12-03 sections: Q-022 (what she feeds Lucius), Q-096 (the apology she owes Hermione), Q-098 and Q-101 (the elf, in the same week).
 
-Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, DIV-015, DIV-021, DIV-131, DIV-028, DIV-017, 🔒 DIV-002, 🔒 DIV-001. Added by *Why Lucius obeys*: DIV-009, DIV-020, DIV-031, DIV-040, DIV-052, DIV-084, DIV-130.
+Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, DIV-015, DIV-021, DIV-131, DIV-028, DIV-017, 🔒 DIV-002, 🔒 DIV-001. Added by *Why Lucius obeys*: DIV-009, DIV-020, DIV-031, DIV-040, DIV-052, DIV-084, DIV-130. Added by the two 2026-12-03 sections: DIV-070, DIV-071, DIV-094, DIV-125, DIV-134, DIV-138, 🔒 DIV-003.
+
+Carried forward when we leave this branch, and **not yet written anywhere else**:
+
+- **Q-130's Dracaena branch is closed** — the open-questions entry still lists it as the live possibility and needs amending. The rest of Q-130 stays open.
+- **The Imperius story is a decision and wants a `DIV`** — she believes her father was Imperiused. Home candidates: [lucius-malfoy](../characters/lucius-malfoy.md) and [dracaena-malfoy](../characters/dracaena-malfoy.md).
+- **Luna's role in B2 moves out of [inbox.md](../inbox.md)** if the investigation holds.
 
 Not yet in [_index](_index.md): the row goes in when we leave this branch.
