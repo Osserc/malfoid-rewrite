@@ -40,10 +40,11 @@ status: open
 | R-36 | What a Horcrux is, and why not any random thing | own `DIV`, own session | **parked** |
 | R-37 | What the Manor raid yields, and the carcass's job | design | **parked** |
 | R-38 | The descent with four in it | withdrawn | **closed** |
+| R-39 | **The creed · what it is for, and how it leaks** | design | **settled** |
 
-**Standing: 15 closed, 2 parked, 8 open, 12 chores.**
+**Standing: 15 closed or settled, 3 parked, 9 open, 12 chores.**
 
-**Still open and worth a conversation:** R-11 (what replaces the bathroom stakeout, and the road to 1943), R-14 (Narcissa's year), R-32 (the query-books cost), R-33/R-35 (two unclaimed assets), and the four snags R-16–R-19, which are near-mechanical.
+**Still open and worth a conversation:** R-14 (Narcissa's year), R-32 (the query-books cost), R-33/R-34/R-35 (the unclaimed assets), the road to 1943 under R-11, and the four snags R-16–R-19, which are near-mechanical.
 
 **Then the chores, R-20–R-31, in one sweep at the end.**
 
@@ -255,7 +256,7 @@ Not fatal — the corpse is still down there — but the justification rests on 
 - **In the Chamber she gets a taste of what he actually is.** Not a lord. A thief, a pillager, and a boy who proposed to breed her.
 - **That is the whole of *Souring on Voldemort*, and it survives untouched** — including *"she is the only living person who knows"* he stole the creed, which is now simply true, because she told nobody.
 
-*Folds into:* *What Dracaena takes out of the Chamber* (shrink), *What she tells, and the one thing she doesn't* (split in two), *Souring on Voldemort* (unchanged). *Touches:* Q-016, Q-165, DIV-008, [reveals](../continuity/reveals.md), [books/b1/outline.md](../books/b1/outline.md).
+*Folds into:* *What Dracaena takes out of the Chamber* (shrink — **see R-39 for what replaces it**), *What she tells, and the one thing she doesn't* (split in two), *Souring on Voldemort* (unchanged). *Touches:* Q-016, Q-165, DIV-008, [reveals](../continuity/reveals.md), [books/b1/outline.md](../books/b1/outline.md).
 
 ### R-11 · Her route into the Chamber — **settled in part, 2026-12-04** 🟠
 
@@ -356,6 +357,87 @@ Three jobs are competing for two objects:
 **Canon already has three people in that descent and two of them functionally disappear.** Ours adds Dracaena throwing herself in at the last minute and Harry agreeing out of exasperation. **Ron and Gilderoy being present changes nothing**, because **she does not register rooms that have Harry in them** — the trait is settled and demonstrated: on three years of Flitwick's piste *"there were only ever two people"*, and she never once noticed forty students failing to copy her ([the-only-two-of-us](../scenes/b5/the-only-two-of-us.md), DIV-109, DIV-125).
 
 **What it is instead is ammunition, and plenty of it.** A Malfoy heiress, a Weasley, and Gilderoy Lockhart going down a pipe together is a comic register the chapter does not currently have, and it costs nothing.
+
+---
+
+## The creed · settled 2026-12-04
+
+### R-39 · What the creed is actually for, and how it leaks onto the page
+
+**The verdict on *What Dracaena takes out of the Chamber*: it was taken too far, and it would have swallowed a character arc that did not need it** *(author)*. Most of what it claimed to supply was already in her.
+
+| The section claimed | Already settled, independently |
+|---|---|
+| Buckbeak gets a spine | DIV-070's aesthetic objection, **and** the two-way ledger's noblesse oblige — both hers already |
+| The Mark becomes unsurvivable | Her Want, and the dream dying (DIV-015). The despair is not doctrinal |
+| She exempts Harry by fiat | The laundering engine (DIV-009) needs no authority to overrule, **and the fiat contradicts *none of it is conscious*** (DIV-131). Narcissa is the living proof that the Malfoy women hold this loosely |
+| Souring on Harry while admiring him | Q-101 — the shared kill, then Dobby. The creed adds nothing |
+
+**What is load-bearing is not hers. It is DIV-008's.**
+
+Every lead under Q-016 — Azkaban, Muggle literature, the decline, the Ministry owning magic through standardisation — **is a grievance about the present.** After six books of design the pureblood point is composed entirely of objections, and 🔒 DIV-008 says they have an actual point. **The creed is the only thing in the bible that says what they were *for*,** which is what makes the modern version legible as a decayed thing rather than a merely nasty one. Same pattern as Hufflepuff's elf. The load-bearing line is not about Dracaena at all: **Lucius Malfoy does not know what his own creed was for.**
+
+**So: Riddle sneers it, the book endorses nothing, the reader gets it, and it comes off her.** And then it leaks — properly, later, through the right people.
+
+### The chain *(author, 2026-12-04)*
+
+**1 · B2, the infirmary.** Both of them beat up, bickering, laughing. Harry asks — not even directly — whether she knows a book that might say something about what Riddle said about Slytherin.
+
+- **She scoffs, and she is delighted,** because she gets to educate him. She rattles off titles.
+- **He enjoys her not being awful to him for once**, which is why he remembers it. **Neither of them is doing anything on purpose.**
+- ***The sharpest version (Claude): she has not read them.*** She knows the titles because a Malfoy knows what is in the family's intellectual furniture, and she is twelve and showing off. **Which means Harry's idle question is what sends her to read her own heritage** — and she would die before admitting that is why.
+- **It is not the lap pillow's threshold** and must not steal it. That one is the first *touch* while composed; this is the first *gift* with no cruelty in it. **The order helps:** she gives freely in B2, is burned for it in September, and offers the lap pillow anyway. It makes that scene braver.
+
+**2 · August 1993, Diagon Alley. Florean Fortescue.** Harry is there a fortnight (canon). **Fortescue is a history buff** — canon has him helping Harry with his Medieval homework over free sundaes — so Harry asks him where to find such books.
+
+- **They are rare. Fortescue places an order through his contacts.** That disposes of the library problem entirely, and it makes the gift **considered** rather than grabbed off a shelf, which is what makes the sting land.
+- **It needs no coordination with the robe shop** (DIV-119) — the books arrive well before Ron and Hermione do.
+- ***Free, and nobody ever connects it:*** canon disappears Fortescue in B6. **The man who helped Harry find the old creed is taken by the people who buried it.**
+- ***Also free, and it is DIV-008's texture in one gesture:*** Harry needs a favour from an ice cream man. **She sends an owl.**
+
+**3 · 19 September 1993. Hermione's birthday** *(canon, checked)*. Harry gives her the books.
+
+**4 · Dracaena buys the same books, and reads them with her father** *(author)*. She stays interested — it is her heritage, and she stewed on it all summer (R-10).
+
+- **It gives R-10's *"she eventually tells her parents"* a form that is not a lecture.** The version we cut had her enthusing *at* Lucius; **this is reading together**, which is quieter, warmer, far more in character, and **the only father-daughter bonding beat on the page anywhere in the early books.** It may not even need a full scene — a reference may carry it.
+
+**5 · What Lucius does with it** *(the author's open question; Claude's answer)*.
+
+- **His instincts collide and the daughter wins**, which is the established pattern. Reading the books means **examining** something, which is the one thing he never does — four documented instances of incuriosity as self-protection — and refusing her is the other thing he never does (DIV-030). **She beats the signature.**
+- **He is moved, and proud, for entirely wrong reasons.** He reads a daughter coming into her own as a Malfoy. **He has no idea the titles came to his house because a book talked to his daughter** — and he is, at that moment, writing to it monthly. **He is reading the doctrine his own correspondent recited, delivered by the child he accidentally exposed.** Nobody ever knows.
+- **And he comes away with a thought he cannot put anywhere.** *My ancestors would not have knelt to a half-blood who calls himself a lord.* **It is snobbery, not conscience** — which is DIV-070's exit running on the snobbery rather than against it, now in both Malfoys. He cannot say it aloud, cannot write it in the diary, and cannot un-think it.
+- **One small brick toward B7 and nothing more** *(author)*. DIV-052's defection is caused by his daughter turning. **This must stay a seed**, or it steals her moment.
+
+**6 · The discovery, in five steps** *(author)*.
+
+1. She sees Hermione reading those titles.
+2. She assumes coincidence — and is reminded she recommended them to Harry.
+3. **She asks him what he thought of them.**
+4. **He says they were a gift. For Hermione.**
+5. **On the verge of tears, humiliated, she stomps off** — and is spiteful for a while before she settles.
+
+- ***Step 3 is worse than it looks, and that is the point.*** She has been reading them with her father. **She has opinions. She has come to talk about them with him** — she has prepared a conversation about her own heritage for the boy who asked. It is DIV-131's engine exactly: a pretext to be near him that a scorned Malfoy is allowed to have, and it was never about the books.
+- **The humiliation she actually feels is being *used*, and she is wrong** — he was not being mean and never thought about it for a second. **Nobody in the chain behaves badly**, which is what keeps it the good kind of cruel.
+- ***POV: Harry's*** *(Claude's lean)*. The reader saw her delight in B2 and is therefore ahead of him; he sees a Malfoy storm off and files it with everything else he cannot place about her that year (DIV-071, which has precedent for exactly this). **The reader has it and Harry does not**, which is the standard configuration.
+
+### Why it is worth it
+
+- **The creed reaches the page through the right person.** Hermione, the nerd who reads *Hogwarts: A History*, is the one who actually reads them.
+- **And the better reason it is books at all** *(Claude)*: the old houses keep their own **unwritten** (DIV-126, the Dessendre story *"from family memory, not from a library"*), and the purebloods buried the creed out of shame for its contents. **So the surviving account is the hostile one** — a heresy preserved in the records of its suppressors. **A Muggle-born reconstructs a blood cult's lost theology from the writings of its enemies**, which is the exact shape of Q-100's method — *a hole in the archive where the history should be* — planted two books early as a reading habit, costing nothing.
+- **It gives DIV-017's play-acting an emotional cause.** The ledger says *"later she realises her play-acting gave Lucius the fuel"* — the **sustained** milking, over weeks, is what does the damage. **The sting does not cause the condemnation; it is why she keeps it up when she could have let it drop.** Complicity by omission over months, which is worse and better than one tantrum, and it makes 🔒 DIV-003's rescue bite harder.
+- **It is DIV-041's fourth animus, and the nastiest.** The ledger stacks three — Potions rival, Muggle-born, *the girl who is always touching him* — and says the third is the one that hurts. **Every existing piece of evidence is Hermione doing things to Harry. This is the first time Harry does something for Hermione** — and it is Dracaena's own gift, rerouted.
+
+### The guardrails
+
+- **She concludes nothing in B3.** DIV-041 is settled: the evidence accumulates from B1, **the verdict lands at the World Cup**, and the mechanism is the veela. September 1993 is a **wound she cannot yet name**, never a finding. *"After our wonderful performance, he thinks of the Mudblood"* is exactly right because it is a sting rather than a conclusion.
+- **The spite has a container, and the bible already built it.** DIV-017 has her doing the Dementor impression herself *that autumn* **and stopping after the remedial Boggart** — *"not pity: taste"*. **The spiteful stretch runs from late September to the Boggart and ends there**, which is where the author's *"before she settles down"* already lives. No new machinery.
+- **And the autumn is not uniformly nasty.** The Potions-servant daydream — *in her head they are a married couple cooking together* — is in the same weeks. **Hurt makes her escalate both registers at once**, the tormenting and the pretexts, which is the character rather than a mood.
+
+### Open
+
+- **Whether the reading-with-Lucius beat is a scene or a reference.** The author's lean is that a reference may be enough.
+- **Where exactly the discovery sits** between 19 September and the remedial Boggart.
+- **What Narcissa makes of any of it** — she is in that house too (R-14).
 
 ---
 
