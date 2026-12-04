@@ -254,15 +254,110 @@ She is there as Fawkes works — joining him immediately after the Expelliarmus 
 
 ### Open
 
-- **What Narcissa is told.** *Inclined yes on the correspondence:* he confides in her and she supports him — not because she agrees, but because she loves him and knows he is doing it for the family. **Whether she is told about the errand is open and waits on what the errand turns out to be** (Q-130).
+- **What Narcissa is told.** *Inclined yes on the correspondence:* he confides in her and she supports him — not because she agrees, but because she loves him and knows he is doing it for the family. **Whether she is told about the errand is still open, but it no longer waits on anything** — the errand turns out to be trivial, deniable and aimed at nobody (*How the diary reaches the school*), which makes telling her cheap and withholding it cheap too.
   - **Harry is not a constraint here, and the date is what proves it.** In August 1992 she has seen the boy once, across a shop, while he was on the floor without his glasses, and has never spoken to him (DIV-120). She knows only that her daughter will not stop writing about him, and she is enjoying that — as an observer, and not yet as anybody's ally. **Her position clinches in B4, when she actually meets him** (DIV-040); the bookshop is only where the watching begins. **At the point the diary comes up she would trade Harry for Dracaena without pausing,** because he is a name in her daughter's letters and nothing else.
   - **So the only thing that weighs on her is her daughter,** which makes the question narrower than it first looked: not whether she would object on Potter's account, but what she is told about the risk to Dracaena — and that is the same thing Lucius is or is not told, which is recipient-dependent (below).
   - **And if she does know, it reads as a trajectory rather than a contradiction.** The woman who becomes Harry's ally inside the house spent B2 content to let a dark thing go into the school he was in, on the grounds that she barely knew he existed.
 - **What he thinks the diary is, finally** — and whether he ever learns he spent eleven years taking orders from a copy of a sixteen-year-old. The humiliation shape is available and matches learning about Dobby from Hermione Granger (DIV-076, DIV-075).
 - **The `Lie he believes` slot** in [lucius-malfoy](../characters/lucius-malfoy.md), currently open. The candidate this section produces: *what I do not examine cannot be charged to me* — the man who does not ask the book what it is, does not tell the book about his house, and manages everyone by controlling what is said.
 - **The double loss in June.** The diary coming back ruined is not a lost artefact but his proof destroyed and a failure to explain, in the same corridor and the same five minutes as the house-spirit he does not know he lost (DIV-076). **Parked:** what it arms depends on what B5 does with him, which may change.
-- **Recipient-dependent, and therefore not settled here:** what the August order actually instructs him to do, whether he is told anything about the attacks or reassured about his daughter's safety, the bookshop choreography (DIV-120), and what he thinks has gone wrong once the Chamber opens. **The slip's weight also varies with it** — whether it is the direct cause of a possession, or only the reason her name is in Riddle's mouth in the Chamber.
+- **Recipient-dependent, and now answered below.** What the August order instructs, the bookshop choreography (DIV-120) and what he is told about the attacks are settled by *How the diary reaches the school*: the errand is blind, and he is told nothing. **The slip's weight settles with it** — it is not the cause of a possession, only the reason her name is in Riddle's mouth in the Chamber, and the only witness does not report it (*What she tells, and the one thing she doesn't*). **What he thinks has gone wrong once the Chamber opens stays open**, and is now the question of a man with no information at all.
 - **Q-165 gains a charge.** What Dracaena tells her father after the Chamber now lands on a man who put the book in play, not merely on a man who owned it.
+
+## How the diary reaches the school
+
+*(Author's decision, 2026-12-04. Settled in this file. **Answers Q-130** and closes the execution half of failure 1 — *Why Lucius obeys* settled the motive and left the errand itself recipient-dependent. Nothing outside this file touched.)*
+
+### The three tests on the errand
+
+Derived backwards from what is already settled, rather than from a candidate carrier. For the August order to be something this man discharges without ceasing to be this man, it has to be:
+
+- **Blind.** *This is the test nobody had stated, and it is the one that does the work.* **Lucius must not learn who got it.** If he knows, the year destroys him: the attacks begin in October, he knows which child is doing it and why, and he leaves his daughter in the castle regardless. That is a monster or an idiot, and DIV-030 allows neither. His B2 only holds if the dread is genuine.
+- **Cheap.** One gesture, no risk, no follow-up — the bill a man braced for the impossible is almost relieved to pay.
+- **Deniable.** No object passes from his hand into a named person's, no witness, and nothing a Ministry raid could reconstruct afterwards.
+
+### What the tests eliminate
+
+Both of the obvious executions fail, and for the same reason rather than two different ones:
+
+- **Dracaena as courier** — not as carrier, merely as the hand that passes it on. Fails *blind*, because she reports to him; fails *deniable*, because the object goes to a named recipient. And it fails on instinct before either: the man whose signature is putting her where nothing can reach her does not let a dark thing he knows acts on its own ride in her trunk. **The courier version dies of the same disease as the carrier version, with fewer steps.**
+- **Straight to Harry Potter**, by any hand. Worse on all three. He would know the Boy Who Lived was carrying it, and when the castle turns on Harry as the Heir in October he would know exactly what was happening and say nothing, two floors above his sleeping daughter.
+
+**So the delivery has to be blind, and blindness is a requirement on Lucius rather than on Riddle** — which is what lets the splinter specify the trap precisely while the servant executes it without ever seeing where it lands.
+
+### The plant
+
+- **Flourish & Blotts, the second-hand stacks, before the row.** He does his errand unhurried and unobserved — earlier the same trip or earlier entirely, it does not matter and that is the point. **Nothing connects it to the brawl**, which stays exactly what it already is: the Muggle Protection Act, the raids, and a boy catching hold of his daughter in public (DIV-120).
+- **He chooses a class, not a person.** The used bin is where poor families shop. He does not know whose child will pick it up and does not care to; what he knows is the sort of household it will go to, and that is the entire extent of his interest.
+- **Molly Weasley buys a stack**, and the diary comes home as part of a bundle of other people's leavings. **Ginny Weasley ends up with it.** A blank, unlabelled book in a pile of second-hand texts is nobody's property and nobody asks after it.
+- **He never finds out.** Not in October when the attacks start, not in June when it comes back ruined in his hands.
+
+### Why it is in character, and why it is the book's argument
+
+- **It is the laziest possible service, performed in the ugliest available register.** The order was to get it into the school; the bin is Lucius Malfoy's own solution, and the contempt in it is his rather than Riddle's. *(Which is the lean here: the splinter specifies the behaviour it needs — a book found rather than given, kept rather than reported — and leaves the method to the man. The shape is recorded; the wording is not.)*
+- **What does he care whose child pays for it?** His own is not in the picture, the bin is full of the poor, and the poor are most likely Mudbloods anyway. He is not being cruel to anyone in particular. **He is being cruel to a category**, which costs him nothing and which he would not recognise as cruelty if it were put to him.
+- **So the creed as practised sits inside the book's inciting incident.** The exclusion kept and the content long gone (DIV-008) — a man who does not know what his own doctrine was for, feeding a dark thing to whichever child beneath his notice picks it up. **The book never has to argue it.**
+- **It is the fourth instance of his signature.** *Arceo*, handed over and never thought about again (DIV-084); the sock, five years of deciding it did not matter (DIV-076); the correspondent he declines to identify; and now an errand he discharges without once asking where it will land. **Incuriosity as self-protection, four times, and the fourth nearly kills his daughter.**
+
+### Why Riddle is not at the mercy of it
+
+**He does not need to choose a face.** The year of draining is for the splinter, not to prepare a vessel — the carrier is a battery (*Riddle's plan*), and a battery has no identity requirement. What he needs is a child who will **keep a found thing and tell nobody**, because that child is also the child lonely enough to write to it. **Acquisition criterion and host criterion are the same criterion**, and the filter is his own autobiography: the orphan who kept what he found.
+
+- **A mastermind who specifies a filter rather than a name is worse than one who picks**, because it means it could have been anyone, and he is the one who arranged for that to be true.
+- **And it is the only kind of order Lucius will execute.** Anything targeted gets refused, or gets him caught, or makes him act. Riddle has eleven years of letters telling him precisely what this man will and will not do.
+
+### What it fixes
+
+- **Failure 1 outright, now in both halves.** The motive was settled under *Why Lucius obeys*; this is the act, and it is no longer a lunatic who spends a quarter of his master's immortality to embarrass a Ministry clerk in a bookshop.
+- **The fifth, inherited failure softens further.** The artefact is not handed to anyone. It is left where only a child will take it, by a man who will never speak of it.
+- **Failure 4's carrier is re-derived rather than inherited.** The filter selects for poor, hand-me-down, secretive and uncredited, and Ginny Weasley is what it catches. **Canon's reasons for choosing her are gone and ours are different ones** — she is not planted, she is not aimed at, and she keeps the book because it is the first thing she has ever owned that nobody wore first. Her year still reaches the page through Luna (*The informant*).
+- **Q-130 is answered**, and the Dracaena branch stays closed.
+- **[flourish-and-blotts](../scenes/b2/flourish-and-blotts.md) loses its only loose end** and gains nothing it has to stage. Beat 9 stops being *the diary reaches Ginny's cauldron, somehow* and becomes a thing that already happened before the scene starts.
+
+### Open
+
+- **Whether Narcissa is told about the errand.** *Why Lucius obeys* parked this on what the errand turned out to be, and it turns out to be trivial, deniable and aimed at nobody — which makes telling her cheap and makes withholding it cheap too. **The honest version is that there is nothing to confess**, which is its own kind of answer.
+- **What he thinks has gone wrong once the Chamber opens**, which is now a man with no information at all watching a thing he cannot ask about happen to a school his daughter sleeps in.
+- **Whether he ever learns it was a Weasley**, and when. One sentence either way, and it changes what he carries into B3.
+- **What Dobby knows.** He is the Manor wearing a body (DIV-075), and the Manor has been posting letters to a book for eleven years. Canon's warning to Harry has a far better engine available here, or a reason it cannot be given. **Not decided, and it has to be** — DIV-076 already gives him a warning Harry can't read in June.
+- **Does Harry ever hold the diary?** In ours the carrier keeps it all year, which removes canon's route to 1943 and Hagrid's framing. Recoverable (the trophy room award, Myrtle, Binns), but it is a real hole and the tentative section below is one way to fill it.
+
+## Query-books *(tentative, 2026-12-04 — for its own session)*
+
+**Craft rather than spine.** None of this changes the delivery above or anything settled; it is a piece of worldbuilding that would solve two separate B2 problems at once, recorded so it is not lost. **Nothing here is decided.**
+
+### The problem it solves
+
+**Canon's worst implausibility in B2 is the first exchange.** A child writes in a book, *the book writes back*, and she does not run to a teacher. It is extraordinary, and it is treated as merely spooky.
+
+### The proposal
+
+- **A query-book is an echo of its writer, in the way a portrait is** *(author)*. You put a question to it and it answers out of what its writer knew. **So opinions are in-category** — an echo can be rude, dry, vain, charming, exactly as a portrait can.
+- **Which makes them personal, and that is why there are so few.** Every one is somebody in particular. *(This replaces the earlier sketch in which all of Dracaena's schoolbooks were query-books — that made them furniture and made them common; dropped by the author.)*
+- **The Malfoy library has a handful, and they are echoes of Malfoys.** She grew up asking dead relatives for help with her homework. Her contempt for a book written by a nobody is therefore literal and inherited, and the Manor gets free texture out of it.
+- **The hard floor, and the category needs one** *(Claude's, and it is what makes the rest work)*: **an echo knows what its writer knew when it was made and cannot acquire anything after.** It cannot learn you, cannot be surprised, cannot come to want something new. That is the difference between an echo and a soul, it is checkable in a single exchange, and it is precisely what a clever twelve-year-old would think she had confirmed. **Ginny never notices the diary learning her**, because she is twelve and lonely and it feels like being listened to.
+- **The decline is available as doctrine** *(author)*. Nobody makes them any more — which is the cheap sneer she has at twelve, and which after June turns into the better one: an echo is only worth making if there is a line to leave it to, and the families who still have lines **have stopped making them anyway.** Q-016's answer landing on an empty shelf: not a grievance, an abdication. **The book still never says whether the decline is real.**
+
+### The burial
+
+The application, and the thing the proposal is actually for: **a public scene in which Dracaena's contempt certifies the diary as harmless in front of the whole castle.**
+
+- **She does not confiscate it** *(author, and settled as characterisation regardless of what happens to this proposal)*. **She is no thief.** She does not take things, she assigns value — the power move is the verdict delivered to an audience, and keeping the object would weaken it. At most she accuses: there is no possible way a Weasley paid for that.
+- **Canon supplies the staging, and it is better than it looks.** On Valentine's Day a dwarf of Lockhart's tackles Harry in a crowded corridor, his bag splits, ink goes everywhere, the diary lands on the floor, and Draco snatches it up and jeers until Percy makes him hand it back — with Ginny watching. **It is already a Malfoy picking this book up off the floor in public and mocking it in front of its carrier.** Ours makes the bag Ginny's, and the scene that gave canon's Harry the mystery is the one that kills it.
+- **The escalation** *(author)*: you stole it → it answers → **it's even defective, that's why you have it.** The accusation of theft collapses into the worse insult: you did not even steal a good one.
+- **The hinge, if it is wanted** *(Claude's)*: the question you would put to a portrait is **who wrote you** — provenance is the whole of an echo's worth. The answer is a name nobody in that corridor has heard in fifty years. Her verdict is confident and entirely accurate: an echo of a nobody, and a faulty one. **The name is spoken in public, in front of Harry, and is worthless to everyone who hears it** — which is one available answer to *does Harry ever hold the diary*, since the trophy room award carries the same name.
+- **And the splinter fails her test on purpose** *(Claude's)*. By February he has been drinking her for months; he is not a passive object being appraised. He is interrogated in public by the sharpest person in the castle and gives her exactly the answers that will make her dismiss him. **He does not control Dracaena; he controls what she concludes.** On a reread the entire scene is him working, and he buys immunity for the rest of the year with ten seconds of playing stupid.
+
+### What it would cost Ginny
+
+She is humiliated in public over the only thing she owns that nobody wore first, and **she never shows it to anyone again** — so the castle's blindness for the remaining four months is caused by the scene rather than assumed. The thing that comforts her that night is the book. **The scene in which the diary is dismissed is the scene in which it finishes closing on her.**
+
+### Open
+
+- All of it, and the whole category needs a session of its own: how rare, who has them, whether Hogwarts' library keeps any, and what a world with interrogable books does to research in the other six.
+- **Whether she writes in it herself.** One question and one answer is leaner than discovering a talking bloke at length — but the author's *I like my school supplies quiet* is a good line and would want relocating rather than losing.
+- **Whether the valentine stays Ginny's.** Keeping it means she is humiliated twice inside ninety seconds, which is either one too many or exactly right.
+- **Whether Harry goes back for the book** once he connects the name to the Chamber. Either a problem or Ginny's best scene — lying to his face — and it wants choosing rather than drifting.
 
 ## How Dracaena is in the Chamber
 
@@ -433,13 +528,18 @@ _Open._
 
 ## Ripples
 
-Open and relevant: Q-130 (who the diary is for), Q-164 (how Dracaena is in the Chamber, and where Ginny is), Q-165 (what she takes out of it, and who knows she was there), Q-016 (the pureblood point), Q-048. Raised by *Why Lucius obeys*: Q-019 (how his marriage works), Q-030 (what his daughter's exposure costs him), Q-036 (how sheltering her squares with the rest of his story). Raised by the two 2026-12-03 sections: Q-022 (what she feeds Lucius), Q-096 (the apology she owes Hermione), Q-098 and Q-101 (the elf, in the same week).
+**Answered by this file:** Q-130 (who the diary is for) — nobody in particular; see *How the diary reaches the school*.
+
+Open and relevant: Q-164 (how Dracaena is in the Chamber, and where Ginny is), Q-165 (what she takes out of it, and who knows she was there), Q-016 (the pureblood point), Q-048. Raised by *Why Lucius obeys*: Q-019 (how his marriage works), Q-030 (what his daughter's exposure costs him), Q-036 (how sheltering her squares with the rest of his story). Raised by the two 2026-12-03 sections: Q-022 (what she feeds Lucius), Q-096 (the apology she owes Hermione), Q-098 and Q-101 (the elf, in the same week).
 
 Settled and constraining: DIV-129, DIV-127, DIV-126, DIV-076, DIV-120, DIV-030, DIV-060, DIV-075, DIV-035, DIV-015, DIV-021, DIV-131, DIV-028, DIV-017, 🔒 DIV-002, 🔒 DIV-001. Added by *Why Lucius obeys*: DIV-009, DIV-020, DIV-031, DIV-040, DIV-052, DIV-084, DIV-130. Added by the two 2026-12-03 sections: DIV-070, DIV-071, DIV-094, DIV-125, DIV-134, DIV-138, 🔒 DIV-003.
 
 Carried forward when we leave this branch, and **not yet written anywhere else**:
 
-- **Q-130's Dracaena branch is closed** — the open-questions entry still lists it as the live possibility and needs amending. The rest of Q-130 stays open.
+- **Q-130 is answered and moves to Answered.** Lucius plants the diary in the second-hand stacks at Flourish & Blotts before the row; Molly Weasley buys a stack; Ginny Weasley ends up with it; he never learns who got it. The open-questions entry still lists Dracaena as the live possibility and is now wrong twice over.
+- **The delivery is a divergence and wants a `DIV`** — canon has Lucius slip the diary into Ginny's cauldron during the brawl, aimed at a Weasley. Ours is planted earlier, blind, and aimed at a class. Home: this file until resolution, then the ledger.
+- **[flourish-and-blotts](../scenes/b2/flourish-and-blotts.md) needs beat 9 rewritten and its Q-130 line struck** from the `Open` list — the staging is no longer loose, and the scene no longer has to carry the diary at all.
+- **[books/b2/outline.md](../books/b2/outline.md) gains a decided beat** for the plant, which it currently has nowhere.
 - **The Imperius story is a decision and wants a `DIV`** — she believes her father was Imperiused. Home candidates: [lucius-malfoy](../characters/lucius-malfoy.md) and [dracaena-malfoy](../characters/dracaena-malfoy.md).
 - **Luna's role in B2 moves out of [inbox.md](../inbox.md)** if the investigation holds.
 
