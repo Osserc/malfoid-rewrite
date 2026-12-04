@@ -272,7 +272,7 @@ She is there as Fawkes works — joining him immediately after the Expelliarmus 
 
 Derived backwards from what is already settled, rather than from a candidate carrier. For the August order to be something this man discharges without ceasing to be this man, it has to be:
 
-- **Blind.** *This is the test nobody had stated, and it is the one that does the work.* **Lucius must not learn who got it.** If he knows, the year destroys him: the attacks begin in October, he knows which child is doing it and why, and he leaves his daughter in the castle regardless. That is a monster or an idiot, and DIV-030 allows neither. His B2 only holds if the dread is genuine.
+- **Blind.** *This is the test nobody had stated, and it is the one that does the work.* **Lucius must not learn who got it** — the carrier, specifically, and only the carrier. If he knows which child, he knows the attacks are that child's doing and can stop them with a word, and not doing so is indefensible by any reading. Not knowing, there is nothing he could do even if he wished to, and nothing a raid could reconstruct. **He is not otherwise ignorant** — see *What he knows, and why he sleeps*.
 - **Cheap.** One gesture, no risk, no follow-up — the bill a man braced for the impossible is almost relieved to pay.
 - **Deniable.** No object passes from his hand into a named person's, no witness, and nothing a Ministry raid could reconstruct afterwards.
 
@@ -290,7 +290,7 @@ Both of the obvious executions fail, and for the same reason rather than two dif
 - **Flourish & Blotts, the second-hand stacks, before the row.** He does his errand unhurried and unobserved — earlier the same trip or earlier entirely, it does not matter and that is the point. **Nothing connects it to the brawl**, which stays exactly what it already is: the Muggle Protection Act, the raids, and a boy catching hold of his daughter in public (DIV-120).
 - **He chooses a class, not a person.** The used bin is where poor families shop. He does not know whose child will pick it up and does not care to; what he knows is the sort of household it will go to, and that is the entire extent of his interest.
 - **Molly Weasley buys a stack**, and the diary comes home as part of a bundle of other people's leavings. **Ginny Weasley ends up with it.** A blank, unlabelled book in a pile of second-hand texts is nobody's property and nobody asks after it.
-- **He never finds out.** Not in October when the attacks start, not in June when it comes back ruined in his hands.
+- **He never finds out who.** Not in October when the attacks start, and not until June, when the girl taken into the Chamber turns out to have a surname and he is holding his ruined book in Dumbledore's office.
 
 ### Why it is in character, and why it is the book's argument
 
@@ -306,21 +306,41 @@ Both of the obvious executions fail, and for the same reason rather than two dif
 - **A mastermind who specifies a filter rather than a name is worse than one who picks**, because it means it could have been anyone, and he is the one who arranged for that to be true.
 - **And it is the only kind of order Lucius will execute.** Anything targeted gets refused, or gets him caught, or makes him act. Riddle has eleven years of letters telling him precisely what this man will and will not do.
 
+### What he knows, and why he sleeps *(author, 2026-12-04)*
+
+**Blind is about the carrier and nothing else.** He is not ignorant of the plan's shape — he has an inkling, and it is what lets him spend the year untroubled.
+
+- **Two things come across in August.** That the book is interested in the Potter boy, and that what is coming is aimed at Mudbloods. **Neither is a promise.** The splinter states a scope; **Lucius converts a scope into a guarantee**, because he wants one. His signature again, and the most consequential instance of it: he hears the thing that lets him stop asking.
+- **And he already knows the story.** He was at the school fifty years after the fact and the Chamber is a thing his sort remember. When the attacks start in October he does not panic — **ah, it's that thing again** — and a reader who knows canon has the same reaction, which is the joke.
+- **So the year is complacency, not dread.** His daughter writes regularly, in two hands, full of Potter and school and triumphs. **She reports the strange business in the castle** — petrifications, the writing, the panic — and withholds the investigation entirely. Every victim is a Mudblood. The arithmetic holds all year and he sleeps.
+- **Which is worse than dread, and should be.** He removes Dumbledore as governor over attacks he is not remotely worried about, because the pretext is free and he was never going to waste it. **Cold opportunism dressed as a father's alarm**, performed by the one man in the room who knows there is nothing to be alarmed about.
+- **The guarantee is honoured to the letter, and it very nearly kills her anyway.** No Mudblood-hunting monster was ever going to touch Dracaena Malfoy. It did not have to: she went down there on her own two feet, after a boy, with a wand out. **The thesis gains its second edge** — he nearly loses her because he was afraid of losing her, *and* because the reassurance he bought protected her from everything except herself.
+- **Her silence is vanity, not strategy** *(and it is the same instinct twice)*. She says nothing about the investigation because she wants it to be a surprise when she cracks it — the presentation reflex DIV-130 already settles. **In June she withholds the breeding remark to save face.** Twice in one year her instinct for the better story costs her father the only two facts that would have told him what he had done.
+
+### June, and how it gets back to him *(author, 2026-12-04)*
+
+**The end of the year costs us nothing** — canon already has Dumbledore and Harry needle him obliquely in that office, and [the-sock](../scenes/b2/the-sock.md) already has the rest.
+
+- **Lucius learns it was a Weasley there**, in the same quarter of an hour as the ruined diary and the lost elf, with no chance to react to any of it.
+- **What he is managing is gratitude and anger at once.** His daughter went into that place and came out; the boy was down there with her; and the boy has also just destroyed his property, his proof and his house-spirit in a single afternoon. **He calls it even** — a ledger closed by a man who would rather balance an account than feel two things about a twelve-year-old. *(DIV-076 already has him decline to raise a hand to Harry; this is why.)*
+- **The cryptic warning stands**, unchanged ([the-sock](../scenes/b2/the-sock.md), beat 3).
+- **But Harry cannot work out the diary's provenance on his own**, because in ours he never saw it placed — which is the one thing canon gave him and we have taken away. **Dumbledore supplies it.** The inference is easy for him and impossible for Harry: an old school thing of Voldemort's surfaces, and Lucius Malfoy comes storming into the office about it. He insinuates rather than states; Harry picks it up; **and that is why the diary goes back wrapped in a sock.** Canon's trick, with a better reason for Harry to have aimed it.
+- **Dobby knows no more than canon's Dobby** *(author's call)*: something bad is going to happen to Harry Potter at Hogwarts, and nothing more precise than that. **No upgrade is needed and the question is closed.** DIV-075 already supplies the mechanism canon had to hand-wave — he is the Manor wearing a body, so a house that has been posting letters to a book for eleven years is a house that feels something coming. **He has the source and not the content**, which is exactly canon's useless, frantic, correct elf.
+
 ### What it fixes
 
 - **Failure 1 outright, now in both halves.** The motive was settled under *Why Lucius obeys*; this is the act, and it is no longer a lunatic who spends a quarter of his master's immortality to embarrass a Ministry clerk in a bookshop.
 - **The fifth, inherited failure softens further.** The artefact is not handed to anyone. It is left where only a child will take it, by a man who will never speak of it.
-- **Failure 4's carrier is re-derived rather than inherited.** The filter selects for poor, hand-me-down, secretive and uncredited, and Ginny Weasley is what it catches. **Canon's reasons for choosing her are gone and ours are different ones** — she is not planted, she is not aimed at, and she keeps the book because it is the first thing she has ever owned that nobody wore first. Her year still reaches the page through Luna (*The informant*).
+- **Failure 4's carrier is re-derived rather than inherited.** The filter selects for poor, hand-me-down, secretive and uncredited, and Ginny Weasley is what it catches. **Canon's reasons for choosing her are gone and ours are different ones** — she is not planted and she is not aimed at. **The book is second-hand like everything else she owns; what is different is that it is precious** — an expensive thing that has no business being in that bundle, and that she would never otherwise have come near.
+  - **Which is also why her parents never hear of it** *(author's correction, 2026-12-04)*. The Weasleys are honest and upright and would not take charity, let alone keep a mistake: an artefact like that in a stack of cheap textbooks is plainly an error, and by their lights the family has **robbed Flourish & Blotts.** Telling them means giving it back within the day. **Her silence is not secretiveness, it is a twelve-year-old protecting a small theft she did not commit**, from parents whose decency she has correctly assessed.
+  - Her year still reaches the page through Luna (*The informant*).
 - **Q-130 is answered**, and the Dracaena branch stays closed.
 - **[flourish-and-blotts](../scenes/b2/flourish-and-blotts.md) loses its only loose end** and gains nothing it has to stage. Beat 9 stops being *the diary reaches Ginny's cauldron, somehow* and becomes a thing that already happened before the scene starts.
 
 ### Open
 
 - **Whether Narcissa is told about the errand.** *Why Lucius obeys* parked this on what the errand turned out to be, and it turns out to be trivial, deniable and aimed at nobody — which makes telling her cheap and makes withholding it cheap too. **The honest version is that there is nothing to confess**, which is its own kind of answer.
-- **What he thinks has gone wrong once the Chamber opens**, which is now a man with no information at all watching a thing he cannot ask about happen to a school his daughter sleeps in.
-- **Whether he ever learns it was a Weasley**, and when. One sentence either way, and it changes what he carries into B3.
-- **What Dobby knows.** He is the Manor wearing a body (DIV-075), and the Manor has been posting letters to a book for eleven years. Canon's warning to Harry has a far better engine available here, or a reason it cannot be given. **Not decided, and it has to be** — DIV-076 already gives him a warning Harry can't read in June.
-- **Does Harry ever hold the diary?** In ours the carrier keeps it all year, which removes canon's route to 1943 and Hagrid's framing. Recoverable (the trophy room award, Myrtle, Binns), but it is a real hole and the tentative section below is one way to fill it.
+- **Does Harry ever hold the diary?** *(Still open; the author's assessment, 2026-12-04.)* In ours the carrier keeps it all year, which removes canon's route to 1943 and Hagrid's framing — recoverable through the trophy room award, Myrtle and Binns. **And canon's version buys less than it looks.** All it really accomplishes is putting Harry in front of Riddle early; they discuss nothing of consequence, so the splinter comes away with no measure of him. **The real fork is whether ours wants Riddle to have taken Harry's measure before the Chamber.** If he has, the offer in June is aimed; if the Chamber is their first meeting, it is colder and lands blind. Either is defensible and neither is chosen.
 
 ## Query-books *(tentative, 2026-12-04 — for its own session)*
 
@@ -332,10 +352,13 @@ Both of the obvious executions fail, and for the same reason rather than two dif
 
 ### The proposal
 
-- **A query-book is an echo of its writer, in the way a portrait is** *(author)*. You put a question to it and it answers out of what its writer knew. **So opinions are in-category** — an echo can be rude, dry, vain, charming, exactly as a portrait can.
-- **Which makes them personal, and that is why there are so few.** Every one is somebody in particular. *(This replaces the earlier sketch in which all of Dracaena's schoolbooks were query-books — that made them furniture and made them common; dropped by the author.)*
+- **The category has two tiers, and the split is what makes it work** *(author, 2026-12-04)*.
+  - **Plain query-books** are magical artefacts and nothing more. You put a question to one and it recites out of its own contents. **Nobody is in there.** These are expensive but not rare, and a wizarding household of any standing has some.
+  - **Echo query-books carry their writer, in the way a portrait does** *(author)*. They answer out of what that person knew, which means **opinions are in-category** — an echo can be rude, dry, vain, charming, exactly as a portrait can. Every one is somebody in particular, which is why there are so few.
+- **So the ladder is three rungs: recites, echoes, lives.** The diary presents as the second. It is the third, and nothing in the category's ordinary behaviour would tell a child that.
+- **And it keeps *I like my school supplies quiet*** *(author's line, and the reason for the split)*. Her schoolbooks are the plain kind, they answer when asked, and she finds even that tiresome — which is the snobbery working twice over: she does not merely dismiss the diary as a nobody's echo, **she doesn't much care for the good ones either.**
 - **The Malfoy library has a handful, and they are echoes of Malfoys.** She grew up asking dead relatives for help with her homework. Her contempt for a book written by a nobody is therefore literal and inherited, and the Manor gets free texture out of it.
-- **The hard floor, and the category needs one** *(Claude's, and it is what makes the rest work)*: **an echo knows what its writer knew when it was made and cannot acquire anything after.** It cannot learn you, cannot be surprised, cannot come to want something new. That is the difference between an echo and a soul, it is checkable in a single exchange, and it is precisely what a clever twelve-year-old would think she had confirmed. **Ginny never notices the diary learning her**, because she is twelve and lonely and it feels like being listened to.
+- **The hard floor between the second rung and the third** *(Claude's, and it is what makes the rest work)*: **an echo knows what its writer knew when it was made and cannot acquire anything after.** It cannot learn you, cannot be surprised, cannot come to want something new. That is the difference between an echo and a soul, it is checkable in a single exchange, and it is precisely what a clever twelve-year-old would think she had confirmed. **Ginny never notices the diary learning her**, because she is twelve and lonely and it feels like being listened to.
 - **The decline is available as doctrine** *(author)*. Nobody makes them any more — which is the cheap sneer she has at twelve, and which after June turns into the better one: an echo is only worth making if there is a line to leave it to, and the families who still have lines **have stopped making them anyway.** Q-016's answer landing on an empty shelf: not a grievance, an abdication. **The book still never says whether the decline is real.**
 
 ### The burial
@@ -379,7 +402,9 @@ She is humiliated in public over the only thing she owns that nobody wore first,
 
 ### Why she tells nobody, and why that is structural
 
-**She reports her victories and nothing else** — spun, with the losses dressed to save her pride, in the two hands and the two registers DIV-130 already settles. The investigation itself never appears in a letter.
+**She reports her victories and nothing else** — spun, with the losses dressed to save her pride, in the two hands and the two registers DIV-130 already settles. The investigation itself never appears in a letter, though **the strange business in the castle does**: petrifications, the writing on the wall, the panic. What she withholds is her own part in it.
+
+- **Her reason is vanity, not calculation** *(author, 2026-12-04)*. She says nothing because she wants it to be a surprise when she cracks it. **The structural necessity below is real and she is not acting on it** — she is saving the ending.
 
 - **It is not a preference; telling him breaks the bible.** Lucius is a school governor whose entire motive is her safety (DIV-030). A man like that, told his daughter is personally hunting the Heir while pupils are being petrified, *acts* — pulls her out, forbids it, leans on the Board — and all the more once he knows what he posted. Either he acts and she is off the board for the climax, or he does not and he is a worse father than the bible allows. **Her silence is load-bearing.**
 - **The gain from telling him is small and already available elsewhere.** It buys Lucius despairing that this is his own doing, which the slip and the June double loss deliver better.
@@ -540,6 +565,8 @@ Carried forward when we leave this branch, and **not yet written anywhere else**
 - **The delivery is a divergence and wants a `DIV`** — canon has Lucius slip the diary into Ginny's cauldron during the brawl, aimed at a Weasley. Ours is planted earlier, blind, and aimed at a class. Home: this file until resolution, then the ledger.
 - **[flourish-and-blotts](../scenes/b2/flourish-and-blotts.md) needs beat 9 rewritten and its Q-130 line struck** from the `Open` list — the staging is no longer loose, and the scene no longer has to carry the diary at all.
 - **[books/b2/outline.md](../books/b2/outline.md) gains a decided beat** for the plant, which it currently has nowhere.
+- **[the-sock](../scenes/b2/the-sock.md) gains two things** — Lucius balancing gratitude against anger and calling it even, and **Dumbledore's insinuation**, without which Harry has no way to aim the sock at all. The scene's `Must keep` list needs the second.
+- **Ginny Weasley has no character file** and now carries a book. Whether she needs one is a judgement for when we leave the branch; her motive for hiding the diary is settled here and has no home elsewhere.
 - **The Imperius story is a decision and wants a `DIV`** — she believes her father was Imperiused. Home candidates: [lucius-malfoy](../characters/lucius-malfoy.md) and [dracaena-malfoy](../characters/dracaena-malfoy.md).
 - **Luna's role in B2 moves out of [inbox.md](../inbox.md)** if the investigation holds.
 
