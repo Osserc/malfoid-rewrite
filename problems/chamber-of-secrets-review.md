@@ -18,28 +18,34 @@ status: open
 | R-02 | Failure 3 · the stake | design | **closed** |
 | R-03 | Failure 4 · the carrier on the page | design | **closed as a debt**, instalment paid |
 | R-04 | Failure 5 · Voldemort spends a Horcrux | design | **closed** |
-| R-05 | Basilisk venom vs Harry's Horcrux | 🔴 hole | open |
-| R-06 | Where is Ron on the night | 🔴 hole | open |
-| R-07 | Our B7 does not go back down for fangs | 🔴 error | open |
-| R-08 | What the venom is carrying | 🟠 mechanism | open |
-| R-09 | The bite: accident or execution; and "alone" | 🟠 mechanism | open |
+| R-05 | Basilisk venom vs Harry's Horcrux | 🔴 hole | **closed**, opens R-36 |
+| R-06 | Where is Ron on the night | 🔴 hole | **closed**, opens R-38 |
+| R-07 | Our B7 does not go back down for fangs | 🔴 error | **live fork**, parked → R-37 |
+| R-08 | What the venom is carrying | 🟠 mechanism | **closed** |
+| R-09 | The bite: accident or execution; and "alone" | 🟠 mechanism | **closed** |
 | R-10 | "She tells everyone" vs "the only one who knows" | 🟠 contradiction | open |
 | R-11 | Her route in depends on the Polyjuice | 🟠 dependency | open |
 | R-12 | The informants are a hole in her silence | 🟠 dependency | open |
-| R-13 | Lockhart's disposal | 🟡 loose end | open |
+| R-13 | Lockhart's disposal | 🟡 loose end | **closed** by R-06 |
 | R-14 | Narcissa's year | 🟡 gap | open |
-| R-15 | What Ginny's loneliness is made of | 🟡 gap | mostly answered by R-03 |
+| R-15 | What Ginny's loneliness is made of | 🟡 gap | **closed** |
 | R-16 | The dangling "snag raised above" | snag | open |
 | R-17 | "All year… convinced he is the Heir" | snag | open |
 | R-18 | The orphaned choreography note | snag | open |
 | R-19 | Myrtle: the look, not the bite | asset | open |
 | R-20 → R-31 | Bible conflicts and carry-forward gaps | chores | open |
 | R-32 | Query-books: the cost nobody has priced | design | open |
-| R-33 → R-35 | Free assets not yet claimed | opportunity | open |
+| R-33, R-35 | Free assets not yet claimed | opportunity | open |
+| R-34 | The Chamber corpse | contested → R-37 | open |
+| R-36 | What a Horcrux is, and why not any random thing | **new home** | open |
+| R-37 | What the Manor raid yields, and the carcass's job | design | open |
+| R-38 | The descent is no longer a two-hander | 🟠 knock-on | open |
+
+**Standing: 10 closed, 15 open, 12 chores.** The five failures are all closed. What is left is one contradiction, two dependencies, two gaps, four snags, two new design questions, the chores and the unclaimed assets.
 
 ---
 
-## Closed by the author · 2026-12-04
+## The five failures · closed 2026-12-04
 
 ### R-01 · Failure 2's housekeeping — **closed**
 
@@ -60,7 +66,15 @@ Two things follow, and both are gains:
 - **The castle turning on Harry stops being weather and becomes an instrument.** The problem file currently lists it under *worth keeping from canon because they work* — "it is canon's best device in the book and costs us nothing." Under this reading it is not inherited, it is **Riddle's**. A boy the whole school believes is a monster, cut off from the adults, with no one left who thinks he is innocent, is a boy much easier to make an offer to. **That is a promotion, and the problem file should make it.**
 - **The discipline it imposes:** the year runs on **dread and mystery**, not on jeopardy. The reader's tension through the middle of the book is the growing sense that the attacks do not add up — which is exactly what *the contrivances become the clue* is for. What carries the middle of B2 is therefore the investigation, Luna's discarded reports and Dracaena's prosecution of Harry, not the monster. **Worth stating as a design rule**, because it tells the outline where the pressure has to come from.
 
-*Folds into:* *Riddle's plan*, and the *worth keeping* list.
+**The craft note: the axis of the book is Harry's isolation from the castle** *(author, 2026-12-04)*.
+
+- **That is B2's spine, and the monster is only the apparatus that drives it.** Every attack tightens the ring. **It culminates in Hermione being petrified**, which is therefore load-bearing twice: it clears the field for the climax (already in the *worth keeping* list) and it is the last turn of the screw.
+- **He is left with Ron, and Dracaena Malfoy** — who is determined to prove he is the monster, **and whose prosecution is exactly what keeps her there while everybody else leaves.**
+- **This is Harry's side of a thing the problem file only has from hers.** It already says the investigation is *"a pretext for proximity, at the scale of a plot rather than a touch"* (DIV-131). What it does not say is what that looks like from where Harry is standing: **the one person in the castle who will not go away is the one who thinks he is guilty.**
+- **The prose rule that falls out:** she is the only person whose behaviour towards him does not change all year. Everyone else's does. Nobody remarks on it, and it is the whole reason the Chamber lands.
+- **And it feeds the Dumbledore crusade** (R-09): the adults fail, the castle turns, the Headmaster is removed — by her father — and what is left standing next to Harry is a twelve-year-old bigot with a grudge.
+
+*Folds into:* *Riddle's plan*, the *worth keeping* list, and [books/b2/outline.md](../books/b2/outline.md) — which has no logline and no theme, and now has an axis (R-30).
 
 ### R-03 · Failure 4 — **closed as a debt, with the first instalment paid**
 
@@ -74,12 +88,16 @@ Two things follow, and both are gains:
 - **And then Colin is taken.** His petrification is **the castle's explanation for why Ginny looks frayed** — one that everybody accepts, including the reader, and that turns out on a reread to be the wrong cause for the right symptom. **The cover story is supplied by the plot rather than by the author.**
 - **Canon gestured at all of it** — Colin is Harry's fan, Colin is petrified, Ginny is unwell — and never connected the three.
 
-**Two things to settle on top of it** *(Claude's, not the author's)*:
+**Colin is taken on purpose, and the purpose is the battery** *(author, 2026-12-04)*.
 
-- **Was Colin a choice?** If Riddle is steering a blind snake around corners on purpose, then Colin is not a random victim: he is **the one person who would notice Ginny coming apart**, removed. If that is deliberate it is very cold and very good; if it is luck it is a waste. Worth deciding.
-- **The camera is already the clue.** Colin survives in canon because he saw it through the lens. Under *the contrivances become the clue*, the camera stops being a lucky accident and becomes a controlled hand picking a near-miss — the same reading as the ghost, the mirror and the water.
+Not merely to remove the one witness. **To isolate Ginny and keep her dependent on the diary for emotional support, so that she pours ever more of herself into it.** The attack is functional rather than symbolic: it is Riddle feeding himself by taking away the only other person she could talk to.
 
-**And it mostly answers R-15.** Fan-club membership is a lighter, funnier version of canon's crush: it carries the loneliness without promising a marriage the series will never deliver (🔒 DIV-001, DIV-004, DIV-006). Residue in R-15.
+- **Which makes the near-miss a decision too.** Colin lives because the castle stays open or the plan dies (*Riddle's plan*), not because a camera happened to be in the way. **The camera is the controlled hand choosing a survivable angle** — the same reading as the ghost, the mirror and the water, now applied to a character the reader cares about.
+- **The free scene, as an idea and not a commitment** *(author)*: **Colin worried she is spending too much time writing in that diary.** It costs nothing, it is in character, and when he is taken a fortnight later **it is retroactively the last warning anybody gave.** The boy who said it out loud is removed for saying it.
+  - **Colin POV is the cheap way to do it** *(open)*. It puts Ginny's year on the page from inside the castle without giving Ginny a POV, which would blow the mystery. He sees the symptom and has no framework for it — Luna's function, but closer and warmer.
+  - **It does not leak the mystery**, because the question was never *is the book bad*; it is *what is the book for*. The reader assembling that all year is the design (*The informant*).
+
+**The crush stays** *(author)*. She grows out of it. Eventually. **Or Dracaena makes her** — which is a live comic beat from B3 on and costs nothing to leave available. **R-15 is closed.**
 
 *Folds into:* the problem file's *The informant* section, which becomes *How her year reaches the page*; [books/b2/outline.md](../books/b2/outline.md); and Ginny's character file if she gets one.
 
@@ -96,9 +114,9 @@ Two things follow, and both are gains:
 
 ---
 
-## Open · load-bearing
+## Load-bearing
 
-### R-05 · Basilisk venom should have destroyed Harry's Horcrux 🔴
+### R-05 · Basilisk venom should have destroyed Harry's Horcrux — **closed 2026-12-04** 🔴
 
 **The serious one, and the problem file never names it.**
 
@@ -106,28 +124,37 @@ The design says the venom "corrodes and annihilates the occupant", that "destroy
 
 Canon gets away with it by never asking. **We have just made venom the spine of the series**, so our reader asks, and the answer decides whether B7 happens.
 
-**Candidate answer, already half-written in our own bible.** `setting/magic.md` draws exactly the needed distinction for Lustrum: *"it burns the vessel and leaves the thing inside."* Apply it — **a Horcrux is a soul in a vessel and the venom takes the vessel; the fragment in Harry has no vessel of its own, it is lodged inside a living soul, and the venom cannot reach it without annihilating Harry first.** Which is precisely what the transfer was for, and precisely what Fawkes stopped.
+**The answer** *(author, 2026-12-04)*: **a Horcrux is a soul in a vessel, and the venom takes the vessel.** The fragment in Harry has no vessel of its own — **it is stuck to him, like a parasite. As long as the host is alive, so is the parasite**, and the venom cannot reach it without annihilating Harry first. Which is precisely what the transfer was for, and precisely what Fawkes stopped.
 
-- **It is better than a patch.** The bird Dumbledore sent to save Harry is the reason the Horcrux survives to be destroyed properly in the forest.
-- **It is consistent with a rule we already have** rather than a new one.
-- **And it sharpens the climax:** Riddle's method would have worked, and the only thing in the world that stops it is the other mythic creature.
+Why it works out of the box:
 
-*Touches:* DIV-021, Q-024, `setting/magic.md`, DIV-129, B7.
+- **It is a rule we already have.** `setting/magic.md` draws the identical distinction for Lustrum — *"it burns the vessel and leaves the thing inside."* Nothing new is invented; an existing law is applied in a second place, which is the cheapest kind of fix there is.
+- **It supplies the thing the bible has never had: what a Horcrux actually is, and why it cannot be any random object.** The vessel is the craft; the splitting is only the price. **See R-36 — this now needs a home.**
+- **It makes Harry not a Horcrux but a Horcrux's failure mode.** A fragment with no vessel, riding a living boy, which nobody intended and nobody has ever made on purpose. That is a far better answer to Q-024 than "he is one too".
+- **It mechanises the forest.** The host dies, so the parasite dies. DIV-021's *"full resonance only becomes possible once the Killing Curse in the forest destroys that fragment"* stops being a rule we assert and becomes a consequence of what the thing is.
+- **And it hands Q-024 its other half for free.** A parasite draws on its host — which is where Harry's edge in power comes from, why he is angrier than canon's Harry, and why he loses the edge in the forest. The bible currently has all three as separate drafts.
+- **The irony, which is the author's and is the best part:** **the splinter was about to destroy one of his own original's Horcruxes and had no idea.** Compounded by R-04 — he is a rival, so he might not have minded.
 
-### R-06 · Where is Ron on the night 🔴
+**Bigger than a patch, and the right way round:** the bird Dumbledore sent to save Harry is the reason the Horcrux survives to be destroyed properly five books later. Riddle's method would have worked. The only thing in the world that stops it is the other mythic creature.
 
-He appears once in 573 lines of the problem file, in a parenthesis about canon's B7.
+*One flag, not an objection:* DIV-021 is **settled** and describes what she senses as *"the stained, mutilated soul"*. A parasite is not a stain, and her revulsion gets more specific and worse. Worth a ripple check rather than a rewrite.
 
-Combining the two settled proposals produces this: **Ginny Weasley is taken into the Chamber and her brother is not there, while Dracaena Malfoy goes down in his place.** *How Dracaena is in the Chamber* has Harry alone at the basin when she ambushes him.
+*Folds into:* `setting/magic.md` (via R-36), Q-024, DIV-021, DIV-129.
 
-That needs a stated answer. Either:
+### R-06 · Where is Ron on the night — **closed 2026-12-04** 🔴
 
-- **Ron is removed from the night**, for a reason that survives a reader asking why the brother of the hostage is elsewhere; or
-- **Ron is present**, and the Chamber has three children in it — which changes DIV-129's choreography, the two hands on the diary, and "he does not survive the night without her".
+**It works exactly as canon does, and no contrivance is needed.** *(author)*
 
-*How Dracaena is in the Chamber* passes Q-164's three tests cleanly. It never prices what passing them costs Ron. B2 is also the book where Ron acquires his own thread (DIV-121, [the-chess-club](../scenes/b2/the-chess-club.md)), so he is not a spare part this year.
+**Four go down: Harry, Dracaena, Ron and Lockhart. The cave-in separates them** — Ron and Lockhart on one side, Harry and Dracaena on the other. The brother is not kept away from his sister by authorial arrangement; he is kept away by a rockfall, as he always was.
 
-*Touches:* DIV-129, [the-chamber](../scenes/b2/the-chamber.md), Q-164, [ron-weasley](../characters/ron-weasley.md), DIV-121.
+- **It closes R-13 in the same move.** Lockhart grabs Ron's broken wand, Obliviates himself, and brings the ceiling down. His exit from the series is intact and so is the Janus Thickey ward in B5.
+- **And our own rules quietly upgrade it.** DIV-126 says a broken wand is worse than useless and has said so since the Whomping Willow — it is why Ron is not in the Duelling Club at all. **So Lockhart's backfire stops being a gag and becomes our wand law firing on the page.** Canon never explained it; ours does, for free, in the book where Ron's wand matters.
+
+**The award** *(author's lean)*. Canon gives Ron services to the school and it was always odd — he did nothing, it was all Harry. **Ours gives it to Harry and Dracaena**, which is B2's contribution to [house-unity](../threads/house-unity.md) (R-26): a Malfoy decorated in front of the school for the Chamber, telling the truth, with the Gryffindor table obliged to applaud.
+
+- ***Counter-offer (Claude), because robbing him twice leaves his B2 empty:*** Pansy's thread is hers rather than his, and the Chamber is now Harry's and Dracaena's — so Ron ends the book with nothing. **Give him his sister instead of a trophy.** Harry is bitten and going, Dracaena is hauling him up the pipe, and somebody has to carry Ginny out; Ron is on the far side of a hole he dug himself. He does not get an award, he gets the only thing a brother actually wants, and the decoration can go to the other two without costing him anything.
+
+*Opens R-38.* *Touches:* DIV-129, [the-chamber](../scenes/b2/the-chamber.md), Q-164, [ron-weasley](../characters/ron-weasley.md), DIV-121, DIV-126.
 
 ### R-07 · Our B7 does not go back down for fangs 🔴
 
@@ -135,30 +162,58 @@ The problem file asserts: *"the Chamber's corpse is the only supply in Britain e
 
 **That is canon's B7, not ours.** DIV-051 keeps the sword at Hogwarts in the Hat; Q-064 has the locket destroyed by *"something in the Manor's Dark collection"*, unspecified. There is currently no fang trip in our B7.
 
-Not fatal — the corpse is still down there — but the justification for keeping ordinary venom Horcrux-lethal rests on a fact about our own bible that is not true, and the sentence has to be rewritten whatever we decide. **See R-34: this is an opportunity, not just an error.**
+Not fatal — the corpse is still down there — but the justification rests on a fact about our own bible that is not true, and the sentence has to be rewritten whatever we decide.
 
-*Touches:* DIV-051, Q-064, [malfoy-manor](../scenes/b7/malfoy-manor.md).
+**The author's position, 2026-12-04: the fang trip was already on the way out** when the Manor raid came in. **The two cannot both be free.**
 
-### R-08 · What, mechanically, is the venom carrying 🟠
+- **If the raid yields nothing, it reads as a contrivance to get Dracaena into the gang.** That is the real charge against it and it is fair.
+- **If the raid yields the means, we do not have to commit to Ron remembering a random snake noise** well enough to open the Chamber — which was always canon's weakest hinge.
+- **But the carcass may have a better job than being a weapons cache,** and it is not the locket. *(Author, not committed, inbox at worst.)* **It may be how Harry survives the forest.** If he walks in on a theory rather than on Dumbledore's instruction, somebody has to have built the theory — and **the only other soul-engine in Britain is lying in a basement at Hogwarts.** Hermione validating a hypothesis about what is living inside her friend against the greatest experiment in Dark magic ever performed is a very large, very good idea.
+  - **And R-05 is what makes it legible.** The parasite rule is the hypothesis. The basilisk is the specimen that confirms it.
+  - **It closes the series' loop:** B2's chamber is what makes B7's forest survivable, and the one person alive who has been down there is the Malfoy girl.
+  - *Risks to weigh:* it gives Hermione a second archive-and-method plot alongside Q-100, which the bible already calls "the big one". And it needs the Chamber re-opened — **which is better in ours than in canon**, because Dracaena heard him speak at the basin and has an ear built for exactly that (DIV-011, DIV-109), but it is a decision rather than a given.
 
-The transfer is the climax's whole stake and the mechanism is one step short.
+**Parked as a fork, not an answer. The question that settles it is R-37.**
 
-Salazar's venom carries Salazar because Salazar is **in the snake**. Riddle is **in the diary**. So what did the stolen year buy — did he put himself into the snake, or prime the venom while staying anchored in the book?
+*Touches:* DIV-051, Q-064, [malfoy-manor](../scenes/b7/malfoy-manor.md), R-05, R-34, R-37.
 
-It matters at the moment it is paid:
+### R-08 · What, mechanically, is the venom carrying — **closed 2026-12-04** 🟠
 
-- **If he is in the snake,** killing the snake should end him, and stabbing the diary is redundant.
-- **If he stays anchored in the diary** while the venom does the corroding, then the diary is his seat until the transfer completes — **which is exactly why stabbing it ends him mid-transfer.** That version works, it is clean, and it is what the gloat already implies: *losing Salazar is a setback* means the engine, not the man.
+**He stays in the diary and is *tethered* to the basilisk** *(author)*. The diary remains his seat, which is why stabbing it is what ends him; the tether is what lets him drive the snake and charge the venom.
 
-One sentence either way. Without it, the climax's two kills read as one too many. **R-04 may decide it on its own** — a splinter that wants its own body has a reason to keep its own seat.
+**And the tether is where the stolen year went.** He poured most of what he took from Ginny into the snake — **so when the snake dies the power does not come back.**
 
-### R-09 · The bite is an accident and an execution, and only one is on the page 🟠
+- **It answers the question the problem file answered with an assertion.** *Why does he not simply curse two children?* The file says the year was "spent on the hijack". This says where it was spent and why it is unrecoverable: **it is in the animal, and the animal is dead.**
+- **It makes the kill order load-bearing.** They have to take the snake first, and that is what makes everything after it survivable. The fight is not won by killing the snake; the fight becomes winnable by killing the snake.
+- **It keeps the two kills distinct** rather than redundant — the snake is his strength, the book is his seat.
+- ***And the quiet one, probably felt and never stated:*** **Ginny's year is physically inside the thing they kill.** What was taken out of her goes down with it.
 
-DIV-129 and [the-chamber](../scenes/b2/the-chamber.md) have the jaws close because Harry cannot finish one-handed — bad luck. *The bite is the transfer* makes it the plan's forcible execution after the offer is refused.
+*Folds into:* *The nature of the Chamber* and *The bite is the transfer*.
 
-**Both can be true at once and that is much better than either alone:** Riddle is steering a blinded snake, and the second Harry's sword is stuck is the moment he takes. But nothing currently reconciles them, and the scene as written reads the bite as misfortune.
+### R-09 · The bite is an accident and an execution — **closed 2026-12-04** 🟠
 
-**Smaller, same family:** the plan is stated as *"get Harry down there alone"* and Harry arrives with an armed Malfoy. Riddle does not mind — *I'll even keep the Malfoy brat* — but "alone" is stated as a requirement and then is not one. One line: why a second child is an asset to him rather than a risk.
+**It is never bad luck. The bite is Riddle's triumph** *(author)*: he made it, and he has a foothold in Harry's body. The misfortune reading in [the-chamber](../scenes/b2/the-chamber.md) is residue from an earlier pass and goes.
+
+**And the fight gets a three-beat shape, which is the real fix** *(author)*:
+
+1. **She goes alone and it costs.** She does not coordinate, and either she is hurt or she gets Harry hurt.
+2. **He goes alone and it costs more.** He tries something by himself and **the jaws close for his trouble.** A clear demonstration of Harry not being enough.
+3. **They work as a unit and it works.** The Lumos, the read, the glue, the Disarming.
+
+- **It replaces "two second-years are not enough" with something much better.** They do not fail because they are small. **They fail because they are fighting as two people, and they win because they fight as one** — which is the only version where the win is not a power-up.
+- **And it is the seed of resonance, properly planted.** [the-chamber](../scenes/b2/the-chamber.md) already says the seed "must not be stated as one"; the three beats are how you plant it without saying it (DIV-021).
+- ***On beat 1 (Claude):*** it must not make her look incompetent — she is the better technician. **The characteristic version is that she fights it like the piste.** Flitwick's club is a duel between two people with rules; a basilisk is not a duellist, and she goes for the clean, elegant, solo win because that is what winning looks like to her. **That is DIV-070's ceiling on the page in B2**, four books before anybody names the pattern, and it rhymes forward to the B3 final and to B5.
+- **Beat 2 is characteristic too:** he improvises and commits, which is what he is praised for everywhere else in the series.
+
+**The Dumbledore thesis, which is what the whole climax is for** *(author)*:
+
+> **Dracaena being down there is a bug, and the pivotal one.**
+
+- **We are in a crusade against Dumbledore as Providence.** Canon's Harry survives because the hat and the bird are sufficient — **as the old man expected.** The provision was adequate and the plan worked.
+- **Ours: he would have died.** The bird and the hat were provisioned; **she was not.** What saves him is the lone girl obsessed with him, who is down there because nobody planned for her — **provided they both accept it.** She has to insist, he has to concede, he has to trust her draw in the dark, and she has to not leave.
+- **And R-02 is how she got there:** the castle abandons him, the Headmaster is removed by her father, every adult fails — and the one person left standing next to Harry Potter is a twelve-year-old bigot with a grudge.
+
+**Residue, still open:** the plan is stated as *"get Harry down there alone"* and he arrives with an armed Malfoy. One line on why a second child is an asset to Riddle rather than a risk.
 
 ### R-10 · "She tells everyone" vs "the only living person who knows" 🟠
 
@@ -192,9 +247,9 @@ Either keep Polyjuice as a stated dependency of DIV-129's delivery, or supply th
 
 **Candidate fix, and it is thematically perfect:** her obsession is **indistinguishable from her baseline**. Nott and Parkinson writing *she will not stop going on about Potter* is the same sentence they have sent every month since 1991, and Lucius reads it as a feud — **which is DIV-130's entire thesis.** The surveillance works perfectly and tells him nothing, again. It needs saying, or the silence does not hold.
 
-### R-13 · Lockhart 🟡
+### R-13 · Lockhart — **closed 2026-12-04 by R-06** 🟡
 
-He appears once in the problem file, as the owner of a dwarf. In canon he is dragged into the Chamber and Obliviates himself with Ron's broken wand — which is how he leaves the series and why he is in the Janus Thickey ward in B5. **Our Chamber has no Ron and no broken wand.** His disposal is unaddressed.
+He goes down with the others and Obliviates himself with Ron's broken wand, as in canon, and the backfire is what brings the ceiling down. **DIV-126 makes it ours rather than canon's**: a broken wand is worse than useless, and this is what that looks like.
 
 ### R-14 · Narcissa's year 🟡
 
@@ -202,15 +257,57 @@ He appears once in the problem file, as the owner of a dwarf. In canon he is dra
 
 Her only child is in a castle where pupils are being petrified and the headmaster has been removed — by her husband. **The open question the file carries is whether she is told about the errand,** which it rightly calls cheap either way. **The sharper question is never asked: what she makes of the attacks, and whether she accepts her husband's reassurance.** Her file's B2 row is silent on all of it.
 
-### R-15 · What Ginny's loneliness is made of 🟡
+### R-15 · What Ginny's loneliness is made of — **closed 2026-12-04** 🟡
 
-**Mostly answered by R-03.** The fan club carries it, and fan-club membership is the light version of canon's crush — it does the work without promising a marriage the series will never deliver.
-
-**Residue:** whether anything of the crush proper survives, and whether the diary uses it. If it survives at all it should be Colin-shaped — a shared enthusiasm rather than a private longing — or it becomes a thread we never pay.
+**The crush stays and she grows out of it** *(author)* — eventually, or with Dracaena's assistance. The fan club gives it a shape that is funny rather than fateful, and 🔒 DIV-001 means nothing is ever promised by it. See R-03.
 
 ---
 
-## Open · snags inside the problem file
+## Opened by this pass · 2026-12-04
+
+### R-36 · What a Horcrux is, and why it cannot be any random thing
+
+**R-05's answer depends on a rule the bible does not have yet**, and the rule is worth having for its own sake.
+
+- **The shape it needs:** a Horcrux is **a soul fragment in a vessel.** The splitting is the price; **the vessel is the craft**, and that is why it cannot be any random object — which is the question canon never asks and the reason Voldemort's choices look like vanity when they are specification.
+- **What it buys immediately:** Lustrum's existing rule (`setting/magic.md` — *"it burns the vessel and leaves the thing inside"*) stops being a one-off about Horcruxes and becomes the same law seen twice. **Venom takes vessels.** So does fire, up to a power gate.
+- **And it defines Harry without making him one.** A fragment with no vessel, stuck to a living host like a parasite, alive exactly as long as the host is. **Not a Horcrux — a Horcrux's failure mode**, which nobody made on purpose and nobody has ever made since.
+- **It also prices R-04.** If the vessel is the craft, then what Voldemort did to himself seven times is worse than the books say, and the diary-splinter wanting its own body is the proof: **the process does not make copies, it makes people.**
+
+**Home:** `setting/magic.md`, and it is a divergence — canon leaves Horcruxes unexplained and never asks why a diadem and not a doorknob. **It needs a `DIV` and probably its own session**, because it reaches Q-024, DIV-021, DIV-026, the forest and all seven Horcruxes.
+
+### R-37 · What the Manor raid yields, and what the carcass is for
+
+**The question that settles R-07, R-34 and a chunk of B7.** Q-064 currently says only *"something in the Manor's Dark collection"*.
+
+Three jobs are competing for two objects:
+
+| | Job | Candidate |
+|---|---|---|
+| a | Destroy the locket at the Manor | the Manor's collection, unspecified (Q-064) |
+| b | Supply Horcrux-killing means for the rest of B7 | the Chamber's fangs |
+| c | **Validate the theory of what is in Harry** | the Chamber's corpse, as the only other soul-engine in Britain |
+
+- **The raid must yield something or it is a contrivance** to recruit Dracaena — that is the author's own charge against it and it stands.
+- **b and c are not the same use of the corpse.** b is a cache; c is a specimen. They can coexist, but only if somebody is going back down there, which re-opens the thing removing the fang trip was meant to close.
+- **If c wins, R-05 and R-36 are what make it legible**, and the series closes a loop: the chamber in B2 is what makes the forest survivable in B7.
+- **And whoever reopens the Chamber is a character decision, not a logistics one.** Canon has Ron reproduce a noise from memory. **Ours has the girl with the ear** (DIV-011, DIV-109), who was standing next to him at the basin. That is strictly better and it is hers.
+
+**Parked by the author. Inbox at worst.**
+
+### R-38 · The descent is no longer a two-hander
+
+**Knock-on from R-06.** *How Dracaena is in the Chamber* writes the descent as though she and Harry are alone — ***"Sure, you can come if you shut up and hurry"***, *"he does not consent; he concedes"*, *"she had an argument prepared and is denied it"*, and the inversion of [the-walkout](../scenes/b2/the-walkout.md).
+
+With Ron and Lockhart in the party, all of that still works and some of it works better — **she is denied her argument in front of Weasley**, which costs her more. But the passage is written for two people and has to be restaged for four.
+
+- **Ron's reaction to Malfoy coming along** is a free beat and nobody has written it.
+- **Lockhart and a Malfoy heiress in the same descent party** is a comic register the scene does not currently have.
+- **And it changes who hears what.** The concession, the sulk and the lap-pillow-in-miniature reading (*"the first thing anyone ever hands her with no contest attached"*) all now happen in front of witnesses, which is a different beat from a private one.
+
+---
+
+## Snags inside the problem file
 
 ### R-16 · The dangling rebuttal
 
@@ -232,7 +329,7 @@ If venom annihilates souls, a basilisk victim should not be able to leave a ghos
 
 ---
 
-## Open · bible conflicts (chores, not debates)
+## Bible conflicts (chores, not debates)
 
 Live the moment anything is adopted, and **none of them are on the problem file's carry-forward list.**
 
@@ -253,7 +350,7 @@ Live the moment anything is adopted, and **none of them are on the problem file'
 
 ---
 
-## Open · the query-books proposal
+## The query-books proposal
 
 ### R-32 · The cost nobody has priced
 
@@ -263,7 +360,7 @@ Correctly marked tentative, and it solves a real problem: *"a child writes in a 
 
 ---
 
-## Open · free assets not yet claimed
+## Free assets not yet claimed
 
 Not holes. Things the design has already paid for and has not collected.
 
@@ -273,9 +370,11 @@ Canon's Draco casts *Serpensortia*, which is what makes Harry reveal Parseltongu
 
 **And under R-02 it compounds:** the castle turning on Harry is Riddle's instrument. So the Malfoy girl showing off at a duelling club is the hand that does the villain's most important work for him, and neither of them ever knows it.
 
-### R-34 · The Chamber corpse answers Q-064
+### R-34 · The Chamber corpse — **contested, see R-37**
 
-Our B7 needs an unspecified Dark object from the Manor to kill the locket (Q-064, R-07). This design makes basilisk venom the spine of the series and puts **Dracaena in the Chamber with first-hand knowledge of where the body is** — which makes her the one who can get them back in, and makes her B2 adventure pay in B7. Q-064's awkward "something Dark in the Manor" problem dissolves.
+Filed originally as a free asset: the corpse answers Q-064's unspecified "something Dark in the Manor", and **Dracaena is the one who can get them back in**, so her B2 adventure pays in B7.
+
+**It is no longer free.** The author has a second and probably better job for the carcass — validating the theory of what is living in Harry (R-07c) — and the raid still has to yield something of its own or it reads as a contrivance. **The asset is real; which asset it is, is R-37.**
 
 ### R-35 · A Slytherin's hand on Gryffindor's sword
 
