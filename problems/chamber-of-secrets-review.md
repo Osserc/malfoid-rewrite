@@ -24,29 +24,29 @@ status: open
 | R-08 | What the venom is carrying | 🟠 mechanism | **closed** |
 | R-09 | The bite: accident or execution; and "alone" | 🟠 mechanism | **closed** |
 | R-10 | "She tells everyone" vs "the only one who knows" | 🟠 contradiction | **closed** |
-| R-11 | Her route in; Polyjuice; the road to 1943 | 🟠 dependency | **closed**; road to 1943 still open |
+| R-11 | Her route in; Polyjuice; the road to 1943 | 🟠 dependency | **closed**, step 4 corrected; road to 1943 still open |
 | R-12 | The informants are a hole in her silence | 🟠 dependency | **closed** |
 | R-13 | Lockhart's disposal | 🟡 loose end | **closed** by R-06 |
 | R-14 | Narcissa's year | 🟡 gap | **closed** |
 | R-15 | What Ginny's loneliness is made of | 🟡 gap | **closed** |
 | R-16 | The dangling "snag raised above" | snag | open |
-| R-17 | "All year… convinced he is the Heir" | snag | **closed** |
+| R-17 | "All year… convinced he is the Heir" | snag | **closed**, cut to two stages |
 | R-18 | The orphaned choreography note | snag | **struck** |
 | R-19 | Myrtle: the look, not the bite | asset | **confirmed** |
-| R-20 → R-31 | Bible conflicts and carry-forward gaps | chores | open |
-| R-32 | Query-books: the echo tier | design | **settled — cut to one rule** |
-| R-33, R-35 | Free assets not yet claimed | opportunity | open |
-| R-34 | The Chamber corpse | contested → R-37 | open |
+| R-20 → R-31, R-41, R-42 | Bible conflicts and carry-forward gaps | chores | open |
+| R-32 | Query-books: the echo tier | design | **settled — one rule, and antique** |
+| R-33 | Dracaena conjures the snake | opportunity | **closed**, inverted |
+| R-34 | The Chamber corpse | chore | **folded into R-37** |
+| R-35 | Two hands, one sword | opportunity | **closed** as the B7 rhyme |
 | R-36 | What a Horcrux is, and why not any random thing | own `DIV`, own session | **parked** |
 | R-37 | What the Manor raid yields, and the carcass's job | design | **parked** |
 | R-38 | The descent with four in it | withdrawn | **closed** |
 | R-39 | **The creed · what it is for, and how it leaks** | design | **settled** |
+| R-40 | **The aftermath · who is in which room** | design | **closed**, opens one reveal |
 
-**Standing: 21 closed, settled or struck · 3 parked · 3 open · 12 chores.**
+**Standing: 24 closed, settled, struck or folded · 3 parked · 1 open · 14 chores.**
 
-**All that is left to discuss:** R-16 (the dangling rebuttal — mechanical), R-33/R-34/R-35 (the unclaimed assets), and the road to 1943 under R-11. **Then the chore sweep, R-20–R-31.**
-
-**Then the chores, R-20–R-31, in one sweep at the end.**
+**All that is left to discuss:** R-16 (the dangling rebuttal — mechanical) and **the road to 1943** under R-11. R-36 and R-37 stay parked for their own sessions. **Then the chore sweep, R-20–R-31 and R-41–R-42, in one pass at the end.**
 
 ---
 
@@ -262,14 +262,18 @@ Not fatal — the corpse is still down there — but the justification rests on 
 
 **The Polyjuice stays.** *(author)* It is an excellent beat, it is not in question, and **the file is simply confused** where it calls it a `canon-delta` question.
 
-**The bathroom stakeout goes, and the replacement is settled** *(author, 2026-12-04)*. **She is not watching a room. She is watching two boys**, and the chain that starts it is all canon:
+**The bathroom stakeout goes, and the replacement is settled** *(author, 2026-12-04)*. **She is not watching a room. She is watching two boys.**
 
-1. **Harry and Ron arrive at Hogwarts in a flying car**, loudly and publicly (canon, September 1992). The whole school knows these two go out at night and go where they should not.
-2. **Luna brings her rumours of weird lights in the Forbidden Forest.** Nobody credits them, because it is Luna.
-3. **Dracaena connects the two instantly** — *of course* it is Potter and Weasley, they came here in a car.
-4. **And what starts the surveillance is a failure, which is what makes it hers.** **She lost them both going out at night.** That is intolerable, so from here she keeps proper tabs.
+**Step 4 was wrong, and corrected 2026-12-04** *(author)*. The first version started the surveillance in September out of a failure that cannot have happened: **she loses nobody on the first day of term.** The flying car is 1 September, before there is anything to watch or any reason to watch it, and *she lost them both going out at night* was an image built backwards.
 
-- ***Free, and sitting in canon:*** **the lights in the forest are the headlights of a feral Ford Anglia**, which has been living out there since September. Luna reports something uncanny; Dracaena identifies it as Potter and Weasley. **Both are right, both are wrong**, and nobody ever finds out.
+1. **Harry and Ron arrive at Hogwarts in a flying car**, loudly and publicly (canon, September 1992). **It triggers nothing.** It is a public fact about those two that the whole castle acquires on day one and files: everyone knows they go where they should not. **Until the first incident she has no reason to tail anybody.**
+2. **It starts at the first incident.** Halloween: Mrs Norris, the message, and **Harry standing at the scene** — target and motive in the same minute (R-17).
+3. **And she starts from nothing**, which is the gain. There is no prior habit to draw on, so the investigation is something she **builds** across seven months rather than something she already had lying about.
+
+**The Anglia comes back later, and that is where the loss belongs** *(author)*. Canon supplies the placement: the car comes out of the Forbidden Forest on the night Harry and Ron are genuinely unaccounted for (the Aragog night, spring 1993). **By then she is tailing them, so losing them costs her something** — and **she sees it come out** *(author)*. **That is proof her quarries are up to something**, which is the whole of what she takes from it and all she needs.
+
+- ***And it rescues Luna's lights by moving them.*** They are reported and uncredited because it is Luna, and they become evidence only once Dracaena has a frame to fit them into — which is after Halloween. **The Aragog night pays both at once:** she loses the boys, and what comes out of the trees is a car. **Luna right, Dracaena right, both wrong**, and neither is ever told.
+- **How the investigation takes shape in general is a separate conversation** *(author)* and is deliberately not built here.
 - **It disposes of the objection entirely.** She is not lurking in a lavatory for months; she is running surveillance on two boys who keep handing her reasons to, and the bathroom is simply where it ends up.
 
 **And she may be the one who finds the last message** *(author's lean)* — canon's *her skeleton will lie in the Chamber forever*. **The investigation pays off at the one moment it matters**, she already has the habit of knowing where they are, and **she springs.** Better than tailing him to the door: she is not following Harry, **she is hunting for him**, and she catches him at the basin.
@@ -355,6 +359,7 @@ Three jobs are competing for two objects:
 | b | Supply Horcrux-killing means for the rest of B7 | the Chamber's fangs |
 | c | **Validate the theory of what is in Harry** | the Chamber's corpse, as the only other soul-engine in Britain |
 
+- **What R-34 filed, folded in here 2026-12-04** *(author)*: the carcass was first logged as a **free asset** — it gives Q-064 a specified object, and **Dracaena is the one who can get them back in**, so her B2 adventure pays in B7. **It stopped being free the moment job c appeared.** The asset is real; which asset it is, is this entry. *(R-34 as written also conflated the Chamber's corpse with the Manor's collection, which rows a and c keep apart.)*
 - **The raid must yield something or it is a contrivance** to recruit Dracaena — that is the author's own charge against it and it stands.
 - **b and c are not the same use of the corpse.** b is a cache; c is a specimen. They can coexist, but only if somebody is going back down there, which re-opens the thing removing the fang trip was meant to close.
 - **If c wins, R-05 and R-36 are what make it legible**, and the series closes a loop: the chamber in B2 is what makes the forest survivable in B7.
@@ -473,17 +478,16 @@ Every lead under Q-016 — Azkaban, Muggle literature, the decline, the Ministry
 
 **She makes the obvious connection: he is at the scene, so he is responsible.** What she does not have is **why** — and that is what the investigation is for.
 
-**Which gives the year a three-stage escalation, every stage canon-sourced:**
+**Which gives the year a two-stage escalation, both stages canon-sourced** *(corrected 2026-12-04 — the September stage was wrong; see R-11)*:
 
 | When | What | What it does |
 |---|---|---|
-| **September** | The flying car; Luna's lights in the Forest; **she loses them both going out at night** | Surveillance begins — **not about the Heir at all**, just two boys she will not be beaten by (R-11) |
-| **Halloween** | Mrs Norris, the message, **Harry found at the scene** | Surveillance becomes **prosecution.** He did it; she does not know why |
+| **Halloween** | Mrs Norris, the message, **Harry found at the scene** | **It starts here.** Target and motive in the same minute: he did it, and she does not know why |
 | **December** | Parseltongue at the Duelling Club | **Confirmation, and a mechanism.** *"Yet one more clue… It all lined up"* ([pansies-and-glue](../sketches/b2/pansies-and-glue.md)) |
 
-- **The sketch's wording settles it:** *one more clue* presupposes earlier ones. **December confirms; it does not originate.**
-- **And the September habit is what makes October possible.** She is not starting from nothing at Halloween — **she already has the practice of knowing where those two are**, which is the only reason she is positioned to investigate at all.
-- **So "all year" is very nearly right** and just wants replacing with *from Halloween*. [the-glue-demonstration](../scenes/b2/the-glue-demonstration.md) beat 1 — *"certain Potter is the Heir"* — sits correctly at stage three.
+- **The sketch's wording still settles it:** *one more clue* presupposes earlier ones — and the earlier ones are the six weeks of her own prosecution between Halloween and the Duelling Club, not a September habit. **December confirms; it does not originate.**
+- **She is starting from nothing at Halloween, and that is better.** The cut September stage had her arriving with the practice already in hand. Without it, the investigation is built — badly, over months — by a twelve-year-old with no idea what she is doing.
+- **So "all year" wants replacing with *from Halloween*.** [the-glue-demonstration](../scenes/b2/the-glue-demonstration.md) beat 1 — *"certain Potter is the Heir"* — sits correctly at stage two.
 
 ### R-18 · The orphaned choreography note — **struck 2026-12-04**
 
@@ -515,29 +519,35 @@ Live the moment anything is adopted, and **none of them are on the problem file'
 | R-29 | `continuity/open-questions.md` | The file answers or materially advances **Q-016** (*"not a grievance — an abdication"*, which it calls the largest single contribution to DIV-008 anywhere in the bible), **Q-098/Q-101**, **Q-135** and the apology-as-restoration chain. None are on the carry-forward list. |
 | R-30 | `core/themes.md`, [books/b2/outline.md](../books/b2/outline.md) | Both have B2's theme and logline open; the file offers *"birth is a debt, not a credit"*, marked as Claude's. Accept or strike rather than leave floating. |
 | R-31 | `inbox.md` | The Luna entry says *"**Not a mole, ever**… Dracaena needs no investigation plot of her own."* The proposal reverses both. It needs **rewriting**, not moving. |
+| R-41 | `books/b2/canon-delta.md` (does not exist) | Two beats have nowhere to live until it does: **ours keeps the Serpensortia and Dracaena casts it** (R-33), and **the aftermath sequence** — who is sent where, and when Lucius arrives (R-40). |
+| R-42 | **DIV-129**, [final-duel](../scenes/b7/final-duel.md) | Neither end knows it is half of a rhyme. DIV-129 wants a line saying the B2 image is rehearsing 🔒 DIV-006; [final-duel](../scenes/b7/final-duel.md)'s Purpose wants **two hearts, one wand** and a pointer back to B2 (R-35). |
 
 ---
 
 ## The query-books proposal
 
-### R-32 · The echo tier is cut — **settled 2026-12-04**
+### R-32 · The echo tier is cut, and the category is an antique — **settled 2026-12-04**
 
 **The three-rung ladder goes. One rule stays** *(author)*.
 
 - **Query-books recite out of their own contents. No voice, nobody in there.** You ask; it surfaces what it holds.
-- **A diary is a query-book for your own writing.** It tells you what you wrote in it — **which is what a diary is for.** Ginny writing in one and getting an answer is not strange in the slightest, and that disposes of canon's worst implausibility in B2 with no taxonomy to teach.
+- **And they are antiques** *(author, 2026-12-04 — refusing the first version of this item)*. **Her ordinary schoolbooks are ordinary books.** Query-books are not a class of object in current use: **nobody makes them any more**, which turns the whole category into one more piece of evidence for the decline (DIV-035, 🔒 DIV-008) rather than a convenience the world happens to have lying about.
+- **A diary is a query-book for your own writing.** It tells you what you wrote in it — **which is what a diary is for.** That stays true as a description of the object. What it no longer does is make the thing ordinary.
+- **Which looks like it costs us Ginny's silence, and does not.** The first version existed to make a book that answers unremarkable, so that a child would not run to a teacher. **The theft was always doing that work instead:** an eleven-year-old who believes her family has accidentally robbed Flourish & Blotts does not hand over the evidence, however strange it is. **Canon's worst implausibility is paid for by her motive, not by the category** — and the strangeness we get back is free, because she has no reference for what a magical object is supposed to be able to do, and the adults who would are precisely the ones she cannot tell.
 - **This one has a personality**, which is **not unheard of** — portraits do it, transfigured animals do it, and **the Marauder's Map does exactly this**: Snape declares himself and commands it to yield, and it insults him by name in four voices. **Personality in an object is already canon**, so we are adding nothing at all.
 - **And it relocates her objection to the right channel.** She hates it because **it does not surface information, it narrates it.** That is **taste** — DIV-070, her settled moral channel — rather than a technical verdict about tiers. **The burial scene gets more in character, not less**, and the escalation survives whole: *you stole it → it answers → it's even defective, that's why you have it*, where *defective* now means **it is showing off.**
+- **And her verdict gets its authority back.** If the things are extinct, **she is the only person in that corridor who has ever handled one.** The castle deferring to her stops being a crowd humouring a loud Malfoy and becomes a crowd deferring to the only available expert — confident, specific and completely wrong. **And *there is no possible way a Weasley paid for that* lands harder against an antique than against a merely expensive book.**
 - **No ancestor voices in the Malfoy library** *(author: "probably a good thing" — people would never let him live it down if he never used them)*.
-- ***And "I like my school supplies quiet" survives unchanged.*** Her books answer when asked and she finds even that tiresome, which is the snobbery working twice over.
+- ***And "I like my school supplies quiet" survives, with a better reading.*** It stops being a remark about her own books and becomes a sneer at the **category**: a thing nobody makes any more, an expensive relic, and somebody has stuck one in a schoolbag.
 
 **Why this is strictly better, and it is the argument the author did not make:** **the cost I raised evaporates.** My objection was that interrogable books cheapen every research scene in the series including Hermione's. **A book that only recites what it already holds is a search function, not an oracle** — Hermione still has to find the right book, know what to ask it and synthesise the answer. **It replaces page-flipping, not research.** Six books of surface area, gone, and the one-book gain kept whole.
 
 **What it was built for, and what that costs:** the Moody notebook in B4/5 *(author)*. **It is not in the bible anywhere**, so nothing written is lost.
 
+- **And an extinct category suits him better than a common one.** An Auror with an heirloom artefact nobody can make any more is in character; an Auror with a standard-issue talking notebook is not.
 - ***And it does not need echoes anyway (Claude).*** A notebook that recites what Moody wrote returns **what Moody wrote** — and what Moody wrote, in the margins of everything, over and over, is CONSTANT VIGILANCE. Harry asks a tactical question and gets the answer, and then gets that. **Funnier as a dead man's handwriting than as a voice barking**, and much sadder, which suits DIV-103 and DIV-106.
 
-***Carry-forward:*** the problem file's *Query-books* section is written for the three-tier version and **needs rewriting to the single rule** before it goes anywhere. Its *Open* list shrinks with it.
+***Carry-forward:*** the problem file's *Query-books* section is written for the three-tier version and **needs rewriting to the single antique rule** before it goes anywhere. Its *Open* list shrinks with it — *how rare, who has them, whether the library keeps any* is now answered by **extinct, a few old houses, no** — and its decline bullet is **promoted**: what was a side-note and a cheap sneer is now the defining fact of the category.
 
 ---
 
@@ -545,21 +555,74 @@ Live the moment anything is adopted, and **none of them are on the problem file'
 
 Not holes. Things the design has already paid for and has not collected.
 
-### R-33 · Dracaena conjures the snake
+### R-33 · Dracaena conjures the snake — **closed 2026-12-04**
 
 Canon's Draco casts *Serpensortia*, which is what makes Harry reveal Parseltongue and turns the castle on him. DIV-028 keeps Lockhart's disastrous session; [pansies-and-glue](../sketches/b2/pansies-and-glue.md) keeps the snake. So **she is the direct cause of the castle turning on him, and then spends the year prosecuting him for it.** The investigation does not merely fit her — **she started it by accident, on the piste, showing off.**
 
-**And under R-02 it compounds:** the castle turning on Harry is Riddle's instrument. So the Malfoy girl showing off at a duelling club is the hand that does the villain's most important work for him, and neither of them ever knows it.
+**The framing filed here first was wrong** *(author)*. It read the beat as Dracaena doing Riddle's work for him. **She is not, because it is not actually good for him.** The correct statement is the inversion:
 
-### R-34 · The Chamber corpse — **contested, see R-37**
+> Riddle's best instrument is the castle turning on Harry (R-02), and it works perfectly. **The same moment that fires it is the moment that attaches to Harry the one person who will not leave.** He is isolated by the thing that produces his only companion — and **it is why he survives at all.** The girl who follows him down there follows him because of a snake she conjured showing off at a duelling club.
 
-Filed originally as a free asset: the corpse answers Q-064's unspecified "something Dark in the Manor", and **Dracaena is the one who can get them back in**, so her B2 adventure pays in B7.
+That is R-02's spine paying off rather than a bonus compounding it, and **neither she nor Riddle ever knows.**
 
-**It is no longer free.** The author has a second and probably better job for the carcass — validating the theory of what is living in Harry (R-07c) — and the raid still has to yield something of its own or it reads as a contrivance. **The asset is real; which asset it is, is R-37.**
+**And it is a given in intent, not in writing** *(the author's objection, which is half right)*. The Serpensortia appears in **DIV-028's canon column** — what canon did — and in a **sketch**, which is not canon. **Nowhere does the bible say *ours keeps it, and Dracaena casts it*.** `books/b2/canon-delta.md` does not exist yet, so there is no file it could be in. **One line when that file is made** (R-41). A chore, not a debate.
 
-### R-35 · A Slytherin's hand on Gryffindor's sword
+### R-34 · The Chamber corpse — **folded into R-37, 2026-12-04**
 
-DIV-129 already has her hand over his on the hilt, in Salazar Slytherin's chamber, driving Godric Gryffindor's sword into Voldemort. The file argues for 573 lines that the founders are misremembered and that the houses are a lie the school tells about itself, and never claims this image. **It is the thesis in one picture.**
+*(author: "this goes into the existing one".)* **Not a free asset and not its own entry.** Its content now sits under R-37, which was already the item that settles it. Nothing to discuss here separately.
+
+### R-35 · Two hands, one sword — **closed 2026-12-04**
+
+DIV-129 has her hand over his on the hilt, in Salazar Slytherin's chamber, driving Godric Gryffindor's sword into Voldemort.
+
+**Filed first as a house-unity picture. That was the wrong reading** *(author)*: there is nothing worth wringing out of it House-wise. **It is not about the houses at all. It is the pair.**
+
+**What it actually is: the finale, rehearsed and inverted** *(author)*.
+
+| | Whose instrument | Whose hand goes on top |
+|---|---|---|
+| **B2** · DIV-129 | **Gryffindor's sword** — *his* house's weapon | **Hers** |
+| **B7** · 🔒 DIV-006, [final-duel](../scenes/b7/final-duel.md) beat 8 | **Her wand** | **His** |
+
+Not a repeat — an inversion, with the ownership reversed. **Two hands, one sword → two hearts, one wand.** Hands to hearts, sword to wand.
+
+- **Both ends are already written, and neither file knows about the other.** DIV-129 has *"he cannot raise the sword for, so he asks her, and they drive it in together"*; [final-duel](../scenes/b7/final-duel.md) beat 8 has *"Harry raises his arm and puts his hand over hers, holding her wand with her"*, and that scene's **Must keep** already names it. **The work is two cross-references (R-42), not a new beat.**
+- **DIV-129 needs no change** *(author)*: there are not many ways for two people to hold one sword and not both be on the hilt.
+- ***Two hearts, one wand* is the operative summary of the finale** *(author)*, **and most likely a chapter title as well** — too good not to use.
+  - **The phrase goes in the bible; where it came from stays out of it.** Story terms only.
+  - **Open:** whether it also surfaces *in the prose* — narration, a line, or the chapter title and nothing more. A chapter title is itself a surfacing, so something in that chapter has to earn it.
+- **House-wise, one line at most**, in the aftermath: canon's *only a true Gryffindor could have pulled that out of the hat*, which with her hand on it too becomes something Dumbledore either declines to answer or answers at a cost. **One line, not a thesis** — and [house-unity](../threads/house-unity.md) (R-26) takes whatever falls out.
+
+---
+
+## The aftermath
+
+### R-40 · Who is in which room — **closed 2026-12-04**
+
+*(Opened by R-35, which asked what "Dracaena is there for part of it" was supposed to mean, and closed by discarding the question.)*
+
+**Canon's setup stands, and she is not in Dumbledore's office** *(author)*.
+
+1. **Ron and Dracaena are sent to the infirmary early, over her protests**, because Dumbledore wants private words with Harry. **He placates her by promising to send Harry along afterwards.** This is canon's own machinery — canon sends Ron off with Lockhart for exactly this reason.
+2. **The office runs as canon.** Lucius bursts in; the accusation, the diary, Dobby, the sock. **He does not see his daughter.**
+3. **And he does not know she was down there** *(Claude, accepted)*. What reached him is the **reinstatement** — governor business, travelling through governors, none of whom know who went into the Chamber. The composition of that party is an hour old and known to about nine people, not one of whom is owling Lucius Malfoy. **There is no honest route by which he arrives informed**, so the ignorance is free rather than bought.
+   - **It is also the only state in which that scene works.** He is arrogant and in control until the sock. A Lucius who has just seen his daughter mangled by his own artefact cannot be that man — so visiting *before* the office does not raise the screw, it dismantles it.
+4. **He is told on his way out, and goes to the infirmary.** By then he has lost his servant, been humiliated, and had his own weapon named aloud in front of him. **He gets about ten seconds in a corridor to complete the chain — my diary, my daughter — and then has to walk in and be a father who does not know why she is hurt.**
+   - **What he does there** *(author)*: **a big hug, and thanking his lucky stars she was not chomped by a huge snake.** The relief is entirely genuine. He cannot say what it is relief *from*.
+5. **Harry's delay is already written, and it is not Dumbledore's doing** *(author — the earlier proposal that Dumbledore hold him back is withdrawn, and is not needed)*. **[the-sock](../scenes/b2/the-sock.md) is the delay.** Lucius leaves the corridor at that scene's beat 3, and everything after it — Dobby thinning, Harry understanding what he has done, Harry crying, Dobby changing his mind, *not master, friend*, the joke — happens before Harry goes anywhere. **By the time he reaches the infirmary, Lucius is long gone.**
+
+**What the staging buys beyond the timing:**
+
+- **It protects [the-sock](../scenes/b2/the-sock.md)'s hardest must-keep: *nobody sees any of it*.** Sending Dracaena off early is what keeps the one working exit from the elf curse unwitnessed. **The staging turns out to be load-bearing for DIV-075 and DIV-076**, and it was not designed to be.
+- **It keeps the infirmary beat clean.** DIV-129's *"she turns up in the infirmary again"* cannot be played with Lucius Malfoy in the room.
+- **And it costs the summer nothing.** The alternative considered — Lucius knows, does not come, and Dracaena finds out — would have supplied a motive for the reading-with-Lucius beat (R-39 step 4). **That beat does not need one.** Its motive is already **verification**: she does not know whether a dead boy told her the truth, which is stronger and more in character than repairing a slight. **A fixing-what-she-did-wrong engine is a good idea looking for a different beat.**
+- **Narcissa is a non-issue** *(author)*. Nobody has the time to tell her, and it is the end of term: everyone is home within days.
+
+**The question this opens, and it is a real one.** She is **not in the room when Harry names the diary as Lucius's.** So on the default she comes out of the Chamber without knowing whose it was, and **her father hugs her over an injury he caused while she has no idea.** Whether she ever learns, from whom and when, is settled nowhere — R-22 lists *Lucius planted the diary* as a missing `reveals` row and nothing decides it. **The hug makes it urgent**, because the answer decides whether that scene is unbearable from one side or from both. Carried to R-22, and a `Q` when it folds.
+
+**Open:** who tells Lucius on his way out. McGonagall, flat, in one line, is the cheapest version.
+
+*Folds into:* [the-sock](../scenes/b2/the-sock.md) (the corridor timing) · [the-chamber](../scenes/b2/the-chamber.md) (R-25) · `books/b2/canon-delta.md` (R-41) · `continuity/reveals.md` (R-22).
 
 ## Resolution
 
