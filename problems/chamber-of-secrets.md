@@ -174,9 +174,7 @@ She is there as Fawkes works — joining him immediately after the Expelliarmus 
 
 ### DIV-131's calibration should defer, not elaborate *(author's call)*
 
-**The snag raised above was wrong, and so was the two-clause repair proposed for it.** Both invented machinery for something the bible already states in one line, in the right file.
-
-**It already has a home** — [dracaena-malfoy](../characters/dracaena-malfoy.md): *her soft side leaks when she forgets herself*, with the Potions daydream and the Duelling Club win as the exemplars (*did you see that? I won!*, DIV-028, DIV-017). **DIV-131's calibration is a second statement of the same fact and the weaker one**, and under rule 3 it should summarise that line rather than build a parallel system beside it.
+**DIV-131 should summarise the line that already exists rather than build a parallel system beside it.** The fact has a home — [dracaena-malfoy](../characters/dracaena-malfoy.md): *her soft side leaks when she forgets herself*, with the Potions daydream and the Duelling Club win as the exemplars (*did you see that? I won!*, DIV-028, DIV-017). **DIV-131's calibration is a second statement of the same fact, and the weaker one.** Under rule 3 it summarises and links.
 
 **How it actually runs, and it is one mechanism:**
 

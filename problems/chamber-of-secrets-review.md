@@ -29,7 +29,7 @@ status: open
 | R-13 | Lockhart's disposal | 🟡 loose end | **closed** by R-06 |
 | R-14 | Narcissa's year | 🟡 gap | **closed** |
 | R-15 | What Ginny's loneliness is made of | 🟡 gap | **closed** |
-| R-16 | The dangling "snag raised above" | snag | open |
+| R-16 | The dangling "snag raised above" | snag | **closed**, fixed in place |
 | R-17 | "All year… convinced he is the Heir" | snag | **closed**, cut to two stages |
 | R-18 | The orphaned choreography note | snag | **struck** |
 | R-19 | Myrtle: the look, not the bite | asset | **confirmed** |
@@ -42,11 +42,11 @@ status: open
 | R-37 | What the Manor raid yields, and the carcass's job | design | **parked** |
 | R-38 | The descent with four in it | withdrawn | **closed** |
 | R-39 | **The creed · what it is for, and how it leaks** | design | **settled** |
-| R-40 | **The aftermath · who is in which room** | design | **closed**, opens one reveal |
+| R-40 | **The aftermath · who is in which room** | design | **closed**; the reveal defers to B7 |
 
-**Standing: 24 closed, settled, struck or folded · 3 parked · 1 open · 14 chores.**
+**Standing: 25 closed, settled, struck or folded · 3 parked · 0 open · 14 chores.**
 
-**All that is left to discuss:** R-16 (the dangling rebuttal — mechanical) and **the road to 1943** under R-11. R-36 and R-37 stay parked for their own sessions. **Then the chore sweep, R-20–R-31 and R-41–R-42, in one pass at the end.**
+**Nothing is left to discuss.** R-11's *road to 1943* is deliberately undecided, and R-36 and R-37 are parked for their own sessions. **What remains is the chore sweep, R-20–R-31 and R-41–R-42, in one pass** — after which this file is deleted.
 
 ---
 
@@ -280,7 +280,7 @@ Not fatal — the corpse is still down there — but the justification rests on 
 
 **The adjacent question the author raised, and it is the bigger one: how Harry gets to 1943 at all.**
 
-Canon routes it through the diary. Ours may not have to. Candidates *(author, none chosen)*:
+**Deliberately not decided** *(author, 2026-12-04)*: there is no need to choose now, and a better alternative may well turn up during the work. Canon routes it through the diary. Ours may not have to. Candidates *(author, none chosen)*:
 
 - **Hagrid as the monster expert.** In canon Harry and Ron do nothing with Riddle's visions except go to Hagrid, and it is pure happenstance that they arrive the night he is taken. **All we need is a pretext to get them to the hut**, and "the man who keeps monsters would know what this is" is one.
 - **The annals.** An oblique reference to his expulsion — *expelled, this year* — and that year turns out to be the year the Chamber was first opened. **This route does not require the diary to reach Harry at all.**
@@ -468,9 +468,13 @@ Every lead under Q-016 — Azkaban, Muggle literature, the decline, the Ministry
 
 ## Snags inside the problem file
 
-### R-16 · The dangling rebuttal
+### R-16 · The dangling rebuttal — **closed 2026-12-04**
 
-*"The snag raised above was wrong, and so was the two-clause repair proposed for it."* **The snag is no longer in the file**, so a reader cannot tell what is being rebutted. The section's content is right and should stay; the framing wants rewriting as a positive statement of the one mechanism.
+**What it was.** The problem file's section *DIV-131's calibration should defer, not elaborate* opened with *"The snag raised above was wrong, and so was the two-clause repair proposed for it."* **Both the snag and the repair had already been deleted from the file**, so a reader met a rebuttal of nothing. The snag had been that the Chamber hug contradicts DIV-131's *no touch without a pretext of cruelty*; the repair had been a two-clause rule to admit the exception. **The author's call was that both invented machinery for something the bible states in one line in the right file** — and that call, plus the one-mechanism account under it, is the content worth keeping.
+
+**Purely cosmetic, and done.** The rebuttal sentence is gone and the section now opens with the positive statement: *DIV-131 should summarise the line that already exists rather than build a parallel system beside it.* Nothing else in the section changed.
+
+**Still outstanding, and it is R-23, not this:** DIV-131 is **settled**, and three files still carry the superseded *"the pretexts thin out"* wording.
 
 ### R-17 · "All year… convinced he is the Heir" — **closed 2026-12-04**
 
@@ -514,11 +518,11 @@ Live the moment anything is adopted, and **none of them are on the problem file'
 | R-24 | [the-glue-demonstration](../scenes/b2/the-glue-demonstration.md) | *Must keep*: "the injury is what makes the contact allowable". The recalibration reframes it — she is overexcited and tormenting is the only register the scenario offers. Close, not the same claim. |
 | R-25 | [the-chamber](../scenes/b2/the-chamber.md), **DIV-129** | Need the hug, the bite-as-transfer, Riddle's offer and the breeding line, where Ginny is, R-06 and R-13. The scene's `Open` list is answered in three places and untouched. |
 | R-26 | [house-unity](../threads/house-unity.md) | B2 row is empty; the file supplies one — *a Malfoy publicly claiming half the Chamber, and telling the truth.* |
-| R-27 | [lucius-malfoy](../characters/lucius-malfoy.md) | B2 arc row has the bookshop, the sock and the letters, and no diary, no correspondence, no errand. The whole of *Why Lucius obeys*. Plus the open `Lie he believes` slot, for which the file produces a strong candidate. |
+| R-27 | [lucius-malfoy](../characters/lucius-malfoy.md) | B2 arc row has the bookshop, the sock and the letters, and no diary, no correspondence, no errand. The whole of *Why Lucius obeys*. — **Decided 2026-12-04** *(author)*: **go to `draft` with what is settled**, and fill the open `Lie he believes` slot with **the not-investigating bit** — incuriosity as self-protection, four instances (*Arceo*; the sock; the correspondent he declines to identify; the errand whose destination he never asks), **the fourth of which nearly kills his daughter.** |
 | R-28 | [narcissa-malfoy](../characters/narcissa-malfoy.md) | B2 row, per R-14. |
 | R-29 | `continuity/open-questions.md` | The file answers or materially advances **Q-016** (*"not a grievance — an abdication"*, which it calls the largest single contribution to DIV-008 anywhere in the bible), **Q-098/Q-101**, **Q-135** and the apology-as-restoration chain. None are on the carry-forward list. |
-| R-30 | `core/themes.md`, [books/b2/outline.md](../books/b2/outline.md) | Both have B2's theme and logline open; the file offers *"birth is a debt, not a credit"*, marked as Claude's. Accept or strike rather than leave floating. |
-| R-31 | `inbox.md` | The Luna entry says *"**Not a mole, ever**… Dracaena needs no investigation plot of her own."* The proposal reverses both. It needs **rewriting**, not moving. |
+| R-30 | `core/themes.md`, [books/b2/outline.md](../books/b2/outline.md) | Both have B2's theme and logline open. — **Deferred 2026-12-04** *(author)*: **not yet.** *"birth is a debt, not a credit"* is neither accepted nor struck; it waits until there is more meat. **This is all bones for now.** |
+| R-31 | `inbox.md` | The Luna entry says *"**Not a mole, ever**… Dracaena needs no investigation plot of her own."* The proposal reverses both. — **Decided 2026-12-04** *(author)*: it is **not rewritten.** **It disappears from the inbox**, and its content scatters naturally across the B2 material as that gets written. |
 | R-41 | `books/b2/canon-delta.md` (does not exist) | Two beats have nowhere to live until it does: **ours keeps the Serpensortia and Dracaena casts it** (R-33), and **the aftermath sequence** — who is sent where, and when Lucius arrives (R-40). |
 | R-42 | **DIV-129**, [final-duel](../scenes/b7/final-duel.md) | Neither end knows it is half of a rhyme. DIV-129 wants a line saying the B2 image is rehearsing 🔒 DIV-006; [final-duel](../scenes/b7/final-duel.md)'s Purpose wants **two hearts, one wand** and a pointer back to B2 (R-35). |
 
@@ -590,7 +594,7 @@ Not a repeat — an inversion, with the ownership reversed. **Two hands, one swo
 - **DIV-129 needs no change** *(author)*: there are not many ways for two people to hold one sword and not both be on the hilt.
 - ***Two hearts, one wand* is the operative summary of the finale** *(author)*, **and most likely a chapter title as well** — too good not to use.
   - **The phrase goes in the bible; where it came from stays out of it.** Story terms only.
-  - **Open:** whether it also surfaces *in the prose* — narration, a line, or the chapter title and nothing more. A chapter title is itself a surfacing, so something in that chapter has to earn it.
+  - **It probably does not appear in the prose** *(author, 2026-12-04)*. **Too sappy, and that chapter will have plenty of sap already.** So: the design summary, and the chapter title, and nothing said aloud. **The image carries it; the words stay off the page.**
 - **House-wise, one line at most**, in the aftermath: canon's *only a true Gryffindor could have pulled that out of the hat*, which with her hand on it too becomes something Dumbledore either declines to answer or answers at a cost. **One line, not a thesis** — and [house-unity](../threads/house-unity.md) (R-26) takes whatever falls out.
 
 ---
@@ -618,9 +622,15 @@ Not a repeat — an inversion, with the ownership reversed. **Two hands, one swo
 - **And it costs the summer nothing.** The alternative considered — Lucius knows, does not come, and Dracaena finds out — would have supplied a motive for the reading-with-Lucius beat (R-39 step 4). **That beat does not need one.** Its motive is already **verification**: she does not know whether a dead boy told her the truth, which is stronger and more in character than repairing a slight. **A fixing-what-she-did-wrong engine is a good idea looking for a different beat.**
 - **Narcissa is a non-issue** *(author)*. Nobody has the time to tell her, and it is the end of term: everyone is home within days.
 
-**The question this opens, and it is a real one.** She is **not in the room when Harry names the diary as Lucius's.** So on the default she comes out of the Chamber without knowing whose it was, and **her father hugs her over an injury he caused while she has no idea.** Whether she ever learns, from whom and when, is settled nowhere — R-22 lists *Lucius planted the diary* as a missing `reveals` row and nothing decides it. **The hug makes it urgent**, because the answer decides whether that scene is unbearable from one side or from both. Carried to R-22, and a `Q` when it folds.
+**Does she ever learn the diary was his? — not here** *(author, 2026-12-04)*. She is **not in the room when Harry names it**, so she comes out of the Chamber without knowing whose it was, and **her father hugs her over an injury he caused while she has no idea.** That stands for B2, and for a long time after.
 
-**Open:** who tells Lucius on his way out. McGonagall, flat, in one line, is the cheapest version.
+- **The candidate placement is B7, at Shell Cottage** *(author's lean, not settled)*: when she is told what Horcruxes are, **the question of which ones have already died, and how, resurfaces by itself.** The diary is the first answer, and it has her in it.
+- **And possibly with Lucius in the room** *(author)*. **There is a world in which the trio need him** for whatever they intend at the Manor, because **he has the best idea of what is in his own basement.** If he is there for that conversation, he is there when the diary comes up.
+- **How anybody reacts is left for later** *(author)*, and deliberately not drafted here.
+
+*Still owed to R-22 as a `reveals` row — and the row's load-bearing half is that she does **not** know in B2.*
+
+**Who tells Lucius: Snape** *(author, 2026-12-04)*. It barely matters who, **but he would be far more inclined to listen to Snape than to anyone else in that castle** — and the pretext is already in the bible: **handing over a dose of Narcissa's potion** (DIV-030, DIV-031), which degrades within days and so has to change hands in person.
 
 *Folds into:* [the-sock](../scenes/b2/the-sock.md) (the corridor timing) · [the-chamber](../scenes/b2/the-chamber.md) (R-25) · `books/b2/canon-delta.md` (R-41) · `continuity/reveals.md` (R-22).
 
