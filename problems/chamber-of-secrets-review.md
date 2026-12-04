@@ -24,7 +24,7 @@ status: open
 | R-08 | What the venom is carrying | 🟠 mechanism | **closed** |
 | R-09 | The bite: accident or execution; and "alone" | 🟠 mechanism | **closed** |
 | R-10 | "She tells everyone" vs "the only one who knows" | 🟠 contradiction | **closed** |
-| R-11 | Her route in; Polyjuice; the road to 1943 | 🟠 dependency | **part settled**, replacement open |
+| R-11 | Her route in; Polyjuice; the road to 1943 | 🟠 dependency | **closed**; road to 1943 still open |
 | R-12 | The informants are a hole in her silence | 🟠 dependency | **closed** |
 | R-13 | Lockhart's disposal | 🟡 loose end | **closed** by R-06 |
 | R-14 | Narcissa's year | 🟡 gap | open |
@@ -261,9 +261,17 @@ Not fatal — the corpse is still down there — but the justification rests on 
 
 **The Polyjuice stays.** *(author)* It is an excellent beat, it is not in question, and **the file is simply confused** where it calls it a `canon-delta` question.
 
-**But the stakeout goes.** *"She has been watching that bathroom for months"* is clumsy and the author was puzzled by it too. **Still open: what replaces it** — and the replacement is smaller than the file thinks, because what she actually needs is a reason to be there *on that night*, not a vigil.
+**The bathroom stakeout goes, and the replacement is settled** *(author, 2026-12-04)*. **She is not watching a room. She is watching two boys**, and the chain that starts it is all canon:
 
-- ***Claude's lean, and the cheapest thing available:*** **she follows him.** A year-long investigation into Harry Potter is a year of tailing Harry Potter. Luna's intelligence is about where he goes in general; on the night it matters she is simply behind him. No months of lurking required, and it is exactly what an investigation looks like from the inside.
+1. **Harry and Ron arrive at Hogwarts in a flying car**, loudly and publicly (canon, September 1992). The whole school knows these two go out at night and go where they should not.
+2. **Luna brings her rumours of weird lights in the Forbidden Forest.** Nobody credits them, because it is Luna.
+3. **Dracaena connects the two instantly** — *of course* it is Potter and Weasley, they came here in a car.
+4. **And what starts the surveillance is a failure, which is what makes it hers.** **She lost them both going out at night.** That is intolerable, so from here she keeps proper tabs.
+
+- ***Free, and sitting in canon:*** **the lights in the forest are the headlights of a feral Ford Anglia**, which has been living out there since September. Luna reports something uncanny; Dracaena identifies it as Potter and Weasley. **Both are right, both are wrong**, and nobody ever finds out.
+- **It disposes of the objection entirely.** She is not lurking in a lavatory for months; she is running surveillance on two boys who keep handing her reasons to, and the bathroom is simply where it ends up.
+
+**And she may be the one who finds the last message** *(author's lean)* — canon's *her skeleton will lie in the Chamber forever*. **The investigation pays off at the one moment it matters**, she already has the habit of knowing where they are, and **she springs.** Better than tailing him to the door: she is not following Harry, **she is hunting for him**, and she catches him at the basin.
 
 **The adjacent question the author raised, and it is the bigger one: how Harry gets to 1943 at all.**
 
