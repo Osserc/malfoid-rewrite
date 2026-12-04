@@ -4,6 +4,8 @@ status: open
 
 # The Chamber of Secrets
 
+**Being rewritten: see [_b2-handoff](_b2-handoff.md) for how and by whom.**
+
 The plot of B2, entire. It is not one fault but four, stacked, and they can be pulled apart and fixed separately. This file is the analysis only: nothing here is decided, and nothing outside this file has been touched.
 
 ## In canon

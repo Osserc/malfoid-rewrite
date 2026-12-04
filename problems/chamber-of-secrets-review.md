@@ -4,6 +4,8 @@ status: open
 
 # Chamber of Secrets · adoption review
 
+**How this file is used and when it dies: [_b2-handoff](_b2-handoff.md).**
+
 **Temporary working file.** It exists to take [chamber-of-secrets](chamber-of-secrets.md) apart one item at a time before any of it moves into the bible. **Nothing here is canon and nothing here is a decision** until it is marked *closed* with the author's reasoning in it.
 
 - **`R-##` is a local scratch ID,** confined to this file. It is not a `DIV` or a `Q` and never becomes one. When this file is deleted the numbers go with it.
@@ -33,7 +35,7 @@ status: open
 | R-17 | "All year… convinced he is the Heir" | snag | **closed**, cut to two stages |
 | R-18 | The orphaned choreography note | snag | **struck** |
 | R-19 | Myrtle: the look, not the bite | asset | **confirmed** |
-| R-20 → R-31, R-41, R-42 | Bible conflicts and carry-forward gaps | chores | open |
+| R-20 → R-31, R-41–R-43 | Bible conflicts and carry-forward gaps | chores | open |
 | R-32 | Query-books: the echo tier | design | **settled — one rule, and antique** |
 | R-33 | Dracaena conjures the snake | opportunity | **closed**, inverted |
 | R-34 | The Chamber corpse | chore | **folded into R-37** |
@@ -44,9 +46,9 @@ status: open
 | R-39 | **The creed · what it is for, and how it leaks** | design | **settled** |
 | R-40 | **The aftermath · who is in which room** | design | **closed**; the reveal defers to B7 |
 
-**Standing: 25 closed, settled, struck or folded · 3 parked · 0 open · 14 chores.**
+**Standing: 25 closed, settled, struck or folded · 3 parked · 0 open · 15 chores.**
 
-**Nothing is left to discuss.** R-11's *road to 1943* is deliberately undecided, and R-36 and R-37 are parked for their own sessions. **What remains is the chore sweep, R-20–R-31 and R-41–R-42, in one pass** — after which this file is deleted.
+**Nothing is left to discuss.** R-11's *road to 1943* is deliberately undecided, and R-36 and R-37 are parked for their own sessions. **What remains is the two-stage handoff in [_b2-handoff](_b2-handoff.md):** consolidate the research doc and strip this file to its chore table, then a fresh instance works R-20–R-31 and R-41–R-43 into the bible. **This file is deleted at the end of that.**
 
 ---
 
@@ -525,6 +527,7 @@ Live the moment anything is adopted, and **none of them are on the problem file'
 | R-31 | `inbox.md` | The Luna entry says *"**Not a mole, ever**… Dracaena needs no investigation plot of her own."* The proposal reverses both. — **Decided 2026-12-04** *(author)*: it is **not rewritten.** **It disappears from the inbox**, and its content scatters naturally across the B2 material as that gets written. |
 | R-41 | `books/b2/canon-delta.md` (does not exist) | Two beats have nowhere to live until it does: **ours keeps the Serpensortia and Dracaena casts it** (R-33), and **the aftermath sequence** — who is sent where, and when Lucius arrives (R-40). |
 | R-42 | **DIV-129**, [final-duel](../scenes/b7/final-duel.md) | Neither end knows it is half of a rhyme. DIV-129 wants a line saying the B2 image is rehearsing 🔒 DIV-006; [final-duel](../scenes/b7/final-duel.md)'s Purpose wants **two hearts, one wand** and a pointer back to B2 (R-35). |
+| R-43 | [_index.md](_index.md) | **The Chamber of Secrets is not in the tracked table at all** — no row, no status, no fix. It wants one when the research doc goes to `resolved`. |
 
 ---
 
