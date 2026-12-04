@@ -27,14 +27,14 @@ status: open
 | R-11 | Her route in; Polyjuice; the road to 1943 | 🟠 dependency | **closed**; road to 1943 still open |
 | R-12 | The informants are a hole in her silence | 🟠 dependency | **closed** |
 | R-13 | Lockhart's disposal | 🟡 loose end | **closed** by R-06 |
-| R-14 | Narcissa's year | 🟡 gap | open |
+| R-14 | Narcissa's year | 🟡 gap | **closed** |
 | R-15 | What Ginny's loneliness is made of | 🟡 gap | **closed** |
 | R-16 | The dangling "snag raised above" | snag | open |
-| R-17 | "All year… convinced he is the Heir" | snag | open |
-| R-18 | The orphaned choreography note | snag | open |
-| R-19 | Myrtle: the look, not the bite | asset | open |
+| R-17 | "All year… convinced he is the Heir" | snag | **closed** |
+| R-18 | The orphaned choreography note | snag | **struck** |
+| R-19 | Myrtle: the look, not the bite | asset | **confirmed** |
 | R-20 → R-31 | Bible conflicts and carry-forward gaps | chores | open |
-| R-32 | Query-books: the cost nobody has priced | design | open |
+| R-32 | Query-books: the echo tier | design | **settled — cut to one rule** |
 | R-33, R-35 | Free assets not yet claimed | opportunity | open |
 | R-34 | The Chamber corpse | contested → R-37 | open |
 | R-36 | What a Horcrux is, and why not any random thing | own `DIV`, own session | **parked** |
@@ -42,9 +42,9 @@ status: open
 | R-38 | The descent with four in it | withdrawn | **closed** |
 | R-39 | **The creed · what it is for, and how it leaks** | design | **settled** |
 
-**Standing: 15 closed or settled, 3 parked, 9 open, 12 chores.**
+**Standing: 21 closed, settled or struck · 3 parked · 3 open · 12 chores.**
 
-**Still open and worth a conversation:** R-14 (Narcissa's year), R-32 (the query-books cost), R-33/R-34/R-35 (the unclaimed assets), the road to 1943 under R-11, and the four snags R-16–R-19, which are near-mechanical.
+**All that is left to discuss:** R-16 (the dangling rebuttal — mechanical), R-33/R-34/R-35 (the unclaimed assets), and the road to 1943 under R-11. **Then the chore sweep, R-20–R-31.**
 
 **Then the chores, R-20–R-31, in one sweep at the end.**
 
@@ -305,11 +305,23 @@ Canon routes it through the diary. Ours may not have to. Candidates *(author, no
 
 He goes down with the others and Obliviates himself with Ron's broken wand, as in canon, and the backfire is what brings the ceiling down. **DIV-126 makes it ours rather than canon's**: a broken wand is worse than useless, and this is what that looks like.
 
-### R-14 · Narcissa's year 🟡
+### R-14 · Narcissa's year — **closed 2026-12-04** 🟡
 
-*What he knows, and why he sleeps* gives Lucius complacency, the arithmetic and the sleep. Narcissa reads the same letters (DIV-130) and gets nothing.
+**She is told, and she accepts it** *(author)*.
 
-Her only child is in a castle where pupils are being petrified and the headmaster has been removed — by her husband. **The open question the file carries is whether she is told about the errand,** which it rightly calls cheap either way. **The sharper question is never asked: what she makes of the attacks, and whether she accepts her husband's reassurance.** Her file's B2 row is silent on all of it.
+- **She is reassured by her daughter's cheerful letters** (DIV-130) **and by Lucius's version**, and as far as she is concerned **Dracaena is spared.** The story fits what he told her about the task. **Some Mudblood will pay the price. Who cares.**
+- **She may come out of it badly, and that is allowed.** She is a Malfoy who is **disillusioned with the cause, not an unambiguously good person.** A very charming woman and a warm mother, and that is the whole of it. **She is no champion of anybody else.**
+
+**Why it is the right call rather than the merely brave one:**
+
+- **It is already the bible's position, stated and never chosen.** [narcissa-malfoy](../characters/narcissa-malfoy.md) has her soured on the Death Eaters and wanting her daughter happy *almost in her stead*; the problem file calls her *"a purist by taste and inertia"*. **Nothing here is new; it is the existing character finally being asked a question.**
+- **It costs DIV-040 and DIV-116 nothing.** In August 1992 Harry is a name in her daughter's letters and a boy she saw once on a shop floor. The problem file already has it: **at the point the diary comes up she would trade Harry for Dracaena without pausing.**
+- **And it makes B7 better, not worse.** DIV-052 has her defect **for her daughter**, not for a cause. A Narcissa who shrugged at this is a Narcissa whose defection is about one person — which is what the ledger already says it is.
+- **The real gain: her warmth is real and is not goodness.** That is a far more interesting woman than a secretly-good mother, and it is the only version in which her charm is not a cheat.
+
+***One craft note (Claude):*** the reader meets her at the bookshop as funny and disarming and in B4 as Harry's advocate. **State this plainly and never comment on it** — the house style the bookshop's two bruises already use. Let the reader sit with it.
+
+***One reveals consequence (for R-22):*** the reader knows, because they are in the room for Lucius's reasoning. **Harry never learns. Dracaena never learns.**
 
 ### R-15 · What Ginny's loneliness is made of — **closed 2026-12-04** 🟡
 
@@ -385,7 +397,11 @@ Every lead under Q-016 — Azkaban, Muggle literature, the decline, the Ministry
 
 - **She scoffs, and she is delighted,** because she gets to educate him. She rattles off titles.
 - **He enjoys her not being awful to him for once**, which is why he remembers it. **Neither of them is doing anything on purpose.**
-- ***The sharpest version (Claude): she has not read them.*** She knows the titles because a Malfoy knows what is in the family's intellectual furniture, and she is twelve and showing off. **Which means Harry's idle question is what sends her to read her own heritage** — and she would die before admitting that is why.
+- ***The books are already in her house, and nobody has ever read them*** *(author's correction, 2026-12-04 — and it is the load-bearing one)*. **The Malfoy library is enormous.** That is where her titles come from; without it a twelve-year-old has no reason to have any to offer at all.
+  - **So *Lucius Malfoy does not know what his own creed was for* stops being a figure of speech.** The doctrine has been sitting on his shelves for generations, unopened. **The house kept it and the family forgot it**, which is the whole of DIV-008's decline in one physical fact.
+  - **She has not read them either.** She knows the titles because a Malfoy knows the family's intellectual furniture, and she is twelve and showing off. **Harry's idle question is what sends her to read her own heritage**, and she would die before admitting that is why.
+  - **The sourcing contrast gets sharper, not weaker.** Harry needs a favour from an ice cream man and a special order through contacts. **She walks down a corridor.**
+  - **And Fortescue has expertise she does not.** She can name several; **he knows which is the right one** and can get it. A shopkeeper historian knows the literature better than the heiress knows her own library.
 - **It is not the lap pillow's threshold** and must not steal it. That one is the first *touch* while composed; this is the first *gift* with no cruelty in it. **The order helps:** she gives freely in B2, is burned for it in September, and offers the lap pillow anyway. It makes that scene braver.
 
 **2 · August 1993, Diagon Alley. Florean Fortescue.** Harry is there a fortnight (canon). **Fortescue is a history buff** — canon has him helping Harry with his Medieval homework over free sundaes — so Harry asks him where to find such books.
@@ -399,6 +415,9 @@ Every lead under Q-016 — Azkaban, Muggle literature, the decline, the Ministry
 
 **4 · Dracaena buys the same books, and reads them with her father** *(author)*. She stays interested — it is her heritage, and she stewed on it all summer (R-10).
 
+- **She does not tell him about Riddle** *(author)*. **She could not hold the line** — if she explains where she heard it she will not be able to keep back that he called her breeding stock, and that is the one thing she withholds to save face (settled). So the source stays out of it.
+- **Which gives her a motive better than piety: verification.** She wants to get to the bottom of what he said **because she does not know whether a dead boy told her the truth.** That is entirely in character, and it is why she reads rather than merely believes.
+- **It also keeps his slip unaccounted for.** Lucius never learns where the interest came from, and never learns the book had her name.
 - **It gives R-10's *"she eventually tells her parents"* a form that is not a lecture.** The version we cut had her enthusing *at* Lucius; **this is reading together**, which is quieter, warmer, far more in character, and **the only father-daughter bonding beat on the page anywhere in the early books.** It may not even need a full scene — a reference may carry it.
 
 **5 · What Lucius does with it** *(the author's open question; Claude's answer)*.
@@ -435,6 +454,7 @@ Every lead under Q-016 — Azkaban, Muggle literature, the decline, the Ministry
 
 ### Open
 
+- ***New, and nobody has asked it (Claude):*** **Harry was in the room when Riddle called her breeding stock.** He heard it. She knows he heard it. **He is the only other person alive who has it**, and the bible has never asked what he does with that — whether he raises it, and what it costs him not to. Given DIV-095 has him tell her to her face that what she did was hideous, his silence here would be a **choice**, not an oversight. *(It also quietly shapes the infirmary: they are both carefully discussing the part that is not the humiliation.)* Q-165.
 - **Whether the reading-with-Lucius beat is a scene or a reference.** The author's lean is that a reference may be enough.
 - **Where exactly the discovery sits** between 19 September and the remedial Boggart.
 - **What Narcissa makes of any of it** — she is in that house too (R-14).
@@ -447,19 +467,33 @@ Every lead under Q-016 — Azkaban, Muggle literature, the decline, the Ministry
 
 *"The snag raised above was wrong, and so was the two-clause repair proposed for it."* **The snag is no longer in the file**, so a reader cannot tell what is being rebutted. The section's content is right and should stay; the framing wants rewriting as a positive statement of the one mechanism.
 
-### R-17 · "All year… convinced he is the Heir"
+### R-17 · "All year… convinced he is the Heir" — **closed 2026-12-04**
 
-She cannot be convinced of that before the Parseltongue reveal at Lockhart's session, which [the timeline](../continuity/timeline.md) dates to **December 1992**.
+**The objection was that she cannot suspect him before the Parseltongue reveal in December. She can, and canon supplies it** *(author)*: **Harry is the first person found under Mrs Norris and the message, and Draco is in the crowd almost immediately.** So Dracaena is standing right there.
 
-**The correct shape is already written twice.** [the-glue-demonstration](../scenes/b2/the-glue-demonstration.md) beat 1 has her *"certain Potter is the Heir of Slytherin"*, and the author's own [pansies-and-glue](../sketches/b2/pansies-and-glue.md) has *"Yet one more clue as to his secret identity as Slytherin's Heir. It all lined up."* So: **autumn is the competition — prove he was never special — and December converts it into a prosecution.** Better than "all year", and free.
+**She makes the obvious connection: he is at the scene, so he is responsible.** What she does not have is **why** — and that is what the investigation is for.
 
-### R-18 · The orphaned choreography note
+**Which gives the year a three-stage escalation, every stage canon-sourced:**
 
-*"She is there as Fawkes works — joining him immediately after the Expelliarmus rather than arriving later"* answers a version of the scene that no longer exists. In [the-chamber](../scenes/b2/the-chamber.md) she is present throughout.
+| When | What | What it does |
+|---|---|---|
+| **September** | The flying car; Luna's lights in the Forest; **she loses them both going out at night** | Surveillance begins — **not about the Heir at all**, just two boys she will not be beaten by (R-11) |
+| **Halloween** | Mrs Norris, the message, **Harry found at the scene** | Surveillance becomes **prosecution.** He did it; she does not know why |
+| **December** | Parseltongue at the Duelling Club | **Confirmation, and a mechanism.** *"Yet one more clue… It all lined up"* ([pansies-and-glue](../sketches/b2/pansies-and-glue.md)) |
 
-### R-19 · Myrtle validates the design, and the file should say so
+- **The sketch's wording settles it:** *one more clue* presupposes earlier ones. **December confirms; it does not originate.**
+- **And the September habit is what makes October possible.** She is not starting from nothing at Halloween — **she already has the practice of knowing where those two are**, which is the only reason she is positioned to investigate at all.
+- **So "all year" is very nearly right** and just wants replacing with *from Halloween*. [the-glue-demonstration](../scenes/b2/the-glue-demonstration.md) beat 1 — *"certain Potter is the Heir"* — sits correctly at stage three.
 
-If venom annihilates souls, a basilisk victim should not be able to leave a ghost. **Myrtle died of the look, not the bite.** So **the look takes the body and leaves the soul; the venom takes the soul** — which is a free confirmation sitting in canon, pre-empts the obvious objection, and makes the choice of species tighter still.
+### R-18 · The orphaned choreography note — **struck 2026-12-04**
+
+It refers to her rushing to him **after she makes him slice the basilisk open**, rather than after Fawkes heals him *(author)*. **Superseded, and the note goes** when the section is folded in.
+
+### R-19 · Myrtle validates the design — **confirmed 2026-12-04**
+
+If venom annihilates souls, a basilisk victim should not be able to leave a ghost. **Myrtle died of the look, not the bite** — which is what canon does too *(author)*.
+
+**So: the look takes the body and leaves the soul; the venom takes the soul.** Free confirmation sitting in canon, it pre-empts the obvious objection, and it makes the choice of species tighter still. **Write it into the design.**
 
 ---
 
@@ -486,11 +520,24 @@ Live the moment anything is adopted, and **none of them are on the problem file'
 
 ## The query-books proposal
 
-### R-32 · The cost nobody has priced
+### R-32 · The echo tier is cut — **settled 2026-12-04**
 
-Correctly marked tentative, and it solves a real problem: *"a child writes in a book, the book writes back, and she does not run to a teacher"* is canon's worst implausibility in B2. The three-rung ladder disposes of it, and the hard floor — **an echo cannot acquire anything after it was made, cannot learn you, cannot be surprised** — is the right kind of rule: checkable in one exchange, and exactly what a clever twelve-year-old would think she had confirmed. **The burial is the best scene in the document**: the splinter failing her test on purpose and buying four months with ten seconds of playing stupid.
+**The three-rung ladder goes. One rule stays** *(author)*.
 
-**The cost to price before adopting the category:** if interrogable books exist, **every research scene in the series gets cheaper, including Hermione's.** That is a six-book surface area against a one-book gain, and it is the thing to weigh.
+- **Query-books recite out of their own contents. No voice, nobody in there.** You ask; it surfaces what it holds.
+- **A diary is a query-book for your own writing.** It tells you what you wrote in it — **which is what a diary is for.** Ginny writing in one and getting an answer is not strange in the slightest, and that disposes of canon's worst implausibility in B2 with no taxonomy to teach.
+- **This one has a personality**, which is **not unheard of** — portraits do it, transfigured animals do it, and **the Marauder's Map does exactly this**: Snape declares himself and commands it to yield, and it insults him by name in four voices. **Personality in an object is already canon**, so we are adding nothing at all.
+- **And it relocates her objection to the right channel.** She hates it because **it does not surface information, it narrates it.** That is **taste** — DIV-070, her settled moral channel — rather than a technical verdict about tiers. **The burial scene gets more in character, not less**, and the escalation survives whole: *you stole it → it answers → it's even defective, that's why you have it*, where *defective* now means **it is showing off.**
+- **No ancestor voices in the Malfoy library** *(author: "probably a good thing" — people would never let him live it down if he never used them)*.
+- ***And "I like my school supplies quiet" survives unchanged.*** Her books answer when asked and she finds even that tiresome, which is the snobbery working twice over.
+
+**Why this is strictly better, and it is the argument the author did not make:** **the cost I raised evaporates.** My objection was that interrogable books cheapen every research scene in the series including Hermione's. **A book that only recites what it already holds is a search function, not an oracle** — Hermione still has to find the right book, know what to ask it and synthesise the answer. **It replaces page-flipping, not research.** Six books of surface area, gone, and the one-book gain kept whole.
+
+**What it was built for, and what that costs:** the Moody notebook in B4/5 *(author)*. **It is not in the bible anywhere**, so nothing written is lost.
+
+- ***And it does not need echoes anyway (Claude).*** A notebook that recites what Moody wrote returns **what Moody wrote** — and what Moody wrote, in the margins of everything, over and over, is CONSTANT VIGILANCE. Harry asks a tactical question and gets the answer, and then gets that. **Funnier as a dead man's handwriting than as a voice barking**, and much sadder, which suits DIV-103 and DIV-106.
+
+***Carry-forward:*** the problem file's *Query-books* section is written for the three-tier version and **needs rewriting to the single rule** before it goes anywhere. Its *Open* list shrinks with it.
 
 ---
 
