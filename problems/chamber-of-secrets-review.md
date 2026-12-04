@@ -19,13 +19,13 @@ status: open
 | R-03 | Failure 4 · the carrier on the page | design | **closed as a debt**, instalment paid |
 | R-04 | Failure 5 · Voldemort spends a Horcrux | design | **closed** |
 | R-05 | Basilisk venom vs Harry's Horcrux | 🔴 hole | **closed**, opens R-36 |
-| R-06 | Where is Ron on the night | 🔴 hole | **closed**, opens R-38 |
+| R-06 | Where is Ron on the night | 🔴 hole | **closed** |
 | R-07 | Our B7 does not go back down for fangs | 🔴 error | **live fork**, parked → R-37 |
 | R-08 | What the venom is carrying | 🟠 mechanism | **closed** |
 | R-09 | The bite: accident or execution; and "alone" | 🟠 mechanism | **closed** |
-| R-10 | "She tells everyone" vs "the only one who knows" | 🟠 contradiction | open |
-| R-11 | Her route in depends on the Polyjuice | 🟠 dependency | open |
-| R-12 | The informants are a hole in her silence | 🟠 dependency | open |
+| R-10 | "She tells everyone" vs "the only one who knows" | 🟠 contradiction | **closed** |
+| R-11 | Her route in; Polyjuice; the road to 1943 | 🟠 dependency | **part settled**, replacement open |
+| R-12 | The informants are a hole in her silence | 🟠 dependency | **closed** |
 | R-13 | Lockhart's disposal | 🟡 loose end | **closed** by R-06 |
 | R-14 | Narcissa's year | 🟡 gap | open |
 | R-15 | What Ginny's loneliness is made of | 🟡 gap | **closed** |
@@ -37,11 +37,15 @@ status: open
 | R-32 | Query-books: the cost nobody has priced | design | open |
 | R-33, R-35 | Free assets not yet claimed | opportunity | open |
 | R-34 | The Chamber corpse | contested → R-37 | open |
-| R-36 | What a Horcrux is, and why not any random thing | **new home** | open |
-| R-37 | What the Manor raid yields, and the carcass's job | design | open |
-| R-38 | The descent is no longer a two-hander | 🟠 knock-on | open |
+| R-36 | What a Horcrux is, and why not any random thing | own `DIV`, own session | **parked** |
+| R-37 | What the Manor raid yields, and the carcass's job | design | **parked** |
+| R-38 | The descent with four in it | withdrawn | **closed** |
 
-**Standing: 10 closed, 15 open, 12 chores.** The five failures are all closed. What is left is one contradiction, two dependencies, two gaps, four snags, two new design questions, the chores and the unclaimed assets.
+**Standing: 15 closed, 2 parked, 8 open, 12 chores.**
+
+**Still open and worth a conversation:** R-11 (what replaces the bathroom stakeout, and the road to 1943), R-14 (Narcissa's year), R-32 (the query-books cost), R-33/R-35 (two unclaimed assets), and the four snags R-16–R-19, which are near-mechanical.
+
+**Then the chores, R-20–R-31, in one sweep at the end.**
 
 ---
 
@@ -130,16 +134,22 @@ Why it works out of the box:
 
 - **It is a rule we already have.** `setting/magic.md` draws the identical distinction for Lustrum — *"it burns the vessel and leaves the thing inside."* Nothing new is invented; an existing law is applied in a second place, which is the cheapest kind of fix there is.
 - **It supplies the thing the bible has never had: what a Horcrux actually is, and why it cannot be any random object.** The vessel is the craft; the splitting is only the price. **See R-36 — this now needs a home.**
-- **It makes Harry not a Horcrux but a Horcrux's failure mode.** A fragment with no vessel, riding a living boy, which nobody intended and nobody has ever made on purpose. That is a far better answer to Q-024 than "he is one too".
+- **It makes Harry not a Horcrux but a Horcrux's failure mode.** A fragment with no vessel, riding a living boy, which nobody intended. That is a far better answer to Q-024 than "he is one too".
+  - ***Correction, author 2026-12-04:*** an earlier draft here said *nobody has ever made one in a living thing on purpose*, **which is false — Nagini is a living Horcrux, made deliberately.** The line that actually divides them is **preparation, not substance**: Nagini is a vessel chosen and worked; **Harry is an unprepared host**, taken in a rebound with no craft in it at all. *(Available, for R-36 rather than here: that may be the whole reason his behaves as a parasite instead of sitting housed — there was no craft, so it never settled. It rides.)* **R-36 provides for both cases.**
 - **It mechanises the forest.** The host dies, so the parasite dies. DIV-021's *"full resonance only becomes possible once the Killing Curse in the forest destroys that fragment"* stops being a rule we assert and becomes a consequence of what the thing is.
 - **And it hands Q-024 its other half for free.** A parasite draws on its host — which is where Harry's edge in power comes from, why he is angrier than canon's Harry, and why he loses the edge in the forest. The bible currently has all three as separate drafts.
 - **The irony, which is the author's and is the best part:** **the splinter was about to destroy one of his own original's Horcruxes and had no idea.** Compounded by R-04 — he is a rival, so he might not have minded.
 
 **Bigger than a patch, and the right way round:** the bird Dumbledore sent to save Harry is the reason the Horcrux survives to be destroyed properly five books later. Riddle's method would have worked. The only thing in the world that stops it is the other mythic creature.
 
-*One flag, not an objection:* DIV-021 is **settled** and describes what she senses as *"the stained, mutilated soul"*. A parasite is not a stain, and her revulsion gets more specific and worse. Worth a ripple check rather than a rewrite.
+**The DIV-021 amendment** *(author, 2026-12-04 — settled entry, amend the wording)*. It currently calls what she senses *"the stained, mutilated soul"*. **A parasite is not a stain.**
 
-*Folds into:* `setting/magic.md` (via R-36), Q-024, DIV-021, DIV-129.
+- **Functionally nothing changes,** because until almost the end neither of them knows what it is. What she has is this: **at the moment she is closer to Harry than she has ever been, something stings, grabs, grasps and scratches.**
+- **The upgrade is that it stops being passive.** A stain is damage she is sensing. **A parasite reacts to her** — it is not that his soul is unpleasant to touch, it is that something in there answers. Worse, and better.
+- **It is very sad for her and it is currently underused.** The thing she wants most is the thing that hurts her to reach for, and she keeps reaching. That is a thread with nothing written on it.
+- **And it ties into Q-028** — what resonance is, and **who explains it in-universe**, so that it is not a rule only the reader has.
+
+*Folds into:* `setting/magic.md` (via R-36), Q-024, DIV-021, Q-028, DIV-129.
 
 ### R-06 · Where is Ron on the night — **closed 2026-12-04** 🔴
 
@@ -152,7 +162,10 @@ Why it works out of the box:
 
 **The award** *(author's lean)*. Canon gives Ron services to the school and it was always odd — he did nothing, it was all Harry. **Ours gives it to Harry and Dracaena**, which is B2's contribution to [house-unity](../threads/house-unity.md) (R-26): a Malfoy decorated in front of the school for the Chamber, telling the truth, with the Gryffindor table obliged to applaud.
 
-- ***Counter-offer (Claude), because robbing him twice leaves his B2 empty:*** Pansy's thread is hers rather than his, and the Chamber is now Harry's and Dracaena's — so Ron ends the book with nothing. **Give him his sister instead of a trophy.** Harry is bitten and going, Dracaena is hauling him up the pipe, and somebody has to carry Ginny out; Ron is on the far side of a hole he dug himself. He does not get an award, he gets the only thing a brother actually wants, and the decoration can go to the other two without costing him anything.
+**Ron gets his sister instead of a trophy** *(accepted and refined, author 2026-12-04)*. **He digs through and arrives after everything is said and done.** Harry is already nearly dead in Dracaena's arms and she cannot carry Ginny as well — so the job is there, waiting, and it is his.
+
+- **It gives him something to do and a consolation**, which is what losing the award costs him and nothing more.
+- **And he walks into the tableau:** a dead basilisk, a ruined book, Potter mangled, and Malfoy holding him up. **Ron is a witness**, which means the gloat in R-10 is corroborated rather than claimed.
 
 *Opens R-38.* *Touches:* DIV-129, [the-chamber](../scenes/b2/the-chamber.md), Q-164, [ron-weasley](../characters/ron-weasley.md), DIV-121, DIV-126.
 
@@ -173,7 +186,7 @@ Not fatal — the corpse is still down there — but the justification rests on 
   - **It closes the series' loop:** B2's chamber is what makes B7's forest survivable, and the one person alive who has been down there is the Malfoy girl.
   - *Risks to weigh:* it gives Hermione a second archive-and-method plot alongside Q-100, which the bible already calls "the big one". And it needs the Chamber re-opened — **which is better in ours than in canon**, because Dracaena heard him speak at the basin and has an ear built for exactly that (DIV-011, DIV-109), but it is a decision rather than a given.
 
-**Parked as a fork, not an answer. The question that settles it is R-37.**
+**Parked as a fork, not an answer** *(author: immaterial for now, the reminder is the point)*. The question that settles it is R-37.
 
 *Touches:* DIV-051, Q-064, [malfoy-manor](../scenes/b7/malfoy-manor.md), R-05, R-34, R-37.
 
@@ -202,8 +215,13 @@ Not fatal — the corpse is still down there — but the justification rests on 
 
 - **It replaces "two second-years are not enough" with something much better.** They do not fail because they are small. **They fail because they are fighting as two people, and they win because they fight as one** — which is the only version where the win is not a power-up.
 - **And it is the seed of resonance, properly planted.** [the-chamber](../scenes/b2/the-chamber.md) already says the seed "must not be stated as one"; the three beats are how you plant it without saying it (DIV-021).
-- ***On beat 1 (Claude):*** it must not make her look incompetent — she is the better technician. **The characteristic version is that she fights it like the piste.** Flitwick's club is a duel between two people with rules; a basilisk is not a duellist, and she goes for the clean, elegant, solo win because that is what winning looks like to her. **That is DIV-070's ceiling on the page in B2**, four books before anybody names the pattern, and it rhymes forward to the B3 final and to B5.
-- **Beat 2 is characteristic too:** he improvises and commits, which is what he is praised for everywhere else in the series.
+**What the failures are, and what they are not** *(author's correction, 2026-12-04)*. An earlier note here had her solo attempt fail on a **character flaw** — fighting it like the piste — which quietly implies better coordination was available. **It was not.**
+
+> *It's a Basilisk. Our boys were never going to beat it conventionally.*
+
+- **The conventional ceiling is real,** and that is the point of both solo beats. She is not out-thought and he is not careless; **nothing normal works on the thing.** Her attempt is still characteristic — she would go for the clean elegant win, because that is what winning looks like to her — but **the reason it fails is the basilisk, not her.**
+- **What actually wins is off the map entirely:** an **accidental suicide attack**, some **presence of mind**, and **sadism.** A boy who will not let go of a sword fused to his hand, and a girl willing to haul it out through the skull — and enjoying it.
+- **Which is a far stronger anti-Dumbledore argument than coordination.** The provision was a bird and a hat: **the conventional answer, correctly supplied, and insufficient.** What saves him is two children doing something nobody would sanction.
 
 **The Dumbledore thesis, which is what the whole climax is for** *(author)*:
 
@@ -215,37 +233,64 @@ Not fatal — the corpse is still down there — but the justification rests on 
 
 **Residue, still open:** the plan is stated as *"get Harry down there alone"* and he arrives with an armed Malfoy. One line on why a second child is an asset to Riddle rather than a risk.
 
-### R-10 · "She tells everyone" vs "the only living person who knows" 🟠
+### R-10 · "She tells everyone" vs "the only living person who knows" — **closed 2026-12-04** 🟠
 
-A direct contradiction, two sections apart.
+**It was never one thing, and the contradiction is an artefact of the recording process** *(author)* — two different disclosures conflated across a long session. They separate cleanly:
 
-> *What she tells, and the one thing she doesn't*: **"She tells everyone, loudly."** The castle, her House, both parents. **"She tells them about the creed too,"** with enthusiasm, as a discovery. Only the breeding remark is withheld.
+**The gloat is public, loud and immediate.** ***She killed the basilisk.*** And Potter helped, she supposes. That is what she tells the castle, her House and both parents, and there is no reason to hide a word of it. **Ron's late arrival corroborates it** (R-06), so it is not even a claim.
 
-> *Souring on Voldemort*: "he is a thief who stole it — which in this design is literally true, and **she is the only living person who knows.**"
+- *(Author, thrown out and not committed:)* **it may be payback for the Philosopher's Stone** — for whatever does or does not happen at the end of B1, where canon humiliates Slytherin in front of the school at the last possible second. If ours keeps any of that, **this is the Malfoy taking the credit back in the same hall**, one year later, and earning it. **Depends on B1, which is unplanned.**
 
-Pick one. And whichever is picked, **the ripple is much larger than the file treats it:**
+**The creed is private, slow, and goes nowhere near the castle.**
 
-- **A twelve-year-old Malfoy broadcasting Salazar Slytherin's actual lost doctrine** to Slytherin House and to her father is a public event in the pureblood world. DIV-008's modern doctrine is what that creed is supposed to have degenerated *from*. What do the old families do with a first-hand account?
-- **Does she say Voldemort is a half-blood orphan called Tom Riddle?** That is a B6 revelation in canon and she would have it at twelve. To whom, and what happens?
-- **Dumbledore has a position.** Canon's Dumbledore suppresses nearly everything about that night. A Malfoy loudly claiming half the Chamber and reciting the founder's metaphysics is not something he watches happen without one.
+- **She does not tell anyone, and the reason is not strategy.** It was **a few throwaway lines from a dead boy**, and she needs her own time to turn them over. **She stews on it over the summer.**
+- **Eventually she tells her parents**, because they are the ones who handed her the blood purity thing in the first place. **Her conclusion: the original idea was much better.**
+- **So the file's current version is overwritten.** *"She tells them about the creed too, with enthusiasm, as a discovery"* goes. **The transformation of her values is private and possibly much less enthusiastic**, and *What Dracaena takes out of the Chamber* should **shrink** accordingly — it was written in the spur of the moment and committed to too fast.
 
-*Touches:* Q-016, Q-165, DIV-008, [reveals](../continuity/reveals.md), [house-unity](../threads/house-unity.md).
+**And the whole §2F ripple disappears with it.** No public doctrine event, no Slytherin House hearing a founder's lost metaphysics from a twelve-year-old, nothing for the old families to do with it, and **nothing for Dumbledore to have a position about.** The problem the contradiction pointed at was real; the answer dissolves it rather than managing it.
 
-### R-11 · Her route into the Chamber depends on a beat left to `canon-delta` 🟠
+**What she does come out of it with, for good: hatred of Voldemort.**
 
-*The informant* supplies the night without a tip-off: Luna told her Potter keeps going into the out-of-order lavatory, and she has been watching it for months — *"canon brews the Polyjuice there, with her as its target. **Whether the Polyjuice beat survives is a `canon-delta` question.**"*
+- **Until that night he was an abstraction** — the official story of a dangerous Dark Wizard, who also enslaved dear father, by the way (DIV-084, and *The Imperius story*).
+- **In the Chamber she gets a taste of what he actually is.** Not a lord. A thief, a pillager, and a boy who proposed to breed her.
+- **That is the whole of *Souring on Voldemort*, and it survives untouched** — including *"she is the only living person who knows"* he stole the creed, which is now simply true, because she told nobody.
 
-**It cannot be.** If Polyjuice goes, Harry has no established reason to haunt that bathroom, Luna has nothing to report, and **Dracaena's presence at the door evaporates** — which is the hole the whole section exists to close.
+*Folds into:* *What Dracaena takes out of the Chamber* (shrink), *What she tells, and the one thing she doesn't* (split in two), *Souring on Voldemort* (unchanged). *Touches:* Q-016, Q-165, DIV-008, [reveals](../continuity/reveals.md), [books/b1/outline.md](../books/b1/outline.md).
 
-Either keep Polyjuice as a stated dependency of DIV-129's delivery, or supply the replacement reason here. *(Myrtle herself is the obvious candidate: Harry going back to ask a ghost how she died needs no potion.)*
+### R-11 · Her route into the Chamber — **settled in part, 2026-12-04** 🟠
 
-### R-12 · The informants are a hole in her silence 🟠
+**The Polyjuice stays.** *(author)* It is an excellent beat, it is not in question, and **the file is simply confused** where it calls it a `canon-delta` question.
 
-*Why she tells nobody* makes her silence load-bearing, and the argument is right: a governor told his daughter is personally hunting the Heir while pupils are being petrified either acts — and she is off the board for the climax — or is a worse father than the bible allows.
+**But the stakeout goes.** *"She has been watching that bathroom for months"* is clumsy and the author was puzzled by it too. **Still open: what replaces it** — and the replacement is smaller than the file thinks, because what she actually needs is a reason to be there *on that night*, not a vigil.
 
-**But DIV-130 settles that Lucius has "accurate reports from her circle besides — selected children reporting on a selected friendship."** A year-long prosecution of Harry Potter is exactly what those informants exist to report.
+- ***Claude's lean, and the cheapest thing available:*** **she follows him.** A year-long investigation into Harry Potter is a year of tailing Harry Potter. Luna's intelligence is about where he goes in general; on the night it matters she is simply behind him. No months of lurking required, and it is exactly what an investigation looks like from the inside.
 
-**Candidate fix, and it is thematically perfect:** her obsession is **indistinguishable from her baseline**. Nott and Parkinson writing *she will not stop going on about Potter* is the same sentence they have sent every month since 1991, and Lucius reads it as a feud — **which is DIV-130's entire thesis.** The surveillance works perfectly and tells him nothing, again. It needs saying, or the silence does not hold.
+**The adjacent question the author raised, and it is the bigger one: how Harry gets to 1943 at all.**
+
+Canon routes it through the diary. Ours may not have to. Candidates *(author, none chosen)*:
+
+- **Hagrid as the monster expert.** In canon Harry and Ron do nothing with Riddle's visions except go to Hagrid, and it is pure happenstance that they arrive the night he is taken. **All we need is a pretext to get them to the hut**, and "the man who keeps monsters would know what this is" is one.
+- **The annals.** An oblique reference to his expulsion — *expelled, this year* — and that year turns out to be the year the Chamber was first opened. **This route does not require the diary to reach Harry at all.**
+- **Aragog** survives on either route, if we keep him.
+
+**And the diary-to-Harry beat stays open on purpose,** because of what it is worth to somebody else: **Ginny stealing it back.** It is her one act of agency in canon's B2, it is sinister on a reread, and **under R-03 it is an instalment on the debt** — a scene where she does something, under her own steam, for her own reasons. That is worth more than the mystery it buys Harry.
+
+*Touches:* R-03, Q-164, [the-chamber](../scenes/b2/the-chamber.md), `books/b2/canon-delta.md` (which does not exist yet).
+
+### R-12 · The informants are a hole in her silence — **closed 2026-12-04** 🟠
+
+**Her obsession is indistinguishable from her baseline**, so the reports say nothing new. Nott and Parkinson writing *she will not stop going on about Potter* is the same sentence they have sent every month since 1991, and Lucius reads it as a feud — **which is DIV-130's entire thesis.** The surveillance works perfectly and tells him nothing, again.
+
+**And she says it herself, to their faces** *(author)*: **it is all opponent research.** Which is true, and which is also the laundering engine running in plain sight (DIV-009) — she says the one thing she is allowed to say, and it happens to be accurate.
+
+**The one anomaly the informants can actually report** *(author)*: **she is strangely friendly to Loony Lovegood.**
+
+- **Nobody in that circle is equipped to know what it means**, including her father, who files it and moves on.
+- **Dracaena's account is that the girl is her goon** — which is what she believes.
+- **And she tries out the weird gifts when she thinks nobody is looking.** The Muggle-books engine again (DIV-010): the thing she is not allowed to want, taken in private, once terms have been found.
+- **She gives something back,** to avoid being out-mannered by a first year. The inbox already has the overcorrection — something absurdly expensive that means nothing to Luna, **who keeps the wrapping.**
+
+*Folds into:* *Why she tells nobody, and why that is structural*, and the Luna rewrite in R-31.
 
 ### R-13 · Lockhart — **closed 2026-12-04 by R-06** 🟡
 
@@ -265,16 +310,17 @@ Her only child is in a castle where pupils are being petrified and the headmaste
 
 ## Opened by this pass · 2026-12-04
 
-### R-36 · What a Horcrux is, and why it cannot be any random thing
+### R-36 · What a Horcrux is, and why it cannot be any random thing — **parked, keep as a reminder**
 
-**R-05's answer depends on a rule the bible does not have yet**, and the rule is worth having for its own sake.
+**R-05's answer rests on a rule the bible does not have yet.** The author's position (2026-12-04): **it gets its own `DIV` and its own session, and it is immaterial until then.** Recorded here only so it is not lost.
 
-- **The shape it needs:** a Horcrux is **a soul fragment in a vessel.** The splitting is the price; **the vessel is the craft**, and that is why it cannot be any random object — which is the question canon never asks and the reason Voldemort's choices look like vanity when they are specification.
-- **What it buys immediately:** Lustrum's existing rule (`setting/magic.md` — *"it burns the vessel and leaves the thing inside"*) stops being a one-off about Horcruxes and becomes the same law seen twice. **Venom takes vessels.** So does fire, up to a power gate.
-- **And it defines Harry without making him one.** A fragment with no vessel, stuck to a living host like a parasite, alive exactly as long as the host is. **Not a Horcrux — a Horcrux's failure mode**, which nobody made on purpose and nobody has ever made since.
-- **It also prices R-04.** If the vessel is the craft, then what Voldemort did to himself seven times is worse than the books say, and the diary-splinter wanting its own body is the proof: **the process does not make copies, it makes people.**
+- **The shape it needs:** a Horcrux is **a soul fragment in a vessel.** The splitting is the price; **the vessel is the craft**, and that is why it cannot be any random object — the question canon never asks, and the reason Voldemort's choices look like vanity when they are specification.
+- **It has to provide for both cases** *(author)*: **Nagini, a living vessel made on purpose**, and **Harry, an unprepared host taken by accident.** The dividing line is preparation, not substance.
+- **It prices R-04.** If the vessel is the craft, what Voldemort did to himself seven times is worse than the books say, and the splinter wanting its own body is the proof: **the process does not make copies, it makes people.**
 
-**Home:** `setting/magic.md`, and it is a divergence — canon leaves Horcruxes unexplained and never asks why a diadem and not a doorknob. **It needs a `DIV` and probably its own session**, because it reaches Q-024, DIV-021, DIV-026, the forest and all seven Horcruxes.
+***Correction, author 2026-12-04:*** an earlier draft tied this to Lustrum's *"it burns the vessel and leaves the thing inside"*. **It has nothing to do with Lustrum.** That sentence in `setting/magic.md` is a consequence of Lustrum's **power gate** — the fire cannot consume magic stronger than the caster's — not an independent vessel/content law. **Struck.**
+
+**Home when it is taken up:** `setting/magic.md`, as a `DIV`. It reaches Q-024, DIV-021, DIV-026, the forest and all seven Horcruxes.
 
 ### R-37 · What the Manor raid yields, and what the carcass is for
 
@@ -293,17 +339,15 @@ Three jobs are competing for two objects:
 - **If c wins, R-05 and R-36 are what make it legible**, and the series closes a loop: the chamber in B2 is what makes the forest survivable in B7.
 - **And whoever reopens the Chamber is a character decision, not a logistics one.** Canon has Ron reproduce a noise from memory. **Ours has the girl with the ear** (DIV-011, DIV-109), who was standing next to him at the basin. That is strictly better and it is hers.
 
-**Parked by the author. Inbox at worst.**
+**Parked by the author — immaterial until B7 work starts. Inbox at worst. This entry is the reminder.**
 
-### R-38 · The descent is no longer a two-hander
+### R-38 · The descent with four in it — **not a problem, closed 2026-12-04**
 
-**Knock-on from R-06.** *How Dracaena is in the Chamber* writes the descent as though she and Harry are alone — ***"Sure, you can come if you shut up and hurry"***, *"he does not consent; he concedes"*, *"she had an argument prepared and is denied it"*, and the inversion of [the-walkout](../scenes/b2/the-walkout.md).
+**Raised as a restaging problem and withdrawn.** *(author)*
 
-With Ron and Lockhart in the party, all of that still works and some of it works better — **she is denied her argument in front of Weasley**, which costs her more. But the passage is written for two people and has to be restaged for four.
+**Canon already has three people in that descent and two of them functionally disappear.** Ours adds Dracaena throwing herself in at the last minute and Harry agreeing out of exasperation. **Ron and Gilderoy being present changes nothing**, because **she does not register rooms that have Harry in them** — the trait is settled and demonstrated: on three years of Flitwick's piste *"there were only ever two people"*, and she never once noticed forty students failing to copy her ([the-only-two-of-us](../scenes/b5/the-only-two-of-us.md), DIV-109, DIV-125).
 
-- **Ron's reaction to Malfoy coming along** is a free beat and nobody has written it.
-- **Lockhart and a Malfoy heiress in the same descent party** is a comic register the scene does not currently have.
-- **And it changes who hears what.** The concession, the sulk and the lap-pillow-in-miniature reading (*"the first thing anyone ever hands her with no contest attached"*) all now happen in front of witnesses, which is a different beat from a private one.
+**What it is instead is ammunition, and plenty of it.** A Malfoy heiress, a Weasley, and Gilderoy Lockhart going down a pipe together is a comic register the chapter does not currently have, and it costs nothing.
 
 ---
 
