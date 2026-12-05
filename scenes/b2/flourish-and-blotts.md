@@ -5,7 +5,7 @@ placement: Flourish & Blotts, Diagon Alley, August 1992
 pov: Harry
 characters: [harry-potter, hermione-granger, ron-weasley, dracaena-malfoy, narcissa-malfoy, lucius-malfoy, molly-weasley, arthur-weasley, ginny-weasley]
 threads: [harry-dracaena]
-divergences: [DIV-120, DIV-118, DIV-074]
+divergences: [DIV-120, DIV-118, DIV-074, DIV-144]
 sketch:
 ---
 
@@ -15,7 +15,7 @@ sketch:
 
 Narcissa Malfoy, two books before the Top Box. The scene plants everything DIV-116 otherwise has to assert — that she teases her husband in public, that he bears it, that she can take a delicate situation apart without raising her voice — and it hands the reader both Malfoy parents' faces before Harry has either.
 
-It also carries the fake triangle's first public outing (DIV-118), the first instance of the corridor pattern (DIV-104), and the diary.
+It also carries the fake triangle's first public outing (DIV-118) and the first instance of the corridor pattern (DIV-104). **It no longer carries the diary** — that happens elsewhere in the same shop and is not staged (DIV-144).
 
 Comedy throughout, with two bruises underneath that nobody in the scene notices.
 
@@ -31,7 +31,7 @@ Comedy throughout, with two bruises underneath that nobody in the scene notices.
    - **Which is why the World Cup is not a surprise to him** (DIV-116). His wife laughing helplessly at a fourteen-year-old's compliment while still clinging to him is the same woman doing the same thing, and it reads to everyone as the state of that marriage rather than as anything new.
 7. **Her look at Harry.** He is on the floor without his glasses while she handles her husband, and she takes her time over the boy her daughter will not stop writing about. All he gets is a voice — the only amused thing in the shop — and no face to put to it.
 8. **The glasses come back late.** Hermione finds them bent or smeared, and by the time they are back on, the Malfoys are at the door.
-9. **The diary** reaches Ginny's cauldron. How is deliberately left loose (Q-130).
+9. **The diary is not in this scene** (DIV-144). Lucius did the errand earlier — the second-hand stacks, unhurried, unobserved, **before the row and unconnected to it** — and he will never learn who picked the book up. **Nothing here has to stage it, and nothing here may hint at it:** the reader finds out what he did when Harry does, or later.
 
 ## What it plants
 
@@ -55,5 +55,5 @@ The slight with the hands in it, Hermione charging rather than Harry, Harry grab
 
 - **The exact wording of Narcissa's line.** *Vim and vigour* is the author's; *diligent* is settled over *neglecting*, because diligence is a promise rather than a confession and it flatters him.
 - **How far the slur carries** in a public shop in front of Molly and Arthur Weasley, and whether anybody reacts to the word itself. It has to be audible or Hermione has no cue.
-- Q-130: the diary's staging stays loose.
+- **Whether the second-hand stacks are visible in the scene at all.** The lean is no: the errand is over before the chapter starts, and a lingering shot of a used bin is a wink the book does not need (DIV-144).
 - Whether Hermione is ever shown remembering this day. Nothing currently needs her to.

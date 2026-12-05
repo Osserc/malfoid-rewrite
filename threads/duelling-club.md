@@ -8,7 +8,7 @@ Flitwick's Duelling Club, where Harry and Dracaena fight for years and learn eac
 
 ## Shape of the arc
 
-*(settled)* DIV-028. After Lockhart's disastrous first session (canon), the students petition the teachers to keep the club going with a proper instructor, and Flitwick steps in. Harry and Dracaena face each other regularly and are evenly matched: sometimes he wins, sometimes she does. She's the better technical duellist. He's instinctive, and thrives in chaos and improvisation. The club is the even one of their three arenas: Quidditch is his and Potions is hers ([quidditch](quidditch.md)).
+*(settled)* DIV-028. After Lockhart's disastrous first session (canon) — **in ours it is Dracaena who conjures the snake, which is what starts her year-long prosecution of Harry and, without her knowing it, attaches her to him for the rest of it** (DIV-146) — the students petition the teachers to keep the club going with a proper instructor, and Flitwick steps in. Harry and Dracaena face each other regularly and are evenly matched: sometimes he wins, sometimes she does. She's the better technical duellist. He's instinctive, and thrives in chaos and improvisation. The club is the even one of their three arenas: Quidditch is his and Potions is hers ([quidditch](quidditch.md)).
 
 *(draft)* They keep facing each other because Flitwick pairs them on purpose: iron sharpens iron. He was a duelling champion in his youth (canon), and he'd like Hogwarts to produce more. Two evenly matched duellists who push each other are exactly what he's looking for. His stake in them as a pair also makes him a natural source for the resonance hint (Q-028).
 
@@ -80,7 +80,7 @@ At some point the bouts acquire a forfeit: the loser gives the winner a trophy, 
 | Book | Beat | Where |
 |---|---|---|
 | B1 | | |
-| B2 | Lockhart's session ends in disaster (canon). The petition; Flitwick takes over | |
+| B2 | Lockhart's session ends in disaster (canon), **and the conjured snake is Dracaena's** — she exposes Harry as a Parselmouth, turns the castle on him, and spends the year prosecuting him for it (DIV-146). The petition; Flitwick takes over | [books/b2/canon-delta.md](../books/b2/canon-delta.md) |
 | B2 | The trophy forfeit starts, with her challenge at the **last duel of the year**. She wins his Gryffindor scarf (DIV-059, Q-073) | |
 | B2 | Pansy is dragged in, lasts two or three sessions, and walks out — on the afternoon of the glue demonstration, which is therefore the one session she misses (DIV-121) | [the-walkout](../scenes/b2/the-walkout.md) |
 | B2 | **The glue demonstration.** Dracaena's POV at the piste, Harry's from the infirmary door; she touches him a dozen times and every one of them is also an injury (DIV-127, DIV-131) | [the-glue-demonstration](../scenes/b2/the-glue-demonstration.md) |

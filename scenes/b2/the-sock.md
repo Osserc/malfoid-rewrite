@@ -5,7 +5,7 @@ placement: End of the book, the corridor outside Dumbledore's office (canon's pl
 pov: Harry
 characters: [harry-potter, lucius-malfoy, dobby]
 threads: []
-divergences: [DIV-076, DIV-075]
+divergences: [DIV-076, DIV-075, DIV-148]
 sketch:
 ---
 
@@ -25,11 +25,26 @@ Harry slips the diary to Lucius with his sock inside. Lucius strips the sock off
 
 Canon's trick stands, start to finish. What changes is what freedom turns out to be.
 
+## The hour around it *(settled)* · DIV-148
+
+**Canon's setup stands, and the staging turns out to be load-bearing for this scene rather than for the Chamber.**
+
+1. **Ron and Dracaena are sent to the infirmary early, over her protests**, because Dumbledore wants private words with Harry — canon's own machinery, which sends Ron off with Lockhart for exactly this reason. **He placates her by promising to send Harry along afterwards.** **It is what keeps the corridor empty**, and so it is what protects this scene's hardest must-keep: *nobody sees any of it.*
+2. **The office runs as canon.** Lucius bursts in; the accusation, the diary, Dobby, the sock. **He does not see his daughter, and he does not know she was down there** — what reached him is the reinstatement, governor business travelling through governors, none of whom know who went into the Chamber. **It is also the only state in which that scene works:** he is arrogant and in control until the sock, and a man who has just seen his daughter mangled by his own artefact cannot be that man.
+3. **He learns it was a Weasley there,** in the same quarter of an hour as the ruined diary and the lost elf, with no chance to react to any of it. **What he is managing is gratitude and anger at once** — his daughter went into that place and came out, the boy was down there with her, and the boy has also just destroyed his property, his proof and his house-spirit in one afternoon. **He calls it even**, which is a ledger closed by a man who would rather balance an account than feel two things about a twelve-year-old — **and it is why he declines to raise a hand to Harry** (beat 3 below).
+4. **Where Harry's aim comes from: Dumbledore.** In ours Harry never saw the diary placed (DIV-144), so he cannot work out the provenance himself. **Dumbledore insinuates rather than states** — an old school thing of Voldemort's surfaces, and Lucius Malfoy comes storming in about it — Harry picks it up, **and that is why the diary goes back wrapped in a sock.** Canon's trick, with a better reason for Harry to have aimed it. **It wants to be in this scene's `Must keep`, because without it the sock has no target.**
+5. **Snape tells him on his way out, and he goes to the infirmary.** The pretext is in the bible already: a dose of Narcissa's potion, which degrades within days and must change hands in person (DIV-030, DIV-031). **He gets about ten seconds in a corridor to complete the chain — my diary, my daughter — and then has to walk in and be a father who does not know why she is hurt.** A big hug, and thanking his lucky stars she was not chomped by a huge snake. **The relief is entirely genuine. He cannot say what it is relief from.**
+6. **Harry's delay is this scene.** Lucius leaves at beat 3 below, and everything after it — Dobby thinning, Harry understanding, Harry crying, Dobby changing his mind, *not master, friend*, the joke — happens before Harry goes anywhere. **By the time he reaches the infirmary, Lucius is long gone**, which is what keeps DIV-129's infirmary beat clean.
+7. **Narcissa is a non-issue.** Nobody has time to tell her, and it is the end of term: everyone is home within days.
+
+**She does not learn the diary was his, and not in B2.** She is not in the room when Harry names it, so **her father hugs her over an injury he caused while she has no idea** (Q-165).
+
 ## Beats
 
 1. The trick, as in canon: Harry returns the diary, Lucius finds a filthy Muggle sock wrapped round it, and flings the thing aside as rubbish. **Dobby catches it.** The agency is Dobby's; what Lucius supplies is indifference.
-2. **He is not throwing it at anyone.** No temper, no aim, no malice — a nobleman discarding something unclean, which is both less dramatic than canon and much worse. The whole charge against him is carelessness.
-3. **He knows what he has done, and he does not attack Harry.** Our Lucius does not brawl with a twelve-year-old; it is beneath him, and he has never needed to. What he does instead is stop at the end of the corridor and say something like *I hope you know what you have just done, Mr Potter*, and leave. Everyone knows a dismissed elf does away with itself (DIV-075). Harry has no idea what he has just been told, and neither has the reader, and both can come back to it.
+2. **He is not throwing it at anyone, and it never crosses his mind.** No temper, no aim, no malice — a nobleman discarding something unclean. **He knows the folk fact; everyone does** (DIV-075). But he knows it the way one knows a proverb, not the way one knows a safety rule, because nobody takes precautions around furniture. **Discarding is not handing:** the transfer needs the elf to take it, and Dobby is not a thing that catches. So the sock is litter until a hand closes on it — and the charge against him is not that he was reckless with an elf's life. **It is that he could not conceive of the elf as something with hands**, which is his signature exactly ([lucius-malfoy](../../characters/lucius-malfoy.md)).
+2a. **Which is why the trick is not idiotic.** Everybody in Britain knows clothes free an elf and nobody is ever careful, for the same reason. **It works because Harry is the only person in that corridor who treats Dobby as somebody who might reach out** — the plant is Harry's, the catch is Dobby's, and what Lucius supplies is not looking. The sock is the whole elf design in one object.
+3. **He sees it after, and he does not attack Harry.** For a second the man who has been arrogant and in control is neither: he has lost his proof, his property and his house-spirit inside a quarter of an hour, the last of it by his own hand. **He cannot say he made a mistake, so he makes it the boy's.** Our Lucius does not brawl with a twelve-year-old — it is beneath him, and he has never needed to — so what he does instead is stop at the end of the corridor and say something like *I hope you know what you have just done, Mr Potter*, and leave. **He is not wrong:** the accident was his, but the plant was Harry's and deliberate. Harry has no idea what he has just been told, and neither has the reader, and both can come back to it.
 4. Canon has Dobby blast Lucius down the corridor. **Cut** — there is no attack to answer, and nothing for him to defend.
 5. **Dobby starts to go.** Not at once and not dramatically: he thins. Harry has no idea what he is seeing. Dobby, joyful a minute ago, understands perfectly and is not distressed by it.
 6. Harry asks what's wrong. Dobby tells him, plainly and without self-pity, what happens to a dismissed elf. It is what they do. It is proper. **He is not asking for anything** — he already wants to go, and has done for a long time. A hearth-spirit kept by a household it cannot love has nothing to be, and he has been that for longer than he can account for ([house-elves](../../setting/house-elves.md)).
@@ -71,8 +86,9 @@ Then the elf keeps turning up alive, for years, and she is the only person in th
 
 ## Must keep
 
+- **Dumbledore supplies the insinuation**, or Harry has no way to aim the sock at all (DIV-148).
 - Harry never understands what he did, in this scene or afterwards.
-- Lucius discards the sock. He does not throw it at anyone and he does not raise a hand to Harry.
+- Lucius discards the sock. He does not throw it at anyone, **it never crosses his mind that Dobby could catch it**, and he does not raise a hand to Harry.
 - Dobby catches it himself. Canon's blasting is cut.
 - "I hope you know what you have just done, Mr Potter."
 - **Dobby wants to go, and is calm about it.** He is not begging and not bargaining.
@@ -82,7 +98,7 @@ Then the elf keeps turning up alive, for years, and she is the only person in th
 - The joke about waiting a long time for a big family. It is never kept.
 - He has never eaten before. The first meal is Molly's cooking, he cries over it, and Harry misses it.
 - He goes fast because he had already decided, years ago. Winky is the ordinary rate.
-- No witnesses.
+- No witnesses — **and the staging above is what buys that**: Dracaena and Ron are already in the infirmary (DIV-148).
 
 ## Open
 

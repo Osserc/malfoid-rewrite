@@ -160,6 +160,10 @@ What's the real grievance or truth, and where does it turn into Voldemort's ideo
 
 *Lead (author, draft):* power runs in magical lines, so Muggle-borns are weaker on average, though not worse witches → [society](../setting/society.md).
 
+***Answered in one word, and the word is* abdication** *(B2, DIV-140, DIV-151)*. Every lead above is **a grievance about the present**; the creed is the only thing in the bible that says what the purebloods were *for*. Salazar's version was a blood cult with a metaphysics — the spirits of actual people run in the ancient lineages, and casting etches the caster into the fabric of magic, so impure casting degrades it — and the point of honouring the line was **passing down grander things and improving it. Descent is a debt, not a credit.** The modern camp kept the exclusion and lost the content, which is the same shape as the elves (DIV-075) and is why **Lucius Malfoy does not know what his own creed was for.** The purists are not wrong about the decline; **they are cowards about it**, and the comparison that damns them is that Salazar failed, built something repulsive, and *dared*. Written out in [society](../setting/society.md) and in [dracaena-malfoy](../characters/dracaena-malfoy.md).
+
+**What is still owed here:** the modern doctrine — what the camp actually says in 1990s Britain, and what Lucius does with the creed in the longer run (DIV-152). The grievances above are its raw material; nobody has written the thing itself.
+
 ### Q-019 · Narcissa and Lucius (DIV-010)
 
 How their marriage works (the author has ideas), why Narcissa indulges the books, and what Lucius knows and when.
@@ -200,16 +204,6 @@ Canon Draco's attempts (the cursed necklace, the poisoned mead) are clumsy, whic
 
 *Candidate (author), to investigate later:* Hermione in Katie's place. Her return from St Mungo's in spring sends Dracaena to the Mirror (check: in canon, Katie's return is what sends Draco to the bathroom). There Harry accuses her of the necklace, and she answers "if only she'd died for real". It's a lie, the last step in making him hate her: the necklace was meant for Dumbledore. He's done with her, and attacks. It deepens her despair too: he's angry on behalf of another girl, one who's always around him. Costs: Hermione is gone for most of B6; her B7 kid gloves have to carry forgiving the girl whose necklace nearly killed her; B7 owes an apology and the truth about the lie (Q-063); with the mead, both of Harry's friends nearly die from her plot.
 
-### Q-024 · Harry's Horcrux
-
-It plays a bigger role than in canon, possibly in his hostility. Harry can be harsher than canon Harry. How exactly?
-
-*Partly answered:* it blocks resonance until the forest. In near-misses Dracaena is hurt by the stained soul she senses in him, without knowing what it is (DIV-021). Its part in his hostility is still open.
-
-*(draft)* It also gives him an edge in power, which he loses in the forest, when full resonance opens → [magic](../setting/magic.md).
-
-A first sign on the page: his B3 outburst at Dracaena, kept to show he can become unstable ([lap-pillow](../scenes/b3/lap-pillow.md)). In B4 he beats the Durmstrang challenger too aggressively (DIV-029).
-
 ### Q-025 · Planting the fake lead (DIV-018)
 
 How does she get the Ministry to send the Dementors to the lake? Floated so far:
@@ -242,6 +236,8 @@ The hard part. Across B1–B6 we have to orchestrate moments where resonance hap
 - **How and when she finds the rule.** A teacher might allude to it in passing (Flitwick, perhaps in B1) and point her to where to look. Flitwick runs the Duelling Club from B2 (DIV-028), a natural place for it.
 - **Hermione as a witness** during the school years, if needed. She can't resonate herself (DIV-021).
 - **The author's further hook** for the feud that makes the shared radicals possible.
+- **What the near-misses actually feel like is now settled** (DIV-147): **a parasite, not a stain.** Something in him stings, grabs, grasps and scratches at the moment she is closest to him — it answers her rather than merely being unpleasant to touch. **Still open here: who explains resonance in-universe**, so the rule is not one only the reader has. The parasite gives that conversation something concrete to be about.
+- **And B2 plants the seed without stating it** (DIV-129, DIV-146): the three-beat fight in the Chamber, where they fail as two people and win as one. **It must not be named.**
 
 ### Q-029 · Harry's wand (DIV-023)
 
@@ -601,6 +597,7 @@ Harry and Dracaena live at Malfoy Manor and Kreacher restores it. Open:
 - **What Kreacher keeps of Dobby.** One object, one thing he will not explain to the children. He is the only one who ever knew Dobby was dying, so the remembering is his. Without it the ending reads as Dobby's death being paid back.
 - **Lucius and Narcissa's place in it,** and how often they are at the Manor.
 - **How much of it is on the page** versus left to the reader.
+- **Why the apology waits until B7 at all** *(answered, DIV-154)*. Not an apology withheld: **an act unavailable.** Nothing she could do would have restored anything, until Shell Cottage handed her a debt she could execute.
 - **Post-story material.** Anything past the epilogue is *what might happen*, not canon, and has no home in the repo. Directories for post-epilogue episodes can be added later; not a priority. *Author's lean, for whenever that happens:* Dracaena campaigns for Hermione's method behind closed doors, in the rooms Hermione cannot get into (Q-100).
 
 ### Q-098 · Dracaena and the elf who should be dead (DIV-076, DIV-065)
@@ -608,6 +605,8 @@ Harry and Dracaena live at Malfoy Manor and Kreacher restores it. Open:
 She knows what dismissal does. So in B2 Potter did not steal her family's elf, he killed him — and by her own code that is both theft and cruelty, and under our rules she is right about the second.
 
 Then Dobby keeps turning up alive for years, and she is the only person in the world positioned to notice that this is impossible. Open: when she notices, what she makes of it, whether she ever asks him, and whether it is part of why she can bring herself to ask him a favour in summer 1995 (DIV-065).
+
+**The week is now built** *(DIV-129, DIV-146, DIV-149)*. She fights the basilisk at his side, saves his life, and tells the whole castle about it — **and in the same week he kills her family's elf.** The best and the worst thing Potter has ever done to her, in that order. Her own reckoning of what an apology is worth makes it worse rather than better: by her rules nothing is settled by being said, and **there is nothing he could do that would restore an elf** (DIV-154).
 
 **The "better master" scene** *(settled, unplaced)* · DIV-077. In B4, in the weeks after the Second Task, she tells Harry that providing for his own elf is his responsibility and that he had better be a better master at it — noblesse oblige, and the only advice anyone gives all year that would keep an elf alive. He has never used the word in his life: not master, friend (DIV-076). And she is lecturing him about an elf she believes he killed, which she cannot raise without admitting she cared, so the real subject of the scene is the thing neither of them says. Open: where exactly it sits, whether Hermione is in the room for it, and how it stops short of the question.
 
@@ -657,7 +656,7 @@ It is the whole political payload, and it cuts both ways on purpose.
 
 ### Q-101 · Dracaena, the Chamber, and her dead elf (DIV-076, Q-098)
 
-**Settled and upgraded 2026-11-25** · DIV-129. She is not a witness: **she kills the basilisk with him**, and he would have died without her. Put that together with the elf and the book hands her the best and the worst thing Potter has ever done to her in the same week — she saves his life and fights a monster at his side, and then learns he has carelessly killed her household's elf.
+**Settled and upgraded 2026-11-25** · DIV-129, **and again 2026-12-05** · DIV-146, DIV-149. She is not a witness: **she kills the basilisk with him**, and he would have died without her. **And she is down there because she spent seven months trying to prove he was the Heir of Slytherin**, which means the week that reverses her is one she built herself. Put that together with the elf and the book hands her the best and the worst thing Potter has ever done to her in the same week — she saves his life and fights a monster at his side, and then learns he has carelessly killed her household's elf.
 
 - **And it is worse for being shared.** Witnessing something magnificent can be admired from a distance. Having been *in* it with him, having been the one who worked out how to kill the thing, having dragged him up out of the dark — that is not admiration, it is a claim. Then the elf lands on top of it. Q-164, Q-165.
 - **It is B1 inverted, and that is the point.** B1 is her reaching for friendship, believing she has won, and discovering she has made it worse. B2 runs the same shape the other way: *Harry* is the one who does the damage, without meaning to and without knowing it. The series' two early turns mirror each other and neither of them is anyone's fault.
@@ -671,7 +670,7 @@ It is the whole political payload, and it cuts both ways on purpose.
 - **It is the second piece of the same case.** B3 already turns her against her father over Buckbeak — a creature in her care destroyed by him. Dobby is the first piece, planted a year earlier, and the two together are what she is actually weighing. Where exactly it lands in B3, and whether it is its own scene, is open.
 - **Nothing resolves.** To Harry the elf is free and happy; to her he is a year dead and standing in the corridor. The gap never closes, and she cannot ask about it without admitting she cared.
 
-Depends on what she is actually doing in B2, which is unplanned.
+**What she is doing in B2 is now planned** (DIV-146), so the only thing still waiting on the book is where in B3 the Dobby encounter sits.
 
 ### Q-110 · Can remorse mend what the Dark Arts crack? (DIV-080, Q-027)
 
@@ -869,14 +868,6 @@ Settled that he exists and what he is: **a sixth year in B4**, so Balthier and N
 - **He pairs with Balthier and Nola rather than competing with them** — same House, same year, same corridor, opposite answers — and gives [house-unity](../threads/house-unity.md) the pole it was missing (DIV-082, DIV-055).
 - **The Squad puts him next to Dracaena in B5.** She is in it as a toy to get Harry alone (DIV-013, Q-070), and she has to stand beside the boy who made POTTER STINKS and say nothing. What she does with that is worth a beat.
 
-### Q-130 · B2: who is the diary actually meant for? (DIV-030, DIV-076)
-
-**Parked by the author, for its own session.** Raised while settling why Lucius indulges his daughter: one child, no possibility of another, and a father whose every instinct is to put her somewhere nothing can reach her.
-
-The live possibility is that the diary goes to **Dracaena**, on purpose, and what that would mean about Lucius — whether he knows what it is, what he thinks he is buying, and how it sits beside a man driven by fear of losing her. It touches [the-sock](../scenes/b2/the-sock.md), DIV-076 and DIV-050, so nothing should be written that forecloses it.
-
-*Constraint added by DIV-120:* **Narcissa is now in the bookshop**, and she is the one who ends the row. The diary still reaches Ginny's cauldron and **how it gets there is deliberately unwritten** ([flourish-and-blotts](../scenes/b2/flourish-and-blotts.md)). Worth noting when this question is taken up: if the diary were meant for Dracaena, the moment his wife calls the family to order is exactly where a plan could go wrong — which is an opportunity, not an obstacle.
-
 ### Q-132 · Where the "all silent in here" line goes (DIV-095, DIV-089)
 
 The author's, and not yet placed. Dracaena brushes off the talk of Harry being unstable, says *here, let me check*, puts her ear to his temple as if listening, and reports that it is all quiet in there as usual.
@@ -901,6 +892,8 @@ If the Stunning Spell is about two centuries old, then before it there was no cl
 **Settled: after the Ball, never before.** The hospital wing in September lays the charge and she answers none of it — her ledger has no entry for amends, so she can only pay once she has decided she is allowed to want the thing she would be paying for ([dracaena-malfoy](../characters/dracaena-malfoy.md)). **Permission first, amends second.** Anything that has her mending in the autumn steals the balcony's question.
 
 Open: where in the window it sits, and what it looks like.
+
+**And the shape of it is now settled** *(DIV-154)*. **The only acceptable apology is restoration, and restoration has to be done rather than said.** Where restoration is impossible she substitutes a pledge — you cannot un-call someone a Mudblood, so **future conduct stands in for a remedy**, which is why the promise is about his friends rather than about the corridor. That is the same forward-facing shape as the hippogriff, and it is why *sorry* was never available to her here.
 
 - **The window** runs from the balcony (Christmas) to the end of the year. [the-little-basilisk](../scenes/b4/the-little-basilisk.md), three days after the Second Task, shows her catching "Mudblood" and turning it into "muffin head" — which works either as the promise already in force or as the quiet habit she formed in September, so it does not pin the date.
 - **Claude's lean: after the Second Task**, which is what seals the permission the Ball gave (🔒 DIV-005, [dracaena-malfoy](../characters/dracaena-malfoy.md)). She has been claimed in public by then and has nothing left to protect, which is the cheapest moment in the book for her to concede anything.
@@ -1020,17 +1013,30 @@ Working version: youngest of several and comfortably ignored, with the nagging a
 
 Open: where she is actually based, how the distance works given that Apparition is not casually transcontinental, and whether the research is what gets her to Bulgaria or Krum is.
 
-### Q-164 · How is Dracaena in the Chamber? (DIV-129)
+### Q-164 · Where the carrier is through the descent and the fight (DIV-129, DIV-145)
 
-**The largest hole in the B2 climax and the thing to settle first.** She has to be down there for reasons that survive scrutiny, arrive at a time that leaves the fight intact, and not require her to be told anything she could not know.
+**The first half is answered** *(DIV-146)*: Dracaena is down there because **she followed him**, off seven months of her own investigation, and she insists on coming. She arrives under her own steam, is told nothing she could not know, and is not the hostage — which is what frees the carrier to be the hostage.
 
-Also: **where Ginny is** through all of it, what she witnesses, and what she remembers afterwards.
+**What is still open is Ginny.** Where she is through the descent and the fight, what she witnesses, and what she remembers afterwards. It is not a small question: she is the one person in the room with a year of this in her, and the design has deliberately kept her year off the page (DIV-145), so whatever she sees down there is the first unmediated thing the reader gets of her.
 
-### Q-165 · What Dracaena takes out of the Chamber (DIV-129, DIV-076)
+Constraints it inherits: she cannot narrate her own year in the Chamber, because that is exactly canon's failure; **Ron carries her out**, because Dracaena has Harry and cannot take both (DIV-149); and the book has to decide whether she was conscious for any of it.
 
-She watches a book bleed and a boy come apart, and she has no category for any of it. Open: what she understands, what she tells Lucius — **who gave Ginny the diary** — and what the reader is allowed to know she knows. It is a [reveals](reveals.md) problem before it is a scene problem, and it reaches a long way: she is carrying an eyewitness account of a Horcrux dying, years before anybody has the word.
+### Q-165 · What Dracaena carries out of the Chamber, and who ever gets it (DIV-129, DIV-076)
 
-**And who knows she was there at all.** Dumbledore's version of the night, what the school is told, and what Lucius is told.
+**Largely answered, and what is left is placement.** She is carrying an eyewitness account of a Horcrux dying, years before anybody has the word.
+
+**Settled:**
+
+- **Who knows she was there: everyone** (DIV-149). The gloat is public, loud and immediate, Ron's late arrival corroborates it, and there is no secret version of the night to manage.
+- **What she takes out of it:** the creed, slowly and privately (DIV-151); a hatred of Voldemort that starts at twelve (DIV-153); and the knowledge that **phoenix tears answer basilisk venom**, because she was standing there for it.
+- **What she does *not* know is whose the diary was** (DIV-148). She is not in the room when Harry names it, so she comes out without it, **and her father hugs her over an injury he caused while she has no idea.** That stands for B2 and for a long time after.
+- **What she withholds, and what it costs:** the breeding remark never goes in a letter, to save face (DIV-130) — **the one detail she keeps back is the only one that would have told her father what he had done** (DIV-143).
+
+**Open:**
+
+- **Where she learns the diary was his.** The author's lean is B7, at Shell Cottage, when she is told what Horcruxes are and the question of which ones have already died resurfaces by itself — **possibly with Lucius in the room**, if the trio need him for the Manor. How anybody reacts is deliberately not drafted.
+- **What Harry does with having heard the breeding remark.** He was in the room. She knows he was. His silence would be a choice rather than an oversight (Q-183).
+- **What the castle is told about the night, and how wrecked the room is.**
 
 ### Q-167 · Dracaena's second hand (DIV-130)
 
@@ -1050,7 +1056,110 @@ She writes to her father in a drilled, flowery cursive a tutor put into her, and
 - **Still open:** whether Sectumsempra is ever allowed to read as the language turned inside out — the one person she ever touched, opened at a distance, by a spell neither of them knew. It may be better never stated.
 - **Still open:** whether anybody ever names the tell out loud. The rule is that nobody does and the reader assembles it; whether that holds for seven books, or whether Narcissa, Pansy or Hermione eventually gets the line.
 
+### Q-173 · What a Horcrux is, and why it can't be any random object (DIV-147, DIV-139)
+
+**Parked for its own session, and immaterial until then** *(author)*. DIV-147 rests on it and the B2 design does not need it settled, but it must not be contradicted in passing.
+
+- **The shape it needs:** a Horcrux is **a soul fragment in a vessel.** The splitting is the price; **the vessel is the craft**, which is why it cannot be any random object — the question canon never asks, and the reason Voldemort's choices look like vanity when they are specification.
+- **It has to provide for both cases:** **Nagini, a living vessel made on purpose**, and **Harry, an unprepared host taken by accident.** The dividing line is preparation, not substance.
+- **It prices the splinter.** If the vessel is the craft, what Voldemort did to himself seven times is worse than the books say, and the splinter wanting its own body is the proof: **the process does not make copies, it makes people** (DIV-141).
+- *One false lead, closed:* it has nothing to do with Lustrum. `setting/magic.md`'s *it burns the vessel and leaves the thing inside* is a consequence of Lustrum's **power gate** — the fire cannot consume magic stronger than the caster's — not an independent vessel/content law *(author's correction)*.
+- **Home when it is taken up:** [setting/magic.md](../setting/magic.md), as a `DIV`. It reaches Q-024, DIV-021, DIV-026, the forest and all seven Horcruxes.
+
+### Q-174 · The road to 1943, and whether Harry ever holds the diary (DIV-144, DIV-145)
+
+**Deliberately undecided** *(author)*. There is no need to choose now, and a better alternative may turn up during the work.
+
+- **In ours the carrier keeps the diary all year,** which removes canon's route to 1943 and Hagrid's framing.
+- **Canon's version buys less than it looks.** All it accomplishes is putting Harry in front of Riddle early; they discuss nothing of consequence, so the splinter comes away with no measure of him. **The real fork is whether ours wants Riddle to have taken Harry's measure before the Chamber.** If he has, the offer in June is aimed; if the Chamber is their first meeting, it is colder and lands blind. Either is defensible.
+- **Routes that do not need the diary** *(candidates, none chosen)*: **Hagrid as the monster expert** — all we need is a pretext to get them to the hut, and *the man who keeps monsters would know what this is* is one. **The annals** — an oblique reference to his expulsion, *this year*, which turns out to be the year the Chamber was first opened. **The trophy room award**, which carries his name. **Aragog** survives on either route.
+- **And it stays open because of what it is worth to somebody else: Ginny stealing it back.** Her one act of agency in canon's B2, sinister on a reread, and an instalment on the carrier's debt — **a scene where she does something, under her own steam, for her own reasons** (DIV-145). If it is kept, whether Harry goes back for the book once he connects the name is either a problem or Ginny's best scene, lying to his face, and it wants choosing rather than drifting.
+
+### Q-175 · Query-books, and the Valentine's burial (DIV-145)
+
+**Craft rather than spine, and it wants a session of its own. Nothing in it is decided,** and none of it changes the delivery or anything settled in B2.
+
+- **The rule, if it is taken:** a query-book recites out of its own contents — **no voice, nobody in there** — and **they are antiques that nobody makes any more**, which turns the category into one more piece of evidence for the decline (DIV-035, 🔒 DIV-008) rather than a convenience the world has lying about. A diary is a query-book for your own writing. **This one has a personality, which is not unheard of**: portraits do it, and the Marauder's Map insults Snape by name in four voices, so personality in an object is already canon.
+- **It must not try to make a talking book unremarkable.** The silence is already bought by Ginny's motive (DIV-145), and the strangeness we get back is free.
+- **What it buys:** Dracaena's objection moves to **taste** (DIV-070) — it does not surface information, it narrates it — and her verdict gets its authority back, because if the things are extinct **she is the only person in that corridor who has ever handled one.** *I like my school supplies quiet* survives as a sneer at the category.
+- **The burial.** Canon's Valentine's corridor already has a Malfoy picking this book up off the floor in public and mocking it in front of its carrier; ours makes the bag Ginny's, **and the scene that gave canon's Harry the mystery is the one that kills it.** She does not confiscate it — **she is no thief**, she assigns value (settled as characterisation regardless of what happens to this proposal). The escalation: you stole it → it answers → **it's even defective, that's why you have it.** *(Claude's hinge, if wanted: the question you put to one is **who wrote you**, and the answer is a name nobody in that corridor has heard in fifty years — spoken in public, in front of Harry, and worthless to everyone who hears it. And **the splinter fails her test on purpose**: by February he has been drinking her for months, and he buys immunity for the rest of the year with ten seconds of playing stupid.)*
+- **What it would cost Ginny:** humiliated in public over the one fine thing she has, so **she never shows it to anyone again** — the castle's blindness for four months caused rather than assumed. **The thing that comforts her that night is the book.**
+- **Also open:** the category as a whole (how rare, which houses hold any, whether the library keeps one); whether she writes in it herself; whether the valentine stays Ginny's; and the **Moody notebook** in B4/B5, which is where the author wants the idea to pay off — *a notebook that recites what Moody wrote returns CONSTANT VIGILANCE*, funnier and sadder as a dead man's handwriting than as a voice (DIV-103, DIV-106).
+
+### Q-176 · What the Manor raid yields, and what the Chamber's carcass is for (DIV-051, DIV-139, Q-064)
+
+**Parked.** It settles a chunk of B7 and the B2 design must not claim a fang trip it does not have: Q-064 says only *something in the Manor's Dark collection*, DIV-051 keeps the sword at Hogwarts, and **there is no fang trip in our B7.**
+
+Three jobs compete for two objects: **(a)** destroy the locket at the Manor; **(b)** supply Horcrux-killing means for the rest of B7; **(c)** **validate the theory of what is in Harry** (DIV-147).
+
+- **The fang trip was already on the way out when the Manor raid came in, and the two cannot both be free** *(author)*. If the raid yields nothing it reads as a contrivance to get Dracaena into the gang; if it yields the means, we need not commit to Ron reproducing a snake noise from memory.
+- **But the carcass may have a better job than being a cache.** If Harry walks into the forest on a theory rather than on Dumbledore's instruction, somebody has to have built the theory — and **the only other soul-engine in Britain is lying in a basement at Hogwarts.** The parasite rule is the hypothesis; the basilisk is the specimen. **B2's chamber is what makes B7's forest survivable**, and the one person alive who has been down there is the Malfoy girl. *Risks:* it gives Hermione a second archive-and-method plot alongside Q-100, and it needs the Chamber re-opened.
+- **b and c are not the same use of the corpse.** A cache and a specimen can coexist, but only if somebody goes back down, which reopens what removing the fang trip was meant to close.
+- **And whoever reopens it is a character decision.** Canon has Ron reproduce a noise from memory; **ours has the girl with the ear** (DIV-011, DIV-109), who was standing next to him at the basin.
+
+### Q-177 · What Lucius thinks the diary was, and the double loss in June (DIV-143, DIV-141)
+
+**Parked.** Two linked questions about the same man.
+
+- **What he thinks it is, finally** — and **whether he ever learns he spent eleven years taking orders from a copy of a sixteen-year-old, and worse, from a *rival* of the man he feared.** The humiliation shape is available and matches learning about Dobby from Hermione Granger (DIV-076, DIV-075).
+- **The double loss in June.** The diary coming back ruined is not a lost artefact but **his proof destroyed and a failure to explain**, in the same corridor and the same five minutes as the house-spirit he does not know he lost (DIV-076, DIV-148). **What it arms depends on what B5 does with him**, which may change.
+
+### Q-178 · B2's theme and logline (DIV-142, DIV-146)
+
+**Deferred on purpose** *(author)*: **not yet.** *"Birth is a debt, not a credit"* — Claude's offer — is neither accepted nor struck, and waits until there is more meat. **This is all bones for now.**
+
+What the book does have is an **axis**: *Harry's isolation from the castle* ([books/b2/outline.md](../books/b2/outline.md), DIV-142). Both [core/themes.md](../core/themes.md) and the outline keep the theme line open until this is taken up.
+
+### Q-179 · How Dracaena's investigation actually takes shape (DIV-146)
+
+**Deliberately not built** *(author)*, and a separate conversation. DIV-146 settles what she is watching, when it starts, who informs her, why she tells nobody and how it ends at the basin. **What it does not do is lay out the seven months** — what she tries, what she writes down, what she gets wrong, and how a twelve-year-old with no idea what she is doing builds a case out of Halloween and a Parselmouth.
+
+The constraint it inherits: **she starts from nothing**, so whatever it looks like has to be something she builds badly, and the reader has to be able to see both that it is clever and that it is twelve.
+
+### Q-180 · What no love lost between the Malfoys and Voldemort buys the spy story (DIV-153, DIV-013, DIV-040)
+
+**Parked by the author for its own session.** Dracaena has despised the Dark Lord since she was twelve and her father serves him purely out of fear (DIV-143), which means that when Lucius invents *keeping tabs on Potter* at the end of B4 neither of them believes a word of the cause they are performing for. There are further ideas here about what that is worth to B5 and B6; none of them is drafted.
+
+### Q-181 · Luna, afterwards (DIV-146, DIV-145)
+
+**How much Luna understands afterwards, and whether the arrangement survives into B3.** She spends B2 reporting a possession nobody credits to a listener who is mining for something else — and she is the only person in the castle who was right.
+
+- **What is settled:** she is coaxed, she takes the arrangement for friendship, Dracaena treats her as an asset and calls her *her goon*, she tries out the weird gifts in private when she thinks nobody is looking (DIV-010's engine again), and she gives something back — absurdly expensive, meaningless to Luna, **who keeps the wrapping.**
+- **The one anomaly the informants can report** is that she is strangely friendly to Loony Lovegood. Nobody in that circle is equipped to know what it means, her father included.
+- **Open:** whether Luna ever works out what her reports were, whether anybody tells her, and what B3 does with her (candidate: the Buckbeak night's legwork). Also whether she and Colin Creevey want character files of their own.
+
+### Q-182 · Is Dracaena ever credited with the investigation? (DIV-146, DIV-149)
+
+She works out that Harry is the Heir, is wrong, and is standing at the basin when the wall opens anyway. **The gloat covers the Chamber and says nothing about the seven months before it** (DIV-149) — so: does the castle ever learn she worked it out, or only that she was down there? Does Harry? Does anybody ever point out that the one person who prosecuted him all year is the one who went down with him?
+
+### Q-183 · Where the September 1993 discovery sits, and whether the reading beat is a scene (DIV-152)
+
+Two loose ends on the books chain.
+
+- **Where exactly the discovery sits** between Hermione's birthday on 19 September and the remedial Boggart, which is the far wall of the spiteful stretch (DIV-017).
+- **Whether the reading-with-Lucius beat is a scene or a reference.** The author's lean is that a reference may be enough.
+- **And one nobody has asked** *(Claude)*: **Harry was in the room when Riddle called her breeding stock.** He heard it, she knows he heard it, and **he is the only other person alive who has it.** Given DIV-095 has him tell her to her face that what she did was hideous, his silence here would be a **choice**, not an oversight. *(It also quietly shapes the B2 infirmary: they are both carefully discussing the part that is not the humiliation.)* Tracked here and at Q-165.
+
 ## Answered
+
+### Q-024 · Harry's Horcrux — **answered**
+
+**It is a parasite, not just a Horcrux** · DIV-147. The fragment has no vessel of its own, so it is stuck to him and rides him: **as long as the host is alive, so is the parasite.** That answers all three halves of the question at once.
+
+- **Why basilisk venom in B2 does not destroy it:** the venom takes the vessel, and there isn't one to take — it cannot reach the fragment without annihilating Harry first, which is exactly what the transfer was for and exactly what Fawkes stopped (DIV-142).
+- **Why he is harsher than canon's Harry, and where the edge in power comes from:** a parasite draws on its host. He loses it in the forest, which is also why full resonance only opens afterwards (DIV-021, DIV-026).
+- **What Dracaena senses in the near-misses:** not a stain but **a thing that answers** — it stings, grabs, grasps and scratches at the moment she is closest to him. DIV-021 is amended accordingly.
+- **Still on the page as before:** the B3 outburst ([lap-pillow](../scenes/b3/lap-pillow.md)) and the Durmstrang challenger (DIV-029).
+- **The rule underneath it — what a Horcrux is — is parked** at Q-173, and DIV-147 is written so as not to need it yet.
+
+### Q-130 · B2: who is the diary actually meant for? — **answered: nobody in particular**
+
+**Not Dracaena, and the branch is closed** · DIV-144, DIV-145. Lucius plants the diary in the second-hand stacks at Flourish & Blotts before the row, unhurried and unobserved, and **never learns who picked it up.** Molly Weasley buys a bundle; Ginny Weasley ends up with it.
+
+- **The errand had to be blind, cheap and deniable** for this man to discharge it without ceasing to be this man, and *blind* is the test that does the work: if he knew which child, he could stop the attacks with a word, and not doing so would be indefensible.
+- **So he chooses a class, not a person.** The used bin is where poor families shop, and **he is being cruel to a category** — which puts the creed as practised inside the book's inciting incident (DIV-140).
+- **And the splinter does not mind,** because the carrier is a battery and a battery has no identity requirement: it specifies a filter — a child who will keep a found thing and tell nobody — rather than a name (DIV-142).
+- **What the question was actually protecting** — that nothing be written which forecloses the Dracaena branch — is now moot. The constraint DIV-120 added, that Narcissa ends the row, is satisfied by the plant happening before the row and having nothing to do with it.
 
 ### Q-169 · Can Harry ever raise the wall again? — **answered**
 

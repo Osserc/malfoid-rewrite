@@ -16,6 +16,10 @@ Design still open (Q-015): which radicals exist, how they combine, what incantat
 
 Time-Turners do not exist. Whether any other time magic exists: Q-004.
 
+## Soul-moving, and the Chamber *(settled)* · DIV-139
+
+**Salazar Slytherin built a way to move a soul whole from one body to the next, and basilisk venom is the mechanism.** Primed and circulating in a living host it corrodes and annihilates the occupant and infuses another in its place — so **destroying a Horcrux is the same property seen from the other end**, and canon's rule needs no change. **The lock is the creature, not the venom:** a new vessel means hatching and bonding a basilisk yourself, from nothing, with no instructions, and nobody has repeated it in a thousand years. Full entry, including what became of him: [chamber-of-secrets](chamber-of-secrets.md).
+
 ## Painted life *(settled)* · DIV-072
 
 Canon's portraits are unchanged: echoes with manners, not people. The one exception is the extinct Dessendre line, whose ancestral gift made paintings that were genuinely alive. Written out in [painted-life](painted-life.md).
@@ -186,14 +190,27 @@ A wand resonates when two people wield it in total sync, and their magic becomes
 - **Sync.** Both draw the same radicals at the same instant, with no leader. That's almost impossible between two people. Harry and Dracaena can do it because of years of feuding and duelling, spent learning each other's every move, much of it at the Duelling Club (DIV-028).
 - **Volatile.** No instant win. The state shows cracks, but it holds.
 - **Occlumency.** In resonance, Dracaena wraps Harry's mind in hers. Voldemort's Legilimency finds nothing but her love for Harry.
-- **The stained soul.** Until the forest, Harry's Horcrux blocks it. They come close a few times, and each time she's hurt by the stained, mutilated soul she senses in him, without either of them knowing what it is. Full resonance only becomes possible once the Killing Curse in the forest destroys that fragment.
+- **The parasite.** Until the forest, the fragment in Harry blocks it. They come close a few times, and each time she is hurt by what she senses in him, without either of them knowing what it is — **and it is not a stain, it is a thing that answers** (DIV-147, below). Full resonance only becomes possible once the Killing Curse in the forest destroys the host, and therefore the fragment.
 - *(draft)* **The stolen edge.** By her line, Dracaena is the more powerful ([society](society.md)). Harry evens it with instinct (DIV-028) and with the piece of Voldemort in him, which gives him an edge (how: Q-027). The irony: part of his power comes from his enemy, and it's the same piece that hurts her in the near-misses. In the forest he loses it. Alone he's weaker, but full resonance opens, and together they come out more powerful than ever.
 - **How it builds** across the books is kept vague until a dedicated session (Q-028). So far: a first flicker at the B3 lake (DIV-018), and one wand in two hands in the final duel (🔒 DIV-006).
 - **Nobody knows.** In school no one knows what resonance is. Dracaena works out the rule herself, by research, and tells no one.
 - **Never disarmed.** When they're together they're each other's strength. Harry doesn't need a wand of his own, because hers is theirs.
-- *(draft)* **The link.** Drawing the same radicals with no leader opens a link between the two minds. The link is what multiplies their power, what lets her extend her Occlumency over him, what brings her into contact with the stained soul, and what can crack.
+- *(draft)* **The link.** Drawing the same radicals with no leader opens a link between the two minds. The link is what multiplies their power, what lets her extend her Occlumency over him, what brings her into contact with the parasite, and what can crack.
 
 Where the near-misses happen across B1–B6, and how she finds the rule: Q-028.
+
+### What is in Harry is a parasite *(draft)* · DIV-147
+
+**A Horcrux is a soul in a vessel, and basilisk venom takes the vessel. The fragment in Harry has no vessel of its own — it is stuck to him, like a parasite.** As long as the host is alive, so is the parasite, and the venom cannot reach it without annihilating Harry first.
+
+- **Which is why B2 does not destroy it.** The venom goes into his shoulder in the Chamber and circulates for several minutes, and the thing it would have had to kill first is Harry — **which is precisely what the transfer was for, and precisely what Fawkes stopped** ([chamber-of-secrets](chamber-of-secrets.md), DIV-139, DIV-142).
+- **So he is not a Horcrux but a Horcrux's failure mode.** The dividing line is **preparation, not substance.** Nagini is a living vessel made on purpose; Harry is an unprepared host taken in a rebound with no craft in it at all. *(Available: that may be the whole reason his rides instead of sitting housed — there was no craft, so it never settled.)*
+- **It mechanises the forest.** The host dies, so the parasite dies (DIV-021, DIV-026). What was a rule we asserted becomes a consequence of what the thing is.
+- **And it is where his edge comes from.** A parasite draws on its host: the extra power, the shorter temper, and the loss of both in the forest are one fact rather than three drafts (Q-024, answered).
+- **What she touches in the near-misses.** Something that **stings, grabs, grasps and scratches** at the moment she is closest to him. **A stain is damage she is sensing; a parasite answers her.**
+- **The irony.** The splinter was about to destroy one of his own original's Horcruxes and had no idea — and **the bird Dumbledore sent to save Harry is the reason it survives to be destroyed properly five books later.**
+- **The care it needs:** two infusions into one boy is either the series' best rhyme or a muddle. **One is an accident nobody can detect; the other is a deliberate attempt the whole room watches fail.** Keep them apart.
+- **The rule underneath — what a Horcrux is, and why it cannot be any random object — is parked** (Q-173) and is immaterial until then.
 
 ### The veela charm *(settled)* · DIV-037
 
@@ -216,7 +233,7 @@ From B7, Harry Apparates Dracaena by dancing with her. She can't Apparate ([appa
 - **The sound.** A *swoosh*, not canon's crack: the tell that his technique is different. On his own, Harry still cracks.
 - **No wand.** Apparition takes none, so his hands are free for her.
 - **A feat.** Chaining Apparitions on the beat, both of them, without a Splinch, is very hard. Ron and Hermione doubt many wizards alive could do it.
-- **Not resonance.** It's all in Harry's mind: he casts alone and leads. There's no shared wand and no link between them, so the stained soul never comes into it and it doesn't hurt her (see *Resonance* above).
+- **Not resonance.** It's all in Harry's mind: he casts alone and leads. There's no shared wand and no link between them, so the parasite never comes into it and it doesn't hurt her (see *Resonance* above, and DIV-147).
 
 ## Brooms amplify the rider *(settled)* · DIV-068
 
