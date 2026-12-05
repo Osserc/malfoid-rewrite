@@ -413,7 +413,7 @@ The application, and the thing the proposal is actually for: **a public scene in
 
 ### What it would cost Ginny
 
-She is humiliated in public over the only thing she owns that nobody wore first, and **she never shows it to anyone again** — so the castle's blindness for the remaining four months is caused by the scene rather than assumed. The thing that comforts her that night is the book. **The scene in which the diary is dismissed is the scene in which it finishes closing on her.**
+She is humiliated in public over the one fine thing she has, and **she never shows it to anyone again** — so the castle's blindness for the remaining four months is caused by the scene rather than assumed. The thing that comforts her that night is the book. **The scene in which the diary is dismissed is the scene in which it finishes closing on her.**
 
 ### Open
 

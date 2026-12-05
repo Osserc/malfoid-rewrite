@@ -13,7 +13,7 @@ status: draft
 - **Want:** *(draft)* somebody of her own. Six brothers, a crush she cannot say out loud, and one friend.
 - **Need:** _open_
 - **Wound / fear:** _open_
-- **Lie she believes:** *(draft)* that the book is the only thing she owns that nobody wore first, and that telling anyone about it will take it away.
+- **Lie she believes:** *(draft)* that a thing that fine, come to her by accident, is allowed to be hers — and that saying it out loud will give it back.
 
 ## Why she has the diary *(settled)* · DIV-145
 
@@ -28,7 +28,7 @@ status: draft
 
 - **Her silence is not secretiveness. It is a twelve-year-old protecting a small theft she did not commit,** from parents whose decency she has correctly assessed.
 - **And that motive answers canon's worst implausibility** — a child writes in a book, the book writes back, and she does not run to a teacher. **It is the theft that buys the silence, not the ordinariness of the object.** The strangeness is free: she has no reference for what a magical object is supposed to be able to do, and the adults who would are precisely the ones she cannot tell.
-- **The Valentine's corridor finishes the job** (Q-175). She is humiliated in public over the only thing she owns that nobody wore first, and **she never shows it to anyone again** — so the castle's blindness for the remaining four months is caused by a scene rather than assumed. **The thing that comforts her that night is the book.**
+- **The Valentine's corridor finishes the job** (Q-175). She is humiliated in public over the one fine thing she has, and **she never shows it to anyone again** — so the castle's blindness for the remaining four months is caused by a scene rather than assumed. **The thing that comforts her that night is the book.**
 
 ## How her year reaches the page *(draft)* · DIV-145
 
