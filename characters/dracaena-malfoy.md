@@ -6,7 +6,7 @@ status: draft
 
 **Role:** Harry's rival and his tsundere love interest. 🔒 DIV-001
 **Canon baseline:** Draco Malfoy. Anything not overridden follows canon Draco, adjusted for the knock-on effects of her being a daughter (Q-001).
-**Changes from canon:** DIV-001, DIV-003–006, DIV-009–018, DIV-020–023, DIV-027–032, DIV-038–041, DIV-043, DIV-045–047, DIV-049, DIV-052, DIV-054, DIV-058–061, DIV-064, DIV-065, DIV-069–071, DIV-095, DIV-109, DIV-130, DIV-131
+**Changes from canon:** DIV-001, DIV-003–006, DIV-009–018, DIV-020–023, DIV-027–032, DIV-038–041, DIV-043, DIV-045–047, DIV-049, DIV-052, DIV-054, DIV-058–061, DIV-064, DIV-065, DIV-069–071, DIV-095, DIV-109, DIV-130, DIV-131, DIV-146, DIV-150, DIV-151, DIV-153, DIV-154
 
 ## Core
 
@@ -44,6 +44,68 @@ She can work any room she chooses. It was trained into her from the cradle and i
 - **And she writes both knowing both will read both.** Narcissa shows Lucius her letters as a matter of course and Dracaena counts on it, which makes the warm version **how she tells her father the things she cannot tell him directly.** It is the same engine as the compliment and the scarf: she wants to say the thing, so she finds terms on which she is allowed to say it (*The tsundere engine*).
 - **What her father lacks is not information.** He reads both letters and has accurate reports from her circle besides, and still gets it wrong; her mother reads the same words and sees what they are. **The informants change nothing either,** and she knows about them and does not care ([lucius-malfoy](lucius-malfoy.md)).
 - **First on the page in B2,** where the glue demonstration is told four times in one evening and no two versions match.
+
+## B2: the prosecution of Harry Potter *(settled)* · DIV-146
+
+**She spends her second year running her own investigation into Harry Potter, convinced he is the Heir of Slytherin — and that is how she comes to be in the Chamber** (Q-164). It is the year's job finally on the page: her stated business in B2 is to prove to herself he was never special (*What the hurdle actually is*), and **the investigation is the competition, moved off the piste and into the plot.**
+
+### She starts it herself, by accident, showing off
+
+**Ours keeps canon's conjured snake at Lockhart's session, and Dracaena casts it** (DIV-028, [pansies-and-glue](../sketches/b2/pansies-and-glue.md)). It is what makes Harry reveal Parseltongue and turns the castle on him. **She is the direct cause, and then spends the year prosecuting him for it.**
+
+- **The inversion is the point.** She is not doing Riddle's work for him, because it is not actually good for him: the castle turning on Harry is Riddle's best instrument and it works perfectly — **and the same moment that fires it is the moment that attaches to Harry the one person who will not leave.** He is isolated by the thing that produces his only companion, **and it is why he survives at all** (DIV-142).
+- **The girl who follows him down there follows him because of a snake she conjured showing off at a duelling club. Neither she nor Riddle ever knows.**
+
+### Two stages, both canon-sourced
+
+| When | What | What it does |
+|---|---|---|
+| **Halloween** | Mrs Norris, the message, **Harry found at the scene** | **It starts here.** Target and motive in the same minute: he did it, and she does not know why |
+| **December** | Parseltongue at the Duelling Club | **Confirmation, and a mechanism.** *One more clue* presupposes the six weeks of prosecution before it |
+
+**So it is *from Halloween*, never *all year*.** She is in the crowd within a minute of Harry being found under the message and makes the obvious connection; what she lacks is **why**, and that is what the investigation is for. **And she starts from nothing**, with no prior habit to draw on, so the investigation is something she **builds** — badly, over seven months, by a twelve-year-old with no idea what she is doing (Q-179).
+
+### What she is actually watching
+
+**Not a room. Two boys.**
+
+- **The flying car triggers nothing.** It is a public fact about those two that the whole castle acquires on 1 September and files. **Until Halloween she has no reason to tail anybody.**
+- **The Anglia comes back later.** It comes out of the Forest on the night Harry and Ron are genuinely unaccounted for — by then she is tailing them, **so losing them costs her something, and she sees it come out.** That is proof her quarries are up to something, which is all she needs. **It also rescues Luna's lights by moving them:** they become evidence only once she has a frame to fit them into. **Luna right, Dracaena right, both wrong**, and neither is ever told.
+- **The Polyjuice stays.** Canon brews it in the out-of-order lavatory with her as its target, so the bathroom is where the surveillance ends up without anybody staking it out for months. **She is not lurking in a lavatory; she is running surveillance on two boys who keep handing her reasons to.**
+- **And she may be the one who finds the last message.** The investigation pays off at the one moment it matters: she already has the habit of knowing where they are, and **she springs.** Better than tailing him to the door — **she is not following Harry, she is hunting for him**, and she catches him at the basin.
+
+### The informant
+
+**Luna Lovegood, coaxed.** A first year in 1992, Ginny's yearmate and a rumours magnet. Dracaena treats her as an asset; **Luna takes the arrangement for friendship.**
+
+- **She is the one person in the castle who reports what she saw rather than what makes sense:** the carrier walking the corridors at night, feathers, hours unaccounted for. Nobody credits it, because it is Luna.
+- **Dracaena is the only listener, and she listens for the wrong thing.** She is mining for Potter, and the carrier does not register as a person whose involvement counts — **the same blind spot the bible already flags for B3, two books early and with a worse bill.**
+- **It is a charge against her that B2 leaves unpaid.** She had what she needed months earlier and never looked. **It is not an alibi for the adults**, who are answered for on their own terms (DIV-142).
+- **The one anomaly her father's informants can report** is that she is strangely friendly to Loony Lovegood. Nobody in that circle is equipped to know what it means. **Her account is that the girl is her goon**, which is what she believes — and **she tries out the weird gifts when she thinks nobody is looking** (DIV-010's engine again), and gives something back, absurdly expensive and meaningless to Luna, **who keeps the wrapping.** What becomes of it: Q-181.
+
+### Why she tells nobody, and why that is structural
+
+**She reports her victories and nothing else** (DIV-130). The strange business in the castle goes in the letters — petrifications, the writing, the panic. **What she withholds is her own part in it.**
+
+- **Her reason is vanity, not calculation.** She says nothing because **she wants it to be a surprise when she cracks it.** The structural necessity below is real and she is not acting on it: she is saving the ending.
+- **It is not a preference; telling him breaks the bible.** Lucius is a school governor whose entire motive is her safety (DIV-030). Told his daughter is personally hunting the Heir while pupils are being petrified, **he acts** — and all the more once he knows what he posted. **Her silence is load-bearing.**
+- **What he gets instead is a year of Potter-shaped triumphs,** which he reads as a feud — DIV-130's thesis exactly. **Both Malfoys spend B2 keeping the same boy out of a letter**, and his failure to do it is the hinge of the year (DIV-143).
+- **The informants are no hole in it.** Her obsession is indistinguishable from her baseline, so *she will not stop going on about Potter* is the same sentence Nott and Parkinson have sent every month since 1991. **And she says it herself, to their faces: it is all opponent research** — true, and the laundering engine running in plain sight (DIV-009).
+
+### The descent
+
+She finds him in the out-of-order lavatory as he speaks Parseltongue at the basin, the wall gives, and she steps out triumphant. ***I knew it.*** He explains what is actually going on; **she refuses to be sent away and insists on going down.** No power on earth will make her pass up Salazar Slytherin's own lair.
+
+- ***"Sure, you can come if you shut up and hurry."*** **He does not consent; he concedes** — arguing with her costs more seconds than bringing her, and the carrier is already down there. That keeps him from reading as reckless and leaves her agency intact.
+- **She had an argument prepared and is denied it, and sulks.** She enjoys arguing, and he has just taken the fight away by agreeing. **It inverts [the-walkout](../scenes/b2/the-walkout.md) inside one book:** there *she* concedes instantly and never registers that a person stated a preference in front of her; here *he* concedes instantly and she minds enormously.
+- **And it is the first thing anyone ever hands her with no contest attached** — the lap-pillow effect in miniature, a year early. Nothing to launder, so she cannot enjoy it.
+- **Four go down**, and Ron and Lockhart change nothing, because **she does not register rooms that have Harry in them** (DIV-109, DIV-125, [the-only-two-of-us](../scenes/b5/the-only-two-of-us.md)). What it is instead is ammunition, and a comic register the chapter does not otherwise have.
+
+### And catching him proves the opposite of what she set out to prove
+
+The Heir of Slytherin is not a fraud; **he is the most special person in the castle and the inheritor of her own house's founder.** She needs him to be nothing or to be great **and cannot tolerate the middle** — because *great* is the one verdict that makes wanting him allowable. It is the Madam Malkin's laundering performed on a person instead of a story (DIV-009). **So *I knew it* is triumph and relief in the same breath,** and the reader can see the second one while she cannot.
+
+**Closed, and not to be reopened:** she is not the carrier. Tried and rejected — neither she nor Harry can be possessed without tainting everything downstream, and the investigator-who-is-unknowingly-investigating-herself cannot coexist with her being the fighter in the Chamber.
 
 ## Taste · DIV-070
 
@@ -174,8 +236,8 @@ The morning after the Third Task, Harry says he should have pulled out of the To
 |---|---|
 | B1 | She wants him, because at Madam Malkin's he did not see *a Malfoy*, he saw something wondrous (DIV-009) |
 | B1 | Then she is spurned, and she cannot bear it: she thought she had found something she had never seen before, and he brushed her aside |
-| B2 | So she sets out to prove to herself he was never special. That is what the competition is for |
-| B3 | She no longer knows where to stand. She has watched him kill a basilisk, so he *is* special — and she keeps the rivalry up because it is the only footing she has. Then Buckbeak, and the first time she acts against her father (🔒 DIV-003) |
+| B2 | So she sets out to prove to herself he was never special. That is what the competition is for — **and in B2 it is a year-long prosecution rather than a rivalry: she is certain he is the Heir of Slytherin and spends seven months trying to prove it** (DIV-146) |
+| B3 | She no longer knows where to stand. She **helped** him kill a basilisk, so he *is* special — and catching him proved the opposite of what she set out to prove (DIV-146) — and she keeps the rivalry up because it is the only footing she has. Then Buckbeak, and the first time she acts against her father (🔒 DIV-003) |
 | B3, end | She has proved she can act on her own verdict against the family script (DIV-013) — autonomy, not courage, since she was never afraid of him. And she knows he is exactly the prince she thought he was. **And now she feels unworthy of him**, and is sure she has lost him to Hermione Granger, who is always at his side (DIV-041) |
 | B4 | Working out that she is allowed to love him for real. She asks him outright, on the balcony at the Ball: *am I allowed to dream, Harry? Someone like me?* (DIV-095) |
 
@@ -191,7 +253,7 @@ The morning after the Third Task, Harry says he should have pulled out of the To
 - **It runs in both directions,** which is what saves her. A debt of honour has to be repaid exactly as an insult does, which is the noblesse oblige behind Buckbeak (🔒 DIV-003, Q-005) and the whole of why Shell Cottage works: Hermione's sealing spell saves her mother's medicine, and the debt is what finally gets her to make amends for B6. **That is not a change of heart. It is bookkeeping**, and it is the only route by which someone like her ever gets there (Q-096). **The personhood question was settled at fifteen, in the DA** (DIV-138); what B7 settles is the apology she has owed since.
 - **It is why she takes Hermione's accusation seriously** rather than laughing it off (DIV-041, DIV-095). Being told she is nasty and vile is not a slight to be filed; it is a verdict she privately agrees with. The part she disputes is only the ownership of Harry.
 - **And it is why Cho has a miserable B5** (DIV-041). Not jealousy and not defence — she has already won and knows it. An affront was offered and the ledger does not care that it failed.
-- **There is no entry for amends,** and that is the most useful thing about it. Paying back and repaying both have something coming the other way; conceding you were wrong and offering nothing but the concession is not a transaction she has a form for. So when Harry tells her in September that what she did was hideous, she can neither argue with it nor do anything about it. **She stews.** She would like to be open with him and cannot make herself do the work, because what would it buy — it would not undo the corridor, and in her own accounting she would be humiliating herself for no gain (DIV-095).
+- **There is no entry for amends,** and that is the most useful thing about it. **What she has instead of apology is restoration** (DIV-154, above). Paying back and repaying both have something coming the other way; conceding you were wrong and offering nothing but the concession is not a transaction she has a form for. So when Harry tells her in September that what she did was hideous, she can neither argue with it nor do anything about it. **She stews.** She would like to be open with him and cannot make herself do the work, because what would it buy — it would not undo the corridor, and in her own accounting she would be humiliating herself for no gain (DIV-095).
   - **Which fixes the order of B4, and the order is not negotiable.** She can only afford to pay once she has decided she is allowed to want the thing she would be paying for. **Permission first, amends second** — the balcony, and then the promise about his friends (Q-135). Anything that has her mending before Christmas steals the question she asks there.
 - **The one person outside the system is Harry**, and she does not notice that either. He has been refusing her, beating her and embarrassing her since they were eleven, and none of it is ever entered.
 
@@ -232,9 +294,68 @@ Open: how the balance shifts in B6–B7, and what keeps her a person rather than
 
 - **She aims it at exactly one person.** Pansy, Millicent, Daphne, Crabbe and Goyle get words and management and never a hand. Harry gets hands constantly. **It is a tell the reader can run in any scene with the two of them in it,** years before Harry can, and nobody in the books ever says it out loud (Q-168).
 - **Why it has to be engineered.** She wanted to be his friend, she was spurned on the train, and a scorned Malfoy cannot simply go back and ask again (*What the hurdle actually is*). So she builds reasons to be near him that a scorned Malfoy is allowed to have. In B1 she keeps putting a hand out while fishing for an apology, which makes everything worse; in B2 she takes on the rival's part completely, and from there she is too committed to the bit to get out of it. **None of it is conscious.** It is simply what she has roped herself into, and from the inside it feels like the natural way to behave, which is where the whole conflict lives.
-- **Early on there is no touch without a pretext of cruelty** *(settled)*. In the B2 infirmary every contact is also an injury — a prod every twenty feet down a corridor, a stick jammed between his teeth, fingers pressed hard into the shoulder she dislocated — and the injury is what makes the contact allowable. **The wanting is mixed into the tormenting so thoroughly that she could not separate them either,** which is the truth of her at twelve rather than a dodge.
-- **The pretexts thin out, and are gone by B4.** B3's lap pillow is the first with no cruelty left in it, which is exactly why it frightens her ([lap-pillow](../scenes/b3/lap-pillow.md)). **After the Yule Ball they are simply comfortable** (🔒 DIV-004): the tie and the bite in the Great Hall, the small kisses that undo them, and the walk back to the castle under one blanket after the Second Task, in front of everybody ([the-little-basilisk](../scenes/b4/the-little-basilisk.md)). B5's arm round the waist is not a first; it is the habit at rest, and what is notable about it is that it is **his** ([the-only-two-of-us](../scenes/b5/the-only-two-of-us.md)).
+- **What shape it takes depends on whether she is composed** *(settled)*. Playing the rival, the only register available is cruelty, so in the B2 infirmary every contact is also an injury — a prod every twenty feet down a corridor, a stick jammed between his teeth, fingers pressed hard into the shoulder she dislocated. **Feeling running high, the role drops and what comes out takes whatever shape the situation allows** — which in the Chamber, an hour after a basilisk, is a hug with no reserve in it at all. **Same event, different situation, different shape:** full entry at *How her composure runs*, above.
+- **B3's lap pillow is the threshold because it is the first time she touches him while composed** — the role fully available, and she declines to use it — which is exactly why it frightens her: there is no excitement to blame it on ([lap-pillow](../scenes/b3/lap-pillow.md)). **By B4 nothing needs a pretext.** **After the Yule Ball they are simply comfortable** (🔒 DIV-004): the tie and the bite in the Great Hall, the small kisses that undo them, and the walk back to the castle under one blanket after the Second Task, in front of everybody ([the-little-basilisk](../scenes/b4/the-little-basilisk.md)). B5's arm round the waist is not a first; it is the habit at rest, and what is notable about it is that it is **his** ([the-only-two-of-us](../scenes/b5/the-only-two-of-us.md)).
 - **It is why her father cannot put the bookshop down.** He watched Potter take hold of her, in the one language the women of his house use instead of speaking (DIV-120).
+
+## How her composure runs *(settled)* · DIV-131
+
+**One mechanism, not two.** DIV-131's calibration summarises this rather than standing beside it.
+
+- **Composed, she plays the rival,** because that is the role she knows she is supposed to be in.
+- **Feeling runs high and the role drops,** and what is underneath comes out **in whatever shape the situation allows.**
+- **The exemplars are already here:** the Potions daydream and the scramble to save face, and *did you see that? I won!* at the Duelling Club (DIV-017, DIV-028) — *Her soft side leaks when she forgets herself*, under *The tsundere engine*.
+- **The B2 infirmary is that, not a cover.** She is overexcited and wants to keep playing with him, and **tormenting is the only register the scenario offers between rivals** — so every contact is also an injury ([the-glue-demonstration](../scenes/b2/the-glue-demonstration.md)).
+- **The Chamber is that too.** They have just done something great together, she is happy, **and so she hugs him with no reserve at all.** And **her bite comes back on the way out**, hauling him up the pipe, because by then she has calmed down. **The role returning inside one scene is the tell** (DIV-129).
+- **What it buys:** the infirmary needs no cover and the Chamber needs no exception, and **the lap pillow gets a better reason to be the threshold** — not the first touch with no cruelty left in it but **the first time she touches him while composed**, the role fully available and declined. That is why it frightens her: there is no excitement to blame it on ([lap-pillow](../scenes/b3/lap-pillow.md)).
+- **And the arc is plainer.** Over the books, more of her strong feeling is **shared with him** rather than **won against him.** The duel win is her happy *at* Harry; the Chamber is the first time she is happy *with* him. B4's ferret needs no special ruling either — **it is the same leak.**
+
+## What she takes out of the Chamber *(settled)* · DIV-151
+
+**Riddle sneers Salazar's creed at her down there**, as mockery of a mad old man, and **she keeps the half nobody has used in a thousand years.** Not in the room: she stews on it over the summer and does the rest herself, over weeks and years. The creed itself is [society](../setting/society.md), DIV-140.
+
+- **What she keeps:** the original creed was about **passing down grander things and improving one's line** — not about holding on to what you were handed. **Descent is a debt, not a credit.** You owe the line something better than you received.
+- **It is permission from the most esteemed Slytherin who ever lived to want something of her own.** And **it is the exit from the script that costs her nothing she loves:** [sleeping-beauty](../threads/sleeping-beauty.md) insists the script is not her family and not her name but *inheritance as the only source of worth*, and this is the one formulation of the pureblood creed that is itself the door out. She keeps the house, the line and the nobility, and walks out of the cage, **on the founder's own authority.** **Forward-looking, not contrite:** *go and be great; you owe it to those who came before.*
+- **The critique of her own side.** **The purists are not wrong about the decline. They are cowards about it.** The diagnosis is real and the bible has granted it (DIV-035, DIV-008); what she cannot forgive is that **they have no proposal** — a decaying noble class shouting from the wayside and wallowing. **Salazar failed, and built something repulsive, but he dared.** That is the comparison that damns her own table.
+- **So she comes out a radical of her own side, not a moderate.** Nobody will ever read her correctly again: Harry's side sees a bigot, her own side sees a traitor, **and she thinks both are insufficiently ambitious.** It sharpens her rather than softening her — *you owe the line something better* is one sentence from *and that lot owe it nothing, look at them* (DIV-070, DIV-071). **The beautiful version has teeth, and they are pointed at her own table first.**
+- **The exclusion clause stays and she does not resolve it.** Casting etches the caster into the fabric of magic; impure casting degrades it. **She is not less of a bigot for it** — *the rules apply to everyone except the one I want* is the most damning form of the thing and the honest one.
+  - **Harry is exempt and she never decides that he is.** The laundering engine does it without her noticing (DIV-009, DIV-131). **An explicit exemption — owned, reasoned, granted — is the one version to avoid**, because it would make her conscious of wanting him years before she is.
+  - **Her register, not the book's claim.** What she would rather say is that the degradation is **sloth**, a charge she can level at her own lazy table, where it stings.
+  - **So the snare disproves nothing** (DIV-134, DIV-138). In B5 she teaches a Muggle-born a piece of precision craft at Harry's asking and never has occasion to say the sentence again. **Displacement, not refutation.**
+- **What it does *not* carry.** Buckbeak is DIV-070's aesthetic objection and the two-way ledger; the Mark being unsurvivable is her Want and the dream dying; Harry's exemption is the laundering engine; souring on him while admiring him is Q-101. **The creed's weight sits on DIV-008, not on her arc.**
+- **The transformation is private.** No public doctrine event, nothing for the old families to do with it, and nothing for Dumbledore to have a position about. **Eventually she tells her parents**, because they handed her the blood purity thing in the first place, and the form it takes is reading the books with her father (DIV-152). **Her conclusion: the original idea was much better.**
+- **Except one thing.** Being called breeding stock by a sixteen-year-old ghost is **precisely what never goes in the letter**, because the letters exist to save her pride (DIV-130). **The one detail she withholds to save face is the only one that would have told her father what he had done** (DIV-143).
+
+## Souring on Voldemort *(settled)* · DIV-153
+
+**It starts in the Chamber, at twelve, and it is the opposite of canon.** She has met what Lord Voldemort was at sixteen: **not a lord — a thief, a pillager, and a boy who proposed to breed her** (DIV-142).
+
+- **Until that night he was an abstraction** — the official story of a dangerous Dark Wizard, who also enslaved dear father, by the way (DIV-084, *The Imperius story* below).
+- **It makes DIV-015 pure conscription.** If she had ever believed, B6 would read as disappointment. **Hating him for four years makes the Mark an abduction**, and the despair about Harry's chances rather than about a cause.
+- **It pairs her with her father exactly as the thesis wants.** He writes the letters out of fear for his family; she takes the Mark to save her parents. **Neither of them believes in anything.**
+- **It makes the B4 cover story workable** (DIV-040, Q-022, Q-030): Lucius is not asking her to pretend to be something she is, he is handing a girl who already despises the Dark Lord a reason to keep the boy.
+- **One prose discipline it imposes:** every pureblood line she speaks from B3 on has to be audibly **not about the Dark Lord.** The creed is hers; **he is a thief who stole it** — which in this design is literally true, and **she is the only living person who knows**, because she tells nobody.
+- **What it buys the spy story is parked** (Q-180).
+
+## The Imperius story *(settled)* · DIV-150
+
+**She believes her father was Imperiused.** It is the official line, he has never corrected it to her, and shielding her from the truth of his past is the same instinct as everything else he does with her (DIV-030, DIV-084).
+
+- **It is what makes hating Voldemort free at home.** She does not have to defend her father; **in her mind he is a victim.** So after the Chamber she can despise the Dark Lord without it costing her anything inside her own house.
+- **It has a detonation date nobody has set.** Canon outs Lucius publicly at the Ministry in June 1996, and she is Marked that summer (DIV-015). **The lie dies and the Mark arrives within weeks of each other:** she learns her father chose it, and is then handed the same thing, for his sake. What B5 does with him may move this; **the collision is free either way.**
+
+## Restoration, not apology *(settled)* · DIV-154
+
+**Apologising is pointless, and she is right that it is.** You say you are sorry; nothing has changed for the aggrieved. She apologises readily for small things, because small accounts settle cheaply — but for anything that actually cost somebody, **a word offered in place of a remedy is an insult. The only acceptable apology is restoration, and restoration has to be done rather than said.**
+
+- **So the grand act *is* the apology**, and its size is measured against the damage rather than against the world. Saving one hippogriff changes nothing in the grand scheme; **it restores the one thing she broke** (🔒 DIV-003).
+- **Her ledger had already priced apology at nothing** (*The ledger*, below: *there is no entry for amends*). **The creed does not give her this; it tells her she was right.** *You owe the line something better* is a demand for deeds, not for regret, which is why she takes to it so readily (DIV-151).
+- **Where restoration is impossible she substitutes a pledge.** You cannot un-call someone a Mudblood, so after the B4 corridor she stews: she agrees with the verdict and there is nothing to *do*. What she offers is the promise about his friends — **future conduct in place of a remedy** (DIV-095, Q-135).
+- **And it is why Hermione waits until B7** (Q-096). Not an apology withheld but **an act unavailable**, until Shell Cottage hands her a debt she can execute (DIV-138).
+- **It is not an evasion, and the slap is the disproof.** She baits Hermione into hitting her and takes it without flinching, without drawing and without telling her father (DIV-069, [the-slap](../scenes/b3/the-slap.md)). **Grovelling to Harry would be far cheaper than engineering a hippogriff's escape**, and she picks the hippogriff. **Cost is not what she is minimising, and being seen small is not what she is avoiding.**
+- **What separates the slap and the rescue from an apology is what the aggrieved walks away holding.** Hermione gets to hit her. Buckbeak gets to live. *Sorry* hands nobody anything. **The unacceptable settlement is the one that transfers nothing**, and she will pay in any currency that does — pride and personal danger included.
+- **The register is the tsundere engine, not pride management.** *I didn't do it for you, I was paying off what I owed.*
+- *(Claude, and it survives the above:)* **she sets the price.** The act, the currency and the amount are hers, and **the aggrieved party is never consulted** — a hippogriff cannot be, and Hermione is engineered into collecting rather than asked. Not an evasion; **a ledger-keeper keeping the ledger.**
 
 ## Dobby *(settled)* · DIV-076, Q-098
 
@@ -244,7 +365,7 @@ So Harry freeing him in B2 is, from where she stands, Potter killing her family'
 
 Then Dobby keeps turning up alive, for years, and she is the only person in the world positioned to notice that this is impossible. When she works it out and what she makes of it: Q-098. By summer 1995 she is asking a favour of something that should have died three years ago (DIV-065).
 
-**The B2 whiplash** *(open)* · Q-101. If she is in the Chamber of Secrets — the inbox has her watching Harry kill the basilisk — then the book hands her the best and worst thing Potter has ever done to her in the same week: she sees him kill a monster, and then learns he has carelessly killed her household's elf. It is B1 inverted — there she reached for friendship and made things worse; here *he* does the damage, meaning well — and it explains the state she is in when B3 opens.
+**The B2 whiplash** *(settled)* · Q-101, DIV-129, DIV-146. She is not a bystander in the Chamber: **she kills the basilisk with him and he does not survive the night without her** — and then learns he has carelessly killed her household's elf. **The best and the worst thing Potter has ever done to her, in the same week and in that order.** It is B1 inverted — there she reached for friendship and made things worse; here *he* does the damage, meaning well — and it explains the state she is in when B3 opens.
 
 **The B3 encounter** *(open)* · Q-101. She finds Dobby alive at the castle, and he tells her he is glad Harry freed him, because her father was a horrible master. A bound elf could not say that. She cannot take it there — accepting it means Potter was right and her father was the villain — so she walks off with the grievance intact and chews on it for months. It is the first half of the case against her father, and Buckbeak is the second.
 
@@ -306,8 +427,8 @@ Her inner arc is the [Sleeping Beauty thread](../threads/sleeping-beauty.md).
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B1 | Wizard royalty, used to flattery | Called a princess, sincerely, by a nameless boy; reads the tale. Refused on the train (DIV-009, DIV-010). In the Dessendre corridor she is useful, expert and moved, and calls Hermione a Mudblood in the same hour (DIV-073, DIV-074) | Holds a grudge: she'll prove he's nothing special. Punished for the one afternoon she thought went well (Q-092) |
-| B2 | At Flourish & Blotts she calls Hermione his Mudblood girlfriend over the soot, Hermione charges her, and she throws Harry off to get at her — then watches her mother defuse the whole shop with one joke (DIV-120) | His feats start to repair her opinion (DIV-013). The Duelling Club under Flitwick: evenly matched with Harry (DIV-028). **The glue demonstration**, where she takes his shoulder apart and then will not leave his bedside, and tells four different versions of it in one evening (DIV-127, DIV-130, DIV-131) | Potter takes her family's elf and, as far as she knows, kills him — possibly in the same week she watches him kill a basilisk (DIV-076, Q-098, Q-101) |
-| B3 | Milking the injury; her play-acting gets Buckbeak condemned (DIV-017). | The final: she plays clean, loses fairly and takes Harry's hand — proof that playing straight gets her what she wants (DIV-069). Her house sees her enjoying herself with him and turns, and Harry sees what her anger looks like aimed at someone else (DIV-070, DIV-071, Q-081). 🔒 Saves Buckbeak (DIV-003). Confesses the swarm at the lake; flies Buckbeak to Sirius (DIV-018) | Owes Harry; her prince drove off the demons for her |
+| B2 | At Flourish & Blotts she calls Hermione his Mudblood girlfriend over the soot, Hermione charges her, and she throws Harry off to get at her — then watches her mother defuse the whole shop with one joke (DIV-120) | **She conjures the snake that turns the castle on him, and spends the year prosecuting him for it** (DIV-146): Halloween starts it, the Duelling Club confirms it, Luna feeds her a possession she throws away, and she tells nobody because she wants it to be a surprise. Meanwhile the club under Flitwick makes them evenly matched (DIV-028), and **the glue demonstration** has her take his shoulder apart, refuse to leave his bedside, and tell four different versions of it in one evening (DIV-127, DIV-130, DIV-131) | **She catches him at the basin and goes down with him** — kills the basilisk at his side, is called breeding stock by a dead boy, hugs him without reserve, and comes out with a creed, a hatred of Voldemort and no idea whose the diary was (DIV-129, DIV-142, DIV-151, DIV-153). Then Potter takes her family's elf and, as far as she knows, kills him, in the same week (DIV-076, Q-098, Q-101) |
+| B3 | Milking the injury; her play-acting gets Buckbeak condemned (DIV-017) — **sustained for weeks because Harry gave her books away to Hermione Granger in September** (DIV-152). Reading her own heritage with her father over the same autumn | The final: she plays clean, loses fairly and takes Harry's hand — proof that playing straight gets her what she wants (DIV-069). Her house sees her enjoying herself with him and turns, and Harry sees what her anger looks like aimed at someone else (DIV-070, DIV-071, Q-081). 🔒 Saves Buckbeak (DIV-003). Confesses the swarm at the lake; flies Buckbeak to Sirius (DIV-018) | Owes Harry; her prince drove off the demons for her |
 | B4 | At the World Cup she is told in public, by Harry, that she is not yet what her mother is — and is far too stung to hear that he has been thinking about what she will be like grown (DIV-116). Gives him permission to want to win the Tournament rather than survive it — there is a chance, you take it (DIV-089, Q-128) | 🔒 Accepts his invitation to the Yule Ball, the turning point (DIV-004, DIV-013). 🔒 His Second Task hostage (DIV-005); claims him in front of the school (DIV-038) | In the dream. Guards him in the hospital wing and defends him to Fudge (DIV-058); takes him into her room and finds out she's the cure for his nightmares (DIV-060, DIV-061). Runs the Diggorys' visit for him and then refuses to tell him he did nothing wrong (DIV-092). Refuses her father's order to cut ties, throwing Harry's silence about him back at him, and he comes up with the spy strategy (DIV-013, DIV-040, DIV-047) |
 | B5 | Learns Occlumency from Snape over the summer (DIV-020). Dreaming, under cover (DIV-013). Loses the first match to Harry and kisses him on the pitch; her house calls it throwing the game, and she plays the rest of the year angry (DIV-067) | Comforts him after Sirius and promises to be there (DIV-014) | Marked. Voldemort shatters her walls; faith dead (DIV-015) |
 | B6 | Back in the cage. The hollow weeks, then she breaks up with Harry when he offers the reopened Duelling Club (DIV-015) | The nightmare. Sectumsempra, in front of the Mirror of Erised, scars her for life (DIV-032, DIV-043) | |
@@ -319,4 +440,4 @@ Tracked in [continuity/reveals.md](../continuity/reveals.md).
 
 ## Open questions
 
-Q-001, Q-003, Q-007, Q-008, Q-009, Q-013, Q-018–Q-023, Q-025, Q-028, Q-030–Q-032, Q-035–Q-038, Q-041–Q-044, Q-050–Q-052, Q-067–Q-069, Q-072, Q-073, Q-075, Q-081–Q-086, Q-096, Q-098, Q-101, Q-144, Q-167, Q-168
+Q-001, Q-003, Q-007, Q-008, Q-009, Q-013, Q-018–Q-023, Q-025, Q-028, Q-030–Q-032, Q-035–Q-038, Q-041–Q-044, Q-050–Q-052, Q-067–Q-069, Q-072, Q-073, Q-075, Q-081–Q-086, Q-096, Q-098, Q-101, Q-144, Q-164, Q-165, Q-167, Q-168, Q-179, Q-180, Q-181, Q-182, Q-183

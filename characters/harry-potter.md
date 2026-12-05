@@ -6,7 +6,7 @@ status: draft
 
 **Role:** protagonist.
 **Canon baseline:** canon Harry, harsher than the original, and in love with Dracaena Malfoy.
-**Changes from canon:** DIV-004–006, DIV-009, DIV-116, DIV-117, DIV-015, DIV-017–019, DIV-021–023, DIV-026, DIV-028, DIV-029, DIV-032, DIV-037–039, DIV-041, DIV-043–052, DIV-058–063, DIV-065–069, DIV-072, DIV-073, DIV-089–092, DIV-095, DIV-096, DIV-105, DIV-106, DIV-108
+**Changes from canon:** DIV-004–006, DIV-009, DIV-116, DIV-117, DIV-015, DIV-017–019, DIV-021–023, DIV-026, DIV-028, DIV-029, DIV-032, DIV-037–039, DIV-041, DIV-043–052, DIV-058–063, DIV-065–069, DIV-072, DIV-073, DIV-089–092, DIV-095, DIV-096, DIV-105, DIV-106, DIV-108, DIV-142, DIV-147, DIV-149, DIV-152
 
 The romance itself lives in [threads/harry-dracaena.md](../threads/harry-dracaena.md); this file is what he is, not what happens between them.
 
@@ -120,9 +120,11 @@ What B4 leaves him with, and the shape his guilt takes from then on. Every other
 - **The largest is Montague**, and it costs him Quidditch for life (DIV-067). Same reflex, two books and one enormous price apart, and the text never joins them up.
 - **It is not chivalry and he would deny it was anything.** The complaint and the defence feel identical from the inside, which is why he never notices he has done two opposite things in a row.
 
-## Harsher than canon *(draft)* · Q-024
+## Harsher than canon *(draft)* · DIV-147
 
-Angrier and more willing to hurt people than the original, with his Horcrux playing a larger part in it. Visible in the Durmstrang duel, which he wins too hard (DIV-029); in Montague (DIV-067); in going cold when Ron goes through his trunk, and leaving with her without answering the accusation (DIV-063); in forcing his way past Crabbe and Goyle at the hospital wing door; and in a sixth year spent furious. How much is the Horcrux and how much is him is Q-024.
+Angrier and more willing to hurt people than the original, and **the thing in him is why.** Visible in the Durmstrang duel, which he wins too hard (DIV-029); in Montague (DIV-067); in going cold when Ron goes through his trunk, and leaving with her without answering the accusation (DIV-063); in forcing his way past Crabbe and Goyle at the hospital wing door; and in a sixth year spent furious.
+
+**It is not just a Horcrux. It is a parasite** (DIV-147, Q-024 answered): a fragment with no vessel of its own, stuck to a living boy, **drawing on its host** — which is where the extra power and the shorter temper both come from, and why he loses both in the forest. **How much is the parasite and how much is him is never settled on the page, and should not be.**
 
 ## Daydreaming, forward *(settled)* · DIV-043
 
@@ -134,7 +136,7 @@ The warning aimed at him is not Aline's but Renoir's — the man who went into t
 
 - **Duelling.** Instinctive, chaotic, uneven against her precision, and the two of them have read each other for years (DIV-028).
 - **Patronus.** Powered by the lap-pillow memory from B3 (DIV-018). See [threads/patronus.md](../threads/patronus.md).
-- **Resonance.** Blocked by the Horcrux until the forest; first flicker at the B3 lake (DIV-021, Q-028).
+- **Resonance.** Blocked by the parasite until the forest, and in the near-misses it **answers her** rather than merely being sensed; first flicker at the B3 lake (DIV-021, DIV-147, Q-028).
 - **Flying.** A wild instrument suits him. He wins when he stops managing it (DIV-068).
 - **Sacrifice.** His death in the forest protects nobody (DIV-026).
 - **The charge, B4.** Bound by the Goblet on pain of his magic, he carries the Tournament's charge as it grows through the year — spells landing harder than he means them to, and **Dracaena notices before he does**, because she is the one who knows his magic best (DIV-087, DIV-028). It buys him nothing he wants: he is strongest, most watched and most hounded in the year he cannot make himself ask one girl a question. It is awarded to him in the graveyard, bound to a headstone with his wand out of reach, and drawn straight back out for the ritual. **It never settles, so it leaves no mark**: there is no drained Harry in B5 and nothing to convalesce from, and the book is never allowed to blame his temper on his magic (Q-122, dropped). What he keeps is knowing what it was.
@@ -215,7 +217,7 @@ Events are in [threads/harry-dracaena.md](../threads/harry-dracaena.md). This is
 | Book | Where he is |
 |---|---|
 | B1 | Awestruck, then stung, and sure the princess is cruel (DIV-009). Shown at the Mirror what wanting the dead back costs, and in a corridor what magic leaves behind — where he half wants her to be right about dreaming in measured doses, and a thing with no name settles it for him (DIV-072, DIV-073) |
-| B2 | The Duelling Club turns a feud into a game he enjoys and won't examine (DIV-028). In a corridor he does the only decent thing anyone has ever done for an elf, by accident (DIV-076) |
+| B2 | **The castle turns on him, and the one person whose behaviour never changes is the Malfoy girl prosecuting him for it** — which is what keeps her beside him when everybody else leaves (DIV-142, DIV-146). The Duelling Club turns a feud into a game he enjoys and won't examine (DIV-028). In the Chamber he is offered his own body as a trade, hears the thing it says about her, and is bitten — **the venom was meant to replace him, not kill him** — and survives because she is down there and nobody planned for her (DIV-129, DIV-142, DIV-147). Then, in a corridor, he does the only decent thing anyone has ever done for an elf, by accident (DIV-076). **And he asks her for a book, which detonates a year later** (DIV-152) |
 | B3 | Affection at the final, revelation at the lake (DIV-069, DIV-018). He re-evaluates her and can't make the mask fit |
 | B4 | In love before he knows it (DIV-037); learns it properly over the year. In the first week he carries a transfigured rival to the hospital wing without being asked, could not say why, and tells her there that what she did was hideous — the only argument that has ever worked on her, found by accident, and he never learns it landed (DIV-095). First time he pictures a future. Bound to a tournament he cannot leave without losing everything, taught by a man he will learn was a prisoner, and robbed of the one prize that would have meant anything (DIV-086, DIV-087). He also finds a friend who is famous too, and then has to put him down (DIV-090) — and wins the thing by wanting it, in front of the school, having been given permission to want it (DIV-089). Then decides he is a calamity, and is answered rather than comforted (DIV-092). Discharged in the last week of term by a man who tells him exactly why he is going, and is right (DIV-106) |
 | B5 | Rage, isolation, and the one person treating him like a person (DIV-065). Loses Quidditch for her and doesn't much care (DIV-067) |

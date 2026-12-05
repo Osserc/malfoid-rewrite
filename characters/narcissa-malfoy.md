@@ -6,7 +6,7 @@ status: draft
 
 **Role:** Dracaena's mother, her "mama" and her model of love. Soured on the Death Eaters, and Harry's ally inside the house.
 **Canon baseline:** Narcissa Malfoy, née Black. Anything not overridden follows canon.
-**Changes from canon:** DIV-116, DIV-120, DIV-010, DIV-030, DIV-031, DIV-040, DIV-052, DIV-053, DIV-060, DIV-064, DIV-130, DIV-131
+**Changes from canon:** DIV-116, DIV-120, DIV-010, DIV-030, DIV-031, DIV-040, DIV-052, DIV-053, DIV-060, DIV-064, DIV-130, DIV-131, DIV-155
 
 ## Core
 
@@ -30,6 +30,19 @@ status: draft
 ## Harry
 
 *(settled)* Her souring makes her Harry's ally inside the house. She understands what it means to be in love, and Harry is hardly a bad match for a Malfoy: almost a pure-blood, with a pure-blood father. Rowling's own essay on the Malfoy family says they avoided marrying within the small pure-blood pool, and half-bloods turn up throughout their family tree. It first shows in B4. Before the Yule Ball she picks out a dress to go with Harry, confirms Lucius's suspicions and plays Harry's advocate, and Lucius reluctantly sees her point ([the-green-dress](../scenes/b4/the-green-dress.md), DIV-040). Where else it shows: Q-039.
+
+## The diary, and what she does with it *(settled)* · DIV-155
+
+**She is told, and she accepts it.** Lucius confides in her about the correspondence and she supports him — **not because she agrees, but because she loves him and knows he is doing it for the family** (DIV-143).
+
+- **She is reassured by her daughter's cheerful letters** (DIV-130) **and by Lucius's version of the task**, and as far as she is concerned **Dracaena is spared.** The story fits what he told her. **Some Mudblood will pay the price. Who cares.**
+- **She may come out of it badly, and that is allowed.** She is a Malfoy **disillusioned with the cause, not an unambiguously good person.** A very charming woman and a warm mother, and that is the whole of it. **She is no champion of anybody else.**
+- **It is already this file's position, stated and never chosen** — soured on the Death Eaters, wanting her daughter happy almost in her stead, a purist by taste and inertia (DIV-030). **Nothing here is new; it is the existing character finally being asked a question.**
+- **Harry is not a constraint, and the date proves it.** In August 1992 she has seen the boy once, across a shop, while he was on the floor without his glasses, and has never spoken to him (DIV-120). She knows only that her daughter will not stop writing about him, and she is enjoying that — **as an observer, not yet as anybody's ally. At the point the diary comes up she would trade Harry for Dracaena without pausing.** Her position clinches in B4 when she actually meets him (DIV-116, DIV-040), so **it costs DIV-040 and DIV-116 nothing.**
+- **And it makes B7 better, not worse.** DIV-052 has her defect **for her daughter**, not for a cause. A Narcissa who shrugged at this is a Narcissa whose defection is about one person.
+- **The real gain: her warmth is real and is not goodness.** That is a far more interesting woman than a secretly-good mother, **and it is the only version in which her charm is not a cheat.**
+- **One craft note:** the reader meets her at the bookshop as funny and disarming, and in B4 as Harry's advocate. **State this plainly and never comment on it** — the house style the bookshop's two bruises already use. Let the reader sit with it.
+- **One consequence for [reveals](../continuity/reveals.md):** the reader knows, because they are in the room for Lucius's reasoning. **Harry never learns. Dracaena never learns.**
 
 ## Dobby is hers *(settled)* · DIV-075, DIV-050
 
@@ -102,7 +115,7 @@ The World Cup is where she goes to work on it. Harry calls her a queen and she g
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B1 | Sends Dobby for Dracaena's Muggle books, asked for in front of Lucius, who lets it go because she wants it (DIV-010) | | |
-| B2 | At Flourish & Blotts she breaks up her family's brawl with the Weasleys before it comes to blows, teases Lucius in front of the whole shop, and takes her first look at Harry Potter, who never sees her (DIV-120) | From then on she reads her daughter's letters for one name — the warm version, which her husband also reads and takes for swagger (DIV-130) | After the glue demonstration she hands him her copy for a laugh, and when the word *siblings* lands she answers his guilt with her whole body (DIV-030, DIV-131) |
+| B2 | **August: her husband tells her what the errand is and she accepts it** — some Mudblood will pay the price, and Dracaena is spared (DIV-155). At Flourish & Blotts she breaks up the brawl before it comes to blows, teases Lucius in front of the whole shop, and takes her first look at Harry Potter, who never sees her (DIV-120) | From then on she reads her daughter's letters for one name — the warm version, which her husband also reads and takes for swagger (DIV-130) | After the glue demonstration she hands him her copy for a laugh, and when the word *siblings* lands she answers his guilt with her whole body (DIV-030, DIV-131) |
 | B3 | | Gives Dracaena the password to the Malfoy room (DIV-060) | |
 | B4 | Finally introduced to Harry at the World Cup, two years after the bookshop (DIV-120); is charmed flat, and has a lark at her husband's and her daughter's expense (DIV-116) | Plays Harry's advocate before the Ball, and sends Lindsay Madison to Hogsmeade with a dress of her own choosing (DIV-040, DIV-115) | |
 | B5 | | | |
@@ -115,4 +128,4 @@ Tracked in [continuity/reveals.md](../continuity/reveals.md).
 
 ## Open questions
 
-Q-018, Q-019, Q-030, Q-032, Q-036, Q-039, Q-041, Q-044, Q-067, Q-072, Q-096, Q-097, Q-168
+Q-018, Q-019, Q-030, Q-032, Q-036, Q-039, Q-041, Q-044, Q-067, Q-072, Q-096, Q-097, Q-168, Q-177

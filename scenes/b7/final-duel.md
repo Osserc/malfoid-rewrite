@@ -5,7 +5,7 @@ placement: Battle of Hogwarts, 2 May 1998. From Harry's return as a "corpse" to 
 pov:
 characters: [harry-potter, dracaena-malfoy, lord-voldemort, neville-longbottom, minerva-mcgonagall, horace-slughorn, kingsley-shacklebolt, bellatrix-lestrange, lucius-malfoy, narcissa-malfoy, godric-gryffindor]
 threads: [harry-dracaena, sleeping-beauty]
-divergences: [DIV-006, DIV-021, DIV-023, DIV-024, DIV-025, DIV-026, DIV-027, DIV-048, DIV-051, DIV-052, DIV-053]
+divergences: [DIV-006, DIV-021, DIV-023, DIV-024, DIV-025, DIV-026, DIV-027, DIV-048, DIV-051, DIV-052, DIV-053, DIV-129]
 ---
 
 # The Final Duel
@@ -13,6 +13,8 @@ divergences: [DIV-006, DIV-021, DIV-023, DIV-024, DIV-025, DIV-026, DIV-027, DIV
 ## Purpose
 
 The payoff of the series: the romance as the force that defeats Voldemort. It also answers her B6 despair (DIV-015). Then, she lost faith in a prince who was alive. Here she keeps it for one she believes is dead, because he told her never to give up hope (DIV-022).
+
+**Two hearts, one wand** — and it is the second half of a rhyme planted in book two. In the Chamber it is **Gryffindor's sword, his house's weapon, with her hand on top** (DIV-129); here it is **her wand with his hand on top** (beat 8, 🔒 DIV-006). **Not a repeat — an inversion, with the ownership reversed**, and it is about the pair rather than about the houses. *Two hearts, one wand* is the operative summary of this scene and most likely a chapter title; **it probably does not appear in the prose** — too sappy, and this chapter will have plenty of sap already. **The image carries it, and neither book points at the other.**
 
 ## Beats
 
@@ -30,7 +32,7 @@ All beats are *(settled)*, part of DIV-023, unless marked 🔒 or *(draft)*.
 
 6. She regains her strength and stands, wand pointed at Voldemort. In the chaos Harry, back from King's Cross for her ([kings-cross](kings-cross.md), DIV-048), gets up and walks towards her.
 7. Voldemort, his assailants beaten, turns and freezes at the sight of Harry behind her. She looks round and sees him there, smiling.
-8. Wandless, Harry raises his arm and puts his hand over hers, holding her wand with her.
+8. Wandless, Harry raises his arm and puts his hand over hers, holding her wand with her. **It is the Chamber inverted** — there it was his house's sword and her hand went on top (DIV-129) — and **nobody in either scene remarks on it.**
 9. 🔒 Harry and Dracaena face Voldemort together.
 10. 🔒 Both use Dracaena's wand.
 11. Voldemort's canon panic, but this time both of them are staring him down. A taunt about the love he despised and underestimated, along the lines of "Who's going to die for you today, Potter? Malfoy?" Their answer: "You are." (Wording to polish.)
@@ -74,7 +76,7 @@ All settled, part of DIV-053.
 - The 🔒 beats.
 - Her challenge while Voldemort taunts Neville, and her stand against him alone.
 - She's back on her feet, wand on Voldemort, before she knows Harry is alive.
-- His hand over hers on her wand.
+- His hand over hers on her wand, **and no line anywhere calling back to B2.**
 - "You are."
 - The Occlumency embrace.
 - No wand technicalities.

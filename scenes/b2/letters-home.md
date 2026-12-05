@@ -5,7 +5,7 @@ placement:      # tentative: Malfoy Manor, the night of the glue demonstration o
 pov: Lucius
 characters: [lucius-malfoy, narcissa-malfoy]
 threads: []
-divergences: [DIV-130, DIV-131, DIV-030, DIV-120]
+divergences: [DIV-130, DIV-131, DIV-030, DIV-120, DIV-143, DIV-146]
 sketch: ../../sketches/b2/pansies-and-glue.md
 ---
 
@@ -20,7 +20,8 @@ Then it turns, and shows the marriage underneath — which is the model everythi
 ## Beats
 
 1. **Lucius, pleased.** His daughter has humiliated Harry Potter in front of the school and nearly taken his arm off, and the Duelling Club gives her plausible deniability. A Malfoy proving herself in front of her year is exactly what he wants to read.
-2. **He already knows it isn't quite what happened.** The children of her circle write to him too, and their accounts are more modest. He discounts them, because a feud is the story he is hoping for.
+2. **He already knows it isn't quite what happened.** The children of her circle write to him too, and their accounts are more modest. He discounts them, because a feud is the story he is hoping for. **And they are no hole in her silence** (DIV-146): *she will not stop going on about Potter* is the sentence Nott and Parkinson have sent every month since 1991, so the surveillance works perfectly and tells him nothing. **The one anomaly they can actually report is that she is strangely friendly to Loony Lovegood**, which nobody in that circle is equipped to read, him included. He files it and moves on.
+   - **The second floor, and nobody in the room can see it** (DIV-143, DIV-146). He is reading a daughter who is withholding her investigation out of vanity, in a year in which **he is withholding his own house from a book out of fear** — and he has already failed at it once, in August, in one sentence. **Both Malfoys spend B2 keeping the same boy out of a letter.** Hers holds all year. His did not.
 3. **Narcissa is giggling behind her hand over a different letter.** She sends it across, as she always does.
 4. **Her version has the infirmary in it** — the escort, the balm applied by hand, the whole performance — and Lucius reads it out in disbelief. *She escorted him to the infirmary and applied Revinctus Balm to him herself?!*
 5. **He has it all and takes none of it.** The warm letter reads to him as a girl pleased with her own cleverness. **Narcissa reads the same words and sees what they are**, and does not say so (DIV-120, DIV-130).
@@ -31,6 +32,7 @@ Then it turns, and shows the marriage underneath — which is the model everythi
 
 ## Must keep
 
+- **The investigation is not in the letters, and the reader should be able to feel the hole** without anybody pointing at it. What goes home is the strange business in the castle — petrifications, the writing, the panic — and never her own part in it (DIV-146).
 - **The comedy comes first and the grief arrives underneath it.** The scene is funny for two-thirds of its length and must not telegraph the turn.
 - **Nobody explains the game, and nothing is hidden.** Both parents read both letters and Dracaena wrote them expecting it. What the reader works out is that Lucius is holding everything he needs and reading past it, while his wife is not.
 - **Narcissa's kindness is physical and immediate,** and it is not a conversation. She does not reassure him in words; she closes the distance. This is the original that the B2 infirmary is already a copy of (DIV-131).

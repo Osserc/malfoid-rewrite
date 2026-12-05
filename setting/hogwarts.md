@@ -16,9 +16,13 @@ Why wizarding Britain is small and shrinking: [society](society.md). What that m
 - **On the page,** one line is enough: Hermione, who has read *Hogwarts: A History*, notices the castle was built for far more pupils than it has. After that the prose keeps crowds modest. The Great Hall is never full.
 - **Still the only school.** Hogwarts stays the only wizarding school in Britain (canon). Why we didn't add more: [problems/scale.md](../problems/scale.md).
 
+## The Chamber of Secrets *(settled)* · DIV-139
+
+Not a weapon in a cellar: **an immortality engine, with the basilisk as the vessel.** It is the castle's second embedded founder — Hufflepuff put a house-spirit in to keep children warm and fed, Slytherin put himself in to last forever, **and neither is remembered accurately** (DIV-075). Full entry: [chamber-of-secrets](chamber-of-secrets.md).
+
 ## The Malfoy room *(settled)* · DIV-060
 
-A small round chamber below the dungeons, two corridors from the Slytherin common room, reached by a stair that opens out of a dead end. Nobody knows who built it; it may be another of Salazar Slytherin's. Brutus Malfoy found it while at school, about three centuries ago, charmed it shut behind a password and passed it down the family.
+A small round chamber below the dungeons, two corridors from the Slytherin common room, reached by a stair that opens out of a dead end. Nobody knows who built it; it may be another of Salazar Slytherin's, which the Chamber makes likelier rather than less (DIV-139). Brutus Malfoy found it while at school, about three centuries ago, charmed it shut behind a password and passed it down the family.
 
 - **Not on the Map.** Neither the room nor anyone inside it shows on the Marauder's Map.
 - **The furniture** is Lucius's choice, not his wife's: a canopy bed, a large mirror over the fireplace, a round sofa, a bathtub. The firelight is green, and can be changed at a flick of a wand.

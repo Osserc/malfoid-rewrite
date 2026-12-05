@@ -1,16 +1,14 @@
 ---
-status: open
+status: resolved
 ---
 
 # The Chamber of Secrets
 
 The plot of B2, entire. It is not one fault but four, stacked, and they can be pulled apart and fixed separately — which is what the design below does.
 
-**What this file is.** The B2 design: what canon does, why it fails, what ours does instead, and the reasoning behind every call. Until the decisions are recorded in the bible, this is the only home for any of it.
+**What this file is.** The B2 design: what canon does, why it fails, what ours does instead, and the reasoning behind every call. **It is the analysis, kept for the reasoning.** The decisions themselves now live in the bible — see *Resolution* — and where this file and a bible file disagree, **the bible wins** (CLAUDE.md rule 7).
 
-**What is still owed.** Nothing below has reached the bible yet. The worklist — which file each decision has to land in — is [chamber-of-secrets-review](chamber-of-secrets-review.md), and the two files are used together until that work is done. *(This paragraph goes when this file switches to `resolved`.)*
-
-**Nothing here is locked.** However settled the design reads, only the author locks or settles (CLAUDE.md). Calls that are his are marked as his; proposals that are Claude's and untested are marked too.
+**Nothing here is locked.** However settled the design reads, only the author locks or settles (CLAUDE.md). Calls that are his are marked as his; proposals that are Claude's and untested are marked too. **Everything recorded from it went in as `draft`.**
 
 ## In canon
 
@@ -938,16 +936,40 @@ Three jobs are competing for two objects:
 
 ## Resolution
 
-_Open._ The design is complete; nothing has been recorded in the bible yet.
+**Resolved 2026-12-05**, as seventeen ledger entries and five amendments. The reasoning stays here; the decisions live in the files below.
+
+| | What it records | Home |
+|---|---|---|
+| DIV-139 | The Chamber is an immortality engine | [setting/chamber-of-secrets.md](../setting/chamber-of-secrets.md) |
+| DIV-140 | Salazar's creed, and what the purebloods were for | [setting/society.md](../setting/society.md) |
+| DIV-141 | The diary is its own person | [characters/tom-riddle.md](../characters/tom-riddle.md) |
+| DIV-142 | Riddle's plan, and why nobody dies | [characters/tom-riddle.md](../characters/tom-riddle.md) |
+| DIV-143 | Why Lucius obeys the diary | [characters/lucius-malfoy.md](../characters/lucius-malfoy.md) |
+| DIV-144 | The diary is planted blind, in the second-hand stacks | [characters/lucius-malfoy.md](../characters/lucius-malfoy.md) |
+| DIV-145 | Ginny keeps the diary because she thinks her family stole it | [characters/ginny-weasley.md](../characters/ginny-weasley.md) |
+| DIV-146 | Dracaena prosecutes Harry Potter | [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) · [scenes/b2/the-chamber.md](../scenes/b2/the-chamber.md) |
+| DIV-147 | What is in Harry is a parasite | [setting/magic.md](../setting/magic.md) |
+| DIV-148 | The aftermath, and how the sock gets its aim | [scenes/b2/the-sock.md](../scenes/b2/the-sock.md) |
+| DIV-149 | The award is shared, and the gloat is public | [threads/house-unity.md](../threads/house-unity.md) |
+| DIV-150 | Dracaena believes her father was Imperiused | [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) |
+| DIV-151 | What Dracaena takes out of the Chamber | [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) |
+| DIV-152 | The books, and how the creed reaches the page | [threads/harry-dracaena.md](../threads/harry-dracaena.md) |
+| DIV-153 | Dracaena hates Voldemort from the age of twelve | [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) |
+| DIV-154 | Restoration, not apology | [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) |
+| DIV-155 | Narcissa is told about the diary, and shrugs | [characters/narcissa-malfoy.md](../characters/narcissa-malfoy.md) |
+
+**Amended, not new:** DIV-021 (a parasite, not a stain), DIV-120 (the diary leaves the bookshop scene), DIV-126 (Lockhart's backfire is the wand law firing), DIV-129 (the three-beat fight, the bite as transfer, the cave-in, the hug, and the B7 rhyme), DIV-131 (the calibration now summarises *How her composure runs*).
+
+**Also produced:** [books/b2/canon-delta.md](../books/b2/canon-delta.md) and the rebuilt [books/b2/outline.md](../books/b2/outline.md).
 
 ## Ripples
 
-**Answered by this file:** Q-130 (who the diary is for) — nobody in particular, and the Dracaena branch is closed; see *How the diary reaches the school*. Q-164's first half (how Dracaena is in the Chamber) and Q-165's *who knows she was there* (everyone).
+**Answered by the recording:** Q-024 (what is in Harry — a parasite), Q-130 (who the diary is for) — nobody in particular, and the Dracaena branch is closed; see *How the diary reaches the school*. Q-164's first half (how Dracaena is in the Chamber) and Q-165's *who knows she was there* (everyone).
 
 **Open and relevant:** Q-164 (where the carrier is through the descent and the fight), Q-165 (what she takes out of it, and what Harry does with what he heard), Q-016 (the pureblood point — answered in one word, *abdication*, and wanting writing up), Q-024 and Q-028 (what is in Harry, and who explains resonance), Q-048, Q-064 (what destroys the locket), Q-096 (the apology she owes Hermione), Q-098 and Q-101 (the elf, in the same week), Q-135 (the pledge), Q-019, Q-022, Q-030, Q-036, Q-100.
 
 **Settled and constraining:** 🔒 DIV-001, 🔒 DIV-002, 🔒 DIV-003, 🔒 DIV-006, 🔒 DIV-008, DIV-009, DIV-010, DIV-011, DIV-015, DIV-017, DIV-020, DIV-021, DIV-026, DIV-028, DIV-030, DIV-031, DIV-035, DIV-040, DIV-041, DIV-051, DIV-052, DIV-060, DIV-069, DIV-070, DIV-071, DIV-075, DIV-076, DIV-084, DIV-094, DIV-095, DIV-103, DIV-106, DIV-109, DIV-116, DIV-119, DIV-120, DIV-121, DIV-125, DIV-126, DIV-127, DIV-129, DIV-130, DIV-131, DIV-134, DIV-138.
 
-**Where the work goes.** The list of bible files each decision has to reach is the chore table in [chamber-of-secrets-review](chamber-of-secrets-review.md), which is the single home for it. This file holds the design and the reasoning; it is not a work tracker.
+**Opened by the recording:** Q-173 (what a Horcrux is), Q-174 (the road to 1943), Q-175 (query-books and the Valentine's burial), Q-176 (the Manor raid and the carcass), Q-177 (what Lucius thinks the diary was, and the double loss), Q-178 (B2's theme and logline), Q-179 (how the investigation takes shape), Q-180 (what no love lost buys the spy story), Q-181 (Luna afterwards), Q-182 (whether she is ever credited), Q-183 (where the September 1993 discovery sits).
 
-**Not yet in [_index](_index.md):** the row goes in when this file switches to `resolved`.
+**Listed in [_index](_index.md).**

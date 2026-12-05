@@ -61,6 +61,17 @@ Q-070 had already cleared the Squad objection — in B5 she is dreaming and bare
 - **Pansy Parkinson** *(settled)*. Dracaena's real friend, in the DA, and one of those who refuses the evacuation — the direct inversion of canon, where Pansy calls for Harry to be handed over. **A pureblood who cannot compete with purebloods, whose safety in her own House is borrowed from a Malfoy** — which is what makes refusing the evacuation cost her something. She is in the DA on Ron Weasley's word and ahead of Dracaena. DIV-055, DIV-121, DIV-122, DIV-125, [pansy-parkinson](../characters/pansy-parkinson.md)
 - **Daphne Greengrass** *(settled)*. Not one of ours. The snake in the grass, and therefore the candidate for Rita's source (Q-038). She is a POV at the siege precisely because she is unpleasant: the reader gets the spectacle through someone who despises the people feeling things in front of her. **She is also the next queen bee, and she starts reaching for it in B3** (DIV-094).
 
+## B2: a Malfoy claims half the Chamber *(settled)* · DIV-149
+
+**The thread's first beat, and the cheapest strong one it has.** Harry and Dracaena kill the basilisk together and **the award for services to the school goes to both of them** — not to Ron, who did almost nothing for it in canon.
+
+- **The gloat is public, loud and immediate.** ***She killed the basilisk.*** And Potter helped, she supposes. That is what she tells the castle, her House and both parents, **and there is no reason to hide a word of it.** Ron's late arrival corroborates it, so it is not even a claim (DIV-129).
+- **And Gryffindor does not want to hear it.** A Malfoy publicly claiming half the Chamber, **and telling the truth**, with the Gryffindor table obliged to applaud. **The theme pays here by being annoying rather than by being nice** — nobody is reconciled, and everybody has to live with an accurate account they dislike.
+- **Ron gets his sister instead of a trophy** (DIV-149), which is a consolation rather than a contrivance, and costs the thread nothing.
+- **It is also the loudest public instance of the tell so far** (DIV-094). She now has an epic to talk about, and **still nobody reads it correctly** — and it arrives in the same week Potter kills her family's elf (Q-098, Q-101).
+- *(Thrown out, not committed:)* it may be payback for the Philosopher's Stone, if B1 keeps canon's last-second humiliation of Slytherin — **the Malfoy taking the credit back in the same hall, one year later, and earning it.** Depends on B1, which is unplanned.
+- **One line at most on the houses,** in the aftermath: canon's *only a true Gryffindor could have pulled that out of the hat*, which with her hand on the hilt too becomes something Dumbledore either declines to answer or answers at a cost. **One line, not a thesis**, and this thread takes whatever falls out.
+
 ## What Slytherin notices *(settled)* · DIV-094
 
 The secret cannot be kept by authorial convenience in a House of forty people sharing a common room, so it is not kept. **It starts in B2, in the common room,** and breaks open in B3. Two of them act on it, and the badges in B4 are late rather than first.
@@ -89,7 +100,7 @@ The thread needs its ugliness owned by somebody, or Slytherin's cruelty reads as
 | Book | Beat | Where |
 |---|---|---|
 | B1 | First ordinary Slytherins on the page | |
-| B2 | | |
+| B2 | **Harry and Dracaena share the award for the Chamber, and she tells the whole castle she killed the basilisk — truthfully, with Ron as the witness.** Gryffindor has to applaud a Malfoy (DIV-149, DIV-129) | [the-chamber](../scenes/b2/the-chamber.md) |
 | B2 | Pansy walks out of the Duelling Club after two or three sessions and finds Ron Weasley at the chess club — the start of the only cross-House friendship in the thread that isn't the romance (DIV-121) | [ron-pansy](ron-pansy.md) |
 | B3 | The Quidditch match: the Dementors wreck Balthier and Nola gets him through it. The siege: he insists on a window, which costs him, and she stands there with him. Daphne beside them being vile about it; Balthier's “I never knew fire could be so beautiful” afterwards, and his decision to stop hiding Nola. Earlier in the year, he tells Harry not to be ashamed of fainting. DIV-082 | [the-laughing-witch](../scenes/b3/the-laughing-witch.md) |
 | B3 | The Defence exam: she is excellent on the course and never comes out of the Boggart trunk. Lupin takes her out and hands her to Pansy, who doesn't ask; Daphne gets her first ammunition and uses it in front of the queue (DIV-093, DIV-094) | [the-trunk](../scenes/b3/the-trunk.md) |

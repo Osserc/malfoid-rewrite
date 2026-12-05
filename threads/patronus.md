@@ -54,7 +54,7 @@ Her charm works because the joy was real. The penance is not for the killing; it
 - **The same memory.** In B7 she casts from the Yule Ball again. In B6 it fails because she believes the dream was never real. In B7 it works because she believes again. The memory didn't change; she did. That fits "she wakes herself" ([sleeping-beauty](sleeping-beauty.md)). Harry's B3 memory already works this way: it only powers his Patronus once he believes she meant it ([lap-pillow](../scenes/b3/lap-pillow.md)).
 - **The slot.** In canon, during the battle, Harry's Patronus falters against the Dementors and Luna, Ernie and Seamus step in. Here it's her.
 - **B6 on the page.** She tries and gets nothing, not even mist. It shows the death of faith without anyone explaining it.
-- **All hers.** The power is hers alone. The stained soul still blocks resonance before the forest (DIV-021).
+- **All hers.** The power is hers alone. The parasite in Harry still blocks resonance before the forest (DIV-021, DIV-147).
 
 ## Open
 

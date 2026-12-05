@@ -10,7 +10,7 @@ status: draft
 
 Caution: her chapters shouldn't explain her hostility away. If we see too much of her soft side, the hostility reads as an act. Chapters from Hermione or Narcissa, seeing her from outside, help keep the balance.
 
-**And the staging rule does the rest** · DIV-131. Early on she never touches him without a pretext of cruelty, so the tenderness and the hostility arrive as one gesture and neither the reader nor she can cleanly separate them. That is what makes her warmth showable from B2 at no cost. Full entry: [dracaena-malfoy](../characters/dracaena-malfoy.md).
+**And the staging rule does the rest** · DIV-131. **Composed, she plays the rival; feeling runs high and the role drops, and what is underneath comes out in whatever shape the situation allows.** Between rivals in an infirmary that shape is tormenting, so the tenderness and the hostility arrive as one gesture and neither the reader nor she can cleanly separate them; an hour after a basilisk it is a hug, and **her bite is back by the time she is hauling him up the pipe** (DIV-129). **The role returning inside one scene is the tell.** That is what makes her warmth showable from B2 at no cost — one mechanism, not an exception per scene. Full entry: [dracaena-malfoy](../characters/dracaena-malfoy.md), *How her composure runs*.
 
 ## Language
 
