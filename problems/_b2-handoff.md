@@ -14,7 +14,9 @@ Written 2026-12-04 at the author's instruction, because the plan had been agreed
 
 **Why the review file survives stage 1** *(the author's call, 2026-12-04)*: the chore table is the only list of what the bible needs, and it has no other home. The research doc is analysis, not a work tracker.
 
-## Stage 1 · Consolidate
+## Stage 1 · Consolidate — **done 2026-12-04**
+
+*Do not redo this. The research doc now states the design, and the review file is stripped to the worklist.*
 
 **Goal: the research doc states the current B2 design in one voice, as though the argument had never happened.** No rebuttals of deleted snags, no superseded machinery, no running commentary.
 
