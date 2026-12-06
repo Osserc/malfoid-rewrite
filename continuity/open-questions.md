@@ -1158,7 +1158,7 @@ Two from this session, neither chosen:
 
 Nobody in the world has the theory and no character ever states it, so the model exists only where it changes a scene. **If it never changes one it is invisible scaffolding and should be cut**, so this wants an honest list rather than a hope.
 
-Candidates so far: Trelawney's two real readings, both unbidden and neither of them produced by trying; her cold reading of Neville, which is the discipline's whole honest content; the centaurs attributing a correct reading to the stars; Hermione right about the fraud and wrong about the phenomenon, permanently; Ron's faked dose landing before Harry's real one; Harry's Felix night (Q-188). Also where, if anywhere, the competing-theory texture surfaces — the Unspeakables are the obvious home and nothing yet needs them.
+Candidates so far: Trelawney's two real readings, both unbidden and neither of them produced by trying; her hunch about Neville, which is the discipline's whole honest content and is a leak rather than perceptiveness; the centaurs attributing a correct reading to the stars; Hermione right about the fraud and wrong about the phenomenon, permanently; Ron's faked dose landing before Harry's real one; Harry's Felix night (Q-188). Also where, if anywhere, the competing-theory texture surfaces — the Unspeakables are the obvious home and nothing yet needs them.
 
 ### Q-186 · Our own words for the 1980 prophecy (DIV-157)
 
@@ -1186,11 +1186,12 @@ Canon has them share a dose and the curses miss. Under DIV-158 that is not luck:
 
 ### Q-190 · What Voldemort being the stronger costs (DIV-159)
 
-Settled that he is, where the power came from, and that **neither man will face the other alone because neither can call the outcome** (DIV-159). What is left:
-- **The Ministry duel in B5**, canon's one exception — a fight neither chose, which settles nothing. What it looks like when the reader has been told the odds are even.
-- **Why B6 is spent on Horcruxes rather than on the man.** The standoff answers it in principle; the book has to make it felt.
+Settled that he is, where the power came from, and that **neither man will face the other alone because neither can call the outcome** (DIV-159). **The shape of the war that follows is now drafted** — the standoff, the Ministry duel, and why the plan hunts Horcruxes rather than the man — in [characters/lord-voldemort.md](../characters/lord-voldemort.md), as backdrop rather than decision *(author)*. What is left:
+- **The Ministry duel on the page.** The shape is drafted: neither man chose it, Voldemort leaves outnumbered rather than beaten, and Fawkes taking the Killing Curse means he had Dumbledore dead for a moment. What it reads like once the reader has been told the odds are even, and how much it is allowed to cost Dumbledore, are not settled.
+- **Making B6 feel it.** The reasoning for hunting Horcruxes is drafted; the book has to carry it without a lecture, and Harry is the one who has to be convinced.
 - **How *the only one he ever feared* reads** once it is deterrence rather than reverence, and who in the Order believes which version.
 - **The Elder Wand** (Q-011). Dumbledore beat Grindelwald while Grindelwald held it, which says something about craft and nothing yet about possession (DIV-024).
+- **Whether Dumbledore's hope is ever said out loud** — that he is banking on Voldemort doing his own killing and *hoping* the boy has a way back. It is the difference between a plan and a gamble with a child in it.
 
 ## Answered
 
