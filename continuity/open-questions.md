@@ -228,7 +228,7 @@ How does she get the Ministry to send the Dementors to the lake? Floated so far:
 
 *Also closed:* the holly wand acting on its own in B7 — the beat's two jobs went to DIV-103 and Q-011, so it can simply go.
 
-*Named, not answered, by DIV-156:* the **ambient magic** that comes in through the crack is the current, which makes Lustrum an instrument that counts a person's deposit. What the Dark Arts actually do to a caster is untouched and still open.
+*Named, not answered, by DIV-156:* the **ambient magic** that comes in through the crack is the current. **That is a name for the substance and nothing more** *(author)* — **Lustrum still counts Dark residue, not residue in general**, which is what makes it dangerous rather than merely informative, and ordinary accumulation down a line is not fuel. What the crack is, and what the Dark Arts actually do to a caster, is untouched and waits for the magic session.
 
 ### Q-028 · Seeding resonance (DIV-021)
 
@@ -1158,7 +1158,7 @@ Two from this session, neither chosen:
 
 Nobody in the world has the theory and no character ever states it, so the model exists only where it changes a scene. **If it never changes one it is invisible scaffolding and should be cut**, so this wants an honest list rather than a hope.
 
-Candidates so far: Trelawney's two real readings and the decanter; the centaurs attributing a correct reading to the stars; Hermione right about the fraud and wrong about the phenomenon, permanently; Ron's faked dose landing before Harry's real one; Harry's Felix night (Q-188). Also where, if anywhere, the competing-theory texture surfaces — the Unspeakables are the obvious home and nothing yet needs them.
+Candidates so far: Trelawney's two real readings, both unbidden and neither of them produced by trying; her cold reading of Neville, which is the discipline's whole honest content; the centaurs attributing a correct reading to the stars; Hermione right about the fraud and wrong about the phenomenon, permanently; Ron's faked dose landing before Harry's real one; Harry's Felix night (Q-188). Also where, if anywhere, the competing-theory texture surfaces — the Unspeakables are the obvious home and nothing yet needs them.
 
 ### Q-186 · Our own words for the 1980 prophecy (DIV-157)
 
@@ -1186,7 +1186,11 @@ Canon has them share a dose and the curses miss. Under DIV-158 that is not luck:
 
 ### Q-190 · What Voldemort being the stronger costs (DIV-159)
 
-Settled that he is; not settled what follows. Why Dumbledore never simply deals with him, what the Ministry duel in B5 is, why B6 is spent on Horcruxes rather than on the man, how *the only one he ever feared* reads, and what it does to Q-011 (the Elder Wand). Caution is the handbrake and it is carrying a lot on its own.
+Settled that he is, where the power came from, and that **neither man will face the other alone because neither can call the outcome** (DIV-159). What is left:
+- **The Ministry duel in B5**, canon's one exception — a fight neither chose, which settles nothing. What it looks like when the reader has been told the odds are even.
+- **Why B6 is spent on Horcruxes rather than on the man.** The standoff answers it in principle; the book has to make it felt.
+- **How *the only one he ever feared* reads** once it is deterrence rather than reverence, and who in the Order believes which version.
+- **The Elder Wand** (Q-011). Dumbledore beat Grindelwald while Grindelwald held it, which says something about craft and nothing yet about possession (DIV-024).
 
 ## Answered
 
