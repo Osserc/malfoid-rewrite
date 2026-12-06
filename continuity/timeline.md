@@ -22,6 +22,7 @@ _Marauders era, the first war. Not yet worked out._
 
 ## 1980–1991
 
+- **Early 1980**: Trelawney's reading at the Hog's Head, Dumbledore in the room and Snape at the door (canon). **Not a foretelling**: an account of the loudest presence in Britain and his own fear, taken at a moment when both boys are conceived and both sets of parents have their defiances on the record. Voldemort hears a fragment and chooses. DIV-157, DIV-159, Q-186
 - **1980-06-05**: Dracaena born (canon default: Draco's birthday). DIV-001
 - **1980-07-31**: Harry born.
 - **During the war**: the Dementors split. Some go over to Voldemort; the rest stay in Azkaban, not out of loyalty but because they have developed a taste for what it serves. The prison runs on a reduced contingent throughout. DIV-083

@@ -148,6 +148,8 @@ Fixed point: Apparition takes no wand ([magic](../setting/magic.md), DIV-054).
 
 **Still a constraint:** whatever system gets built has to leave the draw readable by anyone who knows the forms, since DIV-021, DIV-107 and DIV-108 all depend on it.
 
+**A standing lead, from DIV-156** *(author's option, not chosen)*: the radicals are **found, then worn smooth** — shapes the current answers to, of which the set in use is a standardisation of the few thousand that worked. It would make the canon of radicals a political artefact as much as a technical one, which is where DIV-126 already lives; it would give *what makes a spell hard* nearly free, since an unworn road is hard; and it leaves the other traditions as other roads. **It opens no door at the finale** — resonance runs *on* the standard, because the standard is what two people can share.
+
 ### Q-016 · What is the pureblood point? (DIV-008)
 
 *Lead (settled facts, B3):* the Ministry has a weapon that exterminates Dementors (DIV-080) and keeps the Dementors anyway because they are useful, and it pointed that weapon at the homes of its political enemies — an instrument that judges nobody and only counts spells, whose output was read as a verdict nobody could appeal (DIV-079). The other side gets a documented atrocity that is not a lie told by losers — the castle tells the story itself, as a legend. See [problems/azkaban.md](../problems/azkaban.md).
@@ -225,6 +227,8 @@ How does she get the Ministry to send the Dementors to the lake? Floated so far:
 *Partly committed by DIV-080:* whatever the Dark Arts leave in a person is what Lustrum burns, so the crack is no longer free to be decided. It refills rather than draining, which is why no amount of casting ever cleanses anyone. Whether remorse can close it: Q-110. What the Mark makes of Dracaena: Q-111.
 
 *Also closed:* the holly wand acting on its own in B7 — the beat's two jobs went to DIV-103 and Q-011, so it can simply go.
+
+*Named, not answered, by DIV-156:* the **ambient magic** that comes in through the crack is the current. **That is a name for the substance and nothing more** *(author)* — **Lustrum still counts Dark residue, not residue in general**, which is what makes it dangerous rather than merely informative, and ordinary accumulation down a line is not fuel. What the crack is, and what the Dark Arts actually do to a caster, is untouched and waits for the magic session.
 
 ### Q-028 · Seeding resonance (DIV-021)
 
@@ -1139,6 +1143,55 @@ Two loose ends on the books chain.
 - **Where exactly the discovery sits** between Hermione's birthday on 19 September and the remedial Boggart, which is the far wall of the spiteful stretch (DIV-017).
 - **Whether the reading-with-Lucius beat is a scene or a reference.** The author's lean is that a reference may be enough.
 - **And one nobody has asked** *(Claude)*: **Harry was in the room when Riddle called her breeding stock.** He heard it, she knows he heard it, and **he is the only other person alive who has it.** Given DIV-095 has him tell her to her face that what she did was hideous, his silence here would be a **choice**, not an oversight. *(It also quietly shapes the B2 infirmary: they are both carefully discussing the part that is not the humiliation.)* Tracked here and at Q-165.
+
+### Q-184 · Muggle-borns and the current (DIV-156)
+
+If being magical means carrying deposit, where does a Muggle-born get hers? **Parked by the author for the magic session** — there is more than one idea and it wants the room.
+
+Two from this session, neither chosen:
+- **No floor, only a gradient.** Everyone is in the current; Muggle lines carry traces — an unrecorded line, a squib four generations back, or simply the bottom of the scale — and there is no clean boundary anywhere for the ideologues to stand on.
+- **A lifetime deposits too.** The line is a head start rather than a verdict, which would make *descent is a debt, not a credit* (DIV-140) literally true and convict the modern camp out of its own doctrine. It would also give Hermione's technical excellence something real to buy, slowly.
+
+**Whatever is chosen can never be stated on the page** (DIV-156), so it has to reach the reader as behaviour.
+
+### Q-185 · Where the model reaches the page (DIV-156, DIV-157, DIV-158)
+
+Nobody in the world has the theory and no character ever states it, so the model exists only where it changes a scene. **If it never changes one it is invisible scaffolding and should be cut**, so this wants an honest list rather than a hope.
+
+Candidates so far: Trelawney's two real readings, both unbidden and neither of them produced by trying; her hunch about Neville, which is the discipline's whole honest content and is a leak rather than perceptiveness; the centaurs attributing a correct reading to the stars; Hermione right about the fraud and wrong about the phenomenon, permanently; Ron's faked dose landing before Harry's real one; Harry's Felix night (Q-188). Also where, if anywhere, the competing-theory texture surfaces — the Unspeakables are the obvious home and nothing yet needs them.
+
+### Q-186 · Our own words for the 1980 prophecy (DIV-157)
+
+Canon's text is not ours to use (Rule 6), so we write it. The constraints it has to meet:
+- It reads as an account of **Voldemort's own fear**, because that is what it is.
+- It carries *a power he knows not*, or our equivalent, **as a tautology rather than a clue**.
+- It survives being **half-overheard** and still points at two families.
+- **It sounds like Trelawney**, since the seer being in the reading is the only evidence the reader gets (DIV-157).
+
+How much of canon's shape survives, and exactly what Snape carries away, are part of the question.
+
+### Q-187 · B5, the Hall of Prophecy, and what the year is about (DIV-157)
+
+With prophecy demoted to a reading, B5's engine changes: men die over a recording of one man's fear. Open — what the Hall is for, what the Unspeakables think they have, how much of the Ministry's reverence survives, and how Harry hearing the thing lands when it is a reading rather than a sentence. Neighbours Q-004 (the Time Room).
+
+### Q-188 · Harry's Felix night in B6, and Dracaena's part in it (DIV-158)
+
+**The author has this planned**; recorded so the ripples have somewhere to point. What it has to respect: the potion reads intentions and nothing else, it is unreliable, it is oceanic rather than euphoric, and the loudest presence near him takes the reading. Also whether it touches the parasite (DIV-147), which is in the room with him either way.
+
+### Q-189 · Do the DA still sip before the tower? (DIV-158)
+
+Canon has them share a dose and the curses miss. Under DIV-158 that is not luck: they feel where the intent is coming from, in a room full of people who mean to kill them.
+
+**The lean is to cut it** and keep Felix rare and expensive. If it stays, it should cost the drinkers something rather than being a free save.
+
+### Q-190 · What Voldemort being the stronger costs (DIV-159)
+
+Settled that he is, where the power came from, and that **neither man will face the other alone because neither can call the outcome** (DIV-159). **The shape of the war that follows is now drafted** — the standoff, the Ministry duel, and why the plan hunts Horcruxes rather than the man — in [characters/lord-voldemort.md](../characters/lord-voldemort.md), as backdrop rather than decision *(author)*. What is left:
+- **The Ministry duel on the page.** The shape is drafted: neither man chose it, Voldemort leaves outnumbered rather than beaten, and Fawkes taking the Killing Curse means he had Dumbledore dead for a moment. What it reads like once the reader has been told the odds are even, and how much it is allowed to cost Dumbledore, are not settled.
+- **Making B6 feel it.** The reasoning for hunting Horcruxes is drafted; the book has to carry it without a lecture, and Harry is the one who has to be convinced.
+- **How *the only one he ever feared* reads** once it is deterrence rather than reverence, and who in the Order believes which version.
+- **The Elder Wand** (Q-011). Dumbledore beat Grindelwald while Grindelwald held it, which says something about craft and nothing yet about possession (DIV-024).
+- **Whether Dumbledore's hope is ever said out loud** — that he is banking on Voldemort doing his own killing and *hoping* the boy has a way back. It is the difference between a plan and a gamble with a child in it.
 
 ## Answered
 

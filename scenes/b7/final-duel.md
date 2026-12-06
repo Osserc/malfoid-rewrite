@@ -97,7 +97,7 @@ All settled, part of DIV-053.
 - **Friendship's job.** Friendship can't resonate (DIV-021), so it can't win the duel. What it can do is buy love the time to win it.
 - **Godric through the sword.** In canon the sword already chooses who is worthy, so the voice comes through it, once only. That stretches existing lore rather than adding a new rule. "Heir of Gryffindor" mirrors the Heir of Slytherin (B2): Voldemort is an heir by blood, Neville by choice.
 - **The Patronuses Harry taught.** Against the Dementors, the DA shield him with the spell he taught them in B5. Canon has a precedent: Luna, Ernie and Seamus cast Patronuses for Harry during the battle.
-- **The other boy.** The prophecy could have meant Neville. The boy who wasn't chosen holds the line for the one who never really was (DIV-026).
+- **The other boy.** The prophecy could have meant Neville — **it named nobody, and Voldemort chose** (DIV-157). The boy who wasn't chosen holds the line for the one who never really was (DIV-026).
 - **Goblin silver.** The sword takes in only what makes it stronger (in canon, the basilisk venom). Neville pulls it from the burning hat, so it takes in the fire and burns of its own accord. That gives the burning hat a reason to stay (Q-032).
 - **Unseen.** Neville's line gets its own POV section, cut into the duel. Harry and Dracaena never see it, and only learn afterwards who held the line.
 
