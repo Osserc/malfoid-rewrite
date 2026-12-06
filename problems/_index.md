@@ -11,6 +11,7 @@ Canon elements that break the plot or the ethics and have to be dealt with rathe
 | [Scale](scale.md) | Plot | resolved | DIV-035 |
 | [Azkaban and the Dementors](azkaban.md) | Ethics | open | Mechanics: DIV-080. Policy: open |
 | [The Chamber of Secrets](chamber-of-secrets.md) | Plot + Ethics | resolved | DIV-139 to DIV-155, plus amendments to DIV-021, DIV-120, DIV-126, DIV-129 and DIV-131 |
+| [Prophecy, destiny and Felix Felicis](divination.md) | Plot + Theme | resolved | DIV-156 to DIV-159 |
 
 ## Candidates
 
@@ -19,7 +20,6 @@ Suggested by Claude and not yet sorted. Promote a candidate to a file, or strike
 **Breaks the plot**
 - Polyjuice Potion: anyone can be anyone, so security means nothing. *(Defused in part: the series' flagship abuse, a year of impersonating Moody, is gone — DIV-086. The general problem stands.)*
 - Veritaserum and Pensieve memories: why is any trial ever in doubt?
-- Felix Felicis: luck in a bottle.
 - Fidelius Charm: the Secret-Keeper rules aren't consistent.
 - Marauder's Map: its owners never notice Pettigrew on it.
 - Wizarding justice: Sirius was jailed without a trial; the Ministry has no checks on it.

@@ -75,6 +75,7 @@ Cells give the book and the scene or chapter where each party learns the truth. 
 | Why Moody resigns the Defence post | B4, the last week of term | B4, the same scene, from Moody, plainly | — | Moody: always. Dumbledore: he asks him to stay and is refused | DIV-106, DIV-100 |
 | Which of the year's lessons were Crouch's | Never sorted out, deliberately | Never | — | Moody: remembers all of them, and remembers having meant them. There was never a syllabus to sort — what Harry was given was permission | DIV-086, DIV-096 |
 | Fudge ordered the Kiss on Crouch in custody | B4, the end | ? | ? | Dumbledore: yes, after the fact, and owns having let him be taken. The Ministry: buried | DIV-086 |
+| What magic actually is, and that a prophecy is a reading rather than a foretelling | **By demonstration only, and never stated** — the pattern holds across seven books and no one ever names it | — | — | **Nobody, anywhere, ever.** The best in the world is a competing theory in a researcher's drawer. Trelawney and the centaurs have the faculty and no account of it; the Ministry has an archive it cannot read and a weapon that measures it | DIV-156, DIV-157, DIV-158, Q-185 |
 
 ## Feelings
 

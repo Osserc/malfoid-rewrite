@@ -25,6 +25,7 @@ The ideologues have an actual point. What it is, and where it turns into Voldemo
 - **So Q-016 has its answer in one word: the pureblood point is not a grievance, it is an abdication.** The purists are right about the decline and cowards about it. What one of them does with that: [dracaena-malfoy](../characters/dracaena-malfoy.md), DIV-151.
 - **And the decay has a physical form.** The doctrine has been sitting unopened on the Malfoy shelves for generations: **the house kept it and the family forgot it.** *Lucius Malfoy does not know what his own creed was for* is not a figure of speech (DIV-152).
 - **Same pattern as the elves** (DIV-075): custodians of something they have never examined.
+- **And we now know what the metaphysics is** *(settled)* · DIV-156. Magic is a medium, and being in it leaves deposits that pass down a line — which is what the blood-soul is a romanticisation of. **He was directionally right and had no theory**, and neither has anybody since. It changes nothing here: the degradation claim is still never adjudicated, and the politics still does not follow. Written out in [magic](magic.md).
 
 *(draft)* **Lead: Azkaban.** The Ministry knows Dementors can be destroyed and keeps them because they are useful, and in the first war it burned the homes of its enemies on the word of an instrument that only counts spells, and called the result a verdict (DIV-079, DIV-080). Written out in [problems/azkaban.md](../problems/azkaban.md).
 

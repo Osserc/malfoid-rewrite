@@ -6,6 +6,26 @@ status: draft
 
 Canon by default. This file records where our magic works differently, and the rules that follow from it.
 
+## What magic is: the current *(settled)* · DIV-156
+
+Canon never says what magic *is*. Ours does, and the rest of this file sits on it.
+
+**Magic is a medium, and every magical being is in it.** Casting is reaching in and using what is there to affect the world. The bible's word for the medium is **the current**; it is shorthand and it never reaches the page, like *the leash* and *the collar* (DIV-084) — because nobody in the world has a word for it either.
+
+- **It wants nothing and does nothing.** Not an agent, not a judge, not a second party to anything that happens. It is what lets magic work at all, and **nothing in the series is ever decided by it taking a side.**
+- **A wand is the conduit and the earth.** It carries the work, and it carries the cost to ground instead of through the caster — which is why wandless magic damages the body, why the traditions that tap more directly cost their casters more, and why a focus is not a crutch (DIV-126). One fact instead of three.
+- **Being in it leaves marks, and the marks accumulate.** Every magical creature is touched over a lifetime, in particular kinds and particular amounts, and what accumulates passes down a line.
+  - **Affinity** is which kinds: why a family produces duellists, or healers, or seers (DIV-157).
+  - **Power** is how much, which is why **power runs in lines** ([society](society.md)): what is handed down has been in the current a very long time.
+  - **Wand cores are creature deposits**, concentrated — which is why cores are taken from creatures at all, and why a phoenix feather is not a dragon heartstring.
+  - **Breaking in is the same accumulation in an object**, over a decade instead of over centuries (DIV-126). A wand and a bloodline are one rule at two speeds.
+- **Lustrum has been reading deposits for two thousand years and nobody knows it.** *The Dark Arts crack the soul and let ambient magic in, and that is what catches* (DIV-080) — ambient magic is the current, and the fire counts what a person has taken in. The Ministry has an instrument pointed at the thing and no theory of what it measures.
+- **Salazar was directionally right and had no theory** (DIV-140). *The spirits of actual people run in the lineages* is the romanticisation of accumulated deposit; *casting etches the caster into the fabric of magic* is true in a value-neutral form, since everything anyone does leaves something. **Whether impure casting degrades anything is still never adjudicated**, and the answer to the creed is where it was: the politics does not follow from it.
+- **Nobody has a theory, and this is not a legend covering a mechanism.** Lustrum and *Arceo* are stories that are wrong about one specific thing, with a truth underneath waiting to be sprung. **This is not that.** There is no correct account anywhere in the world — at best a competing theory in a researcher's drawer. **So there is no reveal, ever:** the model is demonstrated by consistency and never stated, by anyone, at any point (Q-185).
+- **It stays in its lane.** It buys affinity and power, wands and cores, and reading (*Divination* and *Felix Felicis*, below). **It is not reached for to explain the Killing Curse, Horcruxes, Godric's Hollow, resonance or the ending**, all of which have mechanisms that need no cosmology — and reaching for one is what reverted DIV-110 to DIV-114.
+
+**Parked for the magic rework:** Muggle-borns, and whether a lifetime deposits anything of its own (Q-184); what emotion does, which canon leans on heavily; Lily's protection (Q-014); and the radicals (Q-015, with *found, then worn smooth* as the standing lead).
+
 ## Spellcasting: radicals 🔒 (principle) · DIV-007
 
 Spellcasting is technical. Wand motions draw "radicals" that combine into spells.
@@ -15,6 +35,47 @@ Design still open (Q-015): which radicals exist, how they combine, what incantat
 ## Time 🔒 · DIV-002
 
 Time-Turners do not exist. Whether any other time magic exists: Q-004.
+
+## Divination *(settled)* · DIV-157
+
+**Nothing predicts the future, and destiny does not exist.** What exists is attunement to the current: a reading of how things stand at the moment of reading. A prophecy is an account of what the people in it are most likely to do, taken from where they are, how strong they are and what they want.
+
+- **It reads what is there.** People, their strength, their intentions, their deeds, their circumstances — all of it already in the current. **The future is not in the room.**
+- **The loudest anchors dominate.** A reading is not even: the strongest presences light up and the rest is noise, so power and proximity decide what a seer gets. The real ones cluster where the power is.
+- **And it is dirty.** The seer is in their own reading, and other things leak in. **A prophecy sounds like whoever made it**, which is the only evidence the reader is ever given and is enough.
+- **Which is why prophecies go unfulfilled**, exactly as canon's do. A static, probabilistic reading of one moment is wrong as often as the moment was unrepresentative.
+- **Nobody is a trained seer.** No technique, no discipline, no school. The faculty cannot be called, and the trance is the whole of the method: **it is reached by intoxication**, and it takes the affinity as well as the opening, so almost everybody who tries just gets drunk.
+- **Trelawney is genuinely attuned and genuinely a fraud, and those are the same fact.** The faculty runs in her line and will not come when called, so the job is necessarily performed. **The sherry is the technique and she does not know it**: she inherited the bottle along with the gift. Her two real readings come out of the decanter, not the ball.
+- **The centaurs are the same hacks, and humbler about it.** They read the current — the herd's mood, the forest's, the castle's, the country's — and attribute it to the stars. *Mars is bright tonight* is a rising tide of war-intent, correctly observed and wrongly explained. Long-range, vague, hedged, and they have the sense to say so.
+- **Hermione is right about the fraud and wrong about the phenomenon**, and never finds out.
+
+### The 1980 prophecy
+
+**It explains itself, and canon's specifics come free.**
+
+- **The anchor is Voldemort** (DIV-159), the loudest thing in Britain. A reading of *him* returns his own fear: that someone will rise against him, out of those who have already stood against him, **with a power he knows not** — a tautology produced by a man whose fear is precisely of what he cannot anticipate.
+- **Early 1980 does the rest** (canon's date). Both boys are conceived and both sets of parents have their defiances on the record, so the specifics are facts about living people sitting in the current, not a glimpse of anything to come.
+- **Voldemort hears a fragment and reasons.** He picks Harry over Neville on lineage of deeds rather than blood — the greater threat, the better record. A man's judgement, not a decoding.
+- **So it enabled one night and caused nothing.** It got him to do his own killing, once, and everything after is consequence. DIV-026 sharpens rather than shifts, and Moody picking Harry with no prophecy in it (DIV-105) is the ordinary case rather than the exception.
+- **Our own words for it: Q-186.** Canon's text is not ours to use, and the shape has to survive being half-overheard.
+
+**Nobody knows any of this.** Divination is a highly imprecise branch of magic and that is the whole of the received wisdom. The Hall of Prophecy is an archive of recordings nobody can read, and B5 is a year of men killing each other over one of them (Q-187).
+
+## Felix Felicis *(settled)* · DIV-158
+
+**It forces the drinker open to the current — the same thing a seer falls into, subdued and aimable.** Think of something you want, and it supplies what would most likely work *now*, read off the intentions of the people and creatures around you.
+
+- **It reads intentions and nothing else.** Superb in a room full of people; blind to anything nobody intends — weather, chemistry, a floor, a trap laid by somebody long dead. **It cannot do the impossible**, and that is a plot point rather than a caveat.
+- **The loudest-anchor rule applies** (DIV-157). Near somebody strong you read *them* and little else. Drinking it in Voldemort's house is holding a compass to a lodestone.
+- **It is not reliable.** A reading can be vague, and it can be wrong, and a wrong one leads you by the hand.
+- **It does not feel good.** Not the top of the world: swimming, or nearly drowning — an ocean, and a vague sense that things will come right. Unsettling while it works and worse to remember.
+- **Abuse opens you permanently.** Past an amount nobody has measured, the drinker stops closing again and stops working as a person.
+- **It is hard and expensive**, and the resources buy more elsewhere. Slughorn having managed it twice in a lifetime is the measure.
+- **Ron's description stays valid because he never drinks any** — it is what everybody believes it does. **And the faked dose is the thesis**: the confidence works, there was nothing in the glass, and the reader watches the legend outperform the potion before Harry ever uncorks his.
+- **Dracaena does not chase the prize.** She has no theory and no interest: luck is not what her job needs, a plan is, and she will not stake her parents' lives on a sketchy potion. She loses it to Harry in Slughorn's first lesson (DIV-011) and it costs her nothing.
+- **Nobody knows what it is.** A potion that does something strange, read as luck.
+
+**Open:** Harry's night in B6, and Dracaena's part in it (Q-188); whether the DA still sip before the tower (Q-189).
 
 ## Soul-moving, and the Chamber *(settled)* · DIV-139
 

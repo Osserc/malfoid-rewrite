@@ -54,6 +54,7 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - Harry asks Dobby about Mrs Black's portrait. Dobby does not think he can touch it, tries anyway out of habit, and finds he can — because he is a glitch and Grimmauld's defences are written against elves that belong somewhere. He has to wade through Ur-Kreacher to do it, it costs him days, and he gets the painting off the wall. Kreacher's first appearance is a scream of *TRESPASSER!*, which is correct. DIV-078, DIV-075, [kreacher-and-the-manor](../../scenes/b7/kreacher-and-the-manor.md)
 - The feud begins. Kreacher can see Dobby is dying and says so as an insult, and nobody listens. Hermione has her first hard datum that the curse has seams, years before she can use it. DIV-078, Q-100
 - After Sirius dies, she comforts Harry and promises to be there for him. DIV-014, [after-sirius](../../scenes/b5/after-sirius.md)
+- **The prophecy is a reading, not a sentence.** What Trelawney made in early 1980 is an account of the loudest presence in Britain — Voldemort's own fear, returned to him — and it ordains nothing. The Hall of Prophecy is an archive of recordings nobody can read, and the year's deaths are spent over one of them. DIV-157, DIV-159, Q-186, Q-187
 - After the book: she is Marked, Voldemort shatters her walls, and her faith dies. DIV-015
 
 ## Acts
