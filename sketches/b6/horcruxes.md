@@ -329,7 +329,7 @@ Harry looked at Dumbledore, astounded.
 
 "Nothing you told me is news to me, and I'm sure all those you mentioned would be honoured to march to their deaths for you, should you ask them. Your parents and Sirius were of that opinion, I'm certain of that. And I can't speak for the others, but I certainly am. And do you know why, Harry? Because you'd do the same for them."
 
-*Then you should have died, Peter! As we would have done for you!*
+*Why did it not occur to you to lay down your life for James?!*
 
 He recalled Sirius's furious words thrown at Peter Pettigrew, in the Shrieking Shack, when the small Animagus tried to defend his betrayal of Harry's parents. Sirius had been ready to lay down his life for his friends, as had Professor Lupin. Would Harry have done so as well, should it have been necessary? For Ron? Hermione? For Dracaena?
 
