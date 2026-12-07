@@ -49,6 +49,7 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-44 | What Dumbledore actually got out of the B2 debrief (from H-03) | design | **closed** |
 | H-45 | Who knows Harry has a plan (from H-07) | design | **closed** |
 | H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | open |
+| H-47 | DIV-080: Lustrum "burns the vessel and leaves the thing inside" | 🔴 error 🔒 | open |
 | **The big one** | | | |
 | H-12 | Q-173 answered: corrosion and capacity | design | open |
 | H-13 | "Preparation, not substance" needs rewriting | chore | open |
@@ -380,6 +381,40 @@ Three things it does, worth logging now:
 **One clause in DIV-048 does need looking at, separately from any demotion.** Its **Why** reads *"from dying for the purpose Dumbledore handed him to living for the girl he loves."* **After H-07 he is not dying for Dumbledore's purpose at all** — that turn now happens before the forest, so King's Cross stops being where the arc turns. **It does not break; it relocates.** Limbo is still somewhere he could stay, and she is still why he does not. But the sentence is now describing a journey he finished a chapter earlier, and it should be rewritten to say what King's Cross is *now*: not the turn, but the price of the technique, and the proof that what he chose before the walk was real.
 
 *Touches:* 🔒 DIV-006 · DIV-021, DIV-022, DIV-023, DIV-025, DIV-026, DIV-048 · all of `scenes/b7/` · H-07, H-45.
+
+### H-47 · Lustrum leaves the thing inside — which canon forbids 🔴 🔒
+
+**The author's finding, 2026-12-07.** DIV-080 and `setting/magic.md` close the power gate on the same clause: *the fire catches and cannot consume, burning the vessel and leaving the thing inside — **you would get the man and not the thing in him.*** **That cannot happen.** Canon's Horcrux is a reverse soul: **the fragment cannot outlive its container.** Destroy the vessel by any means and the thing in it goes too. The clause describes an outcome the rule it rests on forbids.
+
+**The author's fix, in their terms:** *yes, Lustrum would have removed the Horcrux, because the vessel is a boy — but so would stabbing Harry. It is not a real problem. It is only a problem for artefact-class Horcruxes.*
+
+**The amendment: the gate is on the vessel, never on what is inside it.**
+
+- **Where the vessel is flesh, the fire never has to beat the fragment — only the body.** And a carrier is the most flammable person alive, the fragment being the largest single deposit there is, which DIV-080 already says. So Lustrum does not scorch them, it consumes them, and the fragment goes with the host. **Nobody gains a weapon by this:** it kills the carrier, which a knife also does, and at the same price.
+- **Where the vessel is itself the work, there is no body to beat and the gate is the whole story.** A founder's relic cannot be taken past magical repair by a caster beneath its maker. **Every one of the five remaining Horcruxes is an artefact, so the hunt is untouched** — which is what the clause was there to protect, and it still does it.
+- **The Inferi are unaffected:** cheap per unit, perfectly burnable, stopped only by the floor of the Great Hall (DIV-025).
+
+**And it hands H-14 its second limiter.** A creature-class Horcrux is **inherently fragile, because its vessel can simply be killed** — which turns H-14's option 3 from an observation standing beside the argument into a principle underneath it, and gives the literature another reason not to recommend living vessels. **The exception is the one H-15 already names:** Herpo's vessel was a basilisk, and Voldemort's is a snake he keeps inside a protective sphere and never lets out of his sight. Everything else is something you can stab.
+
+**Three things move.**
+
+1. **Q-103's ugly corollary inverts.** It reads *someone could propose burning Harry to get at what is in him, and the answer is that it would kill him and fail.* It would now **work** — identically to a knife, at the same price, and offering nothing the forest does not already demand. The conclusion survives; the sentence is backwards.
+2. **Nagini becomes burnable on paper,** where *no Horcrux of his can be burned out of anything* was covering that for free. **It needs one line of why nobody does it,** and the bible already holds every part: nobody who can cast ever learns what she is; Lustrum is a siege weapon, useless against anything moving and shielded behind Voldemort; the hall is full of her own people; and by B7 McGonagall casts raw (Q-113).
+3. **Q-112's B7 conversation improves.** Hermione's limit stops being *Horcruxes cannot be burned* and becomes *Slytherin's locket cannot be burned by anyone under Slytherin* — a sharper reason to go to the Manor. Her vicewick sub-question then answers itself: **an enhancer misdirects the fire, it never makes the caster stronger, so no vicewick ever closes the gate.** And *the thing nobody says* gets worse rather than weaker — stated correctly in that room, the rule says Harry can be burned.
+
+**What does not move:** `continuity/timeline.md`'s November 1993 line and the same beat in McGonagall's file. *He would have gone up like a Death Eater* is still exactly true — and the thing in him would have gone with him, which she would never have known either.
+
+**Needs touching:**
+- **`setting/magic.md`**, the power-gate bullet in the Lustrum section — the home. Rewrite to the two cases above.
+- **DIV-080** — the matching bullet, same rewrite. *(settled; author only.)*
+- **DIV-025**, in `divergences.md` — *the gate only bites on concentrated work like a Horcrux or a great Dark artefact* → **a great Dark artefact.** A Horcrux is not above the gate; the artefact holding one is.
+- **`characters/lord-voldemort.md`** — *the one weapon that might have reached a Horcrux cannot … no Horcrux of his can be burned out of anything.* True of the five objects, not of Nagini or Harry. Rewrite as: **the gate shuts the door on the objects, the price shuts it on the living vessels.** Ripple 2's line lands here.
+- **Q-112** — *the power gate says a Horcrux cannot be burned* → the locket. Plus the vicewick answer, and the sharper version of *the thing nobody says*.
+- **Q-103** (answered) — both gate bullets and the corollary. An answered question carrying a wrong rule is a trap for a later session.
+- **Q-173** and **`problems/chamber-of-secrets.md`** — the *one false lead, closed* note quotes the dead clause. **Its substance stands and gets stronger:** still a consequence of the power gate, not an independent vessel/content law — the vessel/content law is canon's, and ours never needed one. Reword around the new phrasing.
+- **H-12's fourth bullet, in this file** — *it does not touch Lustrum's power gate* stays true of H-12, but the gate it does not touch has changed shape.
+
+*Touches:* DIV-080 *(settled, amended)*, DIV-025, DIV-079, DIV-147 · Q-103, Q-111, Q-112, Q-173 · `setting/magic.md`, `characters/lord-voldemort.md`, `characters/minerva-mcgonagall.md`, `continuity/timeline.md`, `problems/chamber-of-secrets.md` · H-12, H-14, H-15.
 
 ## The big one
 
