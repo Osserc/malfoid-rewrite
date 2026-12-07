@@ -31,8 +31,8 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | | Item | Kind | State |
 |---|---|---|---|
 | **Conflicts with settled material** | | | |
-| H-01 | DIV-044: the counsel moves out of the Hogsmeade walk | 🔒 settled | open |
-| H-02 | `dumbledores-counsel.md` beat 2 is dead (the prophecy anger) | 🔴 error | open |
+| H-01 | DIV-044: the Hogsmeade-walk counsel is cut | 🔒 settled | **closed** |
+| H-02 | `dumbledores-counsel.md` beat 2 stands (the prophecy anger) | not a problem | **closed** |
 | H-03 | Harry knows the Chamber is an engine and does not say so | 🟠 contradiction | open |
 | H-04 | The venom was in Harry, and Dumbledore does not notice | 🟠 mechanism | open |
 | H-05 | The monstrous body: Horcruxes, or the transformations (DIV-159) | 🟠 contradiction | open |
@@ -42,6 +42,8 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-09 | The prophecy's absence, and what B5 left behind | 🟠 dependency | open |
 | H-10 | The ring, and the demoted Hallows | 🟠 contradiction | open |
 | H-11 | Harry nearly tells Dumbledore the breeding remark (Q-183) | 🟠 contradiction | open |
+| **Spawned here** | | | |
+| H-42 | What Harry knows about her mission, and what he does with it | design | open |
 | **The big one** | | | |
 | H-12 | Q-173 answered: corrosion and capacity | design | open |
 | H-13 | "Preparation, not substance" needs rewriting | chore | open |
@@ -84,25 +86,31 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 
 ## Conflicts with settled material
 
-### H-01 · DIV-044: the counsel moves out of the Hogsmeade walk 🔒
+### H-01 · DIV-044: the Hogsmeade-walk counsel is cut — **closed**
 
-**DIV-044 is settled** and places the cryptic word *on the night of the cave, on the walk to Hogsmeade*. [scenes/b6/dumbledores-counsel.md](../../scenes/b6/dumbledores-counsel.md) is built on that placement. The sketch moves it to the close of this chapter.
+**DIV-044 is settled** and placed the cryptic word *on the night of the cave, on the walk to Hogsmeade*. [scenes/b6/dumbledores-counsel.md](../../scenes/b6/dumbledores-counsel.md) was built on that placement. The sketch delivers the line at the close of this chapter instead: *"As for Miss Malfoy. You should take great solace in the fact she's still alive. Some of us were not afforded that luxury."*
 
-What is **not** in dispute: the line itself. *"As for Miss Malfoy. You should take great solace in the fact she's still alive. Some of us were not afforded that luxury."* is the scene file's **Ariana** note, delivered. Q-055 asked *when*; Q-058 asked *what he says*. The sketch answers the second and reopens the first.
+**Author, 2026-12-07:** *"We booked a beat that the current sketch largely superseded, and we're contorting ourselves into pretzels to keep it. Most likely the correct course of action is to simply cut it, see how the rest of the year shapes up, and whether anything survives. This is a clear case of us needing to discard previous decisions as new information comes to light. The reference in `horcruxes` is better and needs no companions as of now."*
 
-**What moving it costs:**
+**The cut also protects something, which is why it is more than tidying.** Harry tells no adult about her all year (H-42). **If Dumbledore says anything about her on that walk, Harry's silence stops being a secret he kept and becomes a conversation they had** — and the silence is worth more than any line the walk could carry.
 
-- **The tower mirror.** The scene file's design is explicit: *"The same night, he talks to her on the tower while Harry listens, frozen. The two talks mirror each other, so he doesn't speak to her before then."* Moving the counsel earlier breaks the pairing.
-- **Rosmerta** is unaffected. That is a separate canon beat on the same walk — how Dracaena learns he has left the school — and it survives either way.
-- **Compassion, knowing** and **no absolution** both survive the move intact. The sketch never forgives Harry on her behalf.
+**What is cut:** the placement, the walk scene, and the tower-mirror pairing that justified it. **What survives:** DIV-044 itself — Dumbledore still talks to Harry about her in B6, at the close of this chapter, in the sketch's words. **So this is an amendment, not a retirement:** the ID stays and nothing goes to *Retired, never reuse*.
 
-**Claude's recommendation, for the record:** split it. The Ariana half earns its place *here*, at the end of an hour in which he has primed a boy to spend himself — it is the one moment the cost shows on him. Leave something smaller and colder on the Hogsmeade walk so the tower keeps a partner. **Author's call; it is a settled entry.**
+**What the cut leaves behind — less than first claimed.** *Author:* Rosmerta is a canon beat, and **rule 1 keeps it without a home of its own.** The same goes for the Trelawney conversation. **Only our departures need writing down**, and the only departure here is the gloating (H-42).
 
-*Folds into:* DIV-044, `scenes/b6/dumbledores-counsel.md`, Q-055 (reopened or amended), Q-058.
+- **Rosmerta.** Canon, kept by default, no chore. **But the mechanism is not a greeting:** canon has her under the Imperius for months, carrying the necklace, the mead and the signal — and **ours has never decided whether Dracaena does that to a barmaid.** Not a re-homing job; an H-42 question, and tangled with Katie-or-Hermione.
+- **The Trelawney conversation.** Canon, kept by default. It only has to appear in the B6 outline when the year is built, and it carries Q-187's dependency (H-42).
+- **The *What he brings* notes.** Discharged by the sketch — except the tower mirror, which dies with the placement, by choice.
 
-### H-02 · `dumbledores-counsel.md` beat 2 is dead 🔴
+*Folds into:* **DIV-044** (amended: placement and content) · **Q-055** (re-answered: the close of the Horcruxes chapter) · **Q-058** (unchanged; the B6 instance is now this chapter) · `scenes/b6/dumbledores-counsel.md` (deleted) · [books/b6/outline.md](../../books/b6/outline.md)'s last decided beat · [threads/harry-dracaena.md](../../threads/harry-dracaena.md)'s B6 row · and **one new Q**: what, if anything, the Hogsmeade walk ends up carrying once the year is designed.
 
-Independent of H-01. The scene file's beat 2 reads: *"Harry is angry at Snape, having just learned he overheard the prophecy (canon)."* Under DIV-157 the prophecy is a reading, and under the sketch's premise 7 Harry does not care about it at all. **That beat cannot stand in any placement.** It needs replacing with whatever the Hogsmeade walk is actually carrying once the counsel has moved.
+### H-02 · `dumbledores-counsel.md` beat 2 stands — **closed**
+
+**Author, 2026-12-07:** *"This isn't a real problem in the slightest. Whether Harry cares about the prophecy or not is immaterial: what he knows is 'Snape relayed it to Voldemort' → 'Voldemort acted on it' → 'Snape caused my parents' death'. We don't need anything else."*
+
+The beat survives intact and premise 7 is untouched: Harry is not angry about a prophecy, he is angry at the man who carried a sentence to the man who used it. Under DIV-157 the anger is **sharper than canon's**, because nothing was ordained — there is no destiny to absorb the blame, so the only reason his parents died is that one man chose to carry it and another chose to act on it.
+
+*Folds into:* one wording fix in [dumbledores-counsel.md](../../scenes/b6/dumbledores-counsel.md) beat 2, pinning the anger to the chain rather than to the prophecy's content, so that no later session reads it as Harry investing in the prophecy.
 
 ### H-03 · Harry knows the Chamber is an engine and does not say so 🟠
 
@@ -196,6 +204,57 @@ So: **is there a Stone?** If not, what is he looking at, why is he wearing a dea
 In this chapter Harry gets most of the way there — *"And how he wanted to use Dracaena to... to..."* — and the anger stops his mouth. **Q-183** is exactly this question (*what Harry does with having heard the breeding remark; his silence would be a choice rather than an oversight*), and the sketch has now put the choice on the page as a physical failure to speak rather than a decision.
 
 **That is better than silence and it needs recording**, because it changes the reveals row from *never told* to *never finished*. Decide whether Dumbledore infers it from the half-sentence.
+
+---
+
+## Spawned here
+
+### H-42 · What Harry knows about her mission, and what he does with it
+
+**What H-01 turned into, and the larger of the two.** It is the spine of B6's year and the bible has almost none of it.
+
+**He has a real case, and it is behaviour with no content:**
+
+- **The Map.** `setting/hogwarts.md` already carries the beat — he misses her on the Map, assumes the Malfoy room, lets himself in, finds it cold and dusty with his scarf still on the stand. The file records the **grief** and not the **deduction**, and the deduction is the better half: *neither room is on the Map, so an empty Malfoy room means she is in the other one.* **A clue with a false lead inside it**, which is more than canon ever gives him.
+- **The body.** She will not let him touch her from the start of term, and recoils whenever the left forearm is in play (DIV-043, [sleeping-beauty](../../threads/sleeping-beauty.md)).
+- **The guard.** Crabbe and Goyle on the corridor, Polyjuiced as little girls. **Free, and kept** — in ours it works *because* the Room is off the Map while the corridor is not.
+- **The poisoning**, which he puts on her.
+- **Open:** whether Hermione takes Katie's place or gets an attempt of her own. If it is Hermione, both attempts land on his two closest friends, which prices his silence far higher and makes H-40 harder to arrange.
+
+**What he never gets is confirmation, by design.** Canon's *Seer Overheard* hands him Snape at the keyhole **and** someone whooping with joy inside the Room. **Ours keeps the first and kills the second** — *our Dracaena would not gloat, ever; she hates what she is doing* (author). Trelawney is still thrown out of the Room, and nothing more. Getting an intruder out fast and silent is what someone terrified of being caught does; the gloating was always Malfoy-the-boy's.
+
+- **So the tower is a genuine ambush**, and he walks to Hogsmeade with no clock on it.
+- **And her spilling the beans is to the reader, not to Harry.** [after-sectumsempra](../../scenes/b6/after-sectumsempra.md)'s *Must keep*: *"'Mark me, too.' The reader catches it; Harry doesn't"*, and reveals.md agrees. Changing that is a settled must-keep plus a reveals row, and it hands him the confirmation this edit exists to withhold.
+
+**And he takes it to no adult, all year** *(author)*. **This is the find.**
+
+- **It is rung two of DIV-047.** In B4 he kept Lucius's name from Fudge, and Dumbledore welcomed it (DIV-046). In B6 he holds a case against Lucius's daughter and takes it to nobody, for the same reason: handing it over means losing her. **The same act, four years older, with a corpse at the end of it.**
+- **It costs nothing in plot and everything in guilt.** Snape and Dumbledore already know all of it, so his silence changes not one event — but Harry cannot know that, and after the tower he will believe it changed everything. **Guilt without causation**, which is already this book's register (Cedric, Sirius).
+- **It deletes canon's nagging thread** and puts in its place a boy sitting on evidence. Better, and much worse.
+
+### The year's engine *(author, 2026-12-07)*
+
+**Harry spends most of the book chasing her**, on one conviction: *if I can work out what she is doing, I can save her.* **Save** is the operative word — he can see her coming apart. Nothing he tries works. He confides in Ron and Hermione, who shut him down as in canon and **may even be glad the two of them are over**, which is friction between the three of them. The case he builds is what walks him into Sectumsempra.
+
+**The hinge, and it closes H-01's loop: Harry's case is a rescue file, not a prosecution file.** Canon's Harry wants Malfoy caught. Ours concluded early that she is coerced and wants her out. **Which is exactly why he takes it to no adult** — handing a rescue file to Dumbledore turns it into a prosecution. The two halves of this item are one decision.
+
+**What the bible already has waiting for it:**
+
+- **The evidence of her coming apart is settled already:** the hollow weeks, quitting Quidditch, the drive gone (DIV-011, DIV-015) — and **she can no longer cast a Patronus** (DIV-027). That is the cruellest page in his file and it is already on the books. **Decide whether he sees it.**
+- **Ron venting to Pansy about Harry, *obsessed with Dracaena all year*, is already the B6 row of [ron-pansy](../../threads/ron-pansy.md).** The friction is its cause, so this is a payoff rather than an addition.
+- **The disapproval has history:** the Order finds out and is appalled in B5, Sirius takes her side, and the three of them parted on a rift in B4 (DIV-063).
+- **And [after-sectumsempra](../../scenes/b6/after-sectumsempra.md) is the rebuttal of the whole project, already written:** *"Princes are supposed to save their princesses. Why couldn't he let her have her sweet dream?"* **The year is Harry trying to save her; the Hospital Wing is her telling him the attempt was the violation.** That makes B6's shape inevitable rather than episodic. **Nobody should ever spell it out.**
+
+**The Slughorn party.** Canon: Filch hauls Draco in for sneaking about, and Harry under the Cloak later overhears Snape with him in a side room. Ours: Harry tries to reach her, **she screams at him to let her be and storms out**, and the room reads a bad break-up — everyone except the two of them.
+
+- **It chains better than canon.** Her storming out is what gives Harry a reason to follow her into the corridor, so the Snape conversation he overhears is **motivated** instead of stumbled into. Keep that order.
+- **One choice:** if the rebuilt Slughorn (H-20) collects her — and he collects, and she is a Malfoy — then she is at the party **because she was summoned and could not refuse**, which is *dragged against her will* literally, and more humiliating than canon's gatecrashing. If he does not collect her, canon's version stands.
+
+**The one calibration risk, and it is the book's.** A year of building a case must not read as a year of hardening hostility, or **Sectumsempra reads as intent** — which kills [sectumsempra.md](../../scenes/b6/sectumsempra.md)'s *"he casts it without knowing what it does"* and H-28's Crucio she cannot finish. What accumulates is **desperation and failure**, not suspicion curdling into enmity. The duel starts because she attacks him; the spell comes out of a book.
+
+**And a push on the parked question.** If **Hermione** takes Katie's place, the friend who is glad they broke up is also the person Dracaena nearly killed — and Harry goes on defending her to her face, all year. A far more expensive version of the friction above, and it argues for Hermione.
+
+*Wants recording as:* a DIV of its own, homed in [threads/harry-dracaena.md](../../threads/harry-dracaena.md) or `characters/harry-potter.md`, with a **reveals row** — *her mission, and that it is nearly done*: Harry, never before the tower; Snape and Dumbledore, always; reader, open. **Q-187 inherits a constraint:** if B5 ends with Dumbledore naming the eavesdropper, the Trelawney scene has nothing left to deliver. **H-38 inherits the lot.** And the Trelawney scene is not among [books/b6/outline.md](../../books/b6/outline.md)'s decided beats.
 
 ---
 
