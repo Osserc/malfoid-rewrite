@@ -44,6 +44,7 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-11 | Harry nearly tells Dumbledore the breeding remark (Q-183) | 🟠 contradiction | open |
 | **Spawned here** | | | |
 | H-42 | What Harry knows about her mission, and what he does with it | design | open |
+| H-43 | Rosmerta's control, and what it does to her | 🔴 hole | open |
 | **The big one** | | | |
 | H-12 | Q-173 answered: corrosion and capacity | design | open |
 | H-13 | "Preparation, not substance" needs rewriting | chore | open |
@@ -248,13 +249,46 @@ In this chapter Harry gets most of the way there — *"And how he wanted to use 
 **The Slughorn party.** Canon: Filch hauls Draco in for sneaking about, and Harry under the Cloak later overhears Snape with him in a side room. Ours: Harry tries to reach her, **she screams at him to let her be and storms out**, and the room reads a bad break-up — everyone except the two of them.
 
 - **It chains better than canon.** Her storming out is what gives Harry a reason to follow her into the corridor, so the Snape conversation he overhears is **motivated** instead of stumbled into. Keep that order.
-- **One choice:** if the rebuilt Slughorn (H-20) collects her — and he collects, and she is a Malfoy — then she is at the party **because she was summoned and could not refuse**, which is *dragged against her will* literally, and more humiliating than canon's gatecrashing. If he does not collect her, canon's version stands.
+- **Answered, author:** **Slughorn tries and she refuses**, which is **the constant of the year**. Quidditch, the Duelling Club, Slughorn, the Felix — **every door she is offered, she shuts** — and the bible already has all four without ever naming the pattern (DIV-066, DIV-067, [the-breakup](../../scenes/b6/the-breakup.md), and *"Dracaena does not chase the prize"* in the outline). **Naming it is the gain.** The one time she is through a door is the exception, and it is **canon's exactly**: sneaking to the Room, snagged by Filch, and Slughorn *"saves"* her.
+- **Which is rung one of DIV-023.** The man who shields her in the finale first shields her from the caretaker. Free, and **never point at it**.
+- **Harry makes it worse through little fault of his own.** Protect that register: not clumsy, not stupid — standing in front of something he cannot see. A later session will want him to blunder.
 
 **The one calibration risk, and it is the book's.** A year of building a case must not read as a year of hardening hostility, or **Sectumsempra reads as intent** — which kills [sectumsempra.md](../../scenes/b6/sectumsempra.md)'s *"he casts it without knowing what it does"* and H-28's Crucio she cannot finish. What accumulates is **desperation and failure**, not suspicion curdling into enmity. The duel starts because she attacks him; the spell comes out of a book.
 
-**And a push on the parked question.** If **Hermione** takes Katie's place, the friend who is glad they broke up is also the person Dracaena nearly killed — and Harry goes on defending her to her face, all year. A far more expensive version of the friction above, and it argues for Hermione.
+**The parked question: Katie, Hermione, or something else.** *Author:* Hermione is tempting, but **Katie is out for a very long time** and we cannot spend Hermione for most of the book. So — nerf the necklace, add a third attempt, or **replace** the necklace with something else. **Not committing now.**
+
+- **Where it lives:** an undecided point belongs in `continuity/open-questions.md` as a `Q-###`; the outline carries decided beats. A one-line pointer from [books/b6/outline.md](../../books/b6/outline.md) if it is wanted where the year is read.
+- **Against adding a third:** canon already gives Harry two victims, a stranger and his best friend. **The mead is already the friend-hit**, and it is the beat that should exhaust Ron and Hermione's patience with him. Three failed murders in one year dilutes rather than compounds.
+- **If anything is replaced, the necklace is the candidate**, and H-43 says why: **her methods are brewed and remote** — the mead, and now Rosmerta's dose. **A bought trinket is the odd one out in her own file.** Something she made keeps the year's signature consistent and costs Katie nothing.
+- **A cheaper Hermione, if she is wanted in the file at all:** the one who works something out and is dismissed, or who is nearly hit rather than hit. No months in a bed.
 
 *Wants recording as:* a DIV of its own, homed in [threads/harry-dracaena.md](../../threads/harry-dracaena.md) or `characters/harry-potter.md`, with a **reveals row** — *her mission, and that it is nearly done*: Harry, never before the tower; Snape and Dumbledore, always; reader, open. **Q-187 inherits a constraint:** if B5 ends with Dumbledore naming the eavesdropper, the Trelawney scene has nothing left to deliver. **H-38 inherits the lot.** And the Trelawney scene is not among [books/b6/outline.md](../../books/b6/outline.md)'s decided beats.
+
+### H-43 · Rosmerta's control, and what it does to her 🔴
+
+**Author, 2026-12-07:** the Imperius probably stays, **but it has to be paid for.** Our only precedent is Moody: a year of it took **an elite Death Eater's undivided attention**, and Rosmerta is no Moody. **Canon simply never mentions the cost; we probably have to.** And **Sectumsempra breaks the hold** — a girl half gutted is maintaining nothing.
+
+**The leading candidate is not a curse at all:** a potion, brewed by her, that Rosmerta drinks regularly. A Dark trinket out of Lucius's cellar is the alternative. **The potion is the better answer, and possibly not an Imperius at all by then.**
+
+**Why it is in character to the point of cruelty:**
+
+- **Her craft is Snape's craft and it started *for mama*.** He has been her potions master since she was five (DIV-031) and what he was treating was Narcissa (DIV-030). **The talent built to keep her mother alive is turned on an innocent barmaid's mind.** The whole descent in one object, and it needs no commentary anywhere.
+- **It is the same evasion as the necklace and the mead.** Her methods are *at a distance, through a proxy, so that she is never the one doing it*. A potion is that again. **She avoids casting an Unforgivable and does something arguably worse** — she is buying her own innocence and paying for it with someone else's mind. *(Author: not a moral improvement, and that is the point.)*
+- **And it is the self-deception H-28 ends.** The Crucio she cannot finish is where the distance runs out.
+
+**What it buys mechanically:**
+
+- **A clock, where canon has none.** The dosing stops when she goes down, so **Rosmerta surfacing is a live hazard across the Hospital Wing days**. H-38 gains a sibling: *who doses her while Dracaena cannot?* If the answer is **Snape**, that is Snape maintaining an atrocity to protect her — exactly the man, exactly the year.
+- **A constraint on the dose.** The tower night needs Rosmerta functional enough to run a pub and pass a signal, so this is no vegetable. **She is there, serving, smiling, hollowed**, which is worse than absence.
+- **A clue nobody can read.** Rosmerta *not being herself* all year, with everyone putting it down to the war, the Dementors or bad trade. Hermione is the castle's noticer — she catches McGonagall's enhancer in B3 — and could register it and get precisely nowhere.
+
+**The one thing to settle before any of this is adopted: does Rosmerta come back?** Devastating the mind of an innocent is not a debt a love story can leave on the floor, and B7 has to answer it.
+
+| | |
+|---|---|
+| **Reversible, slowly — and she does not know that it is** *(Claude's lean)* | She starts by telling herself it will wear off; that is the justification. By spring the dose has to keep rising and she can no longer believe it. **Maximum weight, no unpayable debt** — and the rising dose *is* the descent, on a scale the reader can count. |
+| **Permanent** | Honest, and enormous. It makes her a woman who destroyed someone, and B7 has to be built to carry it. |
+| **She is the one who undoes it** | The redemption beat, with the risk that it buys absolution cheaply. |
 
 ---
 
