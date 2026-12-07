@@ -4,7 +4,7 @@ status: open
 
 # B6 "Horcruxes" · adoption review
 
-**Temporary working file.** It exists to take [sketches/b6/horcruxes.md](../sketches/b6/horcruxes.md) apart one item at a time before any of it moves into the bible. **Nothing here is canon and nothing here is a decision** until it is marked *closed* with the author's reasoning in it.
+**Temporary working file.** It exists to take [horcruxes.md](horcruxes.md) apart one item at a time before any of it moves into the bible. **Nothing here is canon and nothing here is a decision** until it is marked *closed* with the author's reasoning in it.
 
 - **`H-##` is a local scratch ID,** confined to this file. It is not a `DIV` or a `Q` and never becomes one. When this file is deleted the numbers go with it. Same device as the Chamber work's `R-##`, and deliberately a different letter so the two never get confused in the history.
 - **The end state:** every item closed or struck, the content folded into its correct home through *Recording a decision*, and **this file deleted.**
@@ -86,7 +86,7 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 
 ### H-01 · DIV-044: the counsel moves out of the Hogsmeade walk 🔒
 
-**DIV-044 is settled** and places the cryptic word *on the night of the cave, on the walk to Hogsmeade*. [scenes/b6/dumbledores-counsel.md](../scenes/b6/dumbledores-counsel.md) is built on that placement. The sketch moves it to the close of this chapter.
+**DIV-044 is settled** and places the cryptic word *on the night of the cave, on the walk to Hogsmeade*. [scenes/b6/dumbledores-counsel.md](../../scenes/b6/dumbledores-counsel.md) is built on that placement. The sketch moves it to the close of this chapter.
 
 What is **not** in dispute: the line itself. *"As for Miss Malfoy. You should take great solace in the fact she's still alive. Some of us were not afforded that luxury."* is the scene file's **Ariana** note, delivered. Q-055 asked *when*; Q-058 asked *what he says*. The sketch answers the second and reopens the first.
 
@@ -106,7 +106,7 @@ Independent of H-01. The scene file's beat 2 reads: *"Harry is angry at Snape, h
 
 ### H-03 · Harry knows the Chamber is an engine and does not say so 🟠
 
-[reveals.md](../continuity/reveals.md) is explicit: **"What the Chamber actually is: an immortality engine — Dumbledore: —."** He never learns it. Settled.
+[reveals.md](../../continuity/reveals.md) is explicit: **"What the Chamber actually is: an immortality engine — Dumbledore: —."** He never learns it. Settled.
 
 But this chapter is a debrief, and it runs straight through **basilisk venom** and **living vessels** — the two halves of the engine. Harry was told to his face, while being bitten, that the venom was going to *replace* him (DIV-142). He is in that chair holding the one piece Dumbledore has not got, and the chapter does not notice.
 
@@ -149,7 +149,7 @@ The author's premise 8 — **the sacrifice is a failure mode; the good version i
 
 **It already has a home waiting.** Q-176, written a month ago from a completely different direction: *"If Harry walks into the forest on a theory rather than on Dumbledore's instruction, somebody has to have built the theory — the parasite rule is the hypothesis; the basilisk is the specimen."* The convergence is a good sign that this is the right answer rather than a new idea.
 
-**But it contradicts a settled entry.** DIV-022 currently reads: *"He has a faint hope himself: Dumbledore is one man and may be wrong. With that glimmer he marches to his death."* **That is not a plan.** If Harry walks out of the castle with one, DIV-022 needs amending and [scenes/b7/before-the-forest.md](../scenes/b7/before-the-forest.md) with it.
+**But it contradicts a settled entry.** DIV-022 currently reads: *"He has a faint hope himself: Dumbledore is one man and may be wrong. With that glimmer he marches to his death."* **That is not a plan.** If Harry walks out of the castle with one, DIV-022 needs amending and [scenes/b7/before-the-forest.md](../../scenes/b7/before-the-forest.md) with it.
 
 **And it re-aims this chapter.** If the sacrifice is the failure mode, Dumbledore's love-and-self-sacrifice speech here is not setup for the ending — **it is setup for the thing Harry eventually refuses.** Which is much better, and which is what makes the manipulation legible as manipulation rather than as wisdom.
 
@@ -161,7 +161,7 @@ The author's premise 8 — **the sacrifice is a failure mode; the good version i
 
 Canon's order is **Horcruxes (ch. 23) → Sectumsempra (ch. 24)**. Ours inverts it. What that drags:
 
-- **[books/b6/outline.md](../books/b6/outline.md)'s decided beats** are listed in order and the order is now wrong. The Felix night and this chapter have to slot in after *four days later Harry slips into the Hospital Wing*.
+- **[books/b6/outline.md](../../books/b6/outline.md)'s decided beats** are listed in order and the order is now wrong. The Felix night and this chapter have to slot in after *four days later Harry slips into the Hospital Wing*.
 - **The cabin scene becomes load-bearing** and does not exist yet (H-29).
 - **Aragog's funeral** is canon's pretext for getting Harry and Slughorn drunk together. Kept, moved, or replaced?
 - **The poisoning** (Ron, the mead) sits before Sectumsempra in canon and can stay there.
@@ -191,7 +191,7 @@ So: **is there a Stone?** If not, what is he looking at, why is he wearing a dea
 
 ### H-11 · Harry nearly tells Dumbledore the breeding remark 🟠
 
-[reveals.md](../continuity/reveals.md), the **Riddle called Dracaena breeding stock** row: *"Nobody else, ever."*
+[reveals.md](../../continuity/reveals.md), the **Riddle called Dracaena breeding stock** row: *"Nobody else, ever."*
 
 In this chapter Harry gets most of the way there — *"And how he wanted to use Dracaena to... to..."* — and the anger stops his mouth. **Q-183** is exactly this question (*what Harry does with having heard the breeding remark; his silence would be a choice rather than an oversight*), and the sketch has now put the choice on the page as a physical failure to speak rather than a decision.
 
@@ -359,9 +359,9 @@ DIV-102's rung one is *the drink after the First Task — the debrief, the shout
 
 New, and not small. *"Her grimace as she started the Cruciatus incantation, then the flash of pain in her eyes as she couldn't bring herself to finish it."*
 
-[scenes/b6/sectumsempra.md](../scenes/b6/sectumsempra.md) beat 2 currently has nothing of the sort — just *"He casts Sectumsempra without knowing what it does."* The addition **exonerates her completely and damns him completely**, and it is what earns her *"so you hate me this much...?"* the right to be asked.
+[scenes/b6/sectumsempra.md](../../scenes/b6/sectumsempra.md) beat 2 currently has nothing of the sort — just *"He casts Sectumsempra without knowing what it does."* The addition **exonerates her completely and damns him completely**, and it is what earns her *"so you hate me this much...?"* the right to be asked.
 
-**It belongs in the scene file**, not left in a flashback in a different chapter. Ripples: Q-044 (the scars), `after-sectumsempra.md`, [threads/sleeping-beauty.md](../threads/sleeping-beauty.md), and Q-168's still-open question about whether Sectumsempra is ever allowed to read as the language turned inside out.
+**It belongs in the scene file**, not left in a flashback in a different chapter. Ripples: Q-044 (the scars), `after-sectumsempra.md`, [threads/sleeping-beauty.md](../../threads/sleeping-beauty.md), and Q-168's still-open question about whether Sectumsempra is ever allowed to read as the language turned inside out.
 
 ### H-29 · Harry's offer to Slughorn in the cabin 🟡
 
