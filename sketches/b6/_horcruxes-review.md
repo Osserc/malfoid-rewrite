@@ -44,11 +44,11 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-10 | The ring, and the demoted Hallows | 🟠 contradiction | **closed** |
 | H-11 | Harry nearly tells Dumbledore the breeding remark (Q-183) | 🟠 contradiction | **closed** |
 | **Spawned here** | | | |
-| H-42 | What Harry knows about her mission, and what he does with it | design | **closed** |
-| H-43 | Rosmerta's control, and what it does to her | 🔴 hole | open |
+| H-42 | What Harry knows about her mission, and what he does with it | design | **closed** · part deferred |
+| H-43 | Rosmerta's control, and what it does to her | → problem | **closed** · becomes `problems/imperius.md` |
 | H-44 | What Dumbledore actually got out of the B2 debrief (from H-03) | design | **closed** |
-| H-45 | Who knows Harry has a plan (from H-07) | design | **closed** |
-| H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | **closed** |
+| H-45 | Who knows Harry has a plan (from H-07) | design | **closed** · part deferred |
+| H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | **closed** · deferred |
 | H-47 | DIV-080: Lustrum "burns the vessel and leaves the thing inside" | 🔴 error 🔒 | **closed** |
 | H-48 | The parasite does nothing to Harry's psyche (from H-12) | design 🔒 | **closed** |
 | **The big one** | | | |
@@ -89,6 +89,8 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | **Verified, logged so nobody re-checks** | | | |
 | H-41 | The arithmetic, the dates and the canon beats | verified | closed |
 
+**Four items are closed with part of their content deferred** — H-42, H-43, H-45 and H-46. What leaves this file for a session of its own is listed under **Handed on** at the end.
+
 ---
 
 ## Conflicts with settled material
@@ -105,7 +107,7 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 
 **What the cut leaves behind — less than first claimed.** *Author:* Rosmerta is a canon beat, and **rule 1 keeps it without a home of its own.** The same goes for the Trelawney conversation. **Only our departures need writing down**, and the only departure here is the gloating (H-42).
 
-- **Rosmerta.** Canon, kept by default, no chore. **But the mechanism is not a greeting:** canon has her under the Imperius for months, carrying the necklace, the mead and the signal — and **ours has never decided whether Dracaena does that to a barmaid.** Not a re-homing job; an H-42 question, and tangled with Katie-or-Hermione.
+- **Rosmerta.** Canon, kept by default, no chore. **But the mechanism is not a greeting:** canon has her under the Imperius for months, carrying the necklace, the mead and the signal — and **ours has never decided whether Dracaena does that to a barmaid.** Not a re-homing job; **H-43**, now promoted to a canon problem of its own, and tangled with H-42's Katie-or-Hermione.
 - **The Trelawney conversation.** Canon, kept by default. It only has to appear in the B6 outline when the year is built, and it carries Q-187's dependency (H-42).
 - **The *What he brings* notes.** Discharged by the sketch — except the tower mirror, which dies with the placement, by choice.
 
@@ -280,7 +282,7 @@ In this chapter Harry gets most of the way there — *"And how he wanted to use 
 
 ## Spawned here
 
-### H-42 · What Harry knows about her mission, and what he does with it — **closed**
+### H-42 · What Harry knows about her mission, and what he does with it — **closed; the beat placement deferred**
 
 **What H-01 turned into, and the larger of the two.** It is the spine of B6's year and the bible has almost none of it.
 
@@ -288,7 +290,9 @@ In this chapter Harry gets most of the way there — *"And how he wanted to use 
 
 *(Author:)* **I think this can actually be closed already. The throughline is that Harry knows *something* is up, but has no specifics. He works out it's a murder plot, but he still can't do anything about it. I don't think we need to add anything. The Hermione-or-Katie thing does not need to be solved now at all, just recorded as a possibility.**
 
-**The throughline, in one line, and it is what the fold has to carry:** *he knows something is up and never gets a specific; he gets as far as a murder plot and no further; and there is nothing he can do with it.* Everything below is that year, already decided — what it has been missing is a home. **Two small things are flagged at the end — the Patronus is answered there, the target is a recommendation — and neither blocks the fold.**
+**Scoped down, 2026-12-08** *(author: scope creep — this has very little to do with the chapter)*. The item was folding a whole year into six files, four of those edits into `books/b6/outline.md`. **What it folds now is the arc; placing the beats is the B6 outline session's job and is handed on at the end of this file.** Nothing decided below is dropped.
+
+**The throughline, in one line, and it is what the fold has to carry:** *he knows something is up and never gets a specific; he gets as far as a murder plot and no further; and there is nothing he can do with it.*
 
 **He has a real case, and it is behaviour with no content:**
 
@@ -296,12 +300,8 @@ In this chapter Harry gets most of the way there — *"And how he wanted to use 
 - **The body.** She will not let him touch her from the start of term, and recoils whenever the left forearm is in play (DIV-043, [sleeping-beauty](../../threads/sleeping-beauty.md)).
 - **The guard.** Crabbe and Goyle on the corridor, Polyjuiced as little girls. **Free, and kept** — in ours it works *because* the Room is off the Map while the corridor is not.
 - **The poisoning**, which he puts on her.
-- **Open:** whether Hermione takes Katie's place or gets an attempt of her own. If it is Hermione, both attempts land on his two closest friends, which prices his silence far higher and makes H-40 harder to arrange.
 
-**What he never gets is confirmation, by design.** Canon's *Seer Overheard* hands him Snape at the keyhole **and** someone whooping with joy inside the Room. **Ours keeps the first and kills the second** — *our Dracaena would not gloat, ever; she hates what she is doing* (author). Trelawney is still thrown out of the Room, and nothing more. Getting an intruder out fast and silent is what someone terrified of being caught does; the gloating was always Malfoy-the-boy's.
-
-- **So the tower is a genuine ambush**, and he walks to Hogsmeade with no clock on it.
-- **And her spilling the beans is to the reader, not to Harry.** [after-sectumsempra](../../scenes/b6/after-sectumsempra.md)'s *Must keep*: *"'Mark me, too.' The reader catches it; Harry doesn't"*, and reveals.md agrees. Changing that is a settled must-keep plus a reveals row, and it hands him the confirmation this edit exists to withhold.
+**What he never gets is confirmation, by design.** Canon's *Seer Overheard* hands him Snape at the keyhole **and** someone whooping with joy inside the Room. **Ours keeps the first and kills the second** — *our Dracaena would not gloat, ever; she hates what she is doing* (author). Trelawney is still thrown out of the Room, and nothing more; getting an intruder out fast and silent is what someone terrified of being caught does, and the gloating was always Malfoy-the-boy's. **So the tower is a genuine ambush**, and he walks to Hogsmeade with no clock on it. **And her spilling the beans is to the reader, not to Harry:** [after-sectumsempra](../../scenes/b6/after-sectumsempra.md)'s *Must keep* — *"'Mark me, too.' The reader catches it; Harry doesn't"* — stands, and reveals.md agrees.
 
 **And he takes it to no adult, all year** *(author)*. **This is the find.**
 
@@ -309,84 +309,87 @@ In this chapter Harry gets most of the way there — *"And how he wanted to use 
 - **It costs nothing in plot and everything in guilt.** Snape and Dumbledore already know all of it, so his silence changes not one event — but Harry cannot know that, and after the tower he will believe it changed everything. **Guilt without causation**, which is already this book's register (Cedric, Sirius).
 - **It deletes canon's nagging thread** and puts in its place a boy sitting on evidence. Better, and much worse.
 
-### The year's engine *(author, 2026-12-07)*
+**The hinge, and it is why the two halves are one decision: Harry's case is a rescue file, not a prosecution file.** Canon's Harry wants Malfoy caught. Ours concluded early that she is coerced and wants her out. **Handing a rescue file to Dumbledore turns it into a prosecution**, so he hands it to nobody.
 
-**Harry spends most of the book chasing her**, on one conviction: *if I can work out what she is doing, I can save her.* **Save** is the operative word — he can see her coming apart. Nothing he tries works. He confides in Ron and Hermione, who shut him down as in canon and **may even be glad the two of them are over**, which is friction between the three of them. The case he builds is what walks him into Sectumsempra.
+**The year's engine** *(author, 2026-12-07)*. **Harry spends most of the book chasing her**, on one conviction: *if I can work out what she is doing, I can save her.* **Save** is the operative word — he can see her coming apart. Nothing he tries works. He confides in Ron and Hermione, who shut him down as in canon and **may even be glad the two of them are over**, which is friction between the three of them. The case he builds is what walks him into Sectumsempra.
 
-**The hinge, and it closes H-01's loop: Harry's case is a rescue file, not a prosecution file.** Canon's Harry wants Malfoy caught. Ours concluded early that she is coerced and wants her out. **Which is exactly why he takes it to no adult** — handing a rescue file to Dumbledore turns it into a prosecution. The two halves of this item are one decision.
-
-**What the bible already has waiting for it:**
-
-- **The evidence of her coming apart is settled already:** the hollow weeks, quitting Quidditch, the drive gone (DIV-011, DIV-015) — and **she can no longer cast a Patronus** (DIV-027). That is the cruellest page in his file and it is already on the books. **Decide whether he sees it.**
-- **Ron venting to Pansy about Harry, *obsessed with Dracaena all year*, is already the B6 row of [ron-pansy](../../threads/ron-pansy.md).** The friction is its cause, so this is a payoff rather than an addition.
-- **The disapproval has history:** the Order finds out and is appalled in B5, Sirius takes her side, and the three of them parted on a rift in B4 (DIV-063).
-- **And [after-sectumsempra](../../scenes/b6/after-sectumsempra.md) is the rebuttal of the whole project, already written:** *"Princes are supposed to save their princesses. Why couldn't he let her have her sweet dream?"* **The year is Harry trying to save her; the Hospital Wing is her telling him the attempt was the violation.** That makes B6's shape inevitable rather than episodic. **Nobody should ever spell it out.**
-
-**The Slughorn party.** Canon: Filch hauls Draco in for sneaking about, and Harry under the Cloak later overhears Snape with him in a side room. Ours: Harry tries to reach her, **she screams at him to let her be and storms out**, and the room reads a bad break-up — everyone except the two of them.
-
-- **It chains better than canon.** Her storming out is what gives Harry a reason to follow her into the corridor, so the Snape conversation he overhears is **motivated** instead of stumbled into. Keep that order.
-- **Answered, author:** **Slughorn tries and she refuses**, which is **the constant of the year**. Quidditch, the Duelling Club, Slughorn, the Felix — **every door she is offered, she shuts** — and the bible already has all four without ever naming the pattern (DIV-066, DIV-067, [the-breakup](../../scenes/b6/the-breakup.md), and *"Dracaena does not chase the prize"* in the outline). **Naming it is the gain.** The one time she is through a door is the exception, and it is **canon's exactly**: sneaking to the Room, snagged by Filch, and Slughorn *"saves"* her.
-- **Which is rung one of DIV-023.** The man who shields her in the finale first shields her from the caretaker. Free, and **never point at it**.
+- **What the bible already holds for it:** the hollow weeks, quitting Quidditch, the drive gone (DIV-011, DIV-015); **Ron venting to Pansy about Harry, *obsessed with Dracaena all year*, is already the B6 row of [ron-pansy](../../threads/ron-pansy.md)**, so the friction is its cause and that row becomes a payoff rather than an addition; and the disapproval has history — the Order finds out and is appalled in B5, Sirius takes her side, and the three of them parted on a rift in B4 (DIV-063). **She can no longer cast a Patronus** (DIV-027) is the cruellest page in his file and is already on the books.
+- **Every door she is offered, she shuts** — Quidditch, the Duelling Club, Slughorn, the Felix (DIV-066, DIV-067, [the-breakup](../../scenes/b6/the-breakup.md), and *"Dracaena does not chase the prize"* in the outline). **Naming the pattern is the gain.** *(Author: Slughorn tries and she refuses.)* The one time she is through a door is **canon's exactly**: sneaking to the Room, snagged by Filch, and Slughorn *"saves"* her — **which is rung one of DIV-023.** The man who shields her in the finale first shields her from the caretaker. Free, and **never point at it**.
+- **The Slughorn party.** Canon: Filch hauls Draco in, and Harry under the Cloak later overhears Snape with him in a side room. Ours: Harry tries to reach her, **she screams at him to let her be and storms out**, and the room reads a bad break-up — everyone except the two of them. **It chains better than canon:** her storming out is what gives Harry a reason to follow her into the corridor, so the Snape conversation he overhears is **motivated** instead of stumbled into. Keep that order.
 - **Harry makes it worse through little fault of his own.** Protect that register: not clumsy, not stupid — standing in front of something he cannot see. A later session will want him to blunder.
+- **And the rebuttal of the whole project is already written:** *"Princes are supposed to save their princesses. Why couldn't he let her have her sweet dream?"* ([after-sectumsempra](../../scenes/b6/after-sectumsempra.md)). **The year is Harry trying to save her; the Hospital Wing is her telling him the attempt was the violation.** That makes B6's shape inevitable rather than episodic. **Nobody should ever spell it out.**
+- **The one calibration risk, and it is the book's.** A year of building a case must not read as a year of hardening hostility, or **Sectumsempra reads as intent** — which kills [sectumsempra.md](../../scenes/b6/sectumsempra.md)'s *"he casts it without knowing what it does"* and H-28's Crucio she cannot finish. What accumulates is **desperation and failure**, not suspicion curdling into enmity. The duel starts because she attacks him; the spell comes out of a book.
 
-**The one calibration risk, and it is the book's.** A year of building a case must not read as a year of hardening hostility, or **Sectumsempra reads as intent** — which kills [sectumsempra.md](../../scenes/b6/sectumsempra.md)'s *"he casts it without knowing what it does"* and H-28's Crucio she cannot finish. What accumulates is **desperation and failure**, not suspicion curdling into enmity. The duel starts because she attacks him; the spell comes out of a book.
+**Two flags, both disposed of.**
 
-**The parked question: Katie, Hermione, or something else.** *Author:* Hermione is tempting, but **Katie is out for a very long time** and we cannot spend Hermione for most of the book. So — nerf the necklace, add a third attempt, or **replace** the necklace with something else. **Not committing now.**
-
-- **Where it lives:** an undecided point belongs in `continuity/open-questions.md` as a `Q-###`; the outline carries decided beats. A one-line pointer from [books/b6/outline.md](../../books/b6/outline.md) if it is wanted where the year is read.
-- **Against adding a third:** canon already gives Harry two victims, a stranger and his best friend. **The mead is already the friend-hit**, and it is the beat that should exhaust Ron and Hermione's patience with him. Three failed murders in one year dilutes rather than compounds.
-- **If anything is replaced, the necklace is the candidate**, and H-43 says why: **her methods are brewed and remote** — the mead, and now Rosmerta's dose. **A bought trinket is the odd one out in her own file.** Something she made keeps the year's signature consistent and costs Katie nothing.
-- **A cheaper Hermione, if she is wanted in the file at all:** the one who works something out and is dismissed, or who is nearly hit rather than hit. No months in a bed.
-
-### The flags *(Claude)* — one answered on the spot, one standing
-
-**1. What Harry decides the target is.** The throughline says *a murder plot, no specifics*. **Rule 1 hands us a specific by default**, because canon's Harry concludes that the necklace and the mead were both meant for Dumbledore, and says so out loud more than once. **If ours reaches that conclusion, the silence changes character:** it stops being a rescue file and becomes a boy who believes the headmaster is being hunted and tells nobody. That is a harder man to keep sympathetic, and it is not what the author just described.
-
-- **The design already prevents it, which is why this is a flag and not a problem.** Canon's Harry fixes on Dumbledore because he keeps carrying his suspicions **to Dumbledore** and is never denied. **We cut those conversations** (H-01). What is left as evidence is two attempts that hit the wrong people — a necklace that reached Katie, mead that reached Ron — which points at *somebody in this castle* and no further.
-- **Claude's recommendation: the target stays unfixed in his head.** He works out that she is an instrument and that someone is meant to die. **He never works out who.** The silence is what keeps him ignorant, and the ignorance is what keeps the silence defensible — **self-sealing**, and sturdier than canon, which needs three adults to ignore him in sequence.
-- **If the author would rather he knows**, it works, but it must be deliberate: the tower stops being an ambush and becomes the thing he half expected, and *guilt without causation* becomes guilt with some.
-
-**2. Whether he sees that she can no longer cast a Patronus (DIV-027) — answered, and the flag goes.** *(Author, 2026-12-08:)* **Harry does not know she can't cast a Patronus anymore, there are no occasions for it and it's not worth keeping anything open for it.**
-
-- **He does not know**, and the reason is the year rather than a choice: **B6 gives nobody an occasion to cast one.** No DA, no Dementors at the castle, no lesson that calls for it.
-- **So it stays a fact about her state and does not become a beat**, and his case stays *behaviour with no content*, which is what H-42 wanted anyway.
-- **Nothing is left open for it.** No `Q`, and DIV-027 needs no B6 scene to carry it.
+1. **What Harry decides the target is — a recommendation, and it rides the entry in one clause.** **Rule 1 hands us a specific by default**, because canon's Harry concludes that the necklace and the mead were both meant for Dumbledore. **If ours reaches that conclusion the silence changes character:** it stops being a rescue file and becomes a boy who believes the headmaster is being hunted and tells nobody. **The design already prevents it** — canon's Harry fixes on Dumbledore because he keeps carrying his suspicions **to Dumbledore** and is never denied, and **we cut those conversations** (H-01). What is left is two attempts that hit the wrong people, which points at *somebody in this castle* and no further. **Claude's recommendation: the target stays unfixed in his head.** He works out that she is an instrument and that someone is meant to die; **he never works out who.** The ignorance is what keeps the silence defensible — **self-sealing**, and sturdier than canon, which needs three adults to ignore him in sequence. *(If the author would rather he knows, it works, but the tower stops being an ambush and* guilt without causation *becomes guilt with some.)*
+2. **Whether he sees that she can no longer cast a Patronus (DIV-027) — answered, and the flag goes.** *(Author, 2026-12-08:)* **Harry does not know she can't cast a Patronus anymore, there are no occasions for it and it's not worth keeping anything open for it.** The reason is the year rather than a choice: **B6 gives nobody an occasion to cast one** — no DA, no Dementors at the castle, no lesson that calls for it. So it stays a fact about her state and does not become a beat, his case stays *behaviour with no content*, and **nothing is left open for it.**
 
 **Needs touching:**
-- **A `DIV-###` of its own**, homed in **[threads/harry-dracaena.md](../../threads/harry-dracaena.md)** — it is a year-long arc between the two of them, not a trait of his. `characters/harry-potter.md` takes the one-line summary. The entry carries the year's engine, the rescue-file hinge, the case itself, and the silence as rung two of DIV-047.
+- **A new `DIV-###`, home [threads/harry-dracaena.md](../../threads/harry-dracaena.md)** — all of the above as the thread's B6 arc: the throughline, the case, the no-confirmation design, the silence as rung two of DIV-047, the rescue-file hinge, the shut doors, the party chain and the calibration note. **It is a year-long arc between the two of them, not a trait of his**, and a thread file holds beats, so this is its home — and the outline reads it off here later rather than storing a second copy (rule 3).
+- **[characters/harry-potter.md](../../characters/harry-potter.md)** — the one-line summary and a link.
 - **[continuity/reveals.md](../../continuity/reveals.md)** — a row: *her mission, and that it is nearly done*. **Harry: never before the tower** — a case, never a confirmation. Snape and Dumbledore: throughout. Reader: open.
 - **[setting/hogwarts.md](../../setting/hogwarts.md)** — the Map beat gains **the deduction**; it currently records only the grief.
-- **[books/b6/outline.md](../../books/b6/outline.md)** — the engine as decided beats: the chase, the shut doors, the Slughorn party chain (her storming out is what motivates the overheard corridor), and the Trelawney scene, which is **not** among the decided beats and needs to be.
-- **[threads/ron-pansy.md](../../threads/ron-pansy.md)** — the B6 row becomes a payoff of this rather than an addition.
-- **A new `Q-###`: Katie, Hermione, or something else.** **Recorded as a possibility and not solved**, per the author: the three candidates (nerf the necklace, add a third attempt, replace the necklace) and the arguments already in this item, unranked.
-- **Q-187** — the constraint: if B5 ends with Dumbledore naming the eavesdropper, the Trelawney scene has nothing left to deliver.
+- **[threads/ron-pansy.md](../../threads/ron-pansy.md)** — one clause: the B6 row is a payoff of this rather than an addition.
+- **A new `Q-###`: Katie, Hermione, or something else.** **Recorded as a possibility and not solved**, per the author: *Hermione is tempting, but Katie is out for a very long time and we cannot spend Hermione for most of the book.* The three candidates unranked — **nerf the necklace, add a third attempt, replace the necklace** — with the arguments. *Against a third:* canon already gives Harry two victims, a stranger and his best friend; **the mead is the friend-hit**, and three failed murders in one year dilutes rather than compounds. *If anything is replaced, the necklace is the candidate*, because her methods are brewed and remote (H-43) and **a bought trinket is the odd one out in her own file**. *A cheaper Hermione:* one who works something out and is dismissed, or who is nearly hit rather than hit. No months in a bed.
+- **Q-187** — one line: if B5 ends with Dumbledore naming the eavesdropper, the Trelawney scene has nothing left to deliver.
 - **H-38** inherits the lot.
 
-### H-43 · Rosmerta's control, and what it does to her 🔴
+**Deferred to the B6 outline session:** placing any of it in [books/b6/outline.md](../../books/b6/outline.md) — the chase, the shut doors, the Slughorn-party chain, and **the Trelawney scene, which is not among the decided beats and needs to be.** The beats are decided and live in the thread; what is open is where they fall.
 
-**Author, 2026-12-07:** the Imperius probably stays, **but it has to be paid for.** Our only precedent is Moody: a year of it took **an elite Death Eater's undivided attention**, and Rosmerta is no Moody. **Canon simply never mentions the cost; we probably have to.** And **Sectumsempra breaks the hold** — a girl half gutted is maintaining nothing.
+*Touches:* DIV-011, DIV-015, DIV-023, DIV-027, DIV-043, DIV-046, DIV-047, DIV-063, DIV-066, DIV-067 · Q-187 · H-01, H-38, H-40, H-43.
 
-**The leading candidate is not a curse at all:** a potion, brewed by her, that Rosmerta drinks regularly. A Dark trinket out of Lucius's cellar is the alternative. **The potion is the better answer, and possibly not an Imperius at all by then.**
+### H-43 · Rosmerta's control, and what it does to her — **closed: promoted to a canon problem**
 
-**Why it is in character to the point of cruelty:**
+**Closed by the author, 2026-12-08.** Scope creep for a chapter review, and the question is larger than this book. **It is promoted to an open problem and its exact definition deferred. Nothing here is decided, and nothing goes into a bible file.**
 
-- **Her craft is Snape's craft and it started *for mama*.** He has been her potions master since she was five (DIV-031) and what he was treating was Narcissa (DIV-030). **The talent built to keep her mother alive is turned on an innocent barmaid's mind.** The whole descent in one object, and it needs no commentary anywhere.
-- **It is the same evasion as the necklace and the mead.** Her methods are *at a distance, through a proxy, so that she is never the one doing it*. A potion is that again. **She avoids casting an Unforgivable and does something arguably worse** — she is buying her own innocence and paying for it with someone else's mind. *(Author: not a moral improvement, and that is the point.)*
-- **And it is the self-deception H-28 ends.** The Crucio she cannot finish is where the distance runs out.
+**At fold time this item becomes `problems/imperius.md`** — status `open`, kind **Plot + Ethics** — **plus its row in [problems/_index.md](../../problems/_index.md).** It is laid out below in the [problem template](../../templates/problem.md)'s own sections, so the move is a copy and not a rewrite. **Filed under the curse rather than under her name:** what is undecided — whether mind control costs the caster, and whether the damage is reversible — is general, and Rosmerta is the case that forces it. *Love potions and consent* stays in the index's Candidates, with a pointer.
 
-**What it buys mechanically:**
+#### In canon
 
-- **A clock, where canon has none.** The dosing stops when she goes down, so **Rosmerta surfacing is a live hazard across the Hospital Wing days**. H-38 gains a sibling: *who doses her while Dracaena cannot?* If the answer is **Snape**, that is Snape maintaining an atrocity to protect her — exactly the man, exactly the year.
-- **A constraint on the dose.** The tower night needs Rosmerta functional enough to run a pub and pass a signal, so this is no vegetable. **She is there, serving, smiling, hollowed**, which is worse than absence.
-- **A clue nobody can read.** Rosmerta *not being herself* all year, with everyone putting it down to the war, the Dementors or bad trade. Hermione is the castle's noticer — she catches McGonagall's enhancer in B3 — and could register it and get precisely nowhere.
+Draco holds Madam Rosmerta under the Imperius Curse for most of the school year, from a castle she is not in, while carrying a full timetable and a murder to arrange. She passes his messages, sells the cursed necklace on to Katie Bell and poisons the mead. **The curse costs him nothing visible, is never detected, and when the year ends she is simply well again.** Canon neither prices the holding nor accounts for the damage.
 
-**The one thing to settle before any of this is adopted: does Rosmerta come back?** Devastating the mind of an innocent is not a debt a love story can leave on the floor, and B7 has to answer it.
+#### Why it matters for us
+
+- **Our Imperius already has a price, and it is settled.** DIV-086 and [setting/magic.md](../../setting/magic.md): *holding is upkeep — a strong will surfaces, and only a caster who is present, undistracted and relentless keeps it under.* **That is why Crouch spends the year in a trunk a few feet from Moody:** a year of it took an elite Death Eater's undivided attention. **A schoolgirl in a castle holding a publican down in the village for nine months is the thing that rule says cannot happen.** *(Author, 2026-12-07: the Imperius probably stays, but it has to be paid for. Rosmerta is no Moody — and canon simply never mentions the cost; we probably have to.)*
+- **And Sectumsempra breaks the hold.** *(Author:)* **a girl half gutted is maintaining nothing.** H-38 has her finishing the Cabinet wounded; she is in no state to hold anyone while she does it.
+- **The ethics, which is the heavier half.** Devastating the mind of an innocent is not a debt a love story can leave on the floor, **and B7 has to answer it.** It sits beside the index's standing candidates — the heroes using Unforgivables, love potions and consent.
+- **The bible asserts none of it yet.** Rosmerta appears only in passing ([dumbledores-counsel](../../scenes/b6/dumbledores-counsel.md), and inside DIV-086's reasoning), so the file starts clean and nothing has to be unpicked.
+
+#### Options
+
+**The mechanism** — the author's lean first:
+
+- **A potion she brews, that Rosmerta drinks regularly.** *(Author: the leading candidate is not a curse at all — and possibly not an Imperius at all by then.)* A Dark trinket out of Lucius's cellar is the alternative. **Why it is in character to the point of cruelty:**
+  - **Her craft is Snape's craft and it started *for mama*.** He has been her potions master since she was five (DIV-031) and what he was treating was Narcissa (DIV-030). **The talent built to keep her mother alive is turned on an innocent barmaid's mind.** The whole descent in one object, and it needs no commentary anywhere.
+  - **It is the same evasion as the necklace and the mead.** Her methods are *at a distance, through a proxy, so that she is never the one doing it*. **She avoids casting an Unforgivable and does something arguably worse** — buying her own innocence and paying for it with someone else's mind. *(Author: not a moral improvement, and that is the point.)*
+  - **And it is the self-deception H-28 ends.** The Crucio she cannot finish is where the distance runs out.
+- **A Dark trinket out of Lucius's cellar.** Same evasion, none of the characterisation.
+- **The curse itself, with a cost written for it.** Keeps canon's mechanism and pays the DIV-086 bill some other way.
+
+**The damage — the one thing to settle before any of this is adopted: does Rosmerta come back?**
 
 | | |
 |---|---|
 | **Reversible, slowly — and she does not know that it is** *(Claude's lean)* | She starts by telling herself it will wear off; that is the justification. By spring the dose has to keep rising and she can no longer believe it. **Maximum weight, no unpayable debt** — and the rising dose *is* the descent, on a scale the reader can count. |
 | **Permanent** | Honest, and enormous. It makes her a woman who destroyed someone, and B7 has to be built to carry it. |
 | **She is the one who undoes it** | The redemption beat, with the risk that it buys absolution cheaply. |
+
+#### Resolution
+
+_Open._ Deferred by the author, 2026-12-08, with nothing committed.
+
+#### Ripples
+
+- **A clock, where canon has none.** The dosing stops when she goes down, so **Rosmerta surfacing is a live hazard across the Hospital Wing days**. H-38 gains a sibling: *who doses her while Dracaena cannot?* If the answer is **Snape**, that is Snape maintaining an atrocity to protect her — exactly the man, exactly the year.
+- **A constraint on the dose.** The tower night needs Rosmerta functional enough to run a pub and pass a signal, so this is no vegetable. **She is there, serving, smiling, hollowed**, which is worse than absence.
+- **A clue nobody can read.** Rosmerta *not being herself* all year, with everyone putting it down to the war, the Dementors or bad trade. Hermione is the castle's noticer — she catches McGonagall's enhancer in B3 — and could register it and get precisely nowhere.
+- **H-42's parked `Q`** — *her methods are brewed and remote* is one of the arguments there for replacing the necklace rather than nerfing it.
+- **No `Q-###` of its own.** The problem file is the parking place, which is how the index already works.
+
+**Needs touching: nothing, now.** At fold: create `problems/imperius.md` from the sections above, add its row to [problems/_index.md](../../problems/_index.md) (*Kind:* Plot + Ethics · *Status:* open · *Fix:* open), and leave every other file alone.
+
+*Touches:* DIV-030, DIV-031, DIV-086 *(settled)* · [setting/magic.md](../../setting/magic.md) · H-28, H-38, H-42.
 
 ---
 
@@ -417,7 +420,7 @@ Three things it does, worth logging now:
 
 *Touches:* DIV-139, DIV-142, DIV-147, DIV-148 · reveals.md · Q-176, Q-100, Q-190 · H-03, H-07, H-45.
 
-### H-45 · Who knows Harry has a plan — **closed**
+### H-45 · Who knows Harry has a plan — **closed; the B7 design deferred**
 
 **Closed by the author, 2026-12-07, and the reason is not what either of us first put down. He does not tell her because she would not let him.** Not operational security, not sparing her, not nobility. *(Author, her voice:)* **what do you mean you want to juggle a soul-tumour and use it to tank a Killing Curse? Hell no, you are not doing that, Mr Potter — I am getting you out of here.** She would veto it on the spot and start dragging him off the grounds, and she would be **entirely within her rights.** It is a terrible plan. **So he has to deceive her, in a way.**
 
@@ -425,26 +428,24 @@ Three things it does, worth logging now:
 
 **What the deception is, and how small it can be** *(Claude's lean)*. He does not need to lie about anything except **the odds**. He can tell her he has a way, that he knows what he is doing, and that she has to let him walk — all true. **What he withholds is that it is a sleight of hand he is not sure of.** She lets him go because he sounded certain. That is the whole lie, it is one sentence wide, it is exactly the lie a bad liar can carry, and it is the one she will not forgive easily — **because she would have come with him if she had known.**
 
-**The parasite is what makes the deception possible, and this is free.** DIV-021: *until the forest, the fragment in Harry blocks resonance.* **He can hide an intention from her only because the thing he is about to weaponise is sitting between them.** The soul-tumour shields him from the curse and from her, with the same body. Nobody has to invent a reason the lie holds; the mechanism already supplies one.
+**The parasite is what makes the deception possible, and this is free.** DIV-021: *until the forest, the fragment in Harry blocks resonance.* **He can hide an intention from her only because the thing he is about to weaponise is sitting between them.** And it is paid for in the same gesture that wins the war: the forest kills the host and therefore the parasite, so in DIV-023, when he closes his hand over hers on her wand, **the block is gone and she is inside his mind for the first time** — the plan, the lie and the odds he knew, **in the middle of the one thing she cannot stop doing.**
 
-**And it is paid for in the same gesture that wins the war.** DIV-021 again: *the forest kills the host and therefore the parasite, which is why full resonance only opens afterwards.* So in DIV-023, when he closes his hand over hers on her wand, **the block is gone and she is inside his mind for the first time.** She gets the plan, the lie and the odds he knew — **in the middle of the one thing she cannot stop doing.** The debt is called at the exact moment neither of them can address it.
-- *Caution:* do not let it become a scene about the revelation. **She has no time to react, and that is the point**; the reckoning belongs after the battle. Played as a beat of dialogue mid-duel it would steal the duel.
-- *Worth noting:* this is the first concrete job the post-forest resonance has had beyond being stronger. It is also a new load on **Q-028**, which has resonance's build kept deliberately vague.
-
-**The B6 inversion, which is the real prize here.** In B6 **she** shuts **him** out — brutally, to protect her family, and it ends at Sectumsempra (DIV-015). In B7 **he** shuts **her** out, for what he is sure is a good reason. **He does to her precisely what she did to him, and from the inside it feels like love.** The book's answer to B6's death of faith is not that she was wrong; it is that he does the same thing the moment he has her reasons. **Neither of them gets to be the one who was right.** That is available at no cost and nothing currently says it.
+**Scoped down, 2026-12-08** *(author: scope creep)*. **What this chapter forces is three one-line amendments to entries that already exist. The rest is B7 design and goes to the B7 ending session**, with H-46's demotions, since the battle is not written down fully and may expand a great deal.
 
 **Needs touching:**
-- **DIV-022** — amend: the hope clause out (H-07), the plan in, **and the deception recorded as the reason she is not told** — she would stop him. Keep *she doesn't know exactly what's going to happen*; it is now a thing he engineered rather than a thing he failed to explain. Drop any reading in which he hands her the war.
-- **scenes/b7/before-the-forest.md** — follows DIV-022. The goodbye is now a man lying to her about his odds.
-- **DIV-021** — add the two consequences: **the parasite blocks resonance, therefore the deception is possible**; **the block ends in the forest, therefore DIV-023's wand-grip is where she learns.** Both are already implied by the entry and neither is written.
+- **DIV-022** — amend: the hope clause out (H-07), the plan in, **and the deception recorded as the reason she is not told** — she would stop him. Keep *she doesn't know exactly what's going to happen*; it is now a thing he engineered rather than a thing he failed to explain. Drop any reading in which he hands her the war. *(settled; author's hand.)*
+- **DIV-021** — two clauses: **the parasite blocks resonance, therefore the deception is possible**; **the block ends in the forest, therefore DIV-023's wand-grip is where she learns.** Both are already implied by the entry and neither is written.
 - **DIV-023** — one clarifying line only: her challenge is unprompted. No change of substance.
-- **Q-028** — note the new load: what passes between them when full resonance opens, and how much she gets.
-- **threads/harry-dracaena.md** — the B6→B7 inversion, as the thread's closing rhyme.
-- **core/themes.md**, B7 row — currently *refusing despair* plus *he walks to his death for Dumbledore's plan*. Both halves move: he does not walk for Dumbledore's plan (H-07), and what she refuses now has a lie under it.
+
+**Deferred to the B7 ending session:**
+- **[scenes/b7/before-the-forest.md](../../scenes/b7/before-the-forest.md)** — the goodbye becomes a man lying to her about his odds. Follows DIV-022.
+- **Q-028** — the new load: what passes between them when full resonance opens, and how much she gets. *Caution for that session:* **she has no time to react, and that is the point.** Played as a beat of dialogue mid-duel it would steal the duel; the reckoning belongs after the battle.
+- **The B6→B7 inversion, and it is the real prize here.** In B6 **she** shuts **him** out — brutally, to protect her family, and it ends at Sectumsempra (DIV-015). In B7 **he** shuts **her** out, for what he is sure is a good reason. **He does to her precisely what she did to him, and from the inside it feels like love.** The book's answer to B6's death of faith is not that she was wrong; it is that he does the same thing the moment he has her reasons. **Neither of them gets to be the one who was right.** It belongs in [threads/harry-dracaena.md](../../threads/harry-dracaena.md) as the thread's closing rhyme, and it costs nothing.
+- **[core/themes.md](../../core/themes.md), B7 row** — currently *refusing despair* plus *he walks to his death for Dumbledore's plan*. Both halves move: he does not walk for Dumbledore's plan (H-07), and what she refuses now has a lie under it.
 
 *Touches:* DIV-015, DIV-021, DIV-022 *(settled, amended)*, DIV-023, DIV-048 · Q-014, Q-028, Q-176 · H-07, H-42, H-46.
 
-### H-46 · Demote the pre-final-duel B7 material to draft *(from H-45)* — **closed**
+### H-46 · Demote the pre-final-duel B7 material to draft *(from H-45)* — **closed; not folded now**
 
 **The author's proposal, 2026-12-07:** *the final battle is not written down fully and may expand a great deal; several stretches of the ending were built before we had the full picture.* **The constant is 🔒 DIV-006 — two hearts, one wand. Everything else serves it.** Only the author can change a status, so this is a list to approve rather than a finding.
 
@@ -456,7 +457,14 @@ Three things it does, worth logging now:
 | **Demote the staging, keep the ending** | **DIV-025.** The Inferi, the recalled Dementors, Gryffindor's voice and the Lustrum sequencing are exactly the specifics an expansion would re-cut. **Neville holding, rallying the DA, and letting Bellatrix go are the payoff** and should survive as settled. |
 | **Keep settled** | **🔒 DIV-006**, the pillar. **DIV-023**, which *is* the constant written out. **DIV-021**, resonance. **DIV-026** — *the sacrifice protects no one* is a principle, H-07 has just reinforced it, and it is the single entry whose demotion could let a sacrifice back in. **DIV-048**, in substance. |
 
-**One clause in DIV-048 does need looking at, separately from any demotion.** Its **Why** reads *"from dying for the purpose Dumbledore handed him to living for the girl he loves."* **After H-07 he is not dying for Dumbledore's purpose at all** — that turn now happens before the forest, so King's Cross stops being where the arc turns. **It does not break; it relocates.** Limbo is still somewhere he could stay, and she is still why he does not. But the sentence is now describing a journey he finished a chapter earlier, and it should be rewritten to say what King's Cross is *now*: not the turn, but the price of the technique, and the proof that what he chose before the walk was real.
+**Scoped down, 2026-12-08** *(author: scope creep)*. **The demotions are not part of this fold.** A status change earns its keep at the moment the session that will rewrite the material opens; done now it leaves settled B7 entries and all of `scenes/b7/` loose for an unknown stretch, with nothing working on them. **The table above stands as the recommendation and travels to the B7 ending session intact.**
+
+**One clause in DIV-048 does need looking at, and it is not a demotion, which is why it folds now.** Its **Why** reads *"from dying for the purpose Dumbledore handed him to living for the girl he loves."* **After H-07 he is not dying for Dumbledore's purpose at all** — that turn now happens before the forest, so King's Cross stops being where the arc turns. **It does not break; it relocates.** Limbo is still somewhere he could stay, and she is still why he does not. But the sentence describes a journey he finished a chapter earlier, and it should say what King's Cross is *now*: not the turn, but the price of the technique, and the proof that what he chose before the walk was real.
+
+**Needs touching:**
+- **DIV-048's *Why* clause** — rewritten as above. The one piece of this item that folds. *(settled; author's hand.)*
+
+**Deferred to the B7 ending session:** the demotions in the table, at the moment that session opens.
 
 *Touches:* 🔒 DIV-006 · DIV-021, DIV-022, DIV-023, DIV-025, DIV-026, DIV-048 · all of `scenes/b7/` · H-07, H-45.
 
@@ -1131,7 +1139,7 @@ Harry bows to the Bloody Baron, asks where the headmaster is, has his answer in 
 
 **So: `scenes/b6/horcruxes.md`**, slug from the sketch. Placement: **Monday 21 April 1997**, night into the small hours — the castle entrance, the stairs, the headmaster's office, and Slughorn's office in 1943.
 
-**On the chapter: the instinct is right and so is the brake, and the reason is specific rather than procedural.** The chapter's own text points at a scene that does not exist — *"the* other *thing he told him"* is the confession at the hut (H-29), which has no file, no beats and no agreed shape. **Writing it now means writing the callback before the thing it calls back to.** Two items in this review are still open and both of them (H-42, H-43) redesign the year around this chapter, B6 has no `canon-delta.md` and no acts, and the fold itself will add lines to the sketch: **H-21's missing clause** (that Slughorn ran from Voldemort and came back, which is what makes Dumbledore's defence hold) and **H-31's ordering**.
+**On the chapter: the instinct is right and so is the brake, and the reason is specific rather than procedural.** The chapter's own text points at a scene that does not exist — *"the* other *thing he told him"* is the confession at the hut (H-29), which has no file, no beats and no agreed shape. **Writing it now means writing the callback before the thing it calls back to.** **Two items in this review hand the year on rather than settling it here** — H-42's beats go to the B6 outline session, H-43 becomes a canon problem — B6 has no `canon-delta.md` and no acts, and the fold itself will add lines to the sketch: **H-21's missing clause** (that Slughorn ran from Voldemort and came back, which is what makes Dumbledore's defence hold) and **H-31's ordering**.
 
 **What *content-complete* buys, and it is worth saying so the gain is not lost:** when B6 drafting starts this is the one chapter with a finished base, so **the scene file should be written as a transcription of what is in the sketch**, beat by beat, rather than as a fresh outline. A scene file written from memory a month from now will quietly lose the things H-24 to H-27 were opened to protect.
 
@@ -1252,3 +1260,29 @@ All checked against the ledger and canon; all correct. Logged so the next sessio
 - **"Lucius Malfoy losing his diary"** is the right thing for Dumbledore to say: DIV-148 has him **infer the owner, not the method**, and he never learns about the correspondence (DIV-143, reveals).
 - **The B6 spring calendar** (added with H-08). Easter Sunday 1997 was **30 March**; four days later is **Thursday 3 April**; **21 April 1997** was a Monday; holidays ending Sunday 6 April put Aragog's funeral a fortnight after term resumes. The working is in H-08.
 - **The proximity rule and the known hiding places** — Little Hangleton, a sea cave, Gringotts, the castle, Wiltshire — are all Britain. No collision. See H-17 for the dividend.
+
+---
+
+## Handed on — three sessions and one problem file
+
+**What this review is deliberately not doing.** Each line below is decided or parked work waiting for a session of its own; **none of it blocks the fold**, and none of it should be done inside it. Recorded here so the final pass can see the whole shape of what leaves this file.
+
+**1. The B6 outline session.** [books/b6/outline.md](../../books/b6/outline.md) is named by five separate items in this review, each handing it a different edit. **It is one job, not five**, and it inherits:
+
+- **H-42's year** — the chase, the shut doors, the Slughorn-party chain (her storming out is what motivates the overheard corridor), and **the Trelawney scene, which is not among the decided beats and needs to be.** The beats themselves live in [threads/harry-dracaena.md](../../threads/harry-dracaena.md); what is open is where they fall.
+- **H-08's running order** — Sectumsempra on Easter Sunday 30 March 1997, the aftermath on 3 April, Aragog's funeral and the Felix night on 21 April; *banned from Quidditch* → *does not play the final*.
+- **H-36** — the Cup final stays in canon's slot, so it now lands after this chapter, and its job is the distance rather than the timing.
+- **H-38** — a beat for the Cabinet being finished from a sickbed.
+- **H-40** — Ron and Hermione are back in play well before the Felix night.
+- **The constraint already parked in Q-057** *(H-08)*: whatever Snape's punishment turns out to be, it may not put Harry under supervision on the night of the funeral or the night of the cave. **What Snape actually does is its own session too**, per the author.
+
+**2. The B7 ending session.** **🔒 DIV-006 is the constant; everything else serves it.** It inherits:
+
+- **H-46's demotion table**, author's hand, at the moment it opens.
+- **H-45's deferred half** — the goodbye scene, Q-028's new load, the B6→B7 inversion for the thread, and `themes.md`'s B7 row.
+- **H-10's new `Q`** — does the Stone reach B7, and does Harry refuse it.
+- **H-18's line on Q-176** — the sword is not available in B7 and is not meant to be, so the question is venom and where it is got.
+
+**3. `characters/albus-dumbledore.md`, which does not exist.** H-10 wants it created and loaded with Ariana and the ring; H-16 has the traceable-wards rule homeless and riding a DIV because the file is not there. **Building it is a session.** **The one part that cannot wait is Ariana** — he fought a duel in anger, his sister died, he never knew whose spell killed her, he never tells Harry, and the reader understands only in B7 — because [dumbledores-counsel](../../scenes/b6/dumbledores-counsel.md) is currently its only home and **H-01 deletes that file.** Rescue the paragraph during the fold; build the character later.
+
+**4. The problem file.** H-43 becomes `problems/imperius.md`, open, with its row in [problems/_index.md](../../problems/_index.md). Nothing about it is decided, by design.
