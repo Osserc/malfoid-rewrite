@@ -37,11 +37,11 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-03 | Harry knows the Chamber is an engine and does not say so | 🔒 settled | **closed** |
 | H-04 | The venom was in Harry, and Dumbledore does not notice | not a problem | **closed** |
 | H-05 | The monstrous body: Horcruxes, or the transformations (DIV-159) | 🔒 settled | **closed** |
-| H-06 | Rule 6: the Sirius/Pettigrew near-quote | 🔴 error | open |
+| H-06 | Rule 6: the Sirius/Pettigrew near-quote | 🔴 error | **closed** |
 | H-07 | DIV-022: "a faint hope" vs. "his own plan" | 🔒 settled | **closed** |
-| H-08 | Sectumsempra moved earlier: the B6 running order | 🟠 ripple | open |
-| H-09 | The prophecy's absence, and what B5 left behind | 🟠 dependency | open |
-| H-10 | The ring, and the demoted Hallows | 🟠 contradiction | open |
+| H-08 | Sectumsempra moved earlier: the B6 running order | 🟠 ripple | **closed** |
+| H-09 | The prophecy's absence, and what B5 left behind | 🟠 dependency | **closed** |
+| H-10 | The ring, and the demoted Hallows | 🟠 contradiction | **closed** |
 | H-11 | Harry nearly tells Dumbledore the breeding remark (Q-183) | 🟠 contradiction | open |
 | **Spawned here** | | | |
 | H-42 | What Harry knows about her mission, and what he does with it | design | open |
@@ -49,11 +49,11 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-44 | What Dumbledore actually got out of the B2 debrief (from H-03) | design | **closed** |
 | H-45 | Who knows Harry has a plan (from H-07) | design | **closed** |
 | H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | open |
-| H-47 | DIV-080: Lustrum "burns the vessel and leaves the thing inside" | 🔴 error 🔒 | open |
+| H-47 | DIV-080: Lustrum "burns the vessel and leaves the thing inside" | 🔴 error 🔒 | **closed** |
 | **The big one** | | | |
 | H-12 | Q-173 answered: corrosion and capacity | design | open |
 | H-13 | "Preparation, not substance" needs rewriting | chore | open |
-| H-14 | What stops a Horcrux in a cat | 🔴 hole | open |
+| H-14 | What stops a Horcrux in a cat | 🔴 hole | **closed** |
 | H-15 | Herpo → Salazar → Riddle: the lineage the memory creates | design | open |
 | **New mechanics to home** | | | |
 | H-16 | The tether, the deafness, and traceable wards | design | open |
@@ -80,9 +80,9 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | **Loose ends and chores** | | | |
 | H-34 | No scene file; the sketch's front matter is empty | chore | open |
 | H-35 | Q-057: detention and a boy wandering the castle at night | 🟡 loose end | open |
-| H-36 | Where the Quidditch Cup lands in the new order | 🟡 loose end | open |
+| H-36 | Where the Quidditch Cup lands in the new order | 🟡 loose end | **closed** |
 | H-37 | Q-177: the sketch dates when Voldemort learned | chore | open |
-| H-38 | Her mission after Sectumsempra: does the Cabinet still get built | 🟡 gap | open |
+| H-38 | Her mission after Sectumsempra: does the Cabinet still get built | 🟡 gap | **closed** |
 | H-39 | The tackle and the mangled shoulder | 🟡 nit | open |
 | H-40 | Ron and Hermione are not in this book's week | 🟡 gap | open |
 | **Verified, logged so nobody re-checks** | | | |
@@ -148,7 +148,7 @@ So **the line stays as written**, and DIV-159 is not contradicted: the transform
 
 **The fold:** a line under DIV-159 in [characters/lord-voldemort.md](../../characters/lord-voldemort.md) recording that the Horcrux attribution is Dumbledore's inference, that it is partly right, and **that nothing in B7 ever corrects him.** DIV-156 covers the register: nobody in this world has a correct theory of magic.
 
-### H-06 · Rule 6: the Sirius/Pettigrew near-quote 🔴
+### H-06 · Rule 6: the Sirius/Pettigrew near-quote — **closed**
 
 **The author's version, 2026-12-07:** Sirius airs his grief rather than his verdict. *"Why did it not occur to you to lay down your life for James?!"*, and possibly *"We were friends, were we not?!"*
 
@@ -165,6 +165,8 @@ So **the line stays as written**, and DIV-159 is not contradicted: the transform
 **Done in the sketch, by the author, 2026-12-07.** Line 332 now reads *"Why did it not occur to you to lay down your life for James?!"* — **the first part only, and it is the right cut.** This is a *recall*: Harry remembers the sentence that indicts him, not the exchange around it. *"We were friends, were we not?"* is Sirius's wound rather than Harry's, so it does nothing here and would dilute the hit. **It belongs in B3's Shack if it belongs anywhere**, where the volume drop can do its work on the man it is about. Rule 6 is cleared and the chapter is consistent.
 
 **State:** provisional until **Q-003**, which is where the Shack gets built. Nothing is lost if B3 improves on it; the chapter quotes whatever B3 lands on.
+
+**Closed by the author, 2026-12-07:** *“H-06 should go — we already changed the wording.”* The sketch carries the fix, rule 6 is cleared, and what is left below is a fold like every other closed item's, not an open question.
 
 **Needs touching:**
 - **sketches/b6/horcruxes.md** — *done by the author.*
@@ -186,37 +188,67 @@ So **DIV-022's *"faint hope … with that glimmer he marches to his death"* is t
 - **Q-176** is the mechanism's home and already points this way, written a month ago from the other end: *the parasite rule is the hypothesis; the basilisk is the specimen.* It gets the statement appended so the convergence is on the record.
 - **Who he tells is H-45**, spawned below.
 
-### H-08 · Sectumsempra moved earlier: the B6 running order 🟠
+### H-08 · Sectumsempra moved earlier: the B6 running order — **closed**
 
-Canon's order is **Horcruxes (ch. 23) → Sectumsempra (ch. 24)**. Ours inverts it. What that drags:
+**Closed by the author, 2026-12-07: Easter Sunday it is, and the leash goes.**
 
-- **[books/b6/outline.md](../../books/b6/outline.md)'s decided beats** are listed in order and the order is now wrong. The Felix night and this chapter have to slot in after *four days later Harry slips into the Hospital Wing*.
-- **The cabin scene becomes load-bearing** and does not exist yet (H-29).
-- **Aragog's funeral** is canon's pretext for getting Harry and Slughorn drunk together. Kept, moved, or replaced?
-- **The poisoning** (Ron, the mead) sits before Sectumsempra in canon and can stay there.
-- **The Quidditch final** (H-36) and **the detention** (H-35) both move relative to everything else.
-- **One gain, unprompted:** it gives Dracaena more recovery time before the tower (H-38).
+**The date.** Sectumsempra falls on **Easter Sunday, 30 March 1997**, at the end of a week in which she has been going to the Mirror at night. The holidays are the cover: with no lessons, nothing forces the two of them into the same room, nothing forces Harry to perform normality, and a half-empty castle is what DIV-043's official story needs in order to survive contact with the school. Four days later is **Thursday 3 April** ([after-sectumsempra](../../scenes/b6/after-sectumsempra.md)). Aragog's funeral and the Felix night stay on canon's **Monday 21 April**, three weeks later — long enough for Harry to have stewed, short enough that the wound is fresh for the cabin, Slughorn and Dumbledore.
 
-### H-09 · The prophecy's absence, and what B5 left behind 🟠
+*Arithmetic checked, and logged with H-41 so nobody re-derives it:* Easter Sunday 1997 was 30 March; 30 March + 4 days is Thursday 3 April; 21 April 1997 was a Monday; and if the holidays end on Sunday 6 April the funeral falls a fortnight after term resumes.
 
-Premise 7 removes canon's centrepiece from this chapter. Under DIV-157 that is coherent — but the chapter is downstream of a B5 we have not designed yet.
+**The leash is struck, and it was never taken.** *(Author:)* **it was Claude's proposal sitting in Q-057's options list, and every evening is far too much even for Snape — he has his own things to do, he cannot play nanny to Harry for the rest of the year.** What Snape gets is **the detention**, which is what burying the whole event affords him. **The sustained guard on Dracaena is taken up by Crabbe and Goyle, and they eventually slip.**
 
-- **Q-187 is open**: *"what the Hall is for, what the Unspeakables think they have, how much of the Ministry's reverence survives, and how Harry hearing the thing lands when it is a reading rather than a sentence."*
-- So *Harry does not care* is **a decision about the end of B5**, not just about this chapter, and it should be recorded as one.
-- **One touch survives and it is the right one.** Dumbledore says Voldemort could not resist making his last Horcrux from the death of *his prophesied enemy*. The chapter's only prophecy content is **a description of what Voldemort believed**, in someone else's mouth. That is DIV-157 working perfectly and should be protected.
+**That costs nothing and it fixes the one real collision the move created.** [after-sectumsempra](../../scenes/b6/after-sectumsempra.md) beat 1 already has the pair summoned by Snape at the door on day one, and already has Harry waiting for *"Snape's guard to slip"* — so this is the beat as written with its one implausible part removed. **And it frees the Felix night**, which under the leash would have fallen inside a nightly detention on the single evening Harry has to be out of the castle, at Hagrid's, and roaming until two in the morning. The same stroke answers **H-35**, and the cave with it.
 
-### H-10 · The ring, and the demoted Hallows 🟠
+**One word is loosened rather than decided.** Q-057 and the outline both say Harry is ***banned*** from Quidditch, which presumes an authority doing the banning — the mechanism we have just agreed not to pick. Both become **he does not play the final**, and how is open. *(Author:)* **as far as we are concerned the facts are that Harry does not care about Quidditch and that Harry will not play the final. How exactly the second happens is not our concern as of now.**
 
-Dumbledore is **wearing** the destroyed ring, and at the close he is *fiddling with it and staring at the empty space between the bookshelves*. That is a Resurrection Stone beat.
+**The mechanism is deliberately not recorded.** The candidates aired — detentions covering Saturdays only, a ban on practice, Harry resigning, the team pushing him to it — go into Q-057's options list, unranked and unchosen, because the question underneath them is **what Snape does to punish Harry**, not what happens to the Cup: Saturdays alone are light for what actually transpired. *(Author:)* **the more we think about it, the more this should get its own session.** They stay out of every other file on purpose: a weak idea written into a bible file acquires status by sitting there, which is the thing H-01 has just finished undoing.
 
-Against it:
+**That session inherits one constraint**, which is what this item bought: **whatever the punishment turns out to be, it must not put Harry under supervision on the night of the funeral or the night of the cave.**
 
-- **`core/themes.md`:** *"The Hallows are demoted. Mastering death by accepting it is Dumbledore's story, not ours (Q-011)."*
-- **The sketch's own account of the injury** has the curse catch him **breaking the wards**, not putting the ring on — which cleanly removes canon's temptation and canon's folly in one line.
+**One ripple to carry.** The Prince's book still goes to the Room of Requirement straight after Sectumsempra (Q-057), so **Harry's sighting of the diadem moves to the end of March** rather than May — and the Room is free, because she is in the Hospital Wing. Where the Quidditch Cup lands is **H-36**; what the move does for her mission is **H-38**.
 
-So: **is there a Stone?** If not, what is he looking at, why is he wearing a dead artefact, and does the reader ever find out? If the answer is *he is looking at nothing and the gesture is grief*, that is a strong, cheap answer and it should be written down as one.
+**Struck, so it is not re-proposed:** the B5 Easter anniversary behind her Mirror visits. *(Author:)* **we don't need it, it might come up organically when writing, and nothing rests on it. We don't record it.** The Mirror still shows her the Yule Ball (DIV-032).
 
-*Touches:* Q-011, `core/themes.md`, DIV-024.
+**Needs touching:**
+- **[continuity/open-questions.md](../../continuity/open-questions.md), Q-057** — strike the *leash* option. Record the guard: Snape posts Crabbe and Goyle, and Harry gets in on day four when they slip. Change *"Harry is banned, one way or another"* to *he does not play the final; how is open.* Add to the still-open list that Saturdays-only is light for what happened, so what Snape actually does is the live question, with the aired candidates listed unranked — plus the constraint that no version may supervise Harry on the funeral night or the cave night.
+- **[books/b6/outline.md](../../books/b6/outline.md)** — the Sectumsempra beat takes its date (Easter Sunday); *"banned from Quidditch, one way or another"* becomes *does not play the final*; the decided beats go into the new order, with the Felix night and this chapter after *four days later*.
+- **[continuity/timeline.md](../../continuity/timeline.md)** — the B6 spring: 30 March, 3 April, 21 April.
+- **[scenes/b6/sectumsempra.md](../../scenes/b6/sectumsempra.md)** — placement: Easter Sunday night, the last of a week of her visits to the Mirror.
+- **[scenes/b6/after-sectumsempra.md](../../scenes/b6/after-sectumsempra.md)** — placement 3 April; beat 1 amended so the four-day guard is Crabbe and Goyle rather than Snape, and it is they who slip.
+- **No file records the Quidditch mechanism.**
+
+### H-09 · The prophecy's absence, and what B5 left behind — **closed**
+
+**Closed by the author, 2026-12-07: B5 is not outlined now, and it does not need to be.** *(Author:)* **I have ideas, but none of them impact what happens in this scene or in B6 in general, and I wrote it that way on purpose. We don't need to rush anything — it's what has burned us before. We only need to know that Harry himself does not put much stock in it, but is aware that Voldemort does.**
+
+**That is a decision about Harry rather than a deferral, and it is consistent rather than merely cheap.** It is the position the bible already states three times from other directions: H-02 puts his anger on the chain — Snape carried it, Voldemort acted on it — rather than on the prophecy's content; DIV-022 as amended by H-07 gives him his own plan instead of a destiny; DIV-048 sends him back for the girl and not for the job. **A Harry who invested in the prophecy would contradict all three.**
+
+**The other half has to stay intact for this to be safe.** The chapter's only prophecy content is Dumbledore describing **what Voldemort believed** — that he could not resist making his last Horcrux out of the death of his prophesied enemy. The plot runs on Voldemort's conviction, so **nothing depends on Harry's**, which is what lets Harry be unimpressed without the chapter losing its engine. Protect it: it is DIV-157 working exactly as designed.
+
+**Needs touching:**
+- **[characters/harry-potter.md](../../characters/harry-potter.md)** — one line: from the end of B5 he does not invest in the prophecy, and he knows Voldemort does. Load-bearing from B5 to the forest.
+- **[continuity/open-questions.md](../../continuity/open-questions.md), Q-187** — append the constraint, so B5's design inherits it instead of colliding with it: whatever the Hall turns out to be for, the year has to end with a Harry who is unimpressed, which rules out a version where the reading lands as a sentence. Same treatment H-37 gives Q-177.
+
+### H-10 · The ring, and the demoted Hallows — **closed**
+
+**Closed by the author, 2026-12-07: the Stone is there on purpose, and the sketch needs no fix.** *(Author:)* **demoting that plotline doesn't mean the artefacts don't exist. The Hallows are Dumbledore's, and important characterisation for him.**
+
+**This item's objection was a misreading, and is struck.** The sketch does not put the injury on the wards. Line 234 has him break the wards and *find* the ring; **line 230 puts the curse on the ring itself**, with Snape's intervention on his return to the castle. That is canon's sequence — cursed at the shack, saved on return, destroyed with the sword in the office — with canon's folly simply left unstated, which is all that was wanted.
+
+**The Stone existing is what `themes.md` already says.** *Demoted*, not absent; and Q-011's direction — **the Hallows are a red herring** — needs the thing to be there in order to be a herring at all. No conflict.
+
+**The vessel survives, and the rule behind it is the simple one.** *(Author:)* **Dumbledore stabs the gem, it cracks, the basilisk-coated tip does its work, the structural integrity of the thing is not compromised and it still works** — and the reader runs that inference themselves. The rule is that **destruction targets the fragment, and the object is collateral**: the diary is ruined because a book run through is ruined, the ring is chipped because a gem is hard, Nagini dies because the vessel was alive, and the Stone still works because nothing ever attacked the Stone. It was carrying a tenant, and the tenant was evicted.
+
+**The rejected alternative, logged so it is not re-proposed:** that the Stone resists being subsumed because it is older and stronger. It establishes a power ranking between the Horcrux enchantment and its host, and the moment that rule exists Voldemort's selection criterion turns on him — he chose the locket, the cup and the diadem **because** they are mighty founders' relics, so all three would be partial Horcruxes, B7 inherits a question about what they retained after destruction, and Dumbledore's prestige reasoning in this very chapter is undercut. The simple rule costs nothing and defends no exception.
+
+**The B7 half is a lean, not a commitment.** *(Author:)* **Harry opens the Snitch and then refuses to wear it, on principle. He won't disturb the dead, and he's not joining them any time soon. So he needs neither comfort nor encouragement.** That is the demotion played as an action rather than an absence, and it rhymes with DIV-048: he goes back for the living girl, not for the dead and not for the job. **It also makes this chapter's last image load-bearing** — Dumbledore did disturb them, and it cost him a hand — which is the reason to keep the gesture exactly as written and **never explain it in B6**. Harry has to infer the Stone from a stabbed gem and an old man staring at nothing, because the alternative is somebody explaining the Hallows to him, which drags back the plot we are demoting.
+
+**Needs touching:**
+- **sketches/b6/horcruxes.md** — nothing. The objection was wrong and the lines stand.
+- **The vessel rule** goes into the Horcrux-destruction batch with **H-12, H-14 and H-47**, not into a home of its own: splitting it off would give the mechanic two homes, which is rule 3 broken on arrival.
+- **[characters/albus-dumbledore.md](../../characters/albus-dumbledore.md)** — does not exist; create from the template. It takes **Ariana** (he fought a duel in anger, his sister died, and he never knew whose spell killed her; he never tells Harry, and the reader understands only in B7), which currently lives only in [scenes/b6/dumbledores-counsel.md](../../scenes/b6/dumbledores-counsel.md) and would be lost when H-01 deletes that file. It also takes the ring: he wears the dead thing, and the gesture at the close of this chapter is never explained.
+- **One new `Q-###`** — does the Stone reach B7, and does Harry refuse it? Record the author's lean above, and the constraint that the refusal only works if Harry can infer what he is refusing from this chapter alone.
 
 ### H-11 · Harry nearly tells Dumbledore the breeding remark 🟠
 
@@ -382,7 +414,7 @@ Three things it does, worth logging now:
 
 *Touches:* 🔒 DIV-006 · DIV-021, DIV-022, DIV-023, DIV-025, DIV-026, DIV-048 · all of `scenes/b7/` · H-07, H-45.
 
-### H-47 · Lustrum leaves the thing inside — which canon forbids 🔴 🔒
+### H-47 · Lustrum leaves the thing inside — which canon forbids — **closed** 🔒
 
 **The author's finding, 2026-12-07.** DIV-080 and `setting/magic.md` close the power gate on the same clause: *the fire catches and cannot consume, burning the vessel and leaving the thing inside — **you would get the man and not the thing in him.*** **That cannot happen.** Canon's Horcrux is a reverse soul: **the fragment cannot outlive its container.** Destroy the vessel by any means and the thing in it goes too. The clause describes an outcome the rule it rests on forbids.
 
@@ -404,8 +436,18 @@ Three things it does, worth logging now:
 
 **What does not move:** `continuity/timeline.md`'s November 1993 line and the same beat in McGonagall's file. *He would have gone up like a Death Eater* is still exactly true — and the thing in him would have gone with him, which she would never have known either.
 
+**Closed by the author, 2026-12-07.** *(Author:)* **a fitting way to plug that hole of my own making. It introduces no new mechanics and leverages canon instead, which is a good sign.**
+
+**That assessment checks out, and it is the reason this one is safe to take despite the 🔒.** The amendment adds nothing: *the gate is on the vessel, never on what is inside it* is a restatement of the power gate already in `setting/magic.md`, and *the fragment cannot outlive its container* is canon, held by rule 1. **Nothing new is invented, one clause is deleted, and the hunt the clause was protecting is protected by the half that survives.**
+
+**The fold list is complete — verified, 2026-12-07.** The dead clause (*burns the vessel and leaves the thing inside* / *you would get the man and not the thing in him*) occurs in exactly eight places in the repo, and all eight are in the list below: `setting/magic.md` (the gate bullet), DIV-080, DIV-025, `characters/lord-voldemort.md`, Q-103, Q-112, Q-173, and `problems/chamber-of-secrets.md`. There is no ninth.
+
+**And the strongest evidence for *hole of my own making* is inside `setting/magic.md` itself, two bullets apart.** *The wounded are the most flammable people on a battlefield. Cursed scars, a Dark Mark, **a fragment of somebody else's soul**: all of it catches* — followed shortly by *it burns the vessel and leaves the thing inside.* **The file already contradicted itself**, and has since DIV-080 was written. The fix does not introduce a conflict, it removes one that was standing (rule 7). **The flammability bullet is the load-bearing one and does not change; the gate bullet is what gives.**
+
+**Checked and unaffected, so the fold does not go hunting for it:** `characters/dracaena-malfoy.md`'s *It makes her tinder* entry. It never quotes the dead clause, and the amendment only strengthens it — her flammability and Harry's are now the same principle rather than two unrelated facts, which sharpens the B7 pairing already recorded there (McGonagall covers her while carrying the one weapon that would kill her outright, and neither of them knows it).
+
 **Needs touching:**
-- **`setting/magic.md`**, the power-gate bullet in the Lustrum section — the home. Rewrite to the two cases above.
+- **`setting/magic.md`**, the power-gate bullet in the Lustrum section — the home. **The *wounded are the most flammable* bullet above it does not change.** Rewrite to the two cases above.
 - **DIV-080** — the matching bullet, same rewrite. *(settled; author only.)*
 - **DIV-025**, in `divergences.md` — *the gate only bites on concentrated work like a Horcrux or a great Dark artefact* → **a great Dark artefact.** A Horcrux is not above the gate; the artefact holding one is.
 - **`characters/lord-voldemort.md`** — *the one weapon that might have reached a Horcrux cannot … no Horcrux of his can be burned out of anything.* True of the five objects, not of Nagini or Harry. Rewrite as: **the gate shuts the door on the objects, the price shuts it on the living vessels.** Ripple 2's line lands here.
@@ -445,17 +487,29 @@ Consequence of H-12, and a chore rather than a question. Three places say the Na
 
 Under the corrosion rule there are **two axes**: *capacity* — can the vessel take the thing without rotting — and *craft* — does it sit housed or does it ride. Both still land exactly where we want them, and Harry fails the second while passing the first, which is a cleaner statement of the parasite than the one we have. **The one-line formula has to be rewritten in all of them.**
 
-### H-14 · What stops a Horcrux in a cat 🔴
+### H-14 · What stops a Horcrux in a cat — **closed**
 
-The hole H-12 opens, and it should be plugged before any of it is recorded. If **any living magical thing** will serve as a vessel, what stops a mid-ranking Death Eater making one in a barn owl?
+**Closed by the author, 2026-12-07: option 3, and H-47 won it for free.** *(Author:)* **you could make a cat host it, and what do you gain? Living Horcruxes are not ideal, unless you are Herpo and can spare a whole basilisk. The "it makes people" angle makes little sense for the cat case, so I'd lean on "it's fragile" — canon says the same: if your Horcrux can move on its own it's less effective, you might lose it. Artefacts are better in general.**
 
-Candidates, cheapest first:
+**The answer was drafted inside H-47 before this item was reached.** The Lustrum amendment puts the gate on the vessel and never on what is inside it, so **a creature-class Horcrux is inherently fragile, because its vessel can simply be killed** — which promotes option 3 from an observation standing beside the argument to a principle underneath it. **The exception is the one H-15 names:** Herpo's vessel was a basilisk, and Voldemort's is a snake he keeps inside a protective sphere and never lets out of his sight. Everything else is something you can stab.
 
-1. **The murder is still the price**, and it is not a small one.
-2. **The splitting still makes people** (DIV-141). *The process does not produce a backup; it produces an abomination with an agenda.* Anyone who tries it acquires a rival rather than an insurance policy — which is why the literature is thin and why nobody who tried it is around to recommend it.
-3. **A living vessel can simply be killed**, which is why Nagini ends up inside a protective sphere and why living vessels are the *riskier* choice despite being the easier one.
+**The plug needs both halves, so option 1 is promoted with it.** *The murder* is what makes Horcruxes vanishingly rare at all; *the fragility* is what makes the few who go through with it choose objects. On its own, *it can be stabbed* explains vessel choice and not scarcity. Together they close the hole the corrosion rule opened without adding a single new law.
 
-**Claude's recommendation: 2.** The real limiter is not the vessel, it is that the process makes people — which is the argument the chapter is already making by structure (H-24), so the mechanism and the theme would be the same fact. 1 and 3 are true and can sit underneath it.
+**Option 2 is dropped as the limiter, and DIV-141 is untouched by the drop.** *The splitting makes people* is not false — it is DIV-141, and it is the series' argument against Horcruxes. It simply does not answer the question asked: a man who will commit murder for a backup has already discounted that risk, so it explains why Horcruxes are a bad idea rather than why nobody puts one in a cat. **And there is a reason not to want it as the mechanism.** Claude's argument for it was that the mechanism and the theme would then be the same fact; that is a vice here rather than a virtue. H-24 protects the memory's thesis being *wrong* and the diary *refuting* it — an argument the book makes. Turn it into physics and it stops being an argument and becomes a rule the book enforces.
+
+**No capacity argument, deliberately.** It would be tempting to exclude the barn owl by saying it is not magically capacious enough to hold the corrosion back. **Don't.** The author concedes the cat outright — *you could* — and that is the cleaner position, because the moment capacity does the excluding the reader is invited to ask how magical is magical enough, and H-12's rule is clean of exactly that quibble. *You could, and it would be stupid* needs no threshold.
+
+**What the closure is worth, claimed here so it is not lost:**
+
+- **Nagini stops being a strange choice and becomes a concession.** *(Author:)* **it underlines Voldemort's decision to settle for Nagini as his last. He didn't think he'd get anything else.** A half-formed thing in an Albanian forest, with a murder to hand and no relic within reach, takes the vessel available to him. The man who chose Slytherin's locket and Hufflepuff's cup finished with a snake, and knew it.
+- **The protective sphere becomes evidence rather than precaution.** He keeps her inside it because he knows what he settled for.
+- **Harry is a living vessel, and the principle says so.** H-47 states it already: burning him would work, identically to a knife and at the same price. That is what the forest is about (DIV-022 as amended by H-07, DIV-026), so the rule reinforces the ending rather than threatening it. Logged so no later session re-derives it as a danger.
+
+**No entry of its own comes out of this item.** The fragility of living vessels is **canon, kept by rule 1**. What is ours is the *mechanism*, and that is already going into DIV-080's rewrite under H-47.
+
+**Needs touching:**
+- **Nothing of its own.** The principle rides H-47's `setting/magic.md` and DIV-080 rewrite, and H-12's eventual DIV carries the *ancient artefacts or living things* field with *and objects are the sane choice* attached to it.
+- **[characters/lord-voldemort.md](../../characters/lord-voldemort.md)** — one line, alongside H-47's ripple 2: Nagini was a concession made with nothing else to hand, and the sphere is him knowing it.
 
 ### H-15 · Herpo → Salazar → Riddle: the lineage the memory creates
 
@@ -626,11 +680,15 @@ Per the *Sketches* workflow: the sketch needs `scene:` filled in and the scene f
 
 Canon's Harry is in detention for the rest of term, which Q-057 keeps (*"Harry is banned, one way or another"*). The Felix night has him out of the castle, at Hagrid's, and then roaming it until the small hours. Canon manages this on a Saturday evening after detention is served. **Ours should check it survives the reordering**, and note that he has the Cloak.
 
-### H-36 · Where the Quidditch Cup lands in the new order 🟡
+### H-36 · Where the Quidditch Cup lands in the new order — **closed**
 
-B6's outline: *"Gryffindor take the Quidditch Cup with Harry out for the final, the mirror of her hollow Cup in B5"* (DIV-067, Q-057). In canon that sits after Sectumsempra. In ours it can sit either side of this chapter.
+**Closed by the author, 2026-12-07: the final does not move.** *(Author:)* **there's no point in moving it, it would be months. It remains far away, and it further reinforces just how little school games matter now.**
 
-**Claude's lean:** between Sectumsempra and the Felix night. A hollow triumph landing in the exact week he has lost everything is worth more than one landing after he has been handed a cause.
+With Sectumsempra on 30 March and the final left in canon's slot, **the Cup now lands after this chapter** rather than between Sectumsempra and the Felix night, which is where Claude leaned. What that costs is the hollow-triumph-in-the-worst-week rhyme with her hollow Cup in B5 (DIV-067). What it buys is better: **Harry shrugging at a Cup final after Dumbledore has handed him the war does not read as heartbreak, it reads as a boy who has already left school behind** — which is where B7 needs him. The friction with the team comes free: *(author:)* **someone else will make him realise he's going to miss it, later down the line, and he'll say he doesn't care.**
+
+**Needs touching:**
+- **[books/b6/outline.md](../../books/b6/outline.md)** — the Cup beat moves after this chapter in the decided-beats order, and carries the note that its job is now the distance rather than the timing.
+- *Covered by H-08:* the *banned* → *does not play* change, and the mechanism staying unrecorded.
 
 ### H-37 · Q-177: the sketch dates when Voldemort learned 🟡
 
@@ -638,9 +696,20 @@ B6's outline: *"Gryffindor take the Quidditch Cup with Harry out for the final, 
 
 But **Q-177 parks the double loss in June and says *what it arms depends on what B5 does with him***, and this line quietly fixes a date on it. Log it against Q-177 so B5's work inherits the constraint instead of colliding with it.
 
-### H-38 · Her mission after Sectumsempra 🟡
+### H-38 · Her mission after Sectumsempra — **closed**
 
-Moving Sectumsempra earlier gives her **more** recovery time before the tower, which is a gain. But she is scarred, weak and under Snape's guard for days. **Does the Vanishing Cabinet still get finished, and by whom?** Not a blocker, and currently unaddressed anywhere in B6.
+**Closed by the author, 2026-12-07: the Cabinet still gets finished, and she finishes it.** *(Author:)* **she still completes the Cabinet, working tirelessly while still wounded and recovering. She might even get out of the infirmary on her own, and Snape can't very well stop her.**
+
+**No stretch of time is pinned, and none is needed.** *(Claude's version of this gain leaned on a month of convalescence; that was an extrapolation and is withdrawn — nothing in the bible fixes her recovery.)* The gain does not depend on it: **the injury becomes a cost to the mission rather than a pause in it.** She works wounded, and Snape cannot keep her in a bed without explaining to somebody why she is in it.
+
+**She carries it to the Tower, once.** *(Author:)* **shortness of breath, which works better than coughs and reinforces the lasting damage. It's gone by B7 — Snape did a smashing job.** It is not a new device: [after-sectumsempra](../../scenes/b6/after-sectumsempra.md) beat 2 already has her struggling to breathe with the curse still fighting the potions, and beat 4 is a coughing fit, so **breath is already the wound's register** and the Tower is a callback to an established symptom.
+
+**Dosage is the only risk.** One instance, at the moment she has to commit, is a payoff; tracked through the scene it becomes an illness subplot competing with what she is actually doing. Breath over cough also because **a cough is a noise she cannot afford up there.** And if Harry is on the Tower under the Cloak as in canon, he hears it and knows exactly what he is hearing — Sectumsempra cashed at the one moment he can do nothing about it.
+
+**Needs touching:**
+- **[characters/dracaena-malfoy.md](../../characters/dracaena-malfoy.md)** — she finishes the Cabinet wounded and discharges herself; the shortness of breath is a B6 tell only, and is gone by B7.
+- **[books/b6/outline.md](../../books/b6/outline.md)** — a beat for the Cabinet being finished from a sickbed.
+- **The Tower scene** — does not exist yet. The single breath beat goes in when it is written; noted here so it is not lost.
 
 ### H-39 · The tackle and the mangled shoulder 🟡
 
@@ -668,4 +737,5 @@ All checked against the ledger and canon; all correct. Logged so the next sessio
 - **Dumbledore destroyed the ring with the sword**, at the cost of the hand, with Snape's intervention. Canon, and nothing in ours overrides it.
 - **Dumbledore knows about Sectumsempra through Snape.** DIV-044, and the chapter's *"Snape... must have told you"* is exactly the reveals row.
 - **"Lucius Malfoy losing his diary"** is the right thing for Dumbledore to say: DIV-148 has him **infer the owner, not the method**, and he never learns about the correspondence (DIV-143, reveals).
+- **The B6 spring calendar** (added with H-08). Easter Sunday 1997 was **30 March**; four days later is **Thursday 3 April**; **21 April 1997** was a Monday; holidays ending Sunday 6 April put Aragog's funeral a fortnight after term resumes. The working is in H-08.
 - **The proximity rule and the known hiding places** — Little Hangleton, a sea cave, Gringotts, the castle, Wiltshire — are all Britain. No collision. See H-17 for the dividend.
