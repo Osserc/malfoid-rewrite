@@ -28,6 +28,15 @@ The room he is trying to use, and the man he robbed to get it: [chamber-of-secre
 - **His horizon is 1943.** He knows nothing after his own making except what he is told, which is what makes everything Lucius withholds genuinely withheld (DIV-143).
 - **He cannot be felt dying, and he never rejoined the whole** (canon, and now the rule: DIV-161, the deafness), which is why Voldemort does not know in B6 that he has already said the same thing to the same girl (DIV-142). **The rule was in use here four books before it was written down.**
 
+## 1943: what he does not say to Slughorn *(draft)* · DIV-162
+
+**He does not share, and the engine is the one thing he has that Slughorn has not.**
+
+- **In the memory he reaches for Herpo's basilisk and says nothing about the one under the castle.** The silence is a decision, not an oversight *(author)*: **naming Salazar's basilisk names him.** He has opened the Chamber, the castle has a dead girl in it, and no amount of being Slughorn's favourite survives that. **It is something he cannot afford.**
+- **So the better magic stays hidden while he asks about the cruder.** He ends up with **the crude art and an envy of the good one** — which is the lineage in [chamber-of-secrets](../setting/chamber-of-secrets.md), and the shape of him for the rest of his life.
+- **A reader who has read B2 can be given a half-second to watch him decline.** The chapter already has him fiddle with the Gaunt ring before answering; **this is the same register and wants no more than that.** Nobody remarks on it.
+- **He is also two Horcruxes ahead of what Slughorn imagines** he is asking about, which is why the conversation is a repeat performance for both of them and a first confession for neither.
+
 ## The plan *(settled)* · DIV-142
 
 **Voldemort taking Harry's body is what B2 is about.** The whole year of attacks is a cover story with two jobs: **get Harry down into the Chamber, and get him there in the right state of mind to be receptive to the offer.** Nothing that happens in the corridors is the threat. It is the apparatus that builds the threat.

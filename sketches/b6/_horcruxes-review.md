@@ -34,7 +34,7 @@ status: open
 |---|---|---|
 | 1 | H-43 | **folded** 2026-12-08 |
 | 2 | H-47, H-48, H-12, H-13, H-14, H-15, H-16, H-17 | **folded** 2026-12-08 |
-| 3 | H-20, H-21, H-22, H-23 | pending |
+| 3 | H-20, H-21, H-22, H-23 | **folded** 2026-12-08 |
 | 4 | H-24 to H-34 | pending |
 | 5 | H-08, H-09, H-35 to H-40, H-42 | pending |
 | 6 | H-07, H-18, H-19, H-44, H-45, H-46 | pending |
@@ -97,10 +97,10 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-18 | Who made the sword a Horcrux-killer, and where it is in B7 | 🟠 dependency | **closed** |
 | H-19 | Does the blade actually take venom on DIV-129's geometry | 🟡 check | **closed** |
 | **Slughorn** | | | |
-| H-20 | Slughorn rebuilt: new DIV, new character file | design | **closed** |
-| H-21 | The dare, the winks, and Dumbledore's defence of him | 🟠 judgement | **closed** |
-| H-22 | The tampering: refined, and still detected | 🟡 gap | **closed** |
-| H-23 | Riddle does not mention the Chamber to Slughorn | 🟡 gap | **closed** |
+| H-20 | Slughorn rebuilt: new DIV, new character file | design | **folded** 2026-12-08 |
+| H-21 | The dare, the winks, and Dumbledore's defence of him | 🟠 judgement | **folded** 2026-12-08 |
+| H-22 | The tampering: refined, and still detected | 🟡 gap | **folded** 2026-12-08 |
+| H-23 | Riddle does not mention the Chamber to Slughorn | 🟡 gap | **folded** 2026-12-08 |
 | **Assets to protect** | | | |
 | H-24 | The memory's thesis is wrong and the diary refutes it | asset | **closed** |
 | H-25 | The Baron, five years later | asset | **closed** |
@@ -510,115 +510,6 @@ Small, mechanical, and worth one line somewhere. Canon's Harry drives the sword 
 
 ---
 
-## Slughorn
-
-### H-20 · Slughorn rebuilt: new DIV, new character file — **closed**
-
-He has **no character file** and one line in `_roster.md` (*"Covers Dracaena in the final sequence"*). This is a from-scratch DIV plus `characters/horace-slughorn.md`.
-
-The makeover works. **Enthusiast, not practitioner** is the right hinge: it gives *don't think too badly of me* the bite canon never gave it, it makes the hidden memory a real shame rather than a social embarrassment, and Harry's fury lands because the reader shares it. The reasoning behind it is premise 4 and should go in the home file verbatim, not summarised.
-
-Constraints it has to keep: he still teaches at the castle, he still fights Voldemort at the end and covers Dracaena doing it (DIV-023), and he is still the man who brewed Felix twice in a lifetime (DIV-158).
-
-**Closed by the author, 2026-12-07: a new file, and it is where H-21, H-22 and H-23 land.** *(Author:)* **yep, new file that will hold the following.**
-
-So `characters/horace-slughorn.md` is written from scratch and carries, in this order: **premise 4 verbatim** (the reasoning, not a summary of it — the man is an enthusiast and not a practitioner), **H-21's focal point** (knowledge without the guts, hence living vicariously through his students), **H-23's re-pricing** (he cleared the hesitation; he did not make Voldemort), **H-22's forgery**, and **H-21's Dumbledore reading** of him.
-
-**Needs touching:**
-- **A new `DIV-###`** — canon: a vain collector embarrassed by one conversation. Ours: an enthusiast of the Dark arts without the nerve to practise them, who lived through his students and egged the best of them on. **Home: `characters/horace-slughorn.md`.**
-- **`characters/horace-slughorn.md`** — new file, from the template.
-- **[characters/_roster.md](../../characters/_roster.md)** — his line is currently *"Covers Dracaena in the final sequence"* and has to become the character.
-- **Constraints the entry must carry forward, unchanged:** he teaches at the castle, he fights at the end and covers Dracaena doing it (DIV-023), and he is the man who brewed Felix twice in a lifetime (DIV-158).
-
-### H-21 · The dare, the winks, and Dumbledore's defence of him — **closed**
-
-**The one real push-back on the chapter, and it is about calibration rather than concept.**
-
-Slughorn does not merely enthuse. He **put Riddle onto Herpo** (*"guilty as charged"*), and he closes with *"No one ever made more. Not yet, anyway,"* and a wink, and *"That, Tom, is for someone else to find out."* That is not a passionate scholar. **That is a man handing a sixteen-year-old a dare.** It makes him materially responsible for Lord Voldemort.
-
-And then Dumbledore says *"I wouldn't go that far."* Harry's charge — *the man is a Dark wizard in all but name, and he's teaching at the castle* — is correct, and it gets one qualifier and a *now sit down*.
-
-Two ways, and they are not close:
-
-1. **Dumbledore is wrong here, and the reader is meant to feel it.** He is the man who keeps Snape and forgives on principle, and the chapter lets that read as a flaw in the same hour that he is manipulating a boy towards his own death. **Claude's recommendation.** It costs nothing and it pairs with H-32.
-2. **Cool the winks.** Let Slughorn be swept along rather than egging on, so Dumbledore's defence holds.
-
-**As written the scene has Dumbledore defending the architect of Voldemort's immortality in a register close to *boys will be boys*. If that is not deliberate it will read as our misjudgement rather than his.** It only needs one beat either way.
-
-**Closed by the author, 2026-12-07: option 1, the memory stays damning, and Dumbledore's defence is given a spine.** *(Author:)* **I very much want to keep the memory as damning as possible for Slughorn.**
-
-**So the winks stay.** What was missing was not restraint in the memory but reasons in the chair afterwards.
-
-**Dumbledore's reasoning, in the author's terms.** He has known Slughorn for a working lifetime and **never caught wind of anything like this** — and, most importantly, **the man never joined Voldemort.** Canon has him on the run rather than recruited, moving from house to house, and eventually agreeing to come back to the castle; **Dumbledore reads that as trying to make amends.** He is also **almost pathologically forgiving**, which is not a new trait invented for this scene: it is the same man who keeps Snape.
-
-**And the character underneath it, which is what makes the memory damning in the first place** *(author)*: **Slughorn has the knowledge of the Dark arts and not the guts to pursue them himself.** That is the focal point of the whole rebuild. He lives vicariously through his students, Riddle above all, **and that is why he eggs him on** — the dare in the memory is a man enjoying, through a sixteen-year-old, something he will never do.
-
-**He is still wrong, and the chapter still lets the reader feel it** — in the same hour that he is priming a boy for his own death (H-32). **What changes is that the error now has reasons**, so it reads as his misjudgement and not as ours. The qualifier is a man applying two true facts and getting the answer wrong.
-
-**What the sketch has, and the one thing it is missing.** The line already carries the first half — *"he never gave me any reason to suspect he personally dabbled in any of it"* — and already refuses to excuse him: *"not that this excuses what he has done."* **It does not have the stronger half: that Slughorn ran from Voldemort and came back to Hogwarts.** That is the fact that makes the defence hold and the one Harry cannot answer. One clause, and the author's call whether it belongs here or earlier in the year.
-
-**Needs touching:**
-- **The Slughorn DIV and `characters/horace-slughorn.md` (H-20)** — the home for both halves: the focal point, and Dumbledore's reading of him.
-- **`characters/albus-dumbledore.md`** — **does not exist.** *Almost pathologically forgiving*, with Slughorn and Snape as its two instances, is a real character fact with nowhere to live; it rides the Slughorn file until there is one, and **this is worth a chore of its own.**
-- **[sketches/b6/horcruxes.md](horcruxes.md)** — **done by the author, 2026-12-08**, in the chair where it belongs: *"Horace could have gone to Voldemort, yet he has been on the run from him for the better part of a year, and has now come back to Hogwarts at my request. I believe this is his way of atoning, in part, for the damage he did that night."* **That is the fact Harry cannot answer, and the defence now holds.** It also plants H-29's aside in advance: Dumbledore is reading the man correctly, and B7 is where it is proved.
-  - *Fixes pass, one typo:* **"his way atoning"** → **"his way of atoning"**.
-- **H-32** — the pairing is now deliberate and should be stated there: the forgiving man and the manipulating man are the same man in the same hour.
-
-**How many words, 2026-12-08.** *(Author:)* **I wonder if one line is enough. The sketch already has "I maintain that opinion if his current behaviour is any indication". Maybe just a few more words about not joining Voldemort?**
-
-**A few more, yes — and the fact rather than the proposition.** *He never joined Voldemort* is an abstraction, and a furious sixteen-year-old waves abstractions away. **What Harry cannot wave away is what the man did when it was actually put to him:** they came for him, he ran, he kept running, and he came back to the castle when Dumbledore asked. **A year of conduct against one conversation fifty years old** — that is the only thing in the scene that makes the defence hold, and *his current behaviour* currently gestures at it without saying it.
-
-**Placement:** after *"...if his current behaviour is any indication."* and before *"Not that this excuses what he has done."* The refusal to excuse has to stay last, against *now, sit down*.
-
-**Three ways, the author's prose and the author's call:**
-
-- **(a) Recommended.** *"When Voldemort's people came for him, Horace ran, and he kept running until I asked him to come back to this castle."* Conduct, not character; it keeps his cadence; and it hands Harry nothing to argue with.
-- **(b) Shorter and colder.** *"He had his chance to join him, Harry, and he spent it hiding in Muggle houses."* Faster, but the dismissiveness pulls the register back towards the one this item flagged.
-- **(c) Longer, with the forgiveness said out loud.** *"Voldemort sent for him more than once, and each time Horace packed his bags. He is in my castle because I asked him, and I believe he said yes for reasons he would not admit to either of us."* The most generous, and the only one that puts **Dumbledore's own choosing to forgive** on the page in his voice — which is H-32's pairing, visible in the same breath as the manipulation.
-
-**Canon check, since all three assert it:** Slughorn spent the year after Voldemort's return moving between empty Muggle houses rather than be recruited, and came back when Dumbledore asked. **Kept by rule 1, and nothing we have touches it.**
-
-### H-22 · The tampering: refined, and still detected — **closed**
-
-Premise 4 changes the doctored memory from canon's crude fog to something *precise and refined*, and the sketch has Dumbledore say *"this was more than I expected from that small fragment he gave me"* — so he knew there was more.
-
-**Open:** what exactly Slughorn cut, what he left in, and **how Dumbledore spotted a good forgery.** It has to be visible earlier in the book, and the answer should not be *Dumbledore is clever*.
-
-**Closed by the author, 2026-12-07: the content is settled, the detection is parked.** *(Author:)* **the fog is cut, yes. I don't have a good idea of how Dumbledore spots the forgery, but we can leave it for later — it's not load bearing. What is for sure is that it plays similar to canon's: Riddle asks, Slughorn is taken aback and tells him never to bring Dark magic up again.**
-
-**So the doctored memory is canon's beat, refined instead of fogged:** a clean, plausible, unremarkable scene in which a boy raises something he should not and a teacher shuts him down. **No roaring fog, no visible damage** — and that is itself characterisation. **A seamless forgery is the work of a man who has had fifty years to decide what he would say**, and it costs him nothing to perform, which is exactly the distance between his shame and his nerve.
-
-**The detection is a new Q, and the bar is lower than the item assumed** *(Claude)*. The sketch's own line — ***"this was more than I expected from that small fragment he gave me"*** — says Dumbledore knew there was **more**, not that he knew it was **false**. **He does not have to spot a flawless lie; he has to notice that a memory of Horace Slughorn's stops precisely where it becomes interesting.** That is a much easier thing to plant earlier in the year, and the Q should be opened with it already stated so the next session is not solving the harder problem by mistake.
-
-**Needs touching:**
-- **A new `Q-###`** — how Dumbledore knows the memory is incomplete, and where in B6 that is visible. **Carrying the note above**, so the question asked is *how he spots a gap*, not *how he spots a forgery*.
-- **The Slughorn DIV (H-20)** — the forgery's content: canon's beat, performed well.
-- **[books/b6/outline.md](../../books/b6/outline.md)** — when the year is built, the earlier visibility is a beat it has to place.
-
-### H-23 · Riddle does not mention the Chamber to Slughorn — **closed**
-
-By the date of this memory Riddle has already opened the Chamber, met what was left of Salazar, taken the mechanism and enslaved the snake (DIV-139). In the conversation he reaches for **Herpo's** basilisk and says nothing about the one under the castle.
-
-That is almost certainly right — he does not share, and the engine is the one thing he has that Slughorn does not. **But it should be deliberate**, and if it is, the scene can afford a half-second where the reader who has read B2 sees him decline to say it.
-
-**Closed by the author, 2026-12-07: deliberate, and it re-prices Slughorn.** *(Author:)* **he doesn't, on purpose, because as much as Slughorn likes him it would incriminate him as the Heir of Slytherin, and it's something Riddle can't afford. So he references Herpo's and not Salazar's.**
-
-**Two things come out of this, and the second is larger than the item asked for.**
-
-1. **The silence is a decision, and it can be played.** Riddle reaches for Herpo's basilisk while standing on a better one, because **naming Salazar's names him** — he has opened the Chamber and the castle has a dead girl in it, and no amount of being Slughorn's favourite survives that. **A reader who has read B2 can be given a half-second to watch him decline.** The sketch already has him fiddle with the ring before answering; this is the same register and wants no more than that.
-
-2. **It fixes H-21's charge, and makes it worse in the right way.** *(Author:)* **remember that by now Riddle has two Horcruxes already. Slughorn is not really "making" Voldemort, he's way behind on the timeline. What he cleared was Riddle's hesitation at further splitting his own soul.** **The chapter already says so on the page** — *he already made two, by that time* — so the correction needs no new material, only to be written down. **Slughorn's crime is not creating a Dark Lord. It is telling a boy who had already done it twice that there was no reason to stop.**
-
-**That re-prices the whole file.** *Don't think too badly of me* becomes a man who knows exactly which sentence he is guilty of, and is right about its size and wrong about its weight. **Dumbledore's defence (H-21) gets easier to hold**, because the thing Slughorn did is narrower than Harry's charge. **And Harry's fury stays correct**, because clearing the hesitation is the difference between two Horcruxes and six.
-
-**Needs touching:**
-- **The Slughorn DIV and `characters/horace-slughorn.md` (H-20)** — *he cleared the hesitation, he did not make the man* is the spine of the entry, not a footnote in it.
-- **[characters/tom-riddle.md](../../characters/tom-riddle.md)** — the silence, as a fact about him in 1943: he does not share, and the engine is the one thing he has that Slughorn has not.
-- **H-15's lineage** — **folded at wave 2** into [setting/chamber-of-secrets.md](../../setting/chamber-of-secrets.md), which already states Slughorn's rung as *pointing at Herpo and clearing the way*, never authorship, and parks the *why he stays silent* half here. **Wave 3 writes that half into [tom-riddle](../../characters/tom-riddle.md) and DIV-162, and does not restate the lineage.**
-- **[continuity/timeline.md](../../continuity/timeline.md)** — the memory sits after the Chamber and after the Riddles, which the 1943 line does not yet say.
-
----
-
 ## Assets to protect
 
 ### H-24 · The memory's thesis is wrong, and the diary refutes it — **closed**
@@ -1015,6 +906,13 @@ All checked against the ledger and canon; all correct. Logged so the next sessio
 - **H-10's new `Q`** — does the Stone reach B7, and does Harry refuse it.
 - **H-18's line on Q-176** — the sword is not available in B7 and is not meant to be, so the question is venom and where it is got.
 
-**3. `characters/albus-dumbledore.md`, which does not exist.** H-10 wants it created and loaded with Ariana and the ring; H-16 has the traceable-wards rule homeless and riding a DIV because the file is not there. **Building it is a session.** **The one part that cannot wait is Ariana** — he fought a duel in anger, his sister died, he never knew whose spell killed her, he never tells Harry, and the reader understands only in B7 — because [dumbledores-counsel](../../scenes/b6/dumbledores-counsel.md) is currently its only home and **H-01 deletes that file.** Rescue the paragraph during the fold; build the character later.
+**3. `characters/albus-dumbledore.md`, which does not exist — and it is now carrying three homeless facts, not one.** **Building it is a session**, but the debt is compounding and should be read before wave 4 opens:
+
+- **The traceable-wards rule** — what his year of travelling actually was. **Rides DIV-161** since wave 2, which says so in the entry.
+- ***Almost pathologically forgiving***, with Slughorn and Snape as its two instances. **Rides [characters/horace-slughorn.md](../../characters/horace-slughorn.md)** since wave 3, which says so in the file.
+- ***For the greater good*, surfacing again** (H-32, wave 4) — the motto he built with Grindelwald and kept after he stopped believing in the man. **It has nowhere to ride**, and it is the fact that makes the manipulation a trait with a history rather than a tactic in one chapter.
+- **And the one part that cannot wait is Ariana** — he fought a duel in anger, his sister died, he never knew whose spell killed her, he never tells Harry, and the reader understands only in B7 — because [dumbledores-counsel](../../scenes/b6/dumbledores-counsel.md) is currently its only home and **H-01 deletes that file** at wave 7.
+
+**The decision, still open:** create a stub at wave 4 and let the four facts land in it, or keep routing them into other people's files and move them later. **Claude's recommendation is the stub** — two of the four are already lodged in files they do not belong to, and a third arrives at wave 4 with nowhere to go.
 
 **4. The problem file — done, wave 1, 2026-12-08.** [problems/imperius.md](../../problems/imperius.md) exists, status `open`, with its row in [problems/_index.md](../../problems/_index.md) and a pointer from *Love potions and consent*. Nothing about it is decided, by design.

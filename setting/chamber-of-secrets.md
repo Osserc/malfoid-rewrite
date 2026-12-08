@@ -50,8 +50,8 @@ What Salazar Slytherin actually built under the castle, and what was left of it 
 
 **Herpo's basilisk is a Horcrux vessel; Salazar's is a soul-transfer engine. Different magic, same animal** — and the B6 chapter is right to have Riddle reach for the first while standing on the second.
 
-- **It is a ladder of knowledge, not of authorship.** Nobody on it taught Riddle anything he could not have got elsewhere: **Slughorn points a boy at Herpo and clears his way past the second murder, and that is the whole of his rung.** By the date of the memory Riddle already has the diary and the ring (DIV-162, *allocated; the Slughorn entry is written at wave 3*).
-- **Riddle says nothing about the Chamber to Slughorn, and the silence is a decision.** Why, and how it is played, belongs to him: [tom-riddle](../characters/tom-riddle.md).
+- **It is a ladder of knowledge, not of authorship.** Nobody on it taught Riddle anything he could not have got elsewhere: **Slughorn points a boy at Herpo and clears his way past the second murder, and that is the whole of his rung.** By the date of the memory Riddle already has the diary and the ring (DIV-162).
+- **Riddle says nothing about the Chamber to Slughorn, and the silence is a decision** — naming Salazar's basilisk would name him as the Heir. Why, and how it is played, belongs to him: [tom-riddle](../characters/tom-riddle.md), DIV-162.
 
 ## Design rules
 

@@ -1187,6 +1187,18 @@ Settled that he is, where the power came from, and that **neither man will face 
 - **The Elder Wand** (Q-011). Dumbledore beat Grindelwald while Grindelwald held it, which says something about craft and nothing yet about possession (DIV-024).
 - **Whether Dumbledore's hope is ever said out loud** — that he is banking on Voldemort doing his own killing and *hoping* the boy has a way back. It is the difference between a plan and a gamble with a child in it.
 
+### Q-191 · How Dumbledore knows Slughorn's memory is incomplete (DIV-162)
+
+**Parked by the author, 2026-12-08:** *I don't have a good idea of how Dumbledore spots the forgery, but we can leave it for later — it's not load bearing.*
+
+**The bar is lower than it looks, and the question must be asked at the right height.** Under DIV-162 the forgery is **seamless** — canon's beat performed well, with no fog and no visible damage — so *how does he detect a flawless lie* is the wrong question and has no good answer.
+
+- **What he actually has to notice is a gap.** The chapter's own line is ***"this was more than I expected from that small fragment he gave me"*** — he knew there was **more**, not that it was **false**. A memory of Horace Slughorn's that **stops precisely where it becomes interesting** is a much easier thing to spot, and a much easier thing to plant.
+- **So what is open is where in B6 that gap is visible to the reader**, before the real memory is recovered. It is a beat the year has to place.
+- **Not load-bearing**, and nothing downstream reads it: the chapter works whether or not the gap was ever shown.
+
+*Opened 2026-12-08 out of H-22 of the B6 "Horcruxes" review.*
+
 ## Answered
 
 ### Q-173 · What a Horcrux is, and why it can't be any random object — **answered**
