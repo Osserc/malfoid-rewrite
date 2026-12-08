@@ -50,6 +50,7 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-45 | Who knows Harry has a plan (from H-07) | design | **closed** |
 | H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | open |
 | H-47 | DIV-080: Lustrum "burns the vessel and leaves the thing inside" | 🔴 error 🔒 | **closed** |
+| H-48 | The parasite does nothing to Harry's psyche (from H-12) | design 🔒 | **closed** |
 | **The big one** | | | |
 | H-12 | Q-173 answered: corrosion and capacity | design | **closed** |
 | H-13 | "Preparation, not substance" needs rewriting | chore | **closed** |
@@ -475,6 +476,43 @@ Three things it does, worth logging now:
 
 *Touches:* DIV-080 *(settled, amended)*, DIV-025, DIV-079, DIV-147 · Q-103, Q-111, Q-112, Q-173 · `setting/magic.md`, `characters/lord-voldemort.md`, `characters/minerva-mcgonagall.md`, `continuity/timeline.md`, `problems/chamber-of-secrets.md` · H-12, H-14, H-15.
 
+### H-48 · The parasite does nothing to Harry's psyche *(from H-12)* — **closed** 🔒
+
+**Raised as a two-directions problem in H-12; closed by the author, 2026-12-08, with a much larger ruling.**
+
+*(Author:)* **this is something we have been carrying for quite a while, and it's time we struck it down. It's a tax we struck out when we settled that neither Harry nor Dracaena could be the diary's possession target, because it taints their character. This is another refuse that falls in the same category, so we remove it. The Horcrux in Harry has no bearing on his psyche: his anger and instability are entirely his own.**
+
+**It is the same refusal as DIV-144, applied to a second carrier.** There, the diary was not allowed to take Harry or Dracaena, because a possessed character's actions stop being theirs. **Here the fragment is not allowed to own a share of Harry's temper**, for the identical reason. **The bible has been quietly paying this tax in four places** and calling it an answer.
+
+**What survives, and it is better than what goes.** *(Author:)* **what the parasite *can* do is grow alongside Harry the more he uses his magic, and the more it grows the more of his power bleeds through and makes him stronger. It's a vicious cycle. But it never makes him do anything.**
+
+- **The cycle:** he casts, the fragment feeds and grows, more of **Voldemort's** power bleeds through into him, he is stronger, he casts more. **No will anywhere in it.** It is a feedback loop in a boy, not a passenger with opinions.
+- **And it closes H-12's flag properly.** The two directions are not an exchange, they are the **two halves of one cycle**: magic in keeps it stable and makes it grow; power out is what growth leaks. **The thing that looked like a contradiction is the mechanism.**
+- ***The stolen edge* stops being a draft.** `setting/magic.md` has carried *the piece of Voldemort in him, which gives him an edge (how: Q-027)* for a long time. **That is the how**, and it detaches from Q-027 entirely.
+
+**The corollary the author attached, and it is the part with weight.** *(Author:)* **Harry knows that after the Forest walk he'll be weaker. He doesn't know how much — he still has the Potter line in him, but he won't be as powerful. Which, for the finale, matters little: resonance is a multiplier and will carry the day.**
+
+- **He walks in knowing he will come out diminished, and goes anyway.** That is DIV-022 as H-07 amended it — **his own plan, not a faint hope** — with a price attached that he has worked out in advance and cannot measure.
+- **What he keeps is his:** the Potter line ([society](../../setting/society.md)). **What he loses was never his**, which is the only reading under which losing it is not a punishment.
+- **The finale is untouched, and 🔒 DIV-006 is the reason.** Resonance multiplies; a smaller number multiplied by that is still the number that wins. **Nothing here goes near the locked entry** — it leans on it.
+
+**The one unpaid bill, flagged and not decided** *(Claude)*: **canon's B5 is the largest surviving instance of the thing just struck.** The scar visions, the rage bleeding through all year, Nagini's attack on Arthur seen from inside, and the possession in the Atrium are canon's claim that the fragment reaches Harry's mind — and **rule 1 keeps all of it by default, because B5 has an outline and no canon-delta.** The ruling and canon's B5 cannot both stand unexamined.
+
+- **The reading that saves both, and Claude's recommendation:** *the parasite never acts* and *Voldemort can push on it when he chooses* are different claims. **The fragment has no will; the man it came from does.** The visions and the Atrium stay as **Voldemort using a door**, deliberately and from outside, which is also the only version where Harry's conduct in B5 remains his own — and it is what the author's *it never makes him do anything* already says.
+- **Not settled here.** It is B5's to settle, and it wants a `Q-###` at fold time rather than a decision taken in a B6 review.
+
+**Needs touching:**
+- **DIV-147** — the home, and `draft`, so no author's hand is needed. **Delete** *"why he is angrier than canon's Harry"*. **Add** the cycle, and **add** that the fragment has no bearing on his psyche, stated positively so it cannot be re-derived away.
+- **[setting/magic.md](../../setting/magic.md)**, the parasite entry — *"the extra power, **the shorter temper**, and the loss of both in the forest"*. The temper goes; the sentence keeps two halves instead of three.
+- **[setting/magic.md](../../setting/magic.md)**, *the stolen edge* bullet — drop *(how: Q-027)*, write in the cycle, and it stops being `draft` on this point.
+- **[characters/harry-potter.md](../../characters/harry-potter.md)** — the heaviest edit. *"which is where the extra power and the shorter temper both come from"* loses its second half, and **the line after it inverts**: *"how much is the parasite and how much is him is never settled on the page, and should not be"* → **it is settled, and it is all him.** What stays true is that **the page never raises the question**, because nothing in the book ever suggests otherwise. That is a different instruction and must not be left wearing the old words.
+- **[problems/chamber-of-secrets.md](../../problems/chamber-of-secrets.md)** — the same *angrier than canon's Harry* clause.
+- **Q-024 (answered)** — bullet 2 reads *"why he is harsher than canon's Harry, and where the edge in power comes from"*. **The first half is withdrawn**, the second is now fully answered. An answered question carrying a struck rule is a trap (same argument as H-47's Q-103).
+- **Q-027** — **loses the stolen-edge dependency and nothing else.** What the Dark Arts do to a caster is untouched and stays parked for the magic session.
+- **DIV-022** *(settled)* and the B7 material — the corollary: **he knows he will be weaker, and does not know by how much.** Author's hand, since the entry is settled.
+- **A new `Q-###`** — B5's scar link, per the flag above.
+- **🔒 DIV-006** — **nothing.** Verified: the finale rests on resonance as a multiplier, which this does not touch. Recorded so no later session goes looking.
+
 ## The big one
 
 ### H-12 · Q-173 answered: corrosion and capacity — **closed**
@@ -501,7 +539,9 @@ Why it is the right answer:
 
 **And it sharpens premise 5.** The chapter never names Harry. With the aside gone, a reader holding *ancient artefacts or living things* has everything needed and is given no comfort — **a living magical boy qualifies, full stop.** Leaving him up in the air works precisely because nothing in the rule excludes him.
 
-**One thing the amendment does not settle, handed on rather than left to be discovered** *(Claude)*: **the flow now runs both ways.** The rule has magic going **into** the fragment to keep it stable; DIV-147 has the fragment's drawing-on as the source of **Harry's edge in power**. Both can be true — an exchange, not a leak — but they are opposite directions and nothing currently says how they sit together. **Q-027 is where the edge is parked, and it is the place that has to reconcile them.** One line in Q-027 now, so that the session that takes it finds the problem already stated.
+**One thing the amendment does not settle, handed on rather than left to be discovered** *(Claude)*: **the flow now runs both ways.** The rule has magic going **into** the fragment to keep it stable; DIV-147 has the fragment's drawing-on as the source of **Harry's edge in power**. Both can be true — an exchange, not a leak — but they are opposite directions and nothing currently says how they sit together.
+
+**Answered the same day, and by a bigger ruling than the flag asked for: H-48.** It is a cycle rather than an exchange, and the psyche half of the parasite is struck out entirely.
 
 **What H-13 inherits:** *preparation, not substance* survives as a statement of **difference** and stops being a statement about **stability**. Nagini was made; Harry's landed. Nobody chose him, nobody paid a murder for him, and **his maker does not know he exists.** That is the whole of the dividing line now.
 
@@ -511,7 +551,7 @@ Why it is the right answer:
 - **DIV-147** — delete the craft parenthetical; rewrite the dividing-line sentence per H-13; add the one line that says what keeps Harry's stable.
 - **[setting/magic.md](../../setting/magic.md)**, the parasite entry — the same two changes.
 - **[problems/chamber-of-secrets.md](../../problems/chamber-of-secrets.md)** — the parasite passage and the Q-173 shape both carry the dead aside.
-- **Q-027** — the two-directions note.
+- **Q-027** — **nothing from this item.** H-48 answers the two directions and detaches the stolen edge from it; Q-027 keeps only the crack.
 - **DIV-156** — the rule falls out of the current rather than being bolted on; it belongs in the ripple list.
 
 ### H-13 · "Preparation, not substance" needs rewriting — **closed**
@@ -653,7 +693,13 @@ The chapter's best thematic payload, and it has a B7 dependency nobody has check
 - **DIV-051** — **nothing.** Verified untouched; recorded here so no later session re-opens it.
 - **Q-176** — one line: **the sword is not available in B7 and is not meant to be**, so the question is venom and where it is got. Its three competing jobs are unchanged.
 - **DIV-129** — one line: the sword's venom is **why Dumbledore could destroy the ring**, which is her kill cashed off-page. Ours, not canon's, and currently written down nowhere.
-- **[sketches/b6/horcruxes.md](horcruxes.md)** — the flourish, author's call between a, b and c.
+- **[sketches/b6/horcruxes.md](horcruxes.md)** — **nothing. Closed below.**
+
+**The flourish stays, 2026-12-08.** *(Author:)* **it's not any kind of authorial statement, Dumbledore is being poetic. The same line already says there's more ways to get rid of one.**
+
+**Agreed, and no amendment** *(Claude)*. The qualifier is twenty words upstream and in the same breath — *one of the few substances in this world capable of harming a Dark object of that power* — and ***quite fitting, isn't it*** marks what follows as a flourish and not a specification. **Trimming it would also cost the joke**, which only lands at full absoluteness.
+
+**And the sentence is doing a second job worth keeping:** it pins the destroying agent to a **substance** rather than to the sword. So B7 can produce venom by another route without contradicting a word of this chapter — **which is the only risk the amendment was insuring against, and the line insures against it already.** Q-176 inherits the usable half: whatever the Manor or the carcass yields should be venom, or should very clearly be one of *the few*.
 
 ### H-19 · Does the blade actually take venom on DIV-129's geometry — **closed**
 
@@ -669,6 +715,16 @@ Small, mechanical, and worth one line somewhere. Canon's Harry drives the sword 
 - **DIV-129** — the geometry made consistent, and one clause for what the haul passes through. **It is `draft`, so this does not need the author's hand.**
 - **[setting/chamber-of-secrets.md](../../setting/chamber-of-secrets.md)** — **checked: it does not repeat the geometry.** No change.
 - **H-18's DIV-129 line** lands in the same edit.
+
+**The oblique drag, 2026-12-08: the author's second option, and the better one.** *(Author:)* **Dracaena drags it obliquely and slices the skull clean open, which is more metal. Not even a decapitation, just mangling the thing. Which might be more indicated — she's good, but this is her twelve-year-old self under pressure.**
+
+**Taken, for that reason and one more.** DIV-129 says in terms that the win is **off the map** — *an accidental suicide attack, some presence of mind, and sadism* — and that they do not win by being better than they are. **A clean line through the skull is a surgical result and reads as mastery. A mangling reads as physics:** the charm hauls, the weight and the angle do the rest, and what is left is a ruined head.
+
+**It costs her nothing, which is the thing to be sure of.** DIV-129 calls directing that Disarming *the clearest statement yet of how good she actually is* — and **that claim is about aiming a charm at a sword in the dark and timing it**, not about where the blade comes out. The precision is in the cast; the mess is the consequence. **Twelve, under pressure, and the result is ugly** is the same sentence as *she is extraordinary*, which the rest of the entry needs.
+
+**And it charges the sword better.** The venom apparatus sits behind and above the jaw, so an oblique drag that opens the skull passes through **more** of it than a narrow thrust would. **The uglier version is the better supply line.**
+
+**Needs touching, amended:** DIV-129's geometry becomes — the thrust goes in where he can reach it one-handed and does not kill; **the haul takes the blade obliquely out through the skull and opens it**, which is the kill; and the blade passes the venom apparatus on the way and drinks. One clause each, and the *neck*/*head* wrinkle dissolves on its own.
 
 ---
 
@@ -724,6 +780,20 @@ Two ways, and they are not close:
 - **`characters/albus-dumbledore.md`** — **does not exist.** *Almost pathologically forgiving*, with Slughorn and Snape as its two instances, is a real character fact with nowhere to live; it rides the Slughorn file until there is one, and **this is worth a chore of its own.**
 - **[sketches/b6/horcruxes.md](horcruxes.md)** — the missing clause, author's call on placement.
 - **H-32** — the pairing is now deliberate and should be stated there: the forgiving man and the manipulating man are the same man in the same hour.
+
+**How many words, 2026-12-08.** *(Author:)* **I wonder if one line is enough. The sketch already has "I maintain that opinion if his current behaviour is any indication". Maybe just a few more words about not joining Voldemort?**
+
+**A few more, yes — and the fact rather than the proposition.** *He never joined Voldemort* is an abstraction, and a furious sixteen-year-old waves abstractions away. **What Harry cannot wave away is what the man did when it was actually put to him:** they came for him, he ran, he kept running, and he came back to the castle when Dumbledore asked. **A year of conduct against one conversation fifty years old** — that is the only thing in the scene that makes the defence hold, and *his current behaviour* currently gestures at it without saying it.
+
+**Placement:** after *"...if his current behaviour is any indication."* and before *"Not that this excuses what he has done."* The refusal to excuse has to stay last, against *now, sit down*.
+
+**Three ways, the author's prose and the author's call:**
+
+- **(a) Recommended.** *"When Voldemort's people came for him, Horace ran, and he kept running until I asked him to come back to this castle."* Conduct, not character; it keeps his cadence; and it hands Harry nothing to argue with.
+- **(b) Shorter and colder.** *"He had his chance to join him, Harry, and he spent it hiding in Muggle houses."* Faster, but the dismissiveness pulls the register back towards the one this item flagged.
+- **(c) Longer, with the forgiveness said out loud.** *"Voldemort sent for him more than once, and each time Horace packed his bags. He is in my castle because I asked him, and I believe he said yes for reasons he would not admit to either of us."* The most generous, and the only one that puts **Dumbledore's own choosing to forgive** on the page in his voice — which is H-32's pairing, visible in the same breath as the manipulation.
+
+**Canon check, since all three assert it:** Slughorn spent the year after Voldemort's return moving between empty Muggle houses rather than be recruited, and came back when Dumbledore asked. **Kept by rule 1, and nothing we have touches it.**
 
 ### H-22 · The tampering: refined, and still detected — **closed**
 
