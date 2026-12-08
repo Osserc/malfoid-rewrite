@@ -499,7 +499,20 @@ Three things it does, worth logging now:
 **The one unpaid bill, flagged and not decided** *(Claude)*: **canon's B5 is the largest surviving instance of the thing just struck.** The scar visions, the rage bleeding through all year, Nagini's attack on Arthur seen from inside, and the possession in the Atrium are canon's claim that the fragment reaches Harry's mind — and **rule 1 keeps all of it by default, because B5 has an outline and no canon-delta.** The ruling and canon's B5 cannot both stand unexamined.
 
 - **The reading that saves both, and Claude's recommendation:** *the parasite never acts* and *Voldemort can push on it when he chooses* are different claims. **The fragment has no will; the man it came from does.** The visions and the Atrium stay as **Voldemort using a door**, deliberately and from outside, which is also the only version where Harry's conduct in B5 remains his own — and it is what the author's *it never makes him do anything* already says.
-- **Not settled here.** It is B5's to settle, and it wants a `Q-###` at fold time rather than a decision taken in a B6 review.
+**Answered by the author, 2026-12-08: the door reading is taken, and B5 keeps every beat canon gives it.**
+
+*(Author:)* **the Horcrux is the connection between him and Voldemort, and B5 is full of intrusions from him into Harry's mind — which is why Harry will be told to learn Occlumency. The final proof that he was never possessed will be the same as canon, when Voldemort does it at the Ministry and can't stand it for more than a few seconds. Voldemort doesn't know the connection is a Horcrux, and doesn't need to: he already thinks he and Harry are bound in some way, like in canon, and he wouldn't suspect he unknowingly shed another piece of his soul. So at most what happens is exactly like canon — he *feels* something *of* Voldemort. But he's still very much himself.**
+
+**The distinction that holds all of it: episodes, not character.**
+
+- **The connection is the fragment**, so canon's B5 is kept entire by rule 1: the dreams, the corridor, the snake, Arthur, and the Occlumency that exists because of them.
+- **What comes down it is Voldemort's and arrives as Voldemort's.** Harry feels something **of** him — **foreign, and identifiable as foreign**, which is the only reason there is anything to resist or anything to be taught Occlumency against. **It is never a slow souring of his temper.** B5's short fuse is his own: Cedric, the isolation, a year of being called a liar.
+- **Possession is the proof, and canon supplies it free.** Voldemort takes him in the Atrium and cannot hold him for seconds. **In ours, the thing he cannot stand is the thing the finale runs on** (🔒 DIV-006) — so **B5 demonstrates the ending's rule three books early** and nobody has to name it.
+- **And he never works out what the door is, at no cost to us**, because **H-16's deafness rule already says he cannot feel his Horcruxes.** He believes they are bound, he has no mechanism to check, and he has no reason to imagine an eighth splitting he did not perform. **Earned by a rule we were writing down anyway, rather than asserted.**
+
+**So no `Q-###` after all.** B5's canon-delta inherits a settled position instead of an open one.
+
+**One live ripple it hands B5, and B5 should not find it by accident** *(Claude)*: **Snape teaches Occlumency twice that year.** DIV-020 has him teaching Dracaena over the summer, where he sees her memories of Harry (DIV-031, Q-043); canon has him teaching Harry from January. **[books/b5/outline.md](../../books/b5/outline.md) records only the first.** Same teacher, same subject, two pupils — and he has already been inside one of them and seen what he is about to be made to look at from the other side. **Not this review's to settle.**
 
 **Needs touching:**
 - **DIV-147** — the home, and `draft`, so no author's hand is needed. **Delete** *"why he is angrier than canon's Harry"*. **Add** the cycle, and **add** that the fragment has no bearing on his psyche, stated positively so it cannot be re-derived away.
@@ -510,7 +523,8 @@ Three things it does, worth logging now:
 - **Q-024 (answered)** — bullet 2 reads *"why he is harsher than canon's Harry, and where the edge in power comes from"*. **The first half is withdrawn**, the second is now fully answered. An answered question carrying a struck rule is a trap (same argument as H-47's Q-103).
 - **Q-027** — **loses the stolen-edge dependency and nothing else.** What the Dark Arts do to a caster is untouched and stays parked for the magic session.
 - **DIV-022** *(settled)* and the B7 material — the corollary: **he knows he will be weaker, and does not know by how much.** Author's hand, since the entry is settled.
-- **A new `Q-###`** — B5's scar link, per the flag above.
+- **[books/b5/outline.md](../../books/b5/outline.md)** — the connection is the fragment, the intrusions are Voldemort's and arrive as foreign, the Atrium is the proof, and **Harry's temper is his own.** It goes into B5's canon-delta when the year is built; **no `Q-###`.**
+- **[characters/lord-voldemort.md](../../characters/lord-voldemort.md)** — one line: he believes they are bound and never suspects a Horcrux, and **H-16's deafness is why he cannot find out.**
 - **🔒 DIV-006** — **nothing.** Verified: the finale rests on resonance as a multiplier, which this does not touch. Recorded so no later session goes looking.
 
 ## The big one
