@@ -37,6 +37,18 @@ Canon's night depends on the Time-Turner, so most of it has to be reworked until
 
 These have to fit alongside her fake lead, Buckbeak's freeing, Harry's Patronus, her confession and her talk with Sirius.
 
+**A recorded direction for the Shack, 2026-12-08** — not a decision, and it comes free because this night has to be rebuilt anyway:
+
+- **The Shack as a wider Marauders' recollection**, rather than canon's Remus show.
+- **Sirius arrives to commit a murder he has planned for twelve years, and is ambushed by grief** when the man turns out to be pathetic rather than monstrous. **The grief and the revenge are sequential, not opposed**, and a revenge plan surviving contact with its target badly is better drama than one carried out on schedule. **It also buys moral authority he does not need** — canon's line asks the reader to accept Sirius as judge, which is shaky in a man who once sent Snape to a werewolf for sport.
+- **His line is a question, not a verdict:** ***“Why did it not occur to you to lay down your life for James?!”*** **A question is what B6 needs**, because Harry recalls it there and turns it on himself (*would I have? For Ron? Hermione? For Dracaena?*). Canon's version asserts at Pettigrew and gives Harry nothing to catch.
+- **The quiet second line is available here and belongs only here:** ***“We were friends. Weren't we?”*** — at the volume drop, after the air goes out of him. **Weak as another shout, devastating as a man checking a fact against reality.** B6 quotes the first part only, because there it is Harry's recall and the exchange would dilute it.
+- **The Animagus years are the proof of what the Marauders saw in Pettigrew**, which canon never pays off: three teenagers spent three years on illegal human transfiguration for a friend's sake, **and Peter did it too.** He was capable and he did the work. **Sirius is not grieving an illusion.**
+- **And it is thematically adjacent to the night it shares.** B3 ends with Harry re-evaluating her at the lake (DIV-018): **loyalty he had misread, in his favour.** The Shack is the same night giving him the mirror — **loyalty misread in the other direction.** Two readings of the same quality, hours apart, in the book where he learns he is bad at this.
+- **`characters/sirius-black.md` does not exist.** Create it when B3 is taken up, not before.
+
+*B6 quotes whatever this question lands on, and nothing is lost if B3 improves on it* ([horcruxes](../scenes/b6/horcruxes.md)).
+
 *Now also:* **where Fudge, Macnair, Dumbledore and Snape are through the night,** given the siege (DIV-081). Fudge is on the grounds for the execution and retreats into the castle with Macnair after siccing the Dementors at the lake.
 - Recommendation on the table (Claude): they hear the siege perfectly well and do not come. Fudge will not recall the garrison he authorised and will not let Dumbledore leave while Black is unaccounted for, so Dumbledore is detained in his own office rather than absent. That makes McGonagall's sortie insubordination, which is what the hearing is actually about, and it means she takes Fudge by the collar because he was *there*.
 - Rejected (Claude): an enchantment that keeps them from hearing it. It reads as furniture, and it hands Dumbledore an alibi that dissolves the whole charge of his acquiescence.
@@ -239,6 +251,8 @@ The hard part. Across B1–B6 we have to orchestrate moments where resonance hap
 - **The lake and the stained soul.** Does the flicker count as a near-miss that hurts her?
 - **The near-misses** where the stained soul hurts her. Candidate: B5, when Harry is failing Occlumency with Snape and she, an Occlumens, tries to help him and recoils. That also keeps the Department of Mysteries trap working.
 - **The Manor** *(draft candidate)*: a near-miss in battle in B7, against Bellatrix, with two wands, broken by the stained soul. Harry and Ron, strong as a pair, set the contrast ([malfoy-manor](../scenes/b7/malfoy-manor.md)).
+- **And a new load, added 2026-12-08: what passes between them when full resonance finally opens.** The parasite blocks it until the forest; **the forest kills the host and therefore the parasite**, so DIV-023's wand-grip is the first time she is inside his mind — **and what is in there is the plan, the lie, and the odds he knew** (DIV-021, DIV-022). How much she gets is open.
+  - ***Caution for whoever takes this:* she has no time to react, and that is the point.** Played as a beat of dialogue mid-duel it would steal the duel. **The reckoning belongs after the battle.**
 - **How and when she finds the rule.** A teacher might allude to it in passing (Flitwick, perhaps in B1) and point her to where to look. Flitwick runs the Duelling Club from B2 (DIV-028), a natural place for it.
 - **Hermione as a witness** during the school years, if needed. She can't resonate herself (DIV-021).
 - **The author's further hook** for the feud that makes the shared radicals possible.
@@ -1055,7 +1069,7 @@ Constraints it inherits: she cannot narrate her own year in the Chamber, because
 **Open:**
 
 - **Where she learns the diary was his.** The author's lean is B7, at Shell Cottage, when she is told what Horcruxes are and the question of which ones have already died resurfaces by itself — **possibly with Lucius in the room**, if the trio need him for the Manor. How anybody reacts is deliberately not drafted.
-- **What Harry does with having heard the breeding remark.** He was in the room. She knows he was. His silence would be a choice rather than an oversight (Q-183).
+- ~~What Harry does with having heard the breeding remark.~~ **Answered 2026-12-08: he keeps it**, and the choice is made in B2, in the debrief where he hands Dumbledore everything else about the Chamber — **it is her humiliation and not his to hand over** (DIV-148). **B6 adds the cost:** the one near-miss in six years is a sentence he cannot finish ([horcruxes](../scenes/b6/horcruxes.md)). Full answer at Q-183.
 - **What the castle is told about the night, and how wrecked the room is.**
 
 ### Q-167 · Dracaena's second hand (DIV-130)
@@ -1169,7 +1183,7 @@ Two loose ends on the books chain.
 
 - **Where exactly the discovery sits** between Hermione's birthday on 19 September and the remedial Boggart, which is the far wall of the spiteful stretch (DIV-017).
 - **Whether the reading-with-Lucius beat is a scene or a reference.** The author's lean is that a reference may be enough.
-- **And one nobody has asked** *(Claude)*: **Harry was in the room when Riddle called her breeding stock.** He heard it, she knows he heard it, and **he is the only other person alive who has it.** Given DIV-095 has him tell her to her face that what she did was hideous, his silence here would be a **choice**, not an oversight. *(It also quietly shapes the B2 infirmary: they are both carefully discussing the part that is not the humiliation.)* Tracked here and at Q-165.
+- ~~And one nobody has asked: what Harry does with having heard the breeding remark.~~ **Answered 2026-12-08, and this bullet is closed.** **He keeps it**, and the choice is made in B2, in the debrief where he hands Dumbledore everything else about the Chamber: **it is her humiliation and not his to hand over** (DIV-148). **What B6 adds is the cost of keeping it** — the one place in six years where it nearly comes out is a sentence he cannot finish, stopped by his own anger (*“and how he wanted to use Dracaena to… to…”*, [horcruxes](../scenes/b6/horcruxes.md)). **A failure of the body, not a decision; the decision was made four years earlier.** Whether Dumbledore infers it from the half-sentence is **deliberately not decided and deliberately not a question** — he never acts on it, never raises it, and dies before it could matter. *Logged so that a later session does not mistake the silence for an oversight.* **This question stays open for its first two bullets.** Same answer at Q-165.
 
 ### Q-184 · Muggle-borns and the current (DIV-156)
 
@@ -1225,6 +1239,25 @@ Settled that he is, where the power came from, and that **neither man will face 
   - **What survives is a choice between two named branches**, parked by the author so the next session argues between options instead of starting cold: **(a) canon's gamble** — *I guessed, but my guesses have usually been good*, **and in ours it would have failed**; or **(b) a man who decided to spend a child.** **B6 needs neither**, because he says nothing either way in that chair, and **the chapter is written so that both futures stay available** — which is the strongest argument for leaving the scene exactly as it is.
   - **And the manipulation is legible as manipulation in retrospect, not endorsed**, because the love-and-sacrifice frame is setup for **the thing Harry eventually refuses** (DIV-022).
 
+### Q-193 · What the Hogsmeade walk ends up carrying (DIV-044)
+
+**Opened 2026-12-08, when the walk's booked content was cut.** DIV-044's cryptic word moved to the close of the Horcruxes chapter, and `scenes/b6/dumbledores-counsel.md` was deleted with the placement. **The walk itself is still in the book** — canon's night of the cave — and it now carries nothing we have decided.
+
+- **What is definitely not on it:** anything about Dracaena. **Harry's silence about her is worth more than any line the walk could carry** (DIV-163), and a conversation there would turn a secret he kept into a conversation they had.
+- **What canon puts there, kept by rule 1:** greeting Rosmerta, which is how Dracaena learns Dumbledore has left the school.
+- **What Harry is carrying into it:** anger at Snape, from the eavesdropper reveal in Dumbledore's office *(author: the Snape part is canon, and they don't speak again about Dracaena)*.
+- **So the question is only this:** once B6's year is designed, does the walk acquire a job of its own, or does it stay canon's transit? **Nothing depends on the answer**, which is why it is parked rather than decided.
+
+### Q-194 · Does the Stone reach B7, and does Harry refuse it? (DIV-044, Q-011)
+
+**Opened 2026-12-08.** The Hallows are demoted to a red herring (Q-011), **which does not mean the artefacts are absent** *(author: demoting that plotline doesn't mean the artefacts don't exist; the Hallows are Dumbledore's, and important characterisation for him)*. The Resurrection Stone survives the ring's destruction, because **destruction targets the fragment and the object is collateral** (DIV-160).
+
+**The author's lean, recorded and not settled:** *Harry opens the Snitch and then refuses to wear it, on principle. He won't disturb the dead, and he's not joining them any time soon. So he needs neither comfort nor encouragement.*
+
+- **It is the demotion played as an action rather than an absence**, and it rhymes with DIV-048: he goes back for the living girl, not for the dead and not for the job.
+- **The constraint, and it is the whole reason this is a question:** **the refusal only works if Harry can infer what he is refusing from the B6 chapter alone** — a stabbed gem and an old man staring at nothing ([horcruxes](../scenes/b6/horcruxes.md), [albus-dumbledore](../characters/albus-dumbledore.md)). **Nothing in B6 explains it, ever**, because the alternative is somebody explaining the Hallows to him, which drags back the plot we are demoting.
+- **It also makes that chapter's last image load-bearing:** Dumbledore disturbed the dead, and it cost him a hand.
+
 ### Q-192 · Katie, Hermione, or something else (DIV-163)
 
 **Recorded as a possibility and not solved** *(author, 2026-12-08: the Hermione-or-Katie thing does not need to be solved now at all, just recorded)*.
@@ -1241,7 +1274,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 
 **A cheaper Hermione, if she is wanted at all:** one who works something out and is dismissed, or who is nearly hit rather than hit. **No months in a bed.**
 
-*Opened 2026-12-08 out of H-42 of the B6 "Horcruxes" review.*
+*Opened 2026-12-08, out of the B6 "Horcruxes" sketch review.*
 
 ### Q-191 · How Dumbledore knows Slughorn's memory is incomplete (DIV-162)
 
@@ -1253,7 +1286,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **So what is open is where in B6 that gap is visible to the reader**, before the real memory is recovered. It is a beat the year has to place.
 - **Not load-bearing**, and nothing downstream reads it: the chapter works whether or not the gap was ever shown.
 
-*Opened 2026-12-08 out of H-22 of the B6 "Horcruxes" review.*
+*Opened 2026-12-08, out of the B6 "Horcruxes" sketch review.*
 
 ## Answered
 
@@ -1627,7 +1660,7 @@ Their wedding, just for a second, before the duel, to break his heart further. S
 
 ### Q-055 · Dumbledore's talk: when, on the night of the cave? (DIV-044)
 
-On the walk to Hogsmeade. Harry is angry at Snape, Dumbledore dangles adventure in front of him, and takes the chance to say something cryptic about the incident. Right after, they greet Rosmerta. No lesson: canon has none between Sectumsempra and the cave, and we don't reshuffle. Whether he encouraged the couple moved to Q-058. → [dumbledores-counsel](../scenes/b6/dumbledores-counsel.md)
+**Re-answered 2026-12-08: not on the walk at all — at the close of the Horcruxes chapter, 21 April.** At the door, old beyond measure, fiddling with the stabbed ring and looking past Harry: ***“As for Miss Malfoy. You should take great solace in the fact she's still alive. Some of us were not afforded that luxury.”*** Harry decides against asking. **One line, unexplained, and it pairs with Ariana rather than with the tower.** The Hogsmeade walk is cut and `dumbledores-counsel.md` deleted with it (DIV-044, Q-193). Whether he encouraged the couple is Q-058. → [horcruxes](../scenes/b6/horcruxes.md)
 
 ### Q-040 · What keeps Lucius and Snape close? (DIV-031)
 

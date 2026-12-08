@@ -90,7 +90,7 @@ He approves of them, and encourages them more than once. What he says each time 
 - **B4, the eve of the Second Task.** When he puts the hostages to sleep (canon), he has a word with her ([second-task](../scenes/b4/second-task.md)).
 - **End of B4.** He has noticed Harry keep Lucius's name from Fudge for her sake, and welcomes it: Harry is offering Lucius a chance at redemption, out of love for his daughter (DIV-047). He tells Harry that Dracaena is in a very tough spot, with her father a Death Eater.
 - **End of B5.** As Harry rages in his office over Sirius's death (canon), Dumbledore tells him to treasure the love he has left, and not only his friends'. Soon after, she comforts him (DIV-014, [after-sirius](../scenes/b5/after-sirius.md)).
-- **B6.** On the night of the cave, he says something cryptic about Sectumsempra (DIV-044, [dumbledores-counsel](../scenes/b6/dumbledores-counsel.md)).
+- **B6.** At the close of the Horcruxes chapter, 21 April, he says one unexplained thing about her — *you should take great solace in the fact she's still alive; some of us were not afforded that luxury* — and Harry decides against asking (DIV-044, [horcruxes](../scenes/b6/horcruxes.md)).
 
 ## The night terrors *(settled)* · DIV-061
 
@@ -125,6 +125,16 @@ Canon's isolation stands and gets worse. The people who claim to be protecting h
 - **The rebuttal is already written, and nobody states it:** *Princes are supposed to save their princesses. Why couldn't he let her have her sweet dream?* ([after-sectumsempra](../scenes/b6/after-sectumsempra.md)). **The year is Harry trying to save her; the Hospital Wing is her telling him the attempt was the violation.**
 
 Full entry: DIV-163. **Where these beats fall in the book is the B6 outline session's job**, including the Trelawney scene, which is not yet among the decided beats.
+
+## The closing rhyme: he does to her what she did to him *(draft)* · DIV-015, DIV-022
+
+**The thread's last inversion, and it costs nothing to keep.**
+
+- **In B6 she shuts him out** — brutally, to protect her family — and it ends at Sectumsempra.
+- **In B7 he shuts her out**, for what he is sure is a good reason: he lies to her about his odds before the forest, because she would have stopped him (DIV-022).
+- **He does to her precisely what she did to him, and from the inside it feels like love.**
+- **So the book's answer to B6's death of faith is not that she was wrong.** It is that **he does the same thing the moment he has her reasons. Neither of them gets to be the one who was right.**
+- **Nobody states it.** The reader has both halves and can put them together.
 
 ## Velvet gloves · DIV-054
 
@@ -196,7 +206,6 @@ Full entry: DIV-163. **Where these beats fall in the book is the B6 outline sess
 | B6 | In the weeks after she throws him out he dissects the duel and works out she stopped. **It exonerates her and damns him, and it arrives in time to be useless** (DIV-096) | [after-sectumsempra](../scenes/b6/after-sectumsempra.md) |
 | B6 | **The Felix night, 21 April.** He buys Slughorn's memory with his own crime, and asks the current all night how to reach her. **It keeps telling him there is no way, and it is right** (DIV-158, Q-188) | [aragogs-funeral](../scenes/b6/aragogs-funeral.md) |
 | B6 | Dumbledore hands him the war, primes him for the walk, and closes with *you should take great solace in the fact she's still alive* (DIV-044, Q-190) | [horcruxes](../scenes/b6/horcruxes.md) |
-| B6 | On the night of the cave, on the walk to Hogsmeade, Dumbledore talks to Harry about her (DIV-044) | [dumbledores-counsel](../scenes/b6/dumbledores-counsel.md) |
 | B7 | Christmas, the Manor raid: he comes to apologise; she decides to fight, and he gets her family out. Dobby dies doing it. Back together (DIV-049, DIV-050, DIV-052; the meeting: Q-063) | [malfoy-manor](../scenes/b7/malfoy-manor.md) |
 | B7 | Shell Cottage: she can't Apparate, so he asks her to dance and Apparates them both, *swoosh*. She raises the bar, as at the Ball, and he meets it (DIV-054). His velvet gloves, until she makes him take them off (Q-069) | [apparate-dancing](../scenes/b7/apparate-dancing.md) |
 | B7 | On his way to the forest he stops for her and tells her never to give up hope — **and lies about his odds, because she would have stopped him** (DIV-022) | [before-the-forest](../scenes/b7/before-the-forest.md) |

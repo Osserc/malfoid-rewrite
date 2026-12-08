@@ -168,7 +168,7 @@ _Marauders era, the first war. Not yet worked out._
 - **From early April**: she discharges herself and **finishes the Cabinet wounded**, working through the recovery. Snape cannot keep her in a bed without explaining to somebody why she is in it. DIV-043
 - **1997-04-21, Monday**: Aragog's funeral and the Felix night. Harry buys Slughorn's memory with his own crime, and the potion tells him all night that there is no way to reach her — **correctly**. Then Dumbledore's office: the Horcruxes. DIV-158, DIV-160, DIV-161, DIV-162, Q-188, [aragogs-funeral](../scenes/b6/aragogs-funeral.md), [horcruxes](../scenes/b6/horcruxes.md)
 - **Later in the term**: Gryffindor take the Quidditch Cup with Harry not playing the final and her on no team. Two hollow Cups, one each. **It falls after Dumbledore has handed him the war**, so his shrug is a boy who has already left school behind. DIV-067, Q-057
-- **The night of the cave**, end of term: on the walk to Hogsmeade, Dumbledore says something cryptic to Harry about her. DIV-044
+- **The night of the cave**, end of term: the walk to Hogsmeade and Rosmerta, as canon. **Nothing is said about Dracaena.** Q-193
 
 ## B7 · 1997–98
 

@@ -32,7 +32,7 @@ status: draft
 
 ## Ariana *(draft)*
 
-Canon, revealed in B7. **Rescued here from [scenes/b6/dumbledores-counsel.md](../scenes/b6/dumbledores-counsel.md), which was its only home.**
+Canon, revealed in B7. **Rescued at the B6 fold from `scenes/b6/dumbledores-counsel.md`, which was its only home before that file was cut** (DIV-044).
 
 He once fought a duel in anger, his sister died, and **he never knew whose spell killed her.** He does not tell Harry, and **the reader understands only in B7** — but it is why he speaks as he does about love and what it costs.
 

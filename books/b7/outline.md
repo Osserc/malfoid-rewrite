@@ -42,6 +42,20 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - The Killing Curse is a projection: unblockable, short-ranged, and it leaves the caster empty. Nobody shields it; the castle's matter is the defence, and the Great Hall is fought with the building. DIV-107, DIV-108
 - Moody dies in the air, where interposition cannot reach him. DIV-103, DIV-108
 
+## Before the ending is rebuilt: a status review to run first *(recommendation, 2026-12-08)*
+
+**The final battle is not written down fully and may expand a great deal**, and several stretches of the ending were built before we had the full picture *(author)*. **The constant is 🔒 DIV-006 — two hearts, one wand. Everything else serves it.** When that session opens, **demote surgically rather than by zone** — three of these entries are the constant or its principles, and demoting them is how a later session writes the sacrifice back in. **Only the author can change a status, so this is a list to approve.**
+
+| | |
+|---|---|
+| **Demote to draft** | **DIV-022** — amended in December 2026 anyway, and its goodbye is the stretch most exposed to an expanded battle. **[before-the-forest](../../scenes/b7/before-the-forest.md)** with it. |
+| **Demote the staging, keep the ending** | **DIV-025.** The Inferi, the recalled Dementors, Gryffindor's voice and the Lustrum sequencing are exactly the specifics an expansion would re-cut. **Neville holding, rallying the DA, and letting Bellatrix go are the payoff** and should survive as settled. |
+| **Keep settled** | **🔒 DIV-006**, the pillar. **DIV-023**, which *is* the constant written out. **DIV-021**, resonance. **DIV-026** — *the sacrifice protects no one* is a principle, and **the single entry whose demotion could let a sacrifice back in.** **DIV-048**, in substance. |
+
+**Why not now:** a status change earns its keep at the moment the session that will rewrite the material opens. Done early it leaves settled B7 entries and all of `scenes/b7/` loose for an unknown stretch, with nothing working on them.
+
+**What that session also inherits:** the goodbye scene as a man lying to her about his odds (DIV-022); Q-028's new load and its caution; the forest mechanism, **recorded as a proposal and not a decision** at Q-176; and Q-194, the Stone.
+
 ## Acts
 
 _Open._ Built from `canon-delta.md` (create it from the template when work on this book starts). Needs a broad redesign: Dracaena can't be absent for most of the book, as canon Draco is (Q-013). The Manor raid at Christmas brings her in halfway through (DIV-049).

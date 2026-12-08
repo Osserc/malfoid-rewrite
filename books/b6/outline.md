@@ -40,7 +40,16 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - **Horcruxes**, the same night. Dumbledore explains the mechanics almost entirely and **leaves Harry's own up in the air**; Harry argues rather than listens, and gets there first. **The memory's thesis is refuted by the diary an hour later and nobody joins them up** (DIV-141). Dumbledore presses on love and what it costs, **which is him priming Harry for the walk, and the book knows it** (Q-190). He closes with *you should take great solace in the fact she's still alive*, fiddling with the stabbed ring. DIV-160, DIV-161, DIV-162, DIV-044, [horcruxes](../../scenes/b6/horcruxes.md)
 - **Slughorn's doctored memory.** He hands Dumbledore a small, clean fragment: canon's beat performed well — Riddle asks, Slughorn is taken aback, tells him never to raise it again. **No fog and no visible damage**, because a seamless forgery is fifty years of deciding what he would say. Dumbledore knows there is **more**, not that it is false. **Where the gap becomes visible to the reader is a beat the year has to place:** Q-191. DIV-162
 - McGonagall tells Harry to keep up Transfiguration if he means to be an Auror, because they use it. She is describing Moody's cover technique and never says so; the reader works it out. [minerva-mcgonagall](../../characters/minerva-mcgonagall.md)
-- On the night of the cave, on the walk to Hogsmeade, Dumbledore says something cryptic to Harry about her. DIV-044, [dumbledores-counsel](../../scenes/b6/dumbledores-counsel.md)
+- **The night of the cave:** the walk to Hogsmeade, and greeting Rosmerta, which is how Dracaena learns Dumbledore has left (canon). **Nothing about her is said on it** — DIV-044's line moved to the close of the Horcruxes chapter, and Harry's silence about her mission is worth more than any line the walk could carry. **What the walk ends up carrying, if anything, is Q-193.**
+
+## Still to place *(2026-12-08)*
+
+Decided beats without a position in the book. **The beats themselves are settled and live in their homes; what is open is where they fall.**
+
+- **DIV-163's year** — the chase, the shut doors, the Slughorn-party chain. Home: [harry-dracaena](../../threads/harry-dracaena.md).
+- **The Trelawney conversation**, which is canon kept by rule 1 and **is still not among the decided beats above.** It delivers **only** the eavesdropper — no confirmation about Dracaena, because she never gloats (DIV-163) — and the Snape reveal that follows is in Dumbledore's office, as canon. **It carries Q-187's dependency:** if B5 ends with Dumbledore naming the eavesdropper, this scene has nothing left to deliver.
+- **Where in the year Slughorn's doctored memory becomes visibly incomplete** (Q-191).
+- **What Snape's punishment actually is** — its own session (Q-057), with the constraint that **no version may put Harry under supervision on the night of the cave.**
 
 ## Acts
 
