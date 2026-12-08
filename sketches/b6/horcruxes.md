@@ -1,6 +1,6 @@
 ---
-status: raw
-scene:
+status: mined
+scene: ../../scenes/b6/horcruxes.md
 written: 2026-12-07
 used_in:
 ---

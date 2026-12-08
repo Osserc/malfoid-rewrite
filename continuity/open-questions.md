@@ -1168,10 +1168,6 @@ How much of canon's shape survives, and exactly what Snape carries away, are par
 
 With prophecy demoted to a reading, B5's engine changes: men die over a recording of one man's fear. Open — what the Hall is for, what the Unspeakables think they have, how much of the Ministry's reverence survives, and how Harry hearing the thing lands when it is a reading rather than a sentence. Neighbours Q-004 (the Time Room).
 
-### Q-188 · Harry's Felix night in B6, and Dracaena's part in it (DIV-158)
-
-**The author has this planned**; recorded so the ripples have somewhere to point. What it has to respect: the potion reads intentions and nothing else, it is unreliable, it is oceanic rather than euphoric, and the loudest presence near him takes the reading. Also whether it touches the parasite (DIV-147), which is in the room with him either way.
-
 ### Q-189 · Do the DA still sip before the tower? (DIV-158)
 
 Canon has them share a dose and the curses miss. Under DIV-158 that is not luck: they feel where the intent is coming from, in a room full of people who mean to kill them.
@@ -1186,6 +1182,9 @@ Settled that he is, where the power came from, and that **neither man will face 
 - **How *the only one he ever feared* reads** once it is deterrence rather than reverence, and who in the Order believes which version.
 - **The Elder Wand** (Q-011). Dumbledore beat Grindelwald while Grindelwald held it, which says something about craft and nothing yet about possession (DIV-024).
 - **Whether Dumbledore's hope is ever said out loud** — that he is banking on Voldemort doing his own killing and *hoping* the boy has a way back. It is the difference between a plan and a gamble with a child in it.
+  - ***Part-answered, 2026-12-08: he does not say it, in B6 or anywhere yet.*** What is going on in the Horcruxes chapter is ***for the greater good* surfacing again** *(author)* — the motto he built with Grindelwald — **which makes it a trait with a history rather than a tactic in one chapter.** What is settled is that **he wants Harry on the mission**, and B6 is him bringing that about: he gives the boy a frame in which love means being spent and **lets him supply the conclusion himself.** [albus-dumbledore](../characters/albus-dumbledore.md).
+  - **What survives is a choice between two named branches**, parked by the author so the next session argues between options instead of starting cold: **(a) canon's gamble** — *I guessed, but my guesses have usually been good*, **and in ours it would have failed**; or **(b) a man who decided to spend a child.** **B6 needs neither**, because he says nothing either way in that chair, and **the chapter is written so that both futures stay available** — which is the strongest argument for leaving the scene exactly as it is.
+  - **And the manipulation is legible as manipulation in retrospect, not endorsed**, because the love-and-sacrifice frame is setup for **the thing Harry eventually refuses** (DIV-022).
 
 ### Q-191 · How Dumbledore knows Slughorn's memory is incomplete (DIV-162)
 
@@ -1200,6 +1199,17 @@ Settled that he is, where the power came from, and that **neither man will face 
 *Opened 2026-12-08 out of H-22 of the B6 "Horcruxes" review.*
 
 ## Answered
+
+### Q-188 · Harry's Felix night in B6, and Dracaena's part in it — **answered**
+
+**Settled 2026-12-08**, in full. DIV-158, [aragogs-funeral](../scenes/b6/aragogs-funeral.md), [horcruxes](../scenes/b6/horcruxes.md).
+
+- **The night's shape: two tracks at once, and the contrast is the content** *(author)*. The stated goal is the memory, as canon, **and he drinks it for the other reason and knows he is doing it.** Her first — ***there is no way*** — then Slughorn in flawless cryptic instructions ending at Aragog's funeral, then both tracks all night: **every turn back to her refused, every turn to Slughorn immediate and correct.** Nobody says it; the reader counts.
+- **The reading is on her, and it is accurate** *(author)*. **By 21 April she is discharged, back on the Cabinet and past reach**, so there is no corridor left for the verdict to be about — it is read off **her intention, and her intention is implacable.** The potion is not refusing him; **it is answering correctly, over and over, all night.**
+  - **What we pay for that, stated so we know we chose it:** the reader's hope is **not** that the instrument is wrong, it is that **she** is wrong — which is the thing B7 actually overturns. **DIV-158's unreliability is deliberately not spent here**, and no later draft should reach for it to soften the night.
+  - **And it dates her precisely, by an instrument that cannot lie about intent.** The last *there is no way* is the bible's statement of how far gone she is, made without a line of interiority from her.
+- **It does not touch the parasite, by rule.** The potion reads **intentions**; the fragment **has no will and never makes Harry do anything** (DIV-147). **A thing with no intent is nothing for the current to read** — so on the one night he is held open to the current, it has nothing whatever to say about the thing in his chest. **Not an omission: a consequence of two rules we already had**, and the same family as DIV-161's deafness. Our instruments are consistently blind to that fragment and nobody has to be told why.
+- **Canon's line is a free gift.** *What could be more important than that?* is rhetorical in canon; **in ours it has an answer, Harry does not give it, and the reader has it.**
 
 ### Q-173 · What a Horcrux is, and why it can't be any random object — **answered**
 

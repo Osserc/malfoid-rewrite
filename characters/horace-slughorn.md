@@ -41,7 +41,7 @@ status: draft
 **He is wrong about the memory and right about the man**, and the book lets the reader feel both.
 
 - **Why the defence holds** *(author)*: he has known Slughorn for a working lifetime and **never caught wind of anything like this**; and, most importantly, **the man never joined Voldemort.** They came for him, he ran, he kept running between empty Muggle houses, and he came back to the castle when Dumbledore asked. **Dumbledore reads that as trying to make amends.** A year of conduct against one conversation fifty years old is the only thing in the scene Harry cannot wave away.
-- **And he is almost pathologically forgiving.** Not a trait invented for this hour: **it is the same man who keeps Snape.** *(Homeless for now — there is no `characters/albus-dumbledore.md`. The fact rides this file until there is one.)*
+- **And he is almost pathologically forgiving.** Not a trait invented for this hour: **it is the same man who keeps Snape.** Full entry: [albus-dumbledore](albus-dumbledore.md).
 - **He is still wrong**, and the error now has reasons, so it reads as **his** misjudgement rather than ours. He applies two true facts and gets the answer wrong.
 - **The pairing is deliberate and must survive:** the almost pathologically forgiving man and the man priming a child for his own death are **the same man in the same hour**, and we soften neither.
 - **The proof comes a year later.** He fights Voldemort at the close of B7 alongside Kingsley and McGonagall, and covers Dracaena doing it (DIV-023). **That is Dumbledore being right about him** — and **nothing anywhere states it as such.**
