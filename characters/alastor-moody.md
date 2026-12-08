@@ -51,7 +51,15 @@ He makes the boy formidable, sincerely, and the damage is in the framing rather 
 - **He does it in four rungs across the year, not in one scene** *(DIV-102)*: the drink after the First Task; the flask thrown back at the lake in February; the stamp on the Conjunctivitis Curse in the spring, which is where the doctrine lands; and nothing at all before the maze, so that whatever Harry does in there is his. **He calls him *junior Auror* throughout**, as an address rather than a joke.
 - **The whisky is the same doctrine with no spell in it** — a colleague's drink for a boy back off a job, offered as procedure and not as mischief, and the only regard of that kind anyone in the castle offers him. **He also teaches the boy that the rule has exceptions, and that he is one of them** (DIV-097).
 
-- **And none of it is Crouch's doing**, which is the cruelty of it. The lessons are the real man's and they are good lessons, and they are also the thing Harry reaches for in a bathroom in B6 (DIV-043).
+- **And none of it is Crouch's doing**, which is the cruelty of it. The lessons are the real man's and they are good lessons, and they are also the thing Harry reaches for **in front of the Mirror** in B6 (DIV-043).
+
+## The handover, four years on *(draft)* · DIV-102
+
+**The programme is still running in B6, in the boy's own head, and the man is alive to see none of it.**
+
+- **The best use.** On the Felix night Harry **debriefs himself unprompted**, in Moody's voice — *a debrief, Potter! You must go over the details while they're still fresh in your mind, or you will forget, and forgetting is death!* — in order to work out what a Pensieve memory meant. **An Auror's habit, spent on an exam set by his headmaster.** Rung one of DIV-102, cashed four years later and on the page rather than in a summary ([horcruxes](../scenes/b6/horcruxes.md)).
+- **The worst use is three weeks earlier.** *Hit them first, hit them hard* is what fires Sectumsempra at a girl who had already failed to finish her curse (DIV-096, DIV-105). **The two faces are in the same book, three weeks apart, and neither is commented on.**
+- **And the man is still alive, with a few months left.** Resigned, in the Order, reachable. **Harry goes to him no more than he goes to anybody else** — carrying a man's doctrine around instead of carrying the problem to the man. **The reader who knows what the next summer costs gets the second edge for free; nothing in B6 reaches for it.**
 
 ## Interposition *(settled)* · DIV-108
 
@@ -160,7 +168,7 @@ He drilled the boy and delivered him, and Cedric Diggory is dead. He knows the h
 |---|---|---|---|
 | B4 | Taken at his house before term and put under. **He means to stay and says so** (DIV-106) | The year, held, as a handover (DIV-105, DIV-102). Interposition goes to the whole class, and is the thing of his that lasts (DIV-108) | Throws Crouch out in Dumbledore's office — then resigns, tells Harry why to his face, and gives him the last drink: *full marks* (DIV-106) |
 | B5 | Out of the classroom by his own hand, with one pupil left (DIV-106). *I failed you both*, the night they bring Harry out of Privet Drive (DIV-100). The prefect party: the Firewhisky in front of Molly (DIV-098) | On Sirius's side of the argument about Harry, and overruled (DIV-099) | The Ministry: a terror, and it changes nothing. Sirius dies a few feet away (DIV-099, Q-140) |
-| B6 | Order work, carrying it | — | — |
+| B6 | Order work, carrying it | **His doctrine is running Harry's year and he never hears about it** — the debrief on the Felix night, and Sectumsempra three weeks earlier (DIV-096, DIV-102) | — |
 | B7 | The Seven Potters: the promise at the briefing | A terror, and he makes Voldemort deal with him | Killed by Voldemort, having done exactly what he said — in the air, where his own lesson cannot reach (DIV-103, DIV-108). The eye goes home with Harry |
 
 ## Open questions

@@ -58,7 +58,9 @@ What the Moody year leaves in him is not a syllabus. **There is no list of Dark 
 - **The other thing he takes out of that office is that he is safe with Moody.** It is a real lesson — the rule has exceptions, and this man is one of them — and it is true except for the five hours when Crouch is riding him, which Harry can never separate out afterwards. **The man who teaches him to verify is the one thing he never checks** (DIV-086, DIV-097).
 - **There is nothing illicit to find, which is the point.** No Restricted Section, no banned book, nothing for Ron or Hermione to refuse. They drill in an empty classroom as in canon and no one present could tell the difference.
 - **The one named spell is the Conjunctivitis Curse, and canon hands it over in four moves.** He does not watch Krum face the dragon — he is in the tent — he hears about it afterwards, and **Sirius says it is what he would have done.** Precedent, proof it beats a dragon, and the blessing of the one adult whose approval he wants. He learns it himself, off his own bat, and uses it on the sphinx ([the-third-task](../scenes/b4/the-third-task.md)).
-- **And this is what the B6 reflex is bought with.** Not *he was taught Dark magic*: **he was taught that there is no such thing as an illegitimate move.** The DA then spends a year making fighting a reflex rather than a decision, and he has been under the Cruciatus himself. In the bathroom he is not choosing a spell; he is a boy who thinks *if she gets it off, I am finished*, and reaches (DIV-032, DIV-043).
+- **And this is what the B6 reflex is bought with.** Not *he was taught Dark magic*: **he was taught that there is no such thing as an illegitimate move.** The DA then spends a year making fighting a reflex rather than a decision, and he has been under the Cruciatus himself. **In front of the Mirror** he is not choosing a spell; he is a boy who thinks *if she gets it off, I am finished*, and reaches (DIV-032, DIV-043).
+  - **And the curse was never going to arrive.** She begins the Cruciatus and **cannot finish it**, which he does not see. **The threshold Moody moved fires at a wand movement that was going nowhere** — he is not careless, not cruel and not suspicious, he is **fast, and he has been told that fast is correct.** He works it out weeks later, alone, and it arrives in time to be useless (DIV-096).
+  - **Its twin is three weeks later**, on the Felix night, where the same inheritance gets him through the Pensieve: **the permission's worst use and its best use are in the same book, and neither is commented on** (DIV-102, DIV-105).
 
 ## What can't be taken back *(settled)* · DIV-072, DIV-073
 
@@ -122,9 +124,48 @@ What B4 leaves him with, and the shape his guilt takes from then on. Every other
 
 ## Harsher than canon *(draft)* · DIV-147
 
-Angrier and more willing to hurt people than the original, and **the thing in him is why.** Visible in the Durmstrang duel, which he wins too hard (DIV-029); in Montague (DIV-067); in going cold when Ron goes through his trunk, and leaving with her without answering the accusation (DIV-063); in forcing his way past Crabbe and Goyle at the hospital wing door; and in a sixth year spent furious.
+Angrier and more willing to hurt people than the original, **and it is entirely his own.** Visible in the Durmstrang duel, which he wins too hard (DIV-029); in Montague (DIV-067); in going cold when Ron goes through his trunk, and leaving with her without answering the accusation (DIV-063); in forcing his way past Crabbe and Goyle at the hospital wing door; and in a sixth year spent furious.
 
-**It is not just a Horcrux. It is a parasite** (DIV-147, Q-024 answered): a fragment with no vessel of its own, stuck to a living boy, **drawing on its host** — which is where the extra power and the shorter temper both come from, and why he loses both in the forest. **How much is the parasite and how much is him is never settled on the page, and should not be.**
+**The thing in him is not why** *(settled 2026-12-08)*. It is the same refusal as DIV-144, which would not let the diary take Harry or Dracaena because a possessed character's actions stop being theirs: **the fragment is not allowed to own a share of his temper, for the identical reason.** How much is the parasite and how much is him **is settled, and it is all him** — what stays true is that **the page never raises the question**, because nothing in the book ever suggests otherwise.
+
+**What the parasite does instead is a cycle with no will in it** (DIV-147, DIV-160, Q-024 answered): a fragment with no vessel of its own, stuck to a living boy, kept stable by the magic flowing through him and growing as he casts — and the more it grows, the more of **Voldemort's** power bleeds through into him. **That is where the extra power comes from, and why he loses it in the forest.** It never makes him do anything.
+
+- **B5 is the apparent exception and is not one.** The dreams, the corridor, the snake, Arthur and the Atrium are **Voldemort pushing down the connection from outside**, deliberately, and what arrives is **identifiable as foreign** — which is the only reason there is anything to resist, or any point in being taught Occlumency. **B5's short fuse is his own:** Cedric, the isolation, a year of being called a liar.
+
+## He doesn't invest in the prophecy *(draft)* · DIV-157
+
+**From the end of B5 he does not put much stock in it, and he knows Voldemort does.** Load-bearing from B5 to the forest, and consistent with everything else: his anger goes to **the chain** — Snape carried it, Voldemort acted on it — rather than to the prophecy's content; DIV-022 gives him his own plan instead of a destiny; DIV-048 sends him back for the girl and not for the job. **A Harry who invested in it would contradict all three.**
+
+- **The plot does not need him to.** What the B6 Horcruxes chapter runs on is **what Voldemort believed** — that he could not resist making his last Horcrux out of the death of his prophesied enemy. **Voldemort's conviction is the engine, so nothing depends on Harry's**, which is exactly what lets Harry be unimpressed without the chapter losing anything.
+
+## B6: the case he never hands over *(draft)* · DIV-163
+
+He spends the year chasing her on one conviction — *if I can work out what she is doing, I can save her* — builds a real case out of behaviour with no content, **gets as far as a murder plot and no further, and takes it to no adult.** His file is a **rescue file**, and handing it over would make it a prosecution. **A correct file and the wrong conclusion.** Full entry: [harry-dracaena](../threads/harry-dracaena.md), DIV-163.
+
+## He can think for himself *(draft)*
+
+**Ours has a brain** *(author)*: *I really, really want Harry to be less of a useless jock in our version. I love him dearly, but he's sloshed around by circumstances most of the time and hangs slack-jawed as people explain the plot to him.* **No Sherlock Holmes, but not a dummy either.**
+
+- **Not a dummy.** He is not told the plot. In the B6 Horcruxes chapter he arrives at the office with **most of the argument already assembled** and is corrected on the rest — which is why that scene is a conversation and not a lecture, and the real reason canon's version is weaker.
+- **Not a detective.** He is **paying attention and remembering**, not deducing. Both instances in that chapter are recall: **the debrief he runs on himself** to get through the Pensieve, and **a remark of hers about her father from fifteen months earlier** that lands when Dumbledore mentions the fury over the diary.
+- **And he is still wrong about people.** *He doesn't read her* stands untouched. **B6 is a boy with a correct file and the wrong conclusion.** Thinking better does not make him right about her, and that is what keeps the trait in proportion.
+- **Nobody remarks on it**, ever.
+
+## Moody, four years on *(settled)* · DIV-102, DIV-105
+
+**The inheritance is visible in B6, in his own head, and the man is still alive.**
+
+- **He debriefs himself unprompted**, in Moody's voice — *a debrief, Potter! You must go over the details while they're still fresh in your mind, or you will forget, and forgetting is death!* — **to pass an exam set by his headmaster.** Nobody taught him this as a study technique; it is an Auror's habit, and it is rung one of DIV-102 cashed four years later, on the page.
+- **He is carrying a man's doctrine around instead of carrying the problem to the man.** Moody is resigned, in the Order and reachable, with a few months left, **and Harry goes to him no more than he goes to anybody else.** The reader who knows what the next summer costs gets the second edge for free; **the chapter must not reach for it.**
+- **And it has two faces in one book, three weeks apart.** The same inheritance that gets him through the Pensieve is what fired Sectumsempra at her (DIV-096). **Neither is commented on.**
+
+## She taught him the castle's dead *(draft)* · DIV-073
+
+On the Felix night he bows to the Bloody Baron, asks where the headmaster is, and **has his answer in ten seconds** — and thinks of her doing precisely this to Nearly Headless Nick in B1 ([painted-life](../setting/painted-life.md)). **Five years, one paragraph, no explanation.**
+
+- **It is her technique in his mouth.** He is not imitating her on purpose; **he learned how the castle's dead like to be addressed by watching her charm one.**
+- **The division of labour in those ten seconds is the joke:** the potion supplies the staircase, **the manners are hers.** On a night when nothing he does for himself works, the one thing that goes smoothly is a thing she taught him without teaching him.
+- **The rueful smile is the ceiling.** A sentence joining it up spends it. **Never point at it.**
 
 ## Daydreaming, forward *(settled)* · DIV-043
 
@@ -221,8 +262,8 @@ Events are in [threads/harry-dracaena.md](../threads/harry-dracaena.md). This is
 | B3 | Affection at the final, revelation at the lake (DIV-069, DIV-018). He re-evaluates her and can't make the mask fit |
 | B4 | In love before he knows it (DIV-037); learns it properly over the year. In the first week he carries a transfigured rival to the hospital wing without being asked, could not say why, and tells her there that what she did was hideous — the only argument that has ever worked on her, found by accident, and he never learns it landed (DIV-095). First time he pictures a future. Bound to a tournament he cannot leave without losing everything, taught by a man he will learn was a prisoner, and robbed of the one prize that would have meant anything (DIV-086, DIV-087). He also finds a friend who is famous too, and then has to put him down (DIV-090) — and wins the thing by wanting it, in front of the school, having been given permission to want it (DIV-089). Then decides he is a calamity, and is answered rather than comforted (DIV-092). Discharged in the last week of term by a man who tells him exactly why he is going, and is right (DIV-106) |
 | B5 | Rage, isolation, and the one person treating him like a person (DIV-065). Loses Quidditch for her and doesn't much care (DIV-067) |
-| B6 | Angry all year, heart not in Dumbledore's lessons. The reflex comes due (DIV-032) |
-| B7 | Drops the plan for her at the Manor (DIV-049); handles her with velvet gloves until she makes him stop (DIV-054); walks to the forest for Dumbledore's plan and comes back for her (DIV-022, DIV-048). Learns at Dobby's death what his own kindness had been costing (DIV-050) |
+| B6 | Angry all year, heart not in Dumbledore's lessons. The reflex comes due (DIV-032) — **at a curse that was never going to arrive** (DIV-096). **And he is thinking, all year**: he builds a real case about her out of behaviour with no content, takes it to no adult, and reaches the office with most of the argument already assembled. **A correct file and the wrong conclusion.** By the end he has lost everything he wanted to live for and been handed a cause to die for, and does not know it yet |
+| B7 | Drops the plan for her at the Manor (DIV-049); handles her with velvet gloves until she makes him stop (DIV-054); **walks to the forest executing a plan of his own, having lied to her about the odds because she would have stopped him**, and comes back for her (DIV-022, DIV-048). Learns at Dobby's death what his own kindness had been costing (DIV-050) |
 
 ## Secrets
 

@@ -27,7 +27,7 @@ The user is the author and has the final word. Claude is co-writer and continuit
 | `problems/` | Canon elements that break the plot or the ethics, with the reasoning behind how we deal with them |
 | `books/bN/` | `outline.md` (arc, acts, chapters) and `canon-delta.md` (what happens to each canon beat) |
 | `scenes/bN/` | Key scenes as beat outlines; `scenes/unplaced/` for scenes not yet slotted |
-| `sketches/bN/` | The author's rough prose, one file per scene, named by the scene's slug; `sketches/unplaced/` for the rest. Not canon |
+| `sketches/bN/` | The author's rough prose, one file per scene, named by the scene's slug; `sketches/unplaced/` for the rest. Not canon. `_<slug>-review.md` alongside is a sketch's temporary working file |
 | `manuscript/bN/` | Final prose, one file per chapter (`ch01.md`, …). Not started |
 | `templates/` | Starting point for every file type above |
 | `inbox.md` | Raw ideas. Nothing in it is canon |
@@ -52,7 +52,7 @@ Every content file has `status:` in its front matter. Items inside a file can ca
 | `settled` | Agreed. Changes only on purpose, after a ripple check | User only |
 | `draft` | Work in progress, free to change | Claude or user |
 
-Files in `problems/` use `open` / `resolved` instead, and sketches use `raw` / `mined` / `used` (see *Sketches*). Ledger entries carry their own status.
+Files in `problems/` use `open` / `resolved` instead, and sketches use `raw` / `mined` / `used` (see *Sketches*). A sketch review file stays `open` until it is deleted. Ledger entries carry their own status.
 
 ## IDs
 
@@ -90,8 +90,24 @@ Scenes are named by slug, never by chapter number. Placement in the front matter
 The author's rough prose, ahead of the manuscript. Not canon: material to mine for ideas, and later a base for chapters.
 
 1. The author drops a sketch into `sketches/bN/` (or `sketches/unplaced/`) under its scene's slug, or pastes it in chat for Claude to file. Claude adds the front matter from the template, puts a blank line between lines (Markdown merges consecutive lines into one paragraph) and links it in the scene file's `sketch:` field.
-2. Read it against the bible. Raise new ideas and contradictions; record agreed ones through *Recording a decision*. Never adopt them quietly.
-3. Status: `raw` as written, `mined` once its ideas have been through the bible, `used` once it's worked into a chapter.
+2. **Fixes pass.** Clear errors — typos, tense, agreement, missing words, American spellings — get fixed in place. Register and word-choice calls are listed as options with a recommendation each, never changed silently: the voice is the author's.
+3. **Read it against the bible**, not just against the scene it belongs to: the ledger, the open questions, the book outline, the character files, `continuity/reveals.md` and the setting files the sketch touches. Raise new ideas and contradictions; record agreed ones through *Recording a decision*. **Never adopt them quietly.**
+4. **Anything bigger than a couple of points goes in a review file** (next step), not into chat. Chat loses things.
+5. Status: `raw` as written, `mined` once its ideas have been through the bible, `used` once it's worked into a chapter.
+
+### Reviewing a sketch
+
+A sketch that changes anything structural arrives with more in it than one conversation can hold, and the ideas are entangled: a single beat can touch a locked pillar, answer a parked question and open two new holes. **So the discussion is conducted in a file, not in chat**, and the file is thrown away at the end.
+
+1. **Open `sketches/bN/_<slug>-review.md` from [the template](templates/sketch-review.md)** before working through anything. One review file per sketch.
+2. **Record the author's stated intent first**, in their terms, numbered. It is the premise the review works against, and it is the first thing a paraphrase destroys.
+3. **One item per finding, with a local scratch ID** (`X-##`). These are **not** `DIV`s or `Q`s, they never become any, and they die with the file — which is what lets the review hold half-formed objections without polluting the permanent IDs.
+4. **A status board lists every item**, so nothing is left behind. Mark the kind, and mark anything touching a 🔒 or *(settled)* entry so it can't be changed by momentum.
+5. **Log what came out correct**, too. Arithmetic, dates and canon cross-checks that passed go in a *verified* section, closed on arrival, so the next session doesn't re-derive them.
+6. **Note the assets.** What the sketch does well that a later session might flatten, with the instruction that keeps it. Usually: never point at it.
+7. **The author works it item by item.** Claude proposes and recommends; only the author closes an item, and the closing reasoning goes in the item, not in chat.
+8. **Each closed item is folded into its real home** through *Recording a decision*.
+9. **When every item is closed or struck, delete the file.** A review file left lying about becomes a second, stale home for facts that now live elsewhere, which is rule 3 broken and rule 7 waiting to happen.
 
 ### Manuscript
 

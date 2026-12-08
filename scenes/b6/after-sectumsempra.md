@@ -1,7 +1,7 @@
 ---
 status: draft
 book: 6
-placement: Spring 1997, the Hospital Wing, four days after Sectumsempra
+placement: Thursday 3 April 1997, the Hospital Wing, four days after Sectumsempra
 pov: harry-potter
 characters: [harry-potter, dracaena-malfoy, severus-snape]
 threads: [harry-dracaena, sleeping-beauty]
@@ -23,7 +23,8 @@ The bottom of the nightmare, seen from both sides. Harry comes to apologise and 
 
 ## Beats
 
-1. **Four days.** Snape guards her door and has forbidden Harry to come near her (DIV-043). Harry begs for two days, then waits two more for Snape's guard to slip, and darts in under the Invisibility Cloak as Snape leaves. On the first day, when Snape brought her in, Harry followed and tried to force his way in. Crabbe and Goyle, already summoned by Snape, held him back while Madam Pomfrey gave her a potion. He got violent with them, which helped earn him detention (Q-057).
+1. **Four days, and one thought in them.** Snape has forbidden Harry to come near her (DIV-043), and the door is guarded. **His whole mind is *how do I get to her to say sorry*.** He begs for two days, then waits two more for the guard to slip, and darts in under the Invisibility Cloak. **The guard is Crabbe and Goyle, not Snape** — Snape has his own business and cannot watch a door for a fortnight — and **it is they who slip** (Q-057). On the first day, when Snape brought her in, Harry followed and tried to force his way in. Crabbe and Goyle, already summoned by Snape, held him back while Madam Pomfrey gave her a potion. He got violent with them, which helped earn him detention (Q-057).
+   - **These days are not analysis, and that is the point.** A boy at a guarded door is not examining half-seconds; he is trying to get through it. **It is also why his apology in beat 5 is *I didn't know what the spell did*** — the only explanation he has reached by then.
 2. **Her bed.** Behind the curtains, under Muffliato, he finds her bandaged and struggling to breathe, the curse still fighting the counter-curses and potions inside her. He kneels and rests his forehead on her hand.
 3. **The perfume.** Pear and vanilla, through the smell of blood: the perfume he chose for her. Flashback to the date ([the-pear-perfume](../b5/the-pear-perfume.md)). She still wears it, months after the breakup.
 4. **Awake.** She's hostile: if he won't leave, he can at least show his face. Has he come to admire his work, or to finish it? A coughing fit. He helps her drink her potion, and she lets him.
@@ -44,6 +45,16 @@ The bottom of the nightmare, seen from both sides. Harry comes to apologise and 
 - **"My sweet dream".** Literal: he caught her watching the Yule Ball in the Mirror (DIV-043).
 - **The grip is desperation, not force.** The wounds reopen by accident. She reads it as a violation; the reader mustn't.
 - **The reversal.** In the hollow weeks she wouldn't let him touch her. Here she puts his hand on her breast, with contempt.
+
+## After this scene: the dissection *(settled)*
+
+**The realisation lands after the Hospital Wing, not before** *(author, 2026-12-08)*. **She begins the Cruciatus and cannot finish it** ([sectumsempra](sectumsempra.md), DIV-096), and Harry does not notice at the time.
+
+- **It starts when the chance has gone.** She throws him out here; in the weeks that follow he has nobody to take it to, and he goes over the exchange, unhurried and total, **until it gives up everything in it.** That is where the half-second lives.
+- **The thing he cannot get past is not the blood. It is the half-second where her face changed.**
+- **What it tells him is unbearable and useless.** He was in no danger. **If he had done nothing at all he might have got through to her** — and instead he broke her heart.
+- **The terminus is the Felix night, three weeks later** ([aragogs-funeral](aragogs-funeral.md), 21 April). By then it is settled knowledge, and the potion's verdict lands on top of it: **reach → refusal → understanding → confirmation.** The understanding arrives in time to be useless, which is the point of the order.
+- *The author's caveat, kept:* the Felix is **as final as a current reading can be.** DIV-158's unreliability is not revoked here, it is simply not reached for.
 
 ## Notes
 

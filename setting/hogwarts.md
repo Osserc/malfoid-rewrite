@@ -28,6 +28,7 @@ A small round chamber below the dungeons, two corridors from the Slytherin commo
 - **The furniture** is Lucius's choice, not his wife's: a canopy bed, a large mirror over the fireplace, a round sofa, a bathtub. The firelight is green, and can be changed at a flick of a wand.
 - **The password** came to Dracaena from her mother, in B3, not from her father ([narcissa-malfoy](../characters/narcissa-malfoy.md)).
 - **Across the books.** B3: Harry sometimes looks for her at night, finds no Malfoy anywhere on the Map, and thinks nothing of it. B4: he learns where she goes, and she refuses him the password ([the-malfoy-room](../scenes/b4/the-malfoy-room.md)). B5: she gives it to him. B6 *(draft)*: she never goes back. The room stays exactly as they left it while she works in the Room of Requirement, so when Harry misses her on the Map and lets himself in, he finds it cold and dusty and untouched, with his scarf still on the stand. She didn't throw him away; she stopped coming.
+  - **And the deduction is the better half of the beat** (DIV-163). **Neither room is on the Map, so an empty Malfoy room means she is in the other one.** It is a clue with a false lead inside it — he goes looking for her and finds where she **isn't** — and it is more than canon ever gives him. **The grief and the deduction land in the same ten seconds**, and the chapter should not separate them.
 - **Two rooms.** The dream has this one, the nightmare has the Room of Requirement ([sleeping-beauty](../threads/sleeping-beauty.md)).
 
 ## The castle's elves *(settled)* · DIV-075

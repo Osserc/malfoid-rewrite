@@ -37,6 +37,18 @@ Canon's night depends on the Time-Turner, so most of it has to be reworked until
 
 These have to fit alongside her fake lead, Buckbeak's freeing, Harry's Patronus, her confession and her talk with Sirius.
 
+**A recorded direction for the Shack, 2026-12-08** — not a decision, and it comes free because this night has to be rebuilt anyway:
+
+- **The Shack as a wider Marauders' recollection**, rather than canon's Remus show.
+- **Sirius arrives to commit a murder he has planned for twelve years, and is ambushed by grief** when the man turns out to be pathetic rather than monstrous. **The grief and the revenge are sequential, not opposed**, and a revenge plan surviving contact with its target badly is better drama than one carried out on schedule. **It also buys moral authority he does not need** — canon's line asks the reader to accept Sirius as judge, which is shaky in a man who once sent Snape to a werewolf for sport.
+- **His line is a question, not a verdict:** ***“Why did it not occur to you to lay down your life for James?!”*** **A question is what B6 needs**, because Harry recalls it there and turns it on himself (*would I have? For Ron? Hermione? For Dracaena?*). Canon's version asserts at Pettigrew and gives Harry nothing to catch.
+- **The quiet second line is available here and belongs only here:** ***“We were friends. Weren't we?”*** — at the volume drop, after the air goes out of him. **Weak as another shout, devastating as a man checking a fact against reality.** B6 quotes the first part only, because there it is Harry's recall and the exchange would dilute it.
+- **The Animagus years are the proof of what the Marauders saw in Pettigrew**, which canon never pays off: three teenagers spent three years on illegal human transfiguration for a friend's sake, **and Peter did it too.** He was capable and he did the work. **Sirius is not grieving an illusion.**
+- **And it is thematically adjacent to the night it shares.** B3 ends with Harry re-evaluating her at the lake (DIV-018): **loyalty he had misread, in his favour.** The Shack is the same night giving him the mirror — **loyalty misread in the other direction.** Two readings of the same quality, hours apart, in the book where he learns he is bad at this.
+- **`characters/sirius-black.md` does not exist.** Create it when B3 is taken up, not before.
+
+*B6 quotes whatever this question lands on, and nothing is lost if B3 improves on it* ([horcruxes](../scenes/b6/horcruxes.md)).
+
 *Now also:* **where Fudge, Macnair, Dumbledore and Snape are through the night,** given the siege (DIV-081). Fudge is on the grounds for the execution and retreats into the castle with Macnair after siccing the Dementors at the lake.
 - Recommendation on the table (Claude): they hear the siege perfectly well and do not come. Fudge will not recall the garrison he authorised and will not let Dumbledore leave while Black is unaccounted for, so Dumbledore is detained in his own office rather than absent. That makes McGonagall's sortie insubordination, which is what the hearing is actually about, and it means she takes Fudge by the collar because he was *there*.
 - Rejected (Claude): an enchantment that keeps them from hearing it. It reads as furniture, and it hands Dumbledore an alibi that dissolves the whole charge of his acquiescence.
@@ -226,6 +238,8 @@ How does she get the Ministry to send the Dementors to the lake? Floated so far:
 
 *Partly committed by DIV-080:* whatever the Dark Arts leave in a person is what Lustrum burns, so the crack is no longer free to be decided. It refills rather than draining, which is why no amount of casting ever cleanses anyone. Whether remorse can close it: Q-110. What the Mark makes of Dracaena: Q-111.
 
+*No longer owed here, 2026-12-08:* **the stolen edge.** `setting/magic.md` used to park *how* the fragment gives Harry his edge on this question. **DIV-147 now answers it** — he casts, the fragment grows, more of Voldemort's power bleeds through — so the dependency is cut and Q-027 keeps only the crack.
+
 *Also closed:* the holly wand acting on its own in B7 — the beat's two jobs went to DIV-103 and Q-011, so it can simply go.
 
 *Named, not answered, by DIV-156:* the **ambient magic** that comes in through the crack is the current. **That is a name for the substance and nothing more** *(author)* — **Lustrum still counts Dark residue, not residue in general**, which is what makes it dangerous rather than merely informative, and ordinary accumulation down a line is not fuel. What the crack is, and what the Dark Arts actually do to a caster, is untouched and waits for the magic session.
@@ -237,6 +251,8 @@ The hard part. Across B1–B6 we have to orchestrate moments where resonance hap
 - **The lake and the stained soul.** Does the flicker count as a near-miss that hurts her?
 - **The near-misses** where the stained soul hurts her. Candidate: B5, when Harry is failing Occlumency with Snape and she, an Occlumens, tries to help him and recoils. That also keeps the Department of Mysteries trap working.
 - **The Manor** *(draft candidate)*: a near-miss in battle in B7, against Bellatrix, with two wands, broken by the stained soul. Harry and Ron, strong as a pair, set the contrast ([malfoy-manor](../scenes/b7/malfoy-manor.md)).
+- **And a new load, added 2026-12-08: what passes between them when full resonance finally opens.** The parasite blocks it until the forest; **the forest kills the host and therefore the parasite**, so DIV-023's wand-grip is the first time she is inside his mind — **and what is in there is the plan, the lie, and the odds he knew** (DIV-021, DIV-022). How much she gets is open.
+  - ***Caution for whoever takes this:* she has no time to react, and that is the point.** Played as a beat of dialogue mid-duel it would steal the duel. **The reckoning belongs after the battle.**
 - **How and when she finds the rule.** A teacher might allude to it in passing (Flitwick, perhaps in B1) and point her to where to look. Flitwick runs the Duelling Club from B2 (DIV-028), a natural place for it.
 - **Hermione as a witness** during the school years, if needed. She can't resonate herself (DIV-021).
 - **The author's further hook** for the feud that makes the shared radicals possible.
@@ -383,20 +399,32 @@ In canon, Rita follows the Second Task with a Witch Weekly piece casting Hermion
 
 In canon Harry gets detention for the rest of term, so he misses the last Quidditch match, and he hides the Prince's book in the Room of Requirement. The school knows. With the incident buried, what's left? How does Snape punish Harry without saying why, and what does Harry tell Ron and Hermione?
 
+**The dates are fixed** *(2026-12-08)*: Sectumsempra **Easter Sunday, 30 March 1997**; the Hospital Wing **Thursday 3 April**; Aragog's funeral and the Felix night **Monday 21 April**.
+
 *Partly answered:*
 - **Detention.** Snape gives Harry detention. Officially it's for screaming at Snape and for getting violent with Crabbe and Goyle, who bar his way to the Hospital Wing. They get off scot-free: self-defence. Candidate (author) for the screaming: he doesn't care about anything, he just wants to see her.
-- **Quidditch.** Harry is banned, one way or another.
-- **His friends.** He tells them eventually. They haven't seen him for four days, and he comes back to the common room looking like a zombie.
-- **The book** still ends up in the Room of Requirement, as in canon: hiding it there is how Harry spots the diadem in B7.
+- **The guard is Crabbe and Goyle, and they slip** *(author, 2026-12-08)*. Snape posts them on her door — **he has his own things to do and cannot play nanny to Harry for the rest of the year** — and **Harry gets in on day four when they slip.** That is [after-sectumsempra](../scenes/b6/after-sectumsempra.md) beat 1 as already written, with its one implausible part removed.
+- **Quidditch.** **He does not play the final. How is open** *(author: as far as we are concerned the facts are that Harry does not care about Quidditch and that Harry will not play the final; how exactly the second happens is not our concern as of now).*
+- **His friends.** He tells them in **the first days of April**, after the Hospital Wing — they haven't seen him for four days, and he comes back to the common room looking like a zombie. **Anchored on purpose**: by the Felix night, three weeks later, they have known for weeks, which is what makes Hermione's pushing him to spend the potion possible at all.
+- **The book** still ends up in the Room of Requirement, as in canon — **so Harry's sighting of the diadem moves to the end of March** rather than May. The Room is free: she is in the Hospital Wing.
 - **Her cover story** is official: an old enchanted mirror in a disused room shattered on her (DIV-043).
 
-Still open:
-- **What the detention is.** Options so far:
-  - *The leash* (Claude): every evening and every Saturday until the end of term, under Snape's eye. The point is surveillance, so Harry can't get near her; it's what he slips on day four ([after-sectumsempra](../scenes/b6/after-sectumsempra.md)). The final falls on a Saturday, so the ban comes with it.
-  - *What he does there:* nothing, sitting in silence while Snape works (Claude's pick); or pointless chores, like scrubbing cauldrons by hand.
+**Still open: what Snape actually does, and it deserves its own session** *(author)*.
+
+- **Saturdays alone are light for what actually transpired**, so the live question is the punishment itself rather than what happens to the Cup. **The candidates are listed unranked and unchosen, on purpose:** a weak idea written into a bible file acquires status by sitting there.
+  - Detentions covering Saturdays only; a ban on practice; Harry resigning; the team pushing him to it.
+  - *What he does there:* nothing, sitting in silence while Snape works; or pointless chores, like scrubbing cauldrons by hand.
   - *Legilimency* before the sentence (Claude): canon has Snape use it on Harry after Sectumsempra to find where the spell came from. Ours tears through his memories of her, a taste of what Voldemort did to her.
   - *Ruled out:* preparing her treatment (Snape would never let him help her, or trust him with it); canon's old detention records (pointless next to what he did).
-- **McGonagall** will want to know why Harry went berserk, and he can't tell her. Candidate (author): Snape won't let him see Dracaena. Claude: it works because it's true, minus one fact. Snape is her Head of House and can say she doesn't want to see Potter, which she'd confirm, and Dumbledore backs him (DIV-044). Option (Claude): the Quidditch ban comes from McGonagall herself.
+  - ***Struck, and not to be re-proposed: the leash*** — every evening under Snape's eye. **It was never taken** *(author: every evening is far too much even for Snape)*, and it collides with the two nights below.
+
+**The constraint any version inherits**, narrowed 2026-12-08:
+
+- **The Felix night (21 April) can take as much supervision by *people* as the punishment wants.** DIV-158 has the potion read the intentions of the people and creatures around the drinker, and everything between Harry and the grounds that night is a person who means to stop him: a caretaker, a portrait, a Head of House with a grudge. **This is the potion's best case, not a dispensation** — canon's Harry is lucky; ours is routed around people by an instrument that reads exactly those. He has the Cloak besides.
+- **What it cannot route around is a warded confinement**, because the potion is blind to anything nobody intends. **That is the only version of the punishment that would break the night.**
+- **The cave night keeps the constraint absolute:** Harry is not under the potion for that one, so **no version may put him under supervision then.**
+
+- **McGonagall** will want to know why Harry went berserk, and he can't tell her. Candidate (author): Snape won't let him see Dracaena. Claude: it works because it's true, minus one fact. Snape is her Head of House and can say she doesn't want to see Potter, which she'd confirm, and Dumbledore backs him (DIV-044).
 
 ### Q-061 · King's Cross: what's left of it? (DIV-048)
 
@@ -697,7 +725,9 @@ She hears the incantation shouted at the siege, or hears it repeated afterwards 
 
 - **It answers Q-064** — what they think is at the Manor that could destroy a Horcrux. That hole has been open since DIV-049 was settled.
 - **It retroactively justifies the B4 pairing.** Both spell reveals sit in one book because one B7 conversation spends both.
-- **The shape to settle.** The power gate says a Horcrux cannot be burned: you would get the man and not the thing in him (DIV-080). So either Hermione does not know that limit yet, or she does and the question is whether a large enough vicewick closes it. The second is stronger — it states the rule to the reader four books after it was seeded, in the one scene where it matters, and the uncertainty is what sends them to the Manor.
+- **The shape to settle, sharpened 2026-12-08.** Hermione's limit is not *Horcruxes cannot be burned* — it is ***Slytherin's locket cannot be burned by anyone under Slytherin*** (DIV-080: the gate is on the vessel, never on what is inside it). That is a better reason to go to the Manor than the old one, and it states the rule to the reader four books after it was seeded, in the one scene where it matters.
+  - **The vicewick sub-question answers itself.** An enhancer **misdirects** the fire, it never makes the caster stronger, so **no vicewick ever closes the gate.** That was always the mechanism; it just had not been held against this question.
+  - **And *the thing nobody says* gets worse rather than weaker.** Stated correctly in that room, the rule says **Harry can be burned** — the gate never protected him, only the objects.
 - **What they are actually after** is open (Q-064). A vicewick needs rendered Lustrum ash, which the Malfoys would have no reason to hold — unless they kept what was left of their own dead, which is a possibility rather than a proposal.
 - **The thing nobody says.** If the gate is stated out loud in that room, Harry is a vessel, and Hermione is the one who could work it out (Q-111).
 
@@ -1039,7 +1069,7 @@ Constraints it inherits: she cannot narrate her own year in the Chamber, because
 **Open:**
 
 - **Where she learns the diary was his.** The author's lean is B7, at Shell Cottage, when she is told what Horcruxes are and the question of which ones have already died resurfaces by itself — **possibly with Lucius in the room**, if the trio need him for the Manor. How anybody reacts is deliberately not drafted.
-- **What Harry does with having heard the breeding remark.** He was in the room. She knows he was. His silence would be a choice rather than an oversight (Q-183).
+- ~~What Harry does with having heard the breeding remark.~~ **Answered 2026-12-08: he keeps it**, and the choice is made in B2, in the debrief where he hands Dumbledore everything else about the Chamber — **it is her humiliation and not his to hand over** (DIV-148). **B6 adds the cost:** the one near-miss in six years is a sentence he cannot finish ([horcruxes](../scenes/b6/horcruxes.md)). Full answer at Q-183.
 - **What the castle is told about the night, and how wrecked the room is.**
 
 ### Q-167 · Dracaena's second hand (DIV-130)
@@ -1059,16 +1089,6 @@ She writes to her father in a drilled, flowery cursive a tutor put into her, and
 - **Still open:** does Harry register it as a loss at the time, or only as coldness? He reads it as being used, and she builds that reading for him on purpose — whether he ever revises it, and when, is not settled.
 - **Still open:** whether Sectumsempra is ever allowed to read as the language turned inside out — the one person she ever touched, opened at a distance, by a spell neither of them knew. It may be better never stated.
 - **Still open:** whether anybody ever names the tell out loud. The rule is that nobody does and the reader assembles it; whether that holds for seven books, or whether Narcissa, Pansy or Hermione eventually gets the line.
-
-### Q-173 · What a Horcrux is, and why it can't be any random object (DIV-147, DIV-139)
-
-**Parked for its own session, and immaterial until then** *(author)*. DIV-147 rests on it and the B2 design does not need it settled, but it must not be contradicted in passing.
-
-- **The shape it needs:** a Horcrux is **a soul fragment in a vessel.** The splitting is the price; **the vessel is the craft**, which is why it cannot be any random object — the question canon never asks, and the reason Voldemort's choices look like vanity when they are specification.
-- **It has to provide for both cases:** **Nagini, a living vessel made on purpose**, and **Harry, an unprepared host taken by accident.** The dividing line is preparation, not substance.
-- **It prices the splinter.** If the vessel is the craft, what Voldemort did to himself seven times is worse than the books say, and the splinter wanting its own body is the proof: **the process does not make copies, it makes people** (DIV-141).
-- *One false lead, closed:* it has nothing to do with Lustrum. `setting/magic.md`'s *it burns the vessel and leaves the thing inside* is a consequence of Lustrum's **power gate** — the fire cannot consume magic stronger than the caster's — not an independent vessel/content law *(author's correction)*.
-- **Home when it is taken up:** [setting/magic.md](../setting/magic.md), as a `DIV`. It reaches Q-024, DIV-021, DIV-026, the forest and all seven Horcruxes.
 
 ### Q-174 · The road to 1943, and whether Harry ever holds the diary (DIV-144, DIV-145)
 
@@ -1101,12 +1121,33 @@ Three jobs compete for two objects: **(a)** destroy the locket at the Manor; **(
 - **b and c are not the same use of the corpse.** A cache and a specimen can coexist, but only if somebody goes back down, which reopens what removing the fang trip was meant to close.
 - **And whoever reopens it is a character decision.** Canon has Ron reproduce a noise from memory; **ours has the girl with the ear** (DIV-011, DIV-109), who was standing next to him at the basin.
 
+**The convergence is now on the record** *(2026-12-08)*. This question was written a month ago from the other end — *the parasite rule is the hypothesis; the basilisk is the specimen* — and **DIV-022 has since been amended to say the same thing from the front: Harry walks out executing his own plan, not on a glimmer that Dumbledore might be wrong.** So the carcass's third job is no longer optional colour; **it is what the amended ending rests on.**
+
+**The sword is not available in B7, and is not meant to be.** DIV-051 keeps it at Hogwarts until Neville fishes it out, and *Snape never brings the sword* was already settled. **It already paid off off-page**, as the thing Dumbledore killed the ring with. **So the question here is venom and where it is got** — the means is the substance, and the sword is one container of it that we happen not to have. B6's chapter is written to allow that: it pins the destroying agent to ***one of the few substances in this world capable of harming a Dark object of that power***, so **B7 can produce venom by another route without contradicting a word of it.** Whatever the Manor or the carcass yields should be venom, or very clearly be one of *the few*.
+
+**A candidate mechanism for the forest — the author's, and explicitly a proposal rather than a decision** *(author, 2026-12-07: it should remain a draft or a proposal; we may come up with something better as we keep writing)*:
+
+> **Harry consciously wields the Horcrux-parasite as a shield for the Killing Curse.** The lash strips the foreign soul out of him, and the shock is what sends both him and Voldemort into limbo. **It is a sleight of hand — a technique** — which is why Harry is not certain it will work. It requires a great deal of finesse. **What the basilisk's corpse supplies is a way to jostle souls in a body**, and it is where Hermione's Horcrux books get spent.
+
+- **It makes the forest active.** The anti-sacrifice position stops being a mood and becomes a procedure: he is not enduring something, he is *doing* something, and the uncertainty is **craft risk rather than faith.**
+- **It keeps every downstream beat and changes only their cause.** The curse still lands, the parasite still dies, limbo still happens for both men; DIV-023 and DIV-048 stand. **Voldemort goes down with him because the fragment is his** — the lash runs back along what connects them, which is the logic DIV-021 and DIV-147 already run on.
+- **It pays this question's own risk instead of accepting it.** The worry above was that the carcass-as-specimen gives Hermione a second archive-and-method plot alongside Q-100. **It does, and now it buys something:** the books are where the finesse comes from, and without them the technique does not exist.
+- *One check for whoever adopts it:* **DIV-147 says the venom cannot reach the fragment without annihilating the host first.** The theory is consistent with it — **the curse reaches the fragment because the fragment is deliberately *interposed*, and the finesse is interposing it without interposing himself.** **Say that out loud in the home file**, because it reads like a contradiction until it is stated.
+- **And why nobody found the technique earlier is in the premises, not in anybody's character.** **Dumbledore's plan requires the boy to die, so he was never looking for a way out, so he never found one.** Harry's side looks because it wants him alive. **Same evidence, different question, different answer** — which delivers the amended DIV-022 without anyone having to be a villain.
+
 ### Q-177 · What Lucius thinks the diary was, and the double loss in June (DIV-143, DIV-141)
 
 **Parked.** Two linked questions about the same man.
 
 - **What he thinks it is, finally** — and **whether he ever learns he spent eleven years taking orders from a copy of a sixteen-year-old, and worse, from a *rival* of the man he feared.** The humiliation shape is available and matches learning about Dobby from Hermione Granger (DIV-076, DIV-075).
 - **The double loss in June.** The diary coming back ruined is not a lost artefact but **his proof destroyed and a failure to explain**, in the same corridor and the same five minutes as the house-spirit he does not know he lost (DIV-076, DIV-148). **What it arms depends on what B5 does with him**, which may change.
+
+**The punishment is dated, and the beat is wanted rather than merely compatible** *(settled 2026-12-08)*. **Voldemort's fury over the lost diary falls in the winter of 1995–96**, and ours gives canon's throwaway a witness and a cost.
+
+- **Canon reports the fury in one sentence, in the B6 Horcruxes chapter, and never shows it.** Ours has **a girl noticing her father looks ill over the Christmas holidays**, and the reader joining it up fifteen months later when Dumbledore mentions it.
+- **He will not tell her why** *(author)*. **Not in the best of shape** is the whole of what she gets, and she does not press. **The evasion is the characterisation:** it is the Malfoy method of protecting someone — **tell them nothing** — which is precisely what she does to Harry all through B6, and **it is what damns them both.** Nobody ever points at it.
+- **B5 inherits the constraint:** Lucius must be at the Manor over Christmas 1995 in visible disrepair, and **she must be home to see it.** The dates hold — Voldemort has been back since June 1995, and Lucius is not in Azkaban until June 1996.
+- **She mentions it to Harry on her return**, in passing, undecoded. That is how it reaches him.
 
 ### Q-178 · B2's theme and logline (DIV-142, DIV-146)
 
@@ -1142,7 +1183,7 @@ Two loose ends on the books chain.
 
 - **Where exactly the discovery sits** between Hermione's birthday on 19 September and the remedial Boggart, which is the far wall of the spiteful stretch (DIV-017).
 - **Whether the reading-with-Lucius beat is a scene or a reference.** The author's lean is that a reference may be enough.
-- **And one nobody has asked** *(Claude)*: **Harry was in the room when Riddle called her breeding stock.** He heard it, she knows he heard it, and **he is the only other person alive who has it.** Given DIV-095 has him tell her to her face that what she did was hideous, his silence here would be a **choice**, not an oversight. *(It also quietly shapes the B2 infirmary: they are both carefully discussing the part that is not the humiliation.)* Tracked here and at Q-165.
+- ~~And one nobody has asked: what Harry does with having heard the breeding remark.~~ **Answered 2026-12-08, and this bullet is closed.** **He keeps it**, and the choice is made in B2, in the debrief where he hands Dumbledore everything else about the Chamber: **it is her humiliation and not his to hand over** (DIV-148). **What B6 adds is the cost of keeping it** — the one place in six years where it nearly comes out is a sentence he cannot finish, stopped by his own anger (*“and how he wanted to use Dracaena to… to…”*, [horcruxes](../scenes/b6/horcruxes.md)). **A failure of the body, not a decision; the decision was made four years earlier.** Whether Dumbledore infers it from the half-sentence is **deliberately not decided and deliberately not a question** — he never acts on it, never raises it, and dies before it could matter. *Logged so that a later session does not mistake the silence for an oversight.* **This question stays open for its first two bullets.** Same answer at Q-165.
 
 ### Q-184 · Muggle-borns and the current (DIV-156)
 
@@ -1174,9 +1215,11 @@ How much of canon's shape survives, and exactly what Snape carries away, are par
 
 With prophecy demoted to a reading, B5's engine changes: men die over a recording of one man's fear. Open — what the Hall is for, what the Unspeakables think they have, how much of the Ministry's reverence survives, and how Harry hearing the thing lands when it is a reading rather than a sentence. Neighbours Q-004 (the Time Room).
 
-### Q-188 · Harry's Felix night in B6, and Dracaena's part in it (DIV-158)
+**Constraints B5's design inherits, so it does not collide with them** *(added 2026-12-08)*:
 
-**The author has this planned**; recorded so the ripples have somewhere to point. What it has to respect: the potion reads intentions and nothing else, it is unreliable, it is oceanic rather than euphoric, and the loudest presence near him takes the reading. Also whether it touches the parasite (DIV-147), which is in the room with him either way.
+- **The year has to end with a Harry who is unimpressed.** He does not invest in the prophecy and knows Voldemort does — **which rules out a version where the reading lands as a sentence.** Load-bearing from here to the forest, and the bible states it from three other directions already (DIV-022, DIV-048, and his anger being pinned to the chain rather than the content).
+- **If B5 ends with Dumbledore naming the eavesdropper**, the B6 Trelawney scene has nothing left to deliver (DIV-163).
+- **Lucius must be at the Manor over Christmas 1995 in visible disrepair, and she must be home to see it** (Q-177).
 
 ### Q-189 · Do the DA still sip before the tower? (DIV-158)
 
@@ -1192,18 +1235,92 @@ Settled that he is, where the power came from, and that **neither man will face 
 - **How *the only one he ever feared* reads** once it is deterrence rather than reverence, and who in the Order believes which version.
 - **The Elder Wand** (Q-011). Dumbledore beat Grindelwald while Grindelwald held it, which says something about craft and nothing yet about possession (DIV-024).
 - **Whether Dumbledore's hope is ever said out loud** — that he is banking on Voldemort doing his own killing and *hoping* the boy has a way back. It is the difference between a plan and a gamble with a child in it.
+  - ***Part-answered, 2026-12-08: he does not say it, in B6 or anywhere yet.*** What is going on in the Horcruxes chapter is ***for the greater good* surfacing again** *(author)* — the motto he built with Grindelwald — **which makes it a trait with a history rather than a tactic in one chapter.** What is settled is that **he wants Harry on the mission**, and B6 is him bringing that about: he gives the boy a frame in which love means being spent and **lets him supply the conclusion himself.** [albus-dumbledore](../characters/albus-dumbledore.md).
+  - **What survives is a choice between two named branches**, parked by the author so the next session argues between options instead of starting cold: **(a) canon's gamble** — *I guessed, but my guesses have usually been good*, **and in ours it would have failed**; or **(b) a man who decided to spend a child.** **B6 needs neither**, because he says nothing either way in that chair, and **the chapter is written so that both futures stay available** — which is the strongest argument for leaving the scene exactly as it is.
+  - **And the manipulation is legible as manipulation in retrospect, not endorsed**, because the love-and-sacrifice frame is setup for **the thing Harry eventually refuses** (DIV-022).
+
+### Q-193 · What the Hogsmeade walk ends up carrying (DIV-044)
+
+**Opened 2026-12-08, when the walk's booked content was cut.** DIV-044's cryptic word moved to the close of the Horcruxes chapter, and `scenes/b6/dumbledores-counsel.md` was deleted with the placement. **The walk itself is still in the book** — canon's night of the cave — and it now carries nothing we have decided.
+
+- **What is definitely not on it:** anything about Dracaena. **Harry's silence about her is worth more than any line the walk could carry** (DIV-163), and a conversation there would turn a secret he kept into a conversation they had.
+- **What canon puts there, kept by rule 1:** greeting Rosmerta, which is how Dracaena learns Dumbledore has left the school.
+- **What Harry is carrying into it:** anger at Snape, from the eavesdropper reveal in Dumbledore's office *(author: the Snape part is canon, and they don't speak again about Dracaena)*.
+- **So the question is only this:** once B6's year is designed, does the walk acquire a job of its own, or does it stay canon's transit? **Nothing depends on the answer**, which is why it is parked rather than decided.
+
+### Q-194 · Does the Stone reach B7, and does Harry refuse it? (DIV-044, Q-011)
+
+**Opened 2026-12-08.** The Hallows are demoted to a red herring (Q-011), **which does not mean the artefacts are absent** *(author: demoting that plotline doesn't mean the artefacts don't exist; the Hallows are Dumbledore's, and important characterisation for him)*. The Resurrection Stone survives the ring's destruction, because **destruction targets the fragment and the object is collateral** (DIV-160).
+
+**The author's lean, recorded and not settled:** *Harry opens the Snitch and then refuses to wear it, on principle. He won't disturb the dead, and he's not joining them any time soon. So he needs neither comfort nor encouragement.*
+
+- **It is the demotion played as an action rather than an absence**, and it rhymes with DIV-048: he goes back for the living girl, not for the dead and not for the job.
+- **The constraint, and it is the whole reason this is a question:** **the refusal only works if Harry can infer what he is refusing from the B6 chapter alone** — a stabbed gem and an old man staring at nothing ([horcruxes](../scenes/b6/horcruxes.md), [albus-dumbledore](../characters/albus-dumbledore.md)). **Nothing in B6 explains it, ever**, because the alternative is somebody explaining the Hallows to him, which drags back the plot we are demoting.
+- **It also makes that chapter's last image load-bearing:** Dumbledore disturbed the dead, and it cost him a hand.
+
+### Q-192 · Katie, Hermione, or something else (DIV-163)
+
+**Recorded as a possibility and not solved** *(author, 2026-12-08: the Hermione-or-Katie thing does not need to be solved now at all, just recorded)*.
+
+Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, and Ron, his best friend.** Ours keeps the structure; what is open is whether the stranger should be somebody Harry cares about.
+
+**The author's framing:** *Hermione is tempting, but Katie is out for a very long time and we cannot spend Hermione for most of the book.*
+
+**Three candidates, unranked:**
+
+- **Nerf the necklace** so its victim is hurt rather than removed for months.
+- **Add a third attempt.** *Against:* canon already gives Harry a stranger and his best friend; **the mead is the friend-hit**, and three failed murders in one year dilutes rather than compounds.
+- **Replace the necklace.** *If anything is replaced, this is the candidate* — her methods are **brewed and remote** ([imperius](../problems/imperius.md)), and **a bought trinket is the odd one out in her own file.**
+
+**A cheaper Hermione, if she is wanted at all:** one who works something out and is dismissed, or who is nearly hit rather than hit. **No months in a bed.**
+
+*Opened 2026-12-08, out of the B6 "Horcruxes" sketch review.*
+
+### Q-191 · How Dumbledore knows Slughorn's memory is incomplete (DIV-162)
+
+**Parked by the author, 2026-12-08:** *I don't have a good idea of how Dumbledore spots the forgery, but we can leave it for later — it's not load bearing.*
+
+**The bar is lower than it looks, and the question must be asked at the right height.** Under DIV-162 the forgery is **seamless** — canon's beat performed well, with no fog and no visible damage — so *how does he detect a flawless lie* is the wrong question and has no good answer.
+
+- **What he actually has to notice is a gap.** The chapter's own line is ***"this was more than I expected from that small fragment he gave me"*** — he knew there was **more**, not that it was **false**. A memory of Horace Slughorn's that **stops precisely where it becomes interesting** is a much easier thing to spot, and a much easier thing to plant.
+- **So what is open is where in B6 that gap is visible to the reader**, before the real memory is recovered. It is a beat the year has to place.
+- **Not load-bearing**, and nothing downstream reads it: the chapter works whether or not the gap was ever shown.
+
+*Opened 2026-12-08, out of the B6 "Horcruxes" sketch review.*
 
 ## Answered
+
+### Q-188 · Harry's Felix night in B6, and Dracaena's part in it — **answered**
+
+**Settled 2026-12-08**, in full. DIV-158, [aragogs-funeral](../scenes/b6/aragogs-funeral.md), [horcruxes](../scenes/b6/horcruxes.md).
+
+- **The night's shape: two tracks at once, and the contrast is the content** *(author)*. The stated goal is the memory, as canon, **and he drinks it for the other reason and knows he is doing it.** Her first — ***there is no way*** — then Slughorn in flawless cryptic instructions ending at Aragog's funeral, then both tracks all night: **every turn back to her refused, every turn to Slughorn immediate and correct.** Nobody says it; the reader counts.
+- **The reading is on her, and it is accurate** *(author)*. **By 21 April she is discharged, back on the Cabinet and past reach**, so there is no corridor left for the verdict to be about — it is read off **her intention, and her intention is implacable.** The potion is not refusing him; **it is answering correctly, over and over, all night.**
+  - **What we pay for that, stated so we know we chose it:** the reader's hope is **not** that the instrument is wrong, it is that **she** is wrong — which is the thing B7 actually overturns. **DIV-158's unreliability is deliberately not spent here**, and no later draft should reach for it to soften the night.
+  - **And it dates her precisely, by an instrument that cannot lie about intent.** The last *there is no way* is the bible's statement of how far gone she is, made without a line of interiority from her.
+- **It does not touch the parasite, by rule.** The potion reads **intentions**; the fragment **has no will and never makes Harry do anything** (DIV-147). **A thing with no intent is nothing for the current to read** — so on the one night he is held open to the current, it has nothing whatever to say about the thing in his chest. **Not an omission: a consequence of two rules we already had**, and the same family as DIV-161's deafness. Our instruments are consistently blind to that fragment and nobody has to be told why.
+- **Canon's line is a free gift.** *What could be more important than that?* is rhetorical in canon; **in ours it has an answer, Harry does not give it, and the reader has it.**
+
+### Q-173 · What a Horcrux is, and why it can't be any random object — **answered**
+
+**The corrosion rule** · DIV-160, home [setting/magic.md](../setting/magic.md). Settled 2026-12-08 out of the B6 "Horcruxes" chapter, which answers it in Slughorn's and Dumbledore's mouths.
+
+- **The spell cannot stick to anything without rotting it.** So the vessel must either be **powerful enough to hold the corrosion back** — an ancient artefact — or **capable of absorbing enough magic to stay stable**, which means a living thing. **One axis: capacity.**
+- **The question asked for *the reason Voldemort's choices look like vanity when they are specification*, and this is it.** It also answers canon's silence on why nobody else made more — the scarcity of vessels — and gives the hunt a shape.
+- **The formulation changed.** *The vessel is the craft* is **superseded**: the vessel is a **capacity**, not a workmanship. With it goes the *no craft, so it never settled* aside that hung off DIV-147 — **Harry passes the one test there is**, and the dividing line *preparation, not substance* survives as a statement of difference and not of stability.
+- **And objects are the sane choice,** because a creature-class vessel can simply be killed (DIV-080, as amended). The murder is why Horcruxes are vanishingly rare; the fragility is why the few who go through with it choose objects.
+- *The Lustrum false lead stays closed*, and the clause it quoted is itself struck — **the gate is on the vessel, never on what is inside it.**
 
 ### Q-024 · Harry's Horcrux — **answered**
 
 **It is a parasite, not just a Horcrux** · DIV-147. The fragment has no vessel of its own, so it is stuck to him and rides him: **as long as the host is alive, so is the parasite.** That answers all three halves of the question at once.
 
 - **Why basilisk venom in B2 does not destroy it:** the venom takes the vessel, and there isn't one to take — it cannot reach the fragment without annihilating Harry first, which is exactly what the transfer was for and exactly what Fawkes stopped (DIV-142).
-- **Why he is harsher than canon's Harry, and where the edge in power comes from:** a parasite draws on its host. He loses it in the forest, which is also why full resonance only opens afterwards (DIV-021, DIV-026).
+- **Where the edge in power comes from:** a parasite draws on its host, in a cycle — he casts, it grows, more of Voldemort's power bleeds through, he casts more. He loses it in the forest, which is also why full resonance only opens afterwards (DIV-021, DIV-026).
+- **The *harsher than canon* half is withdrawn** *(2026-12-08)*. **The fragment has no bearing on Harry's psyche: his anger is entirely his own** (DIV-147). It has no will and never makes him do anything. B5's intrusions are Voldemort pushing down the connection from outside, and they arrive as foreign. *An answered question carrying a struck rule is a trap for a later session, which is why this is spelt out here.*
 - **What Dracaena senses in the near-misses:** not a stain but **a thing that answers** — it stings, grabs, grasps and scratches at the moment she is closest to him. DIV-021 is amended accordingly.
 - **Still on the page as before:** the B3 outburst ([lap-pillow](../scenes/b3/lap-pillow.md)) and the Durmstrang challenger (DIV-029).
-- **The rule underneath it — what a Horcrux is — is parked** at Q-173, and DIV-147 is written so as not to need it yet.
+- **The rule underneath it — what a Horcrux is — is DIV-160**, answered at Q-173. **Harry passes its one test:** a living magical vessel, kept stable by his own magic.
 
 ### Q-130 · B2: who is the diary actually meant for? — **answered: nobody in particular**
 
@@ -1262,9 +1379,9 @@ Settled with it: **Ron is not there** (his wand has been broken since the Whompi
 
 **Answered by the author 2026-11-25: it kills the basilisk** · DIV-129.
 
-Harry gets the Sword of Gryffindor into the snake and cannot drive it through the neck one-handed. Dracaena shouts at him not to drop it, and he reads **Expelliarmus** in the movement of her wand by the light of her own Lumos. He glues the sword to his hand; she Disarms him; the charm takes the weapon and hauls the blade through the head.
+Harry gets the Sword of Gryffindor into the snake **where he can reach, high at the join of head and neck**, and one-handed he cannot drive it anywhere. Dracaena shouts at him not to drop it, and he reads **Expelliarmus** in the movement of her wand by the light of her own Lumos. He glues the sword to his hand; she Disarms him; **the charm takes the weapon and hauls it obliquely out through the skull, opening it** (geometry settled 2026-12-08). **The blade passes the venom apparatus on the way and drinks** — which is why it can destroy the diary, and why Dumbledore can destroy the ring with it four years later.
 
-- **His grit, her cunning, and neither one is enough alone.** Directing a Disarming that precisely is also the clearest statement of how good she is.
+- **His grit, her cunning, and neither one is enough alone.** Directing a Disarming that precisely is also the clearest statement of how good she is — **the precision is in the cast, and the mess is the consequence.** Twelve, under pressure: **a ruined head, not a surgical cut.**
 - **The gag is the kill.** The humiliation from the Duelling Club is what he reaches for, in the same book.
 - **It is an anti-Dumbledore beat, demonstrated.** The bird and the hat were never going to be enough; Harry dies down there without her.
 - **Afterwards:** the arm is ruined, he cannot raise the sword to destroy the diary, and **they drive it in together.** Then she hauls him out.
@@ -1439,10 +1556,11 @@ The charge never settled into him, so nothing is missing — no flatness, no slu
 *Answered: yes, and the brake is power, not category.* Recorded in **DIV-080**.
 
 - A Horcrux and an Inferius are Dark magic and nothing else, so the fire catches on them perfectly well. Sacred fire burning undead is what a reader expects, and the earlier "invisible to it" proposal is **struck** for refusing it on a technicality.
-- **It cannot consume work done by a greater wizard.** It burns the vessel and leaves the thing inside: you would get the man and not the thing in him.
-- **The gate is power invested in one piece of work, not category.** An Inferius is cheap per unit and burns readily; a Horcrux or a great Dark artefact is not. Nobody on our side outranks Voldemort, so the Horcrux hunt is untouched.
+- **It cannot consume work done by a greater wizard** — **but the gate is on the vessel, and never on what is inside it** *(amended 2026-12-08; the old "burns the vessel and leaves the thing inside" is struck as describing an outcome canon forbids, a Horcrux being unable to outlive its container)*.
+- **The gate is power invested in one piece of work, not category.** An Inferius is cheap per unit and burns readily; **a great Dark artefact is not, and that is what protects the five objects** — a founder's relic cannot be taken past magical repair by a caster beneath its maker. **A Horcrux is not above the gate; the artefact holding one is.** Nobody on our side outranks Voldemort, so the Horcrux hunt is untouched.
+- **Where the vessel is flesh there is no gate at all, only a body.** Lustrum consumes a carrier outright and the fragment goes with the host.
 - **DIV-025 stands for a different reason than I first wrote.** Neville's job survives not because the fire cannot touch the Inferi but because she cannot put a Lustrum down in a hall full of her own people. A wall of it behind him is a live candidate; whether she has the time is the scene's problem.
-- The ugly corollary is deliberate: someone could propose burning Harry to get at what is in him, and the answer is that it would kill him and fail (Q-111).
+- **The ugly corollary inverts, and the conclusion survives** *(amended 2026-12-08)*. It used to read: someone could propose burning Harry to get at what is in him, and it would kill him and fail. **It would now work** — identically to a knife, at the same price, and offering nothing the forest does not already demand (Q-111). *The sentence was backwards; the answer was always no.*
 
 
 ### Q-108 · Whose lore is the spell? (DIV-084)
@@ -1542,7 +1660,7 @@ Their wedding, just for a second, before the duel, to break his heart further. S
 
 ### Q-055 · Dumbledore's talk: when, on the night of the cave? (DIV-044)
 
-On the walk to Hogsmeade. Harry is angry at Snape, Dumbledore dangles adventure in front of him, and takes the chance to say something cryptic about the incident. Right after, they greet Rosmerta. No lesson: canon has none between Sectumsempra and the cave, and we don't reshuffle. Whether he encouraged the couple moved to Q-058. → [dumbledores-counsel](../scenes/b6/dumbledores-counsel.md)
+**Re-answered 2026-12-08: not on the walk at all — at the close of the Horcruxes chapter, 21 April.** At the door, old beyond measure, fiddling with the stabbed ring and looking past Harry: ***“As for Miss Malfoy. You should take great solace in the fact she's still alive. Some of us were not afforded that luxury.”*** Harry decides against asking. **One line, unexplained, and it pairs with Ariana rather than with the tower.** The Hogsmeade walk is cut and `dumbledores-counsel.md` deleted with it (DIV-044, Q-193). Whether he encouraged the couple is Q-058. → [horcruxes](../scenes/b6/horcruxes.md)
 
 ### Q-040 · What keeps Lucius and Snape close? (DIV-031)
 

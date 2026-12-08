@@ -215,6 +215,21 @@ Open: Q-084.
 - At the Battle of Hogwarts, McGonagall covers her (DIV-023) while carrying the one weapon that would kill her outright, and neither of them knows it.
 - Whether it is ever used on the page, and whether she ever learns it: Q-111.
 
+## B6: the Cabinet, finished wounded *(draft)* · DIV-043
+
+**The injury is a cost to the mission, not a pause in it** *(author)*. **She still completes the Cabinet**, working tirelessly while wounded and recovering, and **she discharges herself from the Hospital Wing** — Snape cannot very well stop her, and **he cannot keep her in a bed without explaining to somebody why she is in it.**
+
+- **No stretch of convalescence is pinned, and none is needed.** By 21 April she is out, back at work, and **past reach** — which is what the Felix reads off her all night, accurately (DIV-158, Q-188).
+- **She carries it to the Tower, once.** *(Author:)* **shortness of breath**, which works better than coughs and reinforces the lasting damage. **Gone by B7 — Snape did a smashing job.** It is not a new device: [after-sectumsempra](../scenes/b6/after-sectumsempra.md) already has her struggling to breathe with the curse still fighting the potions, and a coughing fit, so **breath is already the wound's register** and the Tower is a callback.
+- **Dosage is the only risk.** **One instance, at the moment she has to commit.** Tracked through the scene it becomes an illness subplot competing with what she is actually doing. **Breath over cough also because a cough is a noise she cannot afford up there.**
+- **And if Harry is on the Tower under the Cloak as in canon, he hears it and knows exactly what he is hearing** — Sectumsempra cashed at the one moment he can do nothing about it.
+
+## What her father would not tell her *(draft)* · Q-177
+
+Christmas 1995: she is home, her father is **not in the best of shape**, and he will not say why. She gets the state and never the cause (Voldemort punished him over the lost diary), **and she does not press.** She carries it undecoded and mentions it to Harry in passing on her return.
+
+- **It is the method she then uses on Harry for all of B6** — protect someone by telling them nothing. **Nobody ever points at it.**
+
 ## "I'm glad it was you" *(settled)* · DIV-092
 
 The morning after the Third Task, Harry says he should have pulled out of the Tournament — that if all he brings the person next to him is death, he should never have competed, whatever it would have cost him. She cuts him off. She does not tell him he did nothing wrong. She says she is glad it was him who made it out alive.
@@ -431,7 +446,7 @@ Her inner arc is the [Sleeping Beauty thread](../threads/sleeping-beauty.md).
 | B3 | Milking the injury; her play-acting gets Buckbeak condemned (DIV-017) — **sustained for weeks because Harry gave her books away to Hermione Granger in September** (DIV-152). Reading her own heritage with her father over the same autumn | The final: she plays clean, loses fairly and takes Harry's hand — proof that playing straight gets her what she wants (DIV-069). Her house sees her enjoying herself with him and turns, and Harry sees what her anger looks like aimed at someone else (DIV-070, DIV-071, Q-081). 🔒 Saves Buckbeak (DIV-003). Confesses the swarm at the lake; flies Buckbeak to Sirius (DIV-018) | Owes Harry; her prince drove off the demons for her |
 | B4 | At the World Cup she is told in public, by Harry, that she is not yet what her mother is — and is far too stung to hear that he has been thinking about what she will be like grown (DIV-116). Gives him permission to want to win the Tournament rather than survive it — there is a chance, you take it (DIV-089, Q-128) | 🔒 Accepts his invitation to the Yule Ball, the turning point (DIV-004, DIV-013). 🔒 His Second Task hostage (DIV-005); claims him in front of the school (DIV-038) | In the dream. Guards him in the hospital wing and defends him to Fudge (DIV-058); takes him into her room and finds out she's the cure for his nightmares (DIV-060, DIV-061). Runs the Diggorys' visit for him and then refuses to tell him he did nothing wrong (DIV-092). Refuses her father's order to cut ties, throwing Harry's silence about him back at him, and he comes up with the spy strategy (DIV-013, DIV-040, DIV-047) |
 | B5 | Learns Occlumency from Snape over the summer (DIV-020). Dreaming, under cover (DIV-013). Loses the first match to Harry and kisses him on the pitch; her house calls it throwing the game, and she plays the rest of the year angry (DIV-067) | Comforts him after Sirius and promises to be there (DIV-014) | Marked. Voldemort shatters her walls; faith dead (DIV-015) |
-| B6 | Back in the cage. The hollow weeks, then she breaks up with Harry when he offers the reopened Duelling Club (DIV-015) | The nightmare. Sectumsempra, in front of the Mirror of Erised, scars her for life (DIV-032, DIV-043) | |
+| B6 | Back in the cage. The hollow weeks, then she breaks up with Harry when he offers the reopened Duelling Club (DIV-015). **Every door she is offered, she shuts** (DIV-163) | The nightmare. Sectumsempra, 30 March, in front of the Mirror of Erised, scars her for life — **she begins the Cruciatus and cannot finish it** (DIV-032, DIV-043, DIV-096) | **Discharges herself and finishes the Cabinet wounded.** By 21 April she is past reach, and the Felix says so (Q-188) |
 | B7 | | Burbage pleads with her (DIV-016). At Christmas Harry comes to the Manor to apologise; she decides to fight, and with his help gets her family out (DIV-049, DIV-052). At Shell Cottage she can't Apparate, and Harry dances her away (DIV-054). Before the forest he tells her never to give up hope (DIV-022) | Challenges Voldemort alone. 🔒 Duels him at Harry's side, with her wand (DIV-006, DIV-023) |
 
 ## Secrets

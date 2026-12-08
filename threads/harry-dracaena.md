@@ -17,7 +17,7 @@ His side: like canon, he wants little to do with her and regrets ever being kind
 - **The Patronus lessons:** she spies on them and studies the charm for him. In the lap-pillow scene he catches her smiling at him. He writes the scene off as a prank and won't count it as a happy memory until the lake, but he keeps going back to that smile and finding it very pretty, which confuses him (DIV-018). **It powers the Patronus at the lake, and then Narcissa wears it by accident at the World Cup and he calls her a queen** (DIV-116).
 - **The lake:** it all adds up. She stole Buckbeak to save him, the smile and the Patronus study weren't jokes, and now she's trying to drive the Dementors off herself. There's something more to this girl (DIV-018).
 
-By the World Cup in summer 1994 he's already in love without knowing it. Fresh off the lake, where she saved his godfather, he sees her again and can't explain to himself why he's happy to, and the veela don't touch him (DIV-037). In B4 Sirius plants the idea of asking her to the Ball (DIV-019), and she's the only one he asks: Cho never comes into it, and the only rival is the one Dracaena invents out of Hermione (DIV-041). He can be harsher than canon, with his Horcrux playing a bigger part (Q-024). In B6 he spends the whole year angry over the breakup, and his heart isn't in Dumbledore's lessons. In B7 he breaks off from the Manor raid to apologise to her, sure she no longer wants him (DIV-049). Later he walks to the forest to die for Dumbledore's plan, and at King's Cross he goes back for her, not for the job (DIV-048).
+By the World Cup in summer 1994 he's already in love without knowing it. Fresh off the lake, where she saved his godfather, he sees her again and can't explain to himself why he's happy to, and the veela don't touch him (DIV-037). In B4 Sirius plants the idea of asking her to the Ball (DIV-019), and she's the only one he asks: Cho never comes into it, and the only rival is the one Dracaena invents out of Hermione (DIV-041). He can be harsher than canon, and that is his own (DIV-147); what the Horcrux gives him is power, never temper. In B6 he spends the whole year angry over the breakup, and his heart isn't in Dumbledore's lessons. In B7 he breaks off from the Manor raid to apologise to her, sure she no longer wants him (DIV-049). Later he walks to the forest **on a plan of his own, not Dumbledore's**, having lied to her about his odds (DIV-022), and at King's Cross he goes back for her, not for the job (DIV-048).
 
 ## The rival in her head *(settled)* · DIV-041
 
@@ -90,7 +90,7 @@ He approves of them, and encourages them more than once. What he says each time 
 - **B4, the eve of the Second Task.** When he puts the hostages to sleep (canon), he has a word with her ([second-task](../scenes/b4/second-task.md)).
 - **End of B4.** He has noticed Harry keep Lucius's name from Fudge for her sake, and welcomes it: Harry is offering Lucius a chance at redemption, out of love for his daughter (DIV-047). He tells Harry that Dracaena is in a very tough spot, with her father a Death Eater.
 - **End of B5.** As Harry rages in his office over Sirius's death (canon), Dumbledore tells him to treasure the love he has left, and not only his friends'. Soon after, she comforts him (DIV-014, [after-sirius](../scenes/b5/after-sirius.md)).
-- **B6.** On the night of the cave, he says something cryptic about Sectumsempra (DIV-044, [dumbledores-counsel](../scenes/b6/dumbledores-counsel.md)).
+- **B6.** At the close of the Horcruxes chapter, 21 April, he says one unexplained thing about her — *you should take great solace in the fact she's still alive; some of us were not afforded that luxury* — and Harry decides against asking (DIV-044, [horcruxes](../scenes/b6/horcruxes.md)).
 
 ## The night terrors *(settled)* · DIV-061
 
@@ -108,6 +108,33 @@ After the Third Task Harry can't sleep without a draught. He wakes the dormitory
 Through the summer of 1995 she writes to him at Privet Drive. Hedwig is far too visible and his post is being watched, so Dobby carries them: free, lodging at the Burrow, and willing to do it for Harry. He can, because a free elf is anchored and not confined (Q-076, answered; DIV-075). She has to ask a favour of the elf her family owned — and, by everything she knows, of something that should have died when Potter freed it three years ago (DIV-076, Q-098).
 
 Canon's isolation stands and gets worse. The people who claim to be protecting him tell him nothing; the one person treating him like a person is a Death Eater's daughter, and his friends aren't writing because they were told not to — on top of the rift they parted on (DIV-063). The Order finds out eventually and is appalled. Sirius takes her side.
+
+## B6: the case, and the silence *(draft)* · DIV-163
+
+**The spine of the year, and the home for it.** *He knows something is up and never gets a specific; he gets as far as a murder plot and no further; and there is nothing he can do with it.*
+
+- **The engine** *(author)*: **Harry spends most of the book chasing her**, on one conviction — *if I can work out what she is doing, I can save her.* **Save** is the operative word; he can see her coming apart. **Nothing he tries works**, and the case he builds is what walks him into Sectumsempra.
+- **The case is behaviour with no content.** The Map and its false lead — *neither room is on the Map, so an empty Malfoy room means she is in the other one* ([hogwarts](../setting/hogwarts.md)); the body, which will not be touched and recoils when the left forearm is in play; the guard on the corridor, Polyjuiced as little girls, which works **because** the Room is off the Map and the corridor is not; and the poisoning, which he puts on her.
+- **No confirmation, ever, by design.** Canon's keyhole stays and **the gloating goes** — *our Dracaena would not gloat, ever; she hates what she is doing* *(author)*. **So the tower is a genuine ambush.**
+- **He never works out who the target is.** An instrument, and somebody meant to die, and no further. **The ignorance is what keeps the silence defensible.**
+- **And he takes it to no adult, all year.** His case is **a rescue file, not a prosecution file** — handing it to Dumbledore would turn it into one — so he hands it to nobody. **Rung two of DIV-047**, four years after he kept Lucius's name from Fudge. **It changes not one event, and after the tower he will believe it changed everything.**
+- **Ron and Hermione shut him down**, and may even be glad the two of them are over. That friction is the cause of [ron-pansy](ron-pansy.md)'s B6 row.
+- **Every door she is offered, she shuts.** The one she goes through is Filch catching her and Slughorn "saving" her — **rung one of DIV-023, and never pointed at.**
+- **The Slughorn party:** she screams at him to let her be and storms out, the room reads a bad break-up, **and that is what motivates him into the corridor** where he overhears Snape. Keep the order.
+- **The calibration, which is the book's whole risk here:** what accumulates is **desperation and failure**, never suspicion curdling into enmity. **If the year reads as hardening hostility, Sectumsempra reads as intent and the scene dies** (DIV-096). And **he makes it worse through little fault of his own** — not clumsy, not stupid, just standing in front of something he cannot see.
+- **The rebuttal is already written, and nobody states it:** *Princes are supposed to save their princesses. Why couldn't he let her have her sweet dream?* ([after-sectumsempra](../scenes/b6/after-sectumsempra.md)). **The year is Harry trying to save her; the Hospital Wing is her telling him the attempt was the violation.**
+
+Full entry: DIV-163. **Where these beats fall in the book is the B6 outline session's job**, including the Trelawney scene, which is not yet among the decided beats.
+
+## The closing rhyme: he does to her what she did to him *(draft)* · DIV-015, DIV-022
+
+**The thread's last inversion, and it costs nothing to keep.**
+
+- **In B6 she shuts him out** — brutally, to protect her family — and it ends at Sectumsempra.
+- **In B7 he shuts her out**, for what he is sure is a good reason: he lies to her about his odds before the forest, because she would have stopped him (DIV-022).
+- **He does to her precisely what she did to him, and from the inside it feels like love.**
+- **So the book's answer to B6's death of faith is not that she was wrong.** It is that **he does the same thing the moment he has her reasons. Neither of them gets to be the one who was right.**
+- **Nobody states it.** The reader has both halves and can put them together.
 
 ## Velvet gloves · DIV-054
 
@@ -174,12 +201,14 @@ Canon's isolation stands and gets worse. The people who claim to be protecting h
 | B6 | She's gone: Marked, faith dead, promise broken. The hollow weeks: only physical, silent, disappearing (DIV-015) | |
 | B6 | First Potions lesson: he smells her perfume in the Amortentia (DIV-045). He beats her with the Prince's notes, and she notices his tricks resemble her technique (DIV-011, Q-042) | [slughorns-first-lesson](../scenes/b6/slughorns-first-lesson.md) |
 | B6 | He offers the reopened Duelling Club as a date. She refuses, and they break up (DIV-015, DIV-028, Q-031) | [the-breakup](../scenes/b6/the-breakup.md) |
-| B6 | Sectumsempra, in front of the Mirror of Erised, scars her for life, and Snape buries it. He can never forget it; she comes to like them (DIV-032, DIV-043) | [sectumsempra](../scenes/b6/sectumsempra.md) |
+| B6 | Sectumsempra, in front of the Mirror of Erised, scars her for life, and Snape buries it. **She begins the Cruciatus and cannot finish it; he does not see that, and fires first** (DIV-096). He can never forget it; she comes to like them (DIV-032, DIV-043) | [sectumsempra](../scenes/b6/sectumsempra.md) |
 | B6 | In the Hospital Wing she casts him as the Dark Lord's like and offers him her body with contempt. His last hope dies | [after-sectumsempra](../scenes/b6/after-sectumsempra.md) |
-| B6 | On the night of the cave, on the walk to Hogsmeade, Dumbledore talks to Harry about her (DIV-044) | [dumbledores-counsel](../scenes/b6/dumbledores-counsel.md) |
+| B6 | In the weeks after she throws him out he dissects the duel and works out she stopped. **It exonerates her and damns him, and it arrives in time to be useless** (DIV-096) | [after-sectumsempra](../scenes/b6/after-sectumsempra.md) |
+| B6 | **The Felix night, 21 April.** He buys Slughorn's memory with his own crime, and asks the current all night how to reach her. **It keeps telling him there is no way, and it is right** (DIV-158, Q-188) | [aragogs-funeral](../scenes/b6/aragogs-funeral.md) |
+| B6 | Dumbledore hands him the war, primes him for the walk, and closes with *you should take great solace in the fact she's still alive* (DIV-044, Q-190) | [horcruxes](../scenes/b6/horcruxes.md) |
 | B7 | Christmas, the Manor raid: he comes to apologise; she decides to fight, and he gets her family out. Dobby dies doing it. Back together (DIV-049, DIV-050, DIV-052; the meeting: Q-063) | [malfoy-manor](../scenes/b7/malfoy-manor.md) |
 | B7 | Shell Cottage: she can't Apparate, so he asks her to dance and Apparates them both, *swoosh*. She raises the bar, as at the Ball, and he meets it (DIV-054). His velvet gloves, until she makes him take them off (Q-069) | [apparate-dancing](../scenes/b7/apparate-dancing.md) |
-| B7 | On his way to the forest he stops for her and tells her never to give up hope (DIV-022) | [before-the-forest](../scenes/b7/before-the-forest.md) |
+| B7 | On his way to the forest he stops for her and tells her never to give up hope — **and lies about his odds, because she would have stopped him** (DIV-022) | [before-the-forest](../scenes/b7/before-the-forest.md) |
 | B7 | At King's Cross he goes back for her: not for the job, not for Voldemort (DIV-048) | [kings-cross](../scenes/b7/kings-cross.md) |
 | B7 | With Harry shown dead, she challenges Voldemort. Harry rises and joins her, his hand over hers on her wand (DIV-023). 🔒 They duel Voldemort together; their "love" rebounds the Killing Curse (DIV-006) | [final-duel](../scenes/b7/final-duel.md) |
 
