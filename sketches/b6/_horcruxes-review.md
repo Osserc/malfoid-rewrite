@@ -903,12 +903,14 @@ Harry bows to the Bloody Baron, asks where the headmaster is, has his answer in 
 
 **So the framing changes.** This is not an asset to be guarded against erosion — it is **an instance of a standing project**, and what it needs is an entry saying the project runs past B4 and is still running in B6. Four years on, in a Pensieve, Harry debriefs himself unprompted, in the man's voice: *a debrief, Potter! You must go over the details while they're still fresh in your mind, or you will forget, and forgetting is death!* **Nobody taught him this as a study technique.** He is using an Auror's habit to pass an exam set by his headmaster.
 
-**It is rung one of DIV-102, cashed in a later book on the page rather than in a summary** — the drink after the First Task, four years later, with nobody to drink it with. **And the dead man's voice does the work that a living adult does not do anywhere in this year**, which is the quietest thing the chapter says about how alone Harry is in B6.
+**It is rung one of DIV-102, cashed in a later book on the page rather than in a summary** — the drink after the First Task, four years later, with nobody to drink it with.
+
+**And the man is alive** *(author's correction, 2026-12-08: Moody has a few months left)*. That is sharper than the version this item first wrote. **The voice doing the work no living adult does for Harry all year belongs to a living adult** — resigned, in the Order, reachable — and Harry goes to him no more than he goes to anybody else (H-42). **He is carrying a man's doctrine around in his head instead of carrying the problem to the man.** The reader who knows what the next summer costs gets the second edge for free; the chapter must not reach for it.
 
 **Its twin is H-28, and the two belong in the same fold.** The same inheritance that gets him through the Pensieve on 21 April is what fired the curse at her on 30 March: *hit them first, hit them hard* (DIV-105). **The programme has two faces in one book, three weeks apart, and neither one is commented on.** Recording them separately would lose the pairing, which is the whole point.
 
 **Needs touching:**
-- **[characters/alastor-moody.md](../../characters/alastor-moody.md)** — the legacy material: the handover is visible in B6, in the boy's own head, with the man two years dead. One line, and the B6 instance named.
+- **[characters/alastor-moody.md](../../characters/alastor-moody.md)** — the legacy material: the handover is visible in B6, in the boy's own head, **while the man is still alive and not consulted**. One line, and the B6 instance named.
 - **[characters/harry-potter.md](../../characters/harry-potter.md)** — the same instance from his side; folds with H-33, which is the same file and the same shift.
 - **DIV-102** — the ripple list picks up B6 and this chapter; the entry currently stops at B4.
 - **DIV-096 / DIV-105** — the pairing with H-28: the permission's best use and its worst use are in the same book. State it in one of the two entries only, and point at it from the other.
@@ -929,15 +931,19 @@ Harry bows to the Bloody Baron, asks where the headmaster is, has his answer in 
 
 **The realisation has a terminus, and the sketch sets it.** By the Felix night — **21 April**, three weeks later — it is settled knowledge: the opening flashback already contains *the flash of pain in her eyes as she couldn't bring herself to finish it*. So the replay runs **30 March → 21 April** and has landed before the chapter opens.
 
-**The one calibration left, with a recommendation.** Whether the conclusion has landed by **3 April**, the Hospital Wing.
+**The calibration, settled by the author, 2026-12-08: the realisation lands after the Hospital Wing, not before.**
 
-- **Claude's recommendation: not yet.** On the fourth day he has the image and not the verdict — his apology there is *I didn't know what the spell did*, which is a boy still explaining the spell to himself. **The verdict arrives after she throws him out**, in the weeks when he has nobody to take it to, and it is what makes the Felix night's *there is no way* land on a boy who has already worked out that he destroyed something that was still reachable.
-- **If it lands before**, the Hospital Wing has to carry the wound, the accusation, the death of his hope **and** the realisation, and the scene is already at capacity.
-- **What the expansion adds either way:** the replay on the page, and the specific thing he cannot get past — **not the blood, the half-second where her face changed.**
+*(Author:)* **I tend to agree that specific realization should come later, 4 days where he's having a crisis are not the right place to notice the finer details. In those days his whole mind is "how do I get to Dracaena to tell her I'm sorry". Later, once the chance has gone, he'll eventually dissect the exchange fully. And when he consumes the Felix, its verdict is final (as final as a current reading can be, of course).**
 
-**What it does for her is the larger half: it exonerates her completely and damns him completely.** She drew, she meant it, and she could not do it — to him, in the middle of a fight she started, Marked and three weeks from the tower. **It is the last proof in the book that she is still in there**, and it is proof Harry gets three weeks too late. It is also what earns *"so you hate me this much...?"* the right to be asked.
+- **The four days have one thought in them, and it is not analysis.** *How do I get to her to say sorry.* A boy at a guarded door is not examining half-seconds; he is trying to get through it. **That is also why his apology on 3 April is *I didn't know what the spell did*** — the only explanation he has reached by then.
+- **The dissection needs the chance to be gone.** It starts when she throws him out, in the weeks he has nobody to take it to, and it is unhurried and total: he goes over the exchange until it gives up everything in it, which is where the half-second lives.
+- **And the Felix closes it.** On 21 April he has the full reconstruction **and** a verdict from the current: *there is no way* (H-30). **The two land together.** The sequence is reach → refusal → understanding → confirmation, and the understanding arrives in time to be useless, which is the point of the order.
+- *The author's own caveat, kept:* **as final as a current reading can be** — DIV-158's unreliability is not being revoked, it is simply not being reached for (H-30).
+- **What the expansion of the aftermath scene adds:** the four days as they actually are — the door, the begging, the one thought — and **not** the realisation. The specific thing he cannot get past, when it comes, is **not the blood: the half-second where her face changed.**
 
-**One ripple parked rather than solved** *(Claude)*: Dark magic runs on intent and Lustrum counts spells rather than names (DIV-084). **An Unforgivable begun and refused** is a case nobody has priced. It only matters if her fire is ever counted on the page; noted so that the session that prices Lustrum finds it waiting instead of inventing an answer.
+**What it does for her is the larger half: it exonerates her completely and damns him completely.** She drew, she meant it, and she could not do it — to him, in the middle of a fight she started, Marked, with the Cabinet unfinished and the tower still ahead of her. *(Corrected, 2026-12-08: the three-weeks figure is the gap to the Felix night, not to the tower, which the move of Sectumsempra to 30 March leaves two months off.)* **It is the last proof in the book that she is still in there**, and it is proof Harry gets three weeks too late. It is also what earns *"so you hate me this much...?"* the right to be asked.
+
+**Struck, 2026-12-08: the Lustrum question.** Claude raised an aborted Unforgivable as an unpriced case under DIV-084. *(Author:)* **I don't think this matters at all. We're never gonna cast Lustrum on Dracaena, be for real (and even if we did, she'd burn for other things).** The spell is never pointed at her, and nothing in the scene depends on it. **Not parked — gone.**
 
 **Needs touching:**
 - **[scenes/b6/sectumsempra.md](../../scenes/b6/sectumsempra.md), beat 2** — she begins the Cruciatus and cannot finish it; he reads the draw and the incantation and fires first, on instinct, to save his life; the spell comes out of a book. Plus *Must keep*: he is not wrong in the moment, and nobody in the scene knows she stopped.
@@ -947,7 +953,6 @@ Harry bows to the Bloody Baron, asks where the headmaster is, has his answer in 
 - **[characters/harry-potter.md](../../characters/harry-potter.md)** — folds with H-27 and H-33: the inheritance that saves him and the inheritance that ruins him are one thing.
 - **[threads/sleeping-beauty.md](../../threads/sleeping-beauty.md)** and **[threads/harry-dracaena.md](../../threads/harry-dracaena.md)** — the B6 rows.
 - **Q-168** gets **nothing**, deliberately: whether Sectumsempra reads as the language turned inside out stays unstated.
-- **The Lustrum note** — wherever Q-173's neighbours live when Lustrum is next worked; not a `Q` of its own now.
 
 ### H-29 · Harry's offer to Slughorn in the cabin — **closed** 🔒
 
@@ -965,11 +970,19 @@ Harry bows to the Bloody Baron, asks where the headmaster is, has his answer in 
 
 **And hold it next to H-42 at the fold, so neither item is written as contradicting the other.** H-42's find is that Harry takes **her mission** to no adult all year. This is not that: it is **his own crime**, not her secret. But it is the only time anything about her leaves his mouth in front of an adult, and it goes to the one man in the castle who can do nothing with it, on a night a potion chose.
 
-**🔴 The ripple that has to be decided, because it touches a settled entry: Slughorn now knows.** DIV-043 buries the incident — Pomfrey Obliviated, the official story the Mirror, the school never the wiser. **Harry hands the truth to the castle's most sociable man.**
+**The ripple that touches a settled entry: Slughorn now knows.** DIV-043 buries the incident — Pomfrey Obliviated, the official story the Mirror, the school never the wiser. **Harry hands the truth to the castle's most sociable man.**
 
-- **Claude's recommendation: the burial holds, and the chapter supplies the reason without a new line.** Each man leaves holding the other's worst thing. **Slughorn's is the larger**, his defining instinct is self-preservation, and he has just been shown that confession is what Harry trades in. **It is a sealed exchange, not a leak.**
-- **It has to be written down even so**, or a later session will have him tell somebody at a party.
-- **The live risk, kept and not spent:** Slughorn is in the castle through the tower and fights at the end (DIV-023). A man who knows what Harry did to her can say so at the worst possible moment. **Leave it loaded; do not fire it on a whim.**
+**Answered by the author, 2026-12-08: it holds, permanently.** *(Author:)* **Slughorn will not go around divulging this, I can assure you. He'll most likely take it to his grave, because it's tied to his greatest shame.**
+
+- **The reason is better than Claude's self-preservation reading and replaces it.** It is not that telling would be unwise. **It is that the two confessions are one object.** He cannot repeat Harry's without standing where he was standing when he heard it, which is the hut, drunk, handing over the thing he has hidden for fifty years. **The secret is welded to his own**, so it is not kept out of discretion; it is kept because retrieving it would cost him more than it costs Harry.
+- **So no loaded gun, and the item should not leave one lying about.** Claude's *leave it loaded* is withdrawn: a later session finding that note would be tempted to fire it, and the whole point is that this is the one secret in the castle that does not travel.
+- **It still has to be written down**, in exactly this form, or the next session will reason from *Slughorn is a gossip* and get it wrong.
+
+**And the author's aside is the payoff of H-21, which is why it goes in the file too.** *(Author:)* **Horace fighting Voldemort at the close of B7, alongside Kingsley and McGonagall, is proof that Dumbledore was right about him.**
+
+- **H-21 gave Dumbledore's defence a spine** — he never joined, he ran, he came back, and Dumbledore reads that as amends — and it still left Dumbledore wrong in that hour. **This is the other half: he is wrong about the memory and right about the man.** The old man misjudges what Slughorn did and reads correctly what he is.
+- **It also prices the confession at the funeral properly.** The man Harry hands his worst thing to is the man who will stand between Voldemort and the school. **Neither of them knows that yet**, and nothing anywhere should say so.
+- **DIV-023 is where it lands** — he covers Dracaena in the final sequence — and it is now a line that pays off a defence made a year earlier.
 
 **Verified:** the dates hold. Sectumsempra 30 March, the funeral 21 April (H-08), so the wound is three weeks old and the memory is still in Slughorn's head. Premise 1 is satisfied by the running order already closed.
 
@@ -977,7 +990,8 @@ Harry bows to the Bloody Baron, asks where the headmaster is, has his answer in 
 - **A new scene file, `scenes/b6/aragogs-funeral.md`** — from the template, named by the scene. Beats open. What it must carry: the confession, the trade, and the fact that the absolution is false in both directions. It is also where H-31's night-shape note lands.
 - **[continuity/reveals.md](../../continuity/reveals.md)**, the *Harry's Sectumsempra nearly killed her* row — **Slughorn: B6, 21 April, from Harry himself**, and it goes no further.
 - **DIV-043** 🔒-adjacent *(settled)* — one clause: the burial survives one voluntary breach, who holds it, and why it holds.
-- **The Slughorn DIV and `characters/horace-slughorn.md` (H-20)** — he carries Harry's secret from the funeral on, unused.
+- **The Slughorn DIV and `characters/horace-slughorn.md` (H-20)** — he carries Harry's secret to his grave, welded to his own shame, and it never travels. **Plus the B7 reading:** his stand at the end is the proof Dumbledore was right about the man, and it is never stated as such.
+- **DIV-023 and H-21** — the same line, from the other end: the defence made in this chair is answered by what he does a year later.
 - **[books/b6/outline.md](../../books/b6/outline.md)** — a decided beat for the funeral and what Harry trades for the memory.
 
 ### H-30 · Felix: what *there is no way* reads — **closed**
