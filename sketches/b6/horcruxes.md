@@ -151,7 +151,7 @@ Harry could not control his fury once they got back from Slughorn's memory, and 
 
 "The man is a Dark Wizard in all but name, and he's teaching at the castle!"
 
-"I wouldn't go that far, Harry. I knew Horace had an interest in Dark magic, but he never gave me any reason to suspect he personally dabbled in any of it, and I maintain that opinion if his current behaviour is any indication. Horace could have gone to Voldemort, yet he has been on the run from him for the better part of a year, and has now come back to Hogwarts at my request. I believe this is his way atoning, in part, for the damage he did that night. Not that this excuses what he has done. Now, sit down."
+"I wouldn't go that far, Harry. I knew Horace had an interest in Dark magic, but he never gave me any reason to suspect he personally dabbled in any of it, and I maintain that opinion if his current behaviour is any indication. Horace could have gone to Voldemort, yet he has been on the run from him for the better part of a year, and has now come back to Hogwarts at my request. I believe this is his way of atoning, in part, for the damage he did that night. Not that this excuses what he has done. Now, sit down."
 
 Harry complied, but still struggled to control his anger. He felt incredibly stupid remembering what he just told Slughorn a few hours before, how giving up that memory would undo the damage he caused, how it would have redeemed him. Suddenly he understood why the Felix wanted him to get the old codger drunk. There was simply no way a Slughorn in full possession of his faculties would have agreed with him. And then Harry's mind went to the *other* thing he told him...
 
