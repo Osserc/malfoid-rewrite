@@ -44,7 +44,7 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-10 | The ring, and the demoted Hallows | 🟠 contradiction | **closed** |
 | H-11 | Harry nearly tells Dumbledore the breeding remark (Q-183) | 🟠 contradiction | **closed** |
 | **Spawned here** | | | |
-| H-42 | What Harry knows about her mission, and what he does with it | design | open |
+| H-42 | What Harry knows about her mission, and what he does with it | design | **closed** |
 | H-43 | Rosmerta's control, and what it does to her | 🔴 hole | open |
 | H-44 | What Dumbledore actually got out of the B2 debrief (from H-03) | design | **closed** |
 | H-45 | Who knows Harry has a plan (from H-07) | design | **closed** |
@@ -280,9 +280,15 @@ In this chapter Harry gets most of the way there — *"And how he wanted to use 
 
 ## Spawned here
 
-### H-42 · What Harry knows about her mission, and what he does with it
+### H-42 · What Harry knows about her mission, and what he does with it — **closed**
 
 **What H-01 turned into, and the larger of the two.** It is the spine of B6's year and the bible has almost none of it.
+
+**Closed by the author, 2026-12-08: the throughline is already right, and the item is a record rather than a design session.**
+
+*(Author:)* **I think this can actually be closed already. The throughline is that Harry knows *something* is up, but has no specifics. He works out it's a murder plot, but he still can't do anything about it. I don't think we need to add anything. The Hermione-or-Katie thing does not need to be solved now at all, just recorded as a possibility.**
+
+**The throughline, in one line, and it is what the fold has to carry:** *he knows something is up and never gets a specific; he gets as far as a murder plot and no further; and there is nothing he can do with it.* Everything below is that year, already decided — what it has been missing is a home. **Two small things are flagged at the end — the Patronus is answered there, the target is a recommendation — and neither blocks the fold.**
 
 **He has a real case, and it is behaviour with no content:**
 
@@ -332,7 +338,29 @@ In this chapter Harry gets most of the way there — *"And how he wanted to use 
 - **If anything is replaced, the necklace is the candidate**, and H-43 says why: **her methods are brewed and remote** — the mead, and now Rosmerta's dose. **A bought trinket is the odd one out in her own file.** Something she made keeps the year's signature consistent and costs Katie nothing.
 - **A cheaper Hermione, if she is wanted in the file at all:** the one who works something out and is dismissed, or who is nearly hit rather than hit. No months in a bed.
 
-*Wants recording as:* a DIV of its own, homed in [threads/harry-dracaena.md](../../threads/harry-dracaena.md) or `characters/harry-potter.md`, with a **reveals row** — *her mission, and that it is nearly done*: Harry, never before the tower; Snape and Dumbledore, always; reader, open. **Q-187 inherits a constraint:** if B5 ends with Dumbledore naming the eavesdropper, the Trelawney scene has nothing left to deliver. **H-38 inherits the lot.** And the Trelawney scene is not among [books/b6/outline.md](../../books/b6/outline.md)'s decided beats.
+### The flags *(Claude)* — one answered on the spot, one standing
+
+**1. What Harry decides the target is.** The throughline says *a murder plot, no specifics*. **Rule 1 hands us a specific by default**, because canon's Harry concludes that the necklace and the mead were both meant for Dumbledore, and says so out loud more than once. **If ours reaches that conclusion, the silence changes character:** it stops being a rescue file and becomes a boy who believes the headmaster is being hunted and tells nobody. That is a harder man to keep sympathetic, and it is not what the author just described.
+
+- **The design already prevents it, which is why this is a flag and not a problem.** Canon's Harry fixes on Dumbledore because he keeps carrying his suspicions **to Dumbledore** and is never denied. **We cut those conversations** (H-01). What is left as evidence is two attempts that hit the wrong people — a necklace that reached Katie, mead that reached Ron — which points at *somebody in this castle* and no further.
+- **Claude's recommendation: the target stays unfixed in his head.** He works out that she is an instrument and that someone is meant to die. **He never works out who.** The silence is what keeps him ignorant, and the ignorance is what keeps the silence defensible — **self-sealing**, and sturdier than canon, which needs three adults to ignore him in sequence.
+- **If the author would rather he knows**, it works, but it must be deliberate: the tower stops being an ambush and becomes the thing he half expected, and *guilt without causation* becomes guilt with some.
+
+**2. Whether he sees that she can no longer cast a Patronus (DIV-027) — answered, and the flag goes.** *(Author, 2026-12-08:)* **Harry does not know she can't cast a Patronus anymore, there are no occasions for it and it's not worth keeping anything open for it.**
+
+- **He does not know**, and the reason is the year rather than a choice: **B6 gives nobody an occasion to cast one.** No DA, no Dementors at the castle, no lesson that calls for it.
+- **So it stays a fact about her state and does not become a beat**, and his case stays *behaviour with no content*, which is what H-42 wanted anyway.
+- **Nothing is left open for it.** No `Q`, and DIV-027 needs no B6 scene to carry it.
+
+**Needs touching:**
+- **A `DIV-###` of its own**, homed in **[threads/harry-dracaena.md](../../threads/harry-dracaena.md)** — it is a year-long arc between the two of them, not a trait of his. `characters/harry-potter.md` takes the one-line summary. The entry carries the year's engine, the rescue-file hinge, the case itself, and the silence as rung two of DIV-047.
+- **[continuity/reveals.md](../../continuity/reveals.md)** — a row: *her mission, and that it is nearly done*. **Harry: never before the tower** — a case, never a confirmation. Snape and Dumbledore: throughout. Reader: open.
+- **[setting/hogwarts.md](../../setting/hogwarts.md)** — the Map beat gains **the deduction**; it currently records only the grief.
+- **[books/b6/outline.md](../../books/b6/outline.md)** — the engine as decided beats: the chase, the shut doors, the Slughorn party chain (her storming out is what motivates the overheard corridor), and the Trelawney scene, which is **not** among the decided beats and needs to be.
+- **[threads/ron-pansy.md](../../threads/ron-pansy.md)** — the B6 row becomes a payoff of this rather than an addition.
+- **A new `Q-###`: Katie, Hermione, or something else.** **Recorded as a possibility and not solved**, per the author: the three candidates (nerf the necklace, add a third attempt, replace the necklace) and the arguments already in this item, unranked.
+- **Q-187** — the constraint: if B5 ends with Dumbledore naming the eavesdropper, the Trelawney scene has nothing left to deliver.
+- **H-38** inherits the lot.
 
 ### H-43 · Rosmerta's control, and what it does to her 🔴
 
@@ -792,7 +820,8 @@ Two ways, and they are not close:
 **Needs touching:**
 - **The Slughorn DIV and `characters/horace-slughorn.md` (H-20)** — the home for both halves: the focal point, and Dumbledore's reading of him.
 - **`characters/albus-dumbledore.md`** — **does not exist.** *Almost pathologically forgiving*, with Slughorn and Snape as its two instances, is a real character fact with nowhere to live; it rides the Slughorn file until there is one, and **this is worth a chore of its own.**
-- **[sketches/b6/horcruxes.md](horcruxes.md)** — the missing clause, author's call on placement.
+- **[sketches/b6/horcruxes.md](horcruxes.md)** — **done by the author, 2026-12-08**, in the chair where it belongs: *"Horace could have gone to Voldemort, yet he has been on the run from him for the better part of a year, and has now come back to Hogwarts at my request. I believe this is his way of atoning, in part, for the damage he did that night."* **That is the fact Harry cannot answer, and the defence now holds.** It also plants H-29's aside in advance: Dumbledore is reading the man correctly, and B7 is where it is proved.
+  - *Fixes pass, one typo:* **"his way atoning"** → **"his way of atoning"**.
 - **H-32** — the pairing is now deliberate and should be stated there: the forgiving man and the manipulating man are the same man in the same hour.
 
 **How many words, 2026-12-08.** *(Author:)* **I wonder if one line is enough. The sketch already has "I maintain that opinion if his current behaviour is any indication". Maybe just a few more words about not joining Voldemort?**
@@ -1006,10 +1035,15 @@ Harry bows to the Bloody Baron, asks where the headmaster is, has his answer in 
 
 **And it dates her precisely, by an instrument that cannot lie about intent.** 21 April: wounded, discharged, working, unreachable. The last *there is no way* is the bible's statement of how far gone she is, and it is made without a single line of interiority from her.
 
-**Q-188's last part, and Claude's reading of it.** *Does the night touch the parasite?* **It cannot, by rule.** The potion reads **intentions**; H-48 settled that the fragment **has no will and never makes Harry do anything** — it is a feedback loop, not a passenger. **A thing with no intent is nothing for the current to read.** That is a derivation rather than a preference, and it joins the same family as H-16's deafness: our instruments are consistently blind to that fragment, nobody has to be told why, and the parasite stays invisible to every measure in the series. **Author's call, because it closes a `Q`.**
+**Q-188's last part, and Claude's reading of it.** *Does the night touch the parasite?* **It cannot, by rule.** The potion reads **intentions**; H-48 settled that the fragment **has no will and never makes Harry do anything** — it is a feedback loop, not a passenger. **A thing with no intent is nothing for the current to read.** **That is a derivation rather than a preference, and it joins the same family as H-16's deafness:** our instruments are consistently blind to that fragment, nobody has to be told why, and it stays invisible to every measure in the series.
+
+**Answered by the author, 2026-12-08: taken.** *(Author:)* **yes, we go with that. The soul-tumor is sitting there, munching happily.**
+
+- **So the fragment is present and unreadable at the same time.** It feeds and grows on his casting (H-48's cycle) and it **intends nothing** — so on the one night Harry is held open to the current, the current has nothing whatever to say about the thing in his chest. **Not an omission: a consequence of two rules we already had.**
+- *The author's word for it is ours and not the page's.* No bible file calls it that, and nothing in the text ever names it at all.
 
 **Needs touching:**
-- **Q-188** — **answered**, on all three parts: the night's shape (H-31), the reading is on her and it is accurate (here), and the parasite is unreadable by rule, **if the author takes the derivation**. If he would rather leave the parasite live, it rides DIV-147 rather than holding Q-188 open.
+- **Q-188** — **answered in full** and moves to the Answered section: the night's shape (H-31), the reading is on her and it is accurate (here), and the parasite is unreadable by rule because it intends nothing *(closed by the author, 2026-12-08)*. **Nothing from it stays live**; DIV-147 picks up the consequence.
 - **DIV-158** — the B6 instance: the potion as a correct instrument delivering an unbearable answer; the unreliability deliberately unspent.
 - **[books/b6/outline.md](../../books/b6/outline.md)** — the Felix beat gains the night and its verdict.
 - **[threads/harry-dracaena.md](../../threads/harry-dracaena.md)** — the B6 row.
@@ -1067,25 +1101,23 @@ Harry bows to the Bloody Baron, asks where the headmaster is, has his answer in 
 
 ### H-33 · Harry's B6 perceptiveness → `harry-potter.md` — **closed**
 
-**Closed by the author, 2026-12-08: this is not a B6 observation, it is a standing commitment about the protagonist.**
+**Closed by the author, 2026-12-08: he can think for himself. That is the whole of it.**
 
-*(Author:)* **I really, really want Harry to be less of a useless jock in our version. I love him dearly, but he's sloshed around by circumstances most of the time and hangs slack-jawed as people explain the plot to him. Ours has a brain.**
+*(Author:)* **I really, really want Harry to be less of a useless jock in our version. I love him dearly, but he's sloshed around by circumstances most of the time and hangs slack-jawed as people explain the plot to him. Ours has a brain.** And on Claude's first draft of this item: ***you went a bit overboard. The point I was trying to get to is that our hero can think for himself a bit. No Sherlock Holmes, but not dummy either.***
 
-**So the item was filed at the wrong size.** It was written as *premise 6 should be recorded for this chapter*. It is a **rule about every book**, and the chapter is one instance of it.
+**So it is a character note, not a doctrine.** Claude's version promoted it to a rule governing the method of all seven books and asked for a `DIV` to hold it. **Both withdrawn.** What goes in the file is one calibrated entry with this chapter as its example.
 
-**What it says, in a form that can be applied rather than admired:**
+**The calibration is the only part that needs care:**
 
-- **He is not told the plot.** Where canon stops the book so that somebody can explain things to Harry, ours has him arrive with most of it and be corrected on the rest. **This chapter is the model:** structured recall under pressure (H-27), an argument assembled from four separate observations, and most of the way to the conclusion before Dumbledore takes the floor.
-- **Which is why it is a conversation and not a lecture** — and that, rather than the prose, is the real reason canon's version of this scene is weaker.
-- **It is continuous with what the files already hold.** DIV-102 and DIV-105 put a doctrine in him; DIV-096 put permission in him. **This says what was handed over includes the thinking and not only the trigger.** H-27 and H-28 are that inheritance read twice in one book, and **H-37 is a third instance inside this chapter**: he holds a fifteen-month-old remark of hers about her father, hears Dumbledore mention Voldemort's fury over the diary, and joins them himself.
-- **The limit, which must be recorded with it or it eats the series:** **he is sharp, not omniscient.** He is wrong about people constantly, and the file already says so — *he doesn't read her* — and the whole of B6 is a boy with a correct file and the wrong conclusion (H-42). **Reasoning improves; judgement about her does not.** That line is what keeps him a character rather than a detective, and it is the one thing a later session will forget first.
+- **Not a dummy.** He is not told the plot. He arrives at the office with most of the argument already assembled and is corrected on the rest — which is why the scene is a conversation rather than a lecture, and that is the real reason canon's version is weaker.
+- **Not Sherlock.** He is not deducing, he is **paying attention and remembering**. Both instances in this chapter are recall: the debrief he runs on himself to get through the Pensieve (H-27), and a remark of hers about her father from fifteen months earlier that lands when Dumbledore mentions the fury over the diary (H-37).
+- **And he is still wrong about people.** *He doesn't read her* stands untouched. B6 is a boy with a correct file and the wrong conclusion (H-42). **Thinking better does not make him right about her**, and that is the sentence that keeps the trait in proportion.
 
 **Needs touching:**
-- **[characters/harry-potter.md](../../characters/harry-potter.md)** — **a section of its own**, settled: *he is not told the plot*. The author's reasoning verbatim, the B6 instance, and the limit. It is too big to live as a line in the arc table.
-- **The arc table, B6 row** — currently *"Angry all year, heart not in Dumbledore's lessons. The reflex comes due"*, which is canon's reading of him. It needs the other half: angry all year **and** the one building the case.
-- **DIV-102** — the ripple list, folded with H-27.
-- **The chapter's scene file (H-34)** — *Must keep*: Harry gets there first; Dumbledore confirms and corrects. **Nobody remarks on it.**
-- **A `DIV-###` of its own** *(Claude's recommendation, author's call at the fold)*: canon's Harry is explained to, ours works it out. That is a departure from canon's **method**, it governs all seven books, and without a ledger entry it is a character-file section that no later session will think to check.
+- **[characters/harry-potter.md](../../characters/harry-potter.md)** — a short entry in the author's terms: he works things out instead of having them explained to him; no detective, and no better at reading people for it. The office scene as the example.
+- **The arc table, B6 row** — *"Angry all year, heart not in Dumbledore's lessons. The reflex comes due"* is canon's reading of him, and needs the other half.
+- **The chapter's scene file (H-34)** — *Must keep*: Harry gets there first, Dumbledore confirms and corrects, **nobody remarks on it.**
+- **No `DIV`, and no ripple to DIV-102** beyond the one H-27 already asks for.
 
 ---
 
