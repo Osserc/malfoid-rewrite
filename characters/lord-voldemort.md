@@ -41,9 +41,18 @@ status: draft
 - **Killing him is a delay.** He has come back from it once, so whoever kills him a second time has bought the years it takes him to do it again. The experiment has been run.
 - **Imprisoning him is probably impossible.** At this strength, and casting without a wand, he breaks whatever is put on him. A cell is a bet that he is weaker than he is, and nobody sane makes it.
 - **Maiming him is no better.** By B7 he flies unaided, nobody can say what else he can do, and there is no way of finding out that is not a trial.
-- **And the one weapon that might have reached a Horcrux cannot.** Lustrum's fire cannot consume magic stronger than its caster's, and nobody on our side outranks him, so no Horcrux of his can be burned out of anything (DIV-080, [setting/magic.md](../setting/magic.md)). The model shuts that door by itself.
+- **And the one weapon that might have reached a Horcrux is shut out twice over.** **The gate shuts the door on the objects, the price shuts it on the living vessels** (DIV-080, [setting/magic.md](../setting/magic.md)). Lustrum's fire cannot take a founder's relic past magical repair when nobody on our side outranks its maker, so the five objects are beyond it. The living vessels are not — but burning one only kills the carrier, which a knife also does, at the same price, so nothing is gained. The model shuts that door by itself.
+  - **Nagini is therefore burnable on paper, and nobody does it,** which needs saying once and never on the page. Nobody who can cast ever learns what she is; Lustrum is a siege weapon, useless against anything moving and shielded behind him; the hall is full of her own people; and by B7 McGonagall casts raw (Q-113).
+  - **Nagini was a concession,** taken in an Albanian forest with a murder to hand and no relic within reach (DIV-160). **The protective sphere is him knowing what he settled for.**
 - **So: the vessels first, then the boy.** Harry destroys the Horcruxes and walks out to be killed. **Dumbledore is banking on Voldemort doing the killing himself, and hoping the boy has a way back** — hoping, not knowing, which is where the whole moral weight of the plan sits.
 - **What actually happens is not his plan.** The author has their own route and it is not canon's: Harry's death protects nobody (DIV-026) and he comes back for her rather than for the job (DIV-048). **None of that is Dumbledore's reasoning, and his reasoning is what this section records.**
+
+## What his Horcruxes cost him in reach *(draft)* · DIV-161
+
+- **The tether, and the thirteen years.** A Horcrux stays in the current that made it and weakens with distance, so **a wizard who scatters his soul is anchored to the ground he scattered it on.** Thirteen years in an Albanian forest, as far from every one of his anchors as he could get, is why he was reduced to a vapour possessing snakes — and why **coming home was necessity rather than sentiment.**
+  - **Never stated on the page.** The reader is told the rule in B6 and shown the vapour in B4; the join is theirs to make. Writing it down is for us.
+- **The deafness, and what it hides from him.** He cannot feel his Horcruxes, and nothing tells him when one dies — the rage over the diary is a man who found out, not a man who felt it. **So he never discovers what Harry is** (DIV-147): he already believes the two of them are bound in some way, he has no instrument that reaches the fragment, and he has no reason to imagine an eighth splitting he never performed.
+- **And he is never corrected.** His model of what binds him to Harry is wrong, and nothing in seven books tests it. **Nobody in this world has a correct theory of magic** (DIV-156).
 
 ## Core
 

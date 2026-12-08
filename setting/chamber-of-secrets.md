@@ -40,6 +40,19 @@ What Salazar Slytherin actually built under the castle, and what was left of it 
 - **Voldemort did not invent Horcruxes.** He read about them in the Hogwarts library before Dumbledore became Headmaster and removed the books (canon). What is his is the systematic application — the idea of more than one. **Salazar invented something nobody has ever reproduced; Tom read a book and did it seven times.**
 - **And "Heir of Slytherin" finally means something.** Not a descendant who inherits a weapon — **a candidate body**, of the right blood, who has to say yes. Riddle takes the title and refuses the role, which is the whole of him in one move.
 
+## The lineage: Herpo → Salazar → Riddle *(draft)*
+
+**Written down because the two basilisk facts are easy to muddle later, and the B6 memory puts them side by side.**
+
+- **Herpo the Foul** makes the first Horcrux, and puts it in a basilisk (canon, and B6's Slughorn memory).
+- **Salazar** builds something better out of the same creature: a whole-soul transfer engine, venom primed to carry rather than merely destroy, a basilisk hatched to specification (DIV-139). ***Salazar invented something nobody has ever reproduced; Tom read a book and did it seven times.***
+- **Riddle** is put on Herpo's trail by Slughorn, finds the Chamber on his own, and ends up with **the crude art and an envy of the good one.**
+
+**Herpo's basilisk is a Horcrux vessel; Salazar's is a soul-transfer engine. Different magic, same animal** — and the B6 chapter is right to have Riddle reach for the first while standing on the second.
+
+- **It is a ladder of knowledge, not of authorship.** Nobody on it taught Riddle anything he could not have got elsewhere: **Slughorn points a boy at Herpo and clears his way past the second murder, and that is the whole of his rung.** By the date of the memory Riddle already has the diary and the ring (DIV-162, *allocated; the Slughorn entry is written at wave 3*).
+- **Riddle says nothing about the Chamber to Slughorn, and the silence is a decision.** Why, and how it is played, belongs to him: [tom-riddle](../characters/tom-riddle.md).
+
 ## Design rules
 
 - **Riddle must not be anyone's pupil.** He learned Horcruxes from a library book and invented only their multiplication (canon), so *a ghost taught him* is the one thing that could shrink him further. Keep the theft active: **Salazar is not his teacher but his first victim and his permanent envy** — the one piece of magic he could never reproduce.
@@ -54,6 +67,6 @@ What Salazar Slytherin actually built under the castle, and what was left of it 
 
 ## Open
 
-- **What a Horcrux is, and why it cannot be any random object** — parked, Q-173. The venom rule and DIV-147 both lean on it.
+- ~~What a Horcrux is, and why it cannot be any random object~~ — **answered 2026-12-08: DIV-160**, the corrosion rule, home [magic](magic.md). The venom rule and DIV-147 both lean on it and both now have it.
 - **What the Chamber's corpse is for in B7** — parked, Q-176.
 - **The road to 1943:** how Harry and Ron get the story at all, with no diary to do it. Parked, Q-174.

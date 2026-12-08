@@ -624,12 +624,12 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
 **The answer** *(author)*: **a Horcrux is a soul in a vessel, and the venom takes the vessel.** The fragment in Harry has no vessel of its own — **it is stuck to him, like a parasite. As long as the host is alive, so is the parasite**, and the venom cannot reach it without annihilating Harry first. Which is precisely what the transfer was for, and precisely what Fawkes stopped.
 
 - **It makes Harry not a Horcrux but a Horcrux's failure mode.** A fragment with no vessel, riding a living boy, which nobody intended. That is a far better answer to Q-024 than *he is one too*.
-  - **The dividing line is preparation, not substance.** Nagini is a living Horcrux, made deliberately — a vessel chosen and worked. **Harry is an unprepared host**, taken in a rebound with no craft in it at all. *(Available: that may be the whole reason his behaves as a parasite instead of sitting housed — there was no craft, so it never settled. It rides.)*
+  - **The dividing line is preparation, not substance** — a statement of *difference*, never of stability. Nagini is a vessel chosen, worked and paid for with a murder. **Harry is the same kind of vessel with none of that done to it:** nobody chose him, nobody paid for him, and his maker does not know he exists. **What keeps his stable is DIV-160's one test, which he passes** — a living vessel absorbs magic to hold the corrosion off, and Harry is a wizard.
 - **It mechanises the forest.** The host dies, so the parasite dies. DIV-021's *full resonance only becomes possible once the Killing Curse in the forest destroys that fragment* stops being a rule we assert and becomes a consequence of what the thing is.
-- **And it hands Q-024 its other half for free.** A parasite draws on its host — which is where Harry's edge in power comes from, why he is angrier than canon's Harry, and why he loses the edge in the forest. The bible currently has all three as separate drafts.
+- **And it hands Q-024 its other half for free.** A parasite draws on its host — which is where Harry's edge in power comes from, and why he loses the edge in the forest. **Not his temper:** the fragment has no bearing on his psyche, and his anger is his own (DIV-147, settled 2026-12-08).
 - **The irony, and it is the best part:** **the splinter was about to destroy one of his own original's Horcruxes and had no idea.** Compounded by his being a rival rather than a servant — he might not have minded.
 - **Bigger than a patch, and the right way round:** the bird Dumbledore sent to save Harry is the reason the Horcrux survives to be destroyed properly five books later. **Riddle's method would have worked.** The only thing in the world that stops it is the other mythic creature.
-- **The rule it rests on is not in the bible yet.** What a Horcrux is, and why it cannot be any random object, is parked for its own session — see *Parked, not pending*.
+- **The rule it rests on is DIV-160**, *What a Horcrux can be made of*, settled 2026-12-08 out of the B6 "Horcruxes" chapter.
 
 **The DIV-021 amendment this forces** *(author, and it is a settled entry, so the wording changes on purpose)*. DIV-021 currently calls what she senses *the stained, mutilated soul*. **A parasite is not a stain.**
 
@@ -897,15 +897,14 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
 
 **None of this is work for the bible pass.** Each item is deliberately unsettled and waits for its own session. **Do not resolve any of it in passing.**
 
-### What a Horcrux is, and why it cannot be any random thing
+### What a Horcrux is, and why it cannot be any random thing — **answered: DIV-160**
 
-**The rule *Why the venom does not destroy what is already in Harry* rests on, and the bible does not have it yet.** It gets its own `DIV` and its own session, and **it is immaterial until then** *(author)*. Recorded here only so it is not lost.
+**Settled 2026-12-08**, out of the B6 "Horcruxes" chapter. Home: [setting/magic.md](../setting/magic.md). What follows is the record of how the question was shaped here, kept because the shape changed.
 
-- **The shape it needs:** a Horcrux is **a soul fragment in a vessel.** The splitting is the price; **the vessel is the craft**, and that is why it cannot be any random object — the question canon never asks, and the reason Voldemort's choices look like vanity when they are specification.
-- **It has to provide for both cases** *(author)*: **Nagini, a living vessel made on purpose**, and **Harry, an unprepared host taken by accident.** The dividing line is preparation, not substance.
-- **It prices the splinter.** If the vessel is the craft, what Voldemort did to himself seven times is worse than the books say, and the splinter wanting its own body is the proof: **the process does not make copies, it makes people.**
-- ***One false lead, closed:*** it has nothing to do with Lustrum. `setting/magic.md`'s *it burns the vessel and leaves the thing inside* is a consequence of Lustrum's **power gate** — the fire cannot consume magic stronger than the caster's — not an independent vessel/content law *(author's correction)*.
-- **Home when it is taken up:** `setting/magic.md`, as a `DIV`. It reaches Q-024, DIV-021, DIV-026, the forest and all seven Horcruxes.
+- **The answer is a *capacity*, not a workmanship.** The spell rots whatever it sticks to, so the vessel must either be powerful enough to hold the corrosion back — an ancient artefact — or absorb enough magic to stay stable, which means a living thing. **The earlier formulation *the vessel is the craft* is superseded**, and with it the *no craft, so it never settled* aside that hung off it.
+- **It provides for both cases** *(author)*: **Nagini, a living vessel made on purpose**, and **Harry, an unprepared host taken by accident.** The dividing line is preparation, not substance — **a statement of difference and not of stability.** Harry passes the one test there is.
+- **It prices the splinter**, and the price is the splitting rather than the vessel: what Voldemort did to himself seven times is worse than the books say, and the splinter wanting its own body is the proof — **the process does not make copies, it makes people** (DIV-141).
+- ***One false lead, closed, and it survives the Lustrum amendment:*** it has nothing to do with Lustrum. The old *it burns the vessel and leaves the thing inside* was a consequence of Lustrum's **power gate**, not an independent vessel/content law *(author's correction)* — and **the vessel/content law is canon's, which ours never needed.** The clause itself is now struck: **the gate is on the vessel, never on what is inside it** (DIV-080, amended).
 
 ### What the Manor raid yields, and what the carcass is for
 

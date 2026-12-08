@@ -226,6 +226,8 @@ How does she get the Ministry to send the Dementors to the lake? Floated so far:
 
 *Partly committed by DIV-080:* whatever the Dark Arts leave in a person is what Lustrum burns, so the crack is no longer free to be decided. It refills rather than draining, which is why no amount of casting ever cleanses anyone. Whether remorse can close it: Q-110. What the Mark makes of Dracaena: Q-111.
 
+*No longer owed here, 2026-12-08:* **the stolen edge.** `setting/magic.md` used to park *how* the fragment gives Harry his edge on this question. **DIV-147 now answers it** — he casts, the fragment grows, more of Voldemort's power bleeds through — so the dependency is cut and Q-027 keeps only the crack.
+
 *Also closed:* the holly wand acting on its own in B7 — the beat's two jobs went to DIV-103 and Q-011, so it can simply go.
 
 *Named, not answered, by DIV-156:* the **ambient magic** that comes in through the crack is the current. **That is a name for the substance and nothing more** *(author)* — **Lustrum still counts Dark residue, not residue in general**, which is what makes it dangerous rather than merely informative, and ordinary accumulation down a line is not fuel. What the crack is, and what the Dark Arts actually do to a caster, is untouched and waits for the magic session.
@@ -697,7 +699,9 @@ She hears the incantation shouted at the siege, or hears it repeated afterwards 
 
 - **It answers Q-064** — what they think is at the Manor that could destroy a Horcrux. That hole has been open since DIV-049 was settled.
 - **It retroactively justifies the B4 pairing.** Both spell reveals sit in one book because one B7 conversation spends both.
-- **The shape to settle.** The power gate says a Horcrux cannot be burned: you would get the man and not the thing in him (DIV-080). So either Hermione does not know that limit yet, or she does and the question is whether a large enough vicewick closes it. The second is stronger — it states the rule to the reader four books after it was seeded, in the one scene where it matters, and the uncertainty is what sends them to the Manor.
+- **The shape to settle, sharpened 2026-12-08.** Hermione's limit is not *Horcruxes cannot be burned* — it is ***Slytherin's locket cannot be burned by anyone under Slytherin*** (DIV-080: the gate is on the vessel, never on what is inside it). That is a better reason to go to the Manor than the old one, and it states the rule to the reader four books after it was seeded, in the one scene where it matters.
+  - **The vicewick sub-question answers itself.** An enhancer **misdirects** the fire, it never makes the caster stronger, so **no vicewick ever closes the gate.** That was always the mechanism; it just had not been held against this question.
+  - **And *the thing nobody says* gets worse rather than weaker.** Stated correctly in that room, the rule says **Harry can be burned** — the gate never protected him, only the objects.
 - **What they are actually after** is open (Q-064). A vicewick needs rendered Lustrum ash, which the Malfoys would have no reason to hold — unless they kept what was left of their own dead, which is a possibility rather than a proposal.
 - **The thing nobody says.** If the gate is stated out loud in that room, Harry is a vessel, and Hermione is the one who could work it out (Q-111).
 
@@ -1060,16 +1064,6 @@ She writes to her father in a drilled, flowery cursive a tutor put into her, and
 - **Still open:** whether Sectumsempra is ever allowed to read as the language turned inside out — the one person she ever touched, opened at a distance, by a spell neither of them knew. It may be better never stated.
 - **Still open:** whether anybody ever names the tell out loud. The rule is that nobody does and the reader assembles it; whether that holds for seven books, or whether Narcissa, Pansy or Hermione eventually gets the line.
 
-### Q-173 · What a Horcrux is, and why it can't be any random object (DIV-147, DIV-139)
-
-**Parked for its own session, and immaterial until then** *(author)*. DIV-147 rests on it and the B2 design does not need it settled, but it must not be contradicted in passing.
-
-- **The shape it needs:** a Horcrux is **a soul fragment in a vessel.** The splitting is the price; **the vessel is the craft**, which is why it cannot be any random object — the question canon never asks, and the reason Voldemort's choices look like vanity when they are specification.
-- **It has to provide for both cases:** **Nagini, a living vessel made on purpose**, and **Harry, an unprepared host taken by accident.** The dividing line is preparation, not substance.
-- **It prices the splinter.** If the vessel is the craft, what Voldemort did to himself seven times is worse than the books say, and the splinter wanting its own body is the proof: **the process does not make copies, it makes people** (DIV-141).
-- *One false lead, closed:* it has nothing to do with Lustrum. `setting/magic.md`'s *it burns the vessel and leaves the thing inside* is a consequence of Lustrum's **power gate** — the fire cannot consume magic stronger than the caster's — not an independent vessel/content law *(author's correction)*.
-- **Home when it is taken up:** [setting/magic.md](../setting/magic.md), as a `DIV`. It reaches Q-024, DIV-021, DIV-026, the forest and all seven Horcruxes.
-
 ### Q-174 · The road to 1943, and whether Harry ever holds the diary (DIV-144, DIV-145)
 
 **Deliberately undecided** *(author)*. There is no need to choose now, and a better alternative may turn up during the work.
@@ -1195,15 +1189,26 @@ Settled that he is, where the power came from, and that **neither man will face 
 
 ## Answered
 
+### Q-173 · What a Horcrux is, and why it can't be any random object — **answered**
+
+**The corrosion rule** · DIV-160, home [setting/magic.md](../setting/magic.md). Settled 2026-12-08 out of the B6 "Horcruxes" chapter, which answers it in Slughorn's and Dumbledore's mouths.
+
+- **The spell cannot stick to anything without rotting it.** So the vessel must either be **powerful enough to hold the corrosion back** — an ancient artefact — or **capable of absorbing enough magic to stay stable**, which means a living thing. **One axis: capacity.**
+- **The question asked for *the reason Voldemort's choices look like vanity when they are specification*, and this is it.** It also answers canon's silence on why nobody else made more — the scarcity of vessels — and gives the hunt a shape.
+- **The formulation changed.** *The vessel is the craft* is **superseded**: the vessel is a **capacity**, not a workmanship. With it goes the *no craft, so it never settled* aside that hung off DIV-147 — **Harry passes the one test there is**, and the dividing line *preparation, not substance* survives as a statement of difference and not of stability.
+- **And objects are the sane choice,** because a creature-class vessel can simply be killed (DIV-080, as amended). The murder is why Horcruxes are vanishingly rare; the fragility is why the few who go through with it choose objects.
+- *The Lustrum false lead stays closed*, and the clause it quoted is itself struck — **the gate is on the vessel, never on what is inside it.**
+
 ### Q-024 · Harry's Horcrux — **answered**
 
 **It is a parasite, not just a Horcrux** · DIV-147. The fragment has no vessel of its own, so it is stuck to him and rides him: **as long as the host is alive, so is the parasite.** That answers all three halves of the question at once.
 
 - **Why basilisk venom in B2 does not destroy it:** the venom takes the vessel, and there isn't one to take — it cannot reach the fragment without annihilating Harry first, which is exactly what the transfer was for and exactly what Fawkes stopped (DIV-142).
-- **Why he is harsher than canon's Harry, and where the edge in power comes from:** a parasite draws on its host. He loses it in the forest, which is also why full resonance only opens afterwards (DIV-021, DIV-026).
+- **Where the edge in power comes from:** a parasite draws on its host, in a cycle — he casts, it grows, more of Voldemort's power bleeds through, he casts more. He loses it in the forest, which is also why full resonance only opens afterwards (DIV-021, DIV-026).
+- **The *harsher than canon* half is withdrawn** *(2026-12-08)*. **The fragment has no bearing on Harry's psyche: his anger is entirely his own** (DIV-147). It has no will and never makes him do anything. B5's intrusions are Voldemort pushing down the connection from outside, and they arrive as foreign. *An answered question carrying a struck rule is a trap for a later session, which is why this is spelt out here.*
 - **What Dracaena senses in the near-misses:** not a stain but **a thing that answers** — it stings, grabs, grasps and scratches at the moment she is closest to him. DIV-021 is amended accordingly.
 - **Still on the page as before:** the B3 outburst ([lap-pillow](../scenes/b3/lap-pillow.md)) and the Durmstrang challenger (DIV-029).
-- **The rule underneath it — what a Horcrux is — is parked** at Q-173, and DIV-147 is written so as not to need it yet.
+- **The rule underneath it — what a Horcrux is — is DIV-160**, answered at Q-173. **Harry passes its one test:** a living magical vessel, kept stable by his own magic.
 
 ### Q-130 · B2: who is the diary actually meant for? — **answered: nobody in particular**
 
@@ -1439,10 +1444,11 @@ The charge never settled into him, so nothing is missing — no flatness, no slu
 *Answered: yes, and the brake is power, not category.* Recorded in **DIV-080**.
 
 - A Horcrux and an Inferius are Dark magic and nothing else, so the fire catches on them perfectly well. Sacred fire burning undead is what a reader expects, and the earlier "invisible to it" proposal is **struck** for refusing it on a technicality.
-- **It cannot consume work done by a greater wizard.** It burns the vessel and leaves the thing inside: you would get the man and not the thing in him.
-- **The gate is power invested in one piece of work, not category.** An Inferius is cheap per unit and burns readily; a Horcrux or a great Dark artefact is not. Nobody on our side outranks Voldemort, so the Horcrux hunt is untouched.
+- **It cannot consume work done by a greater wizard** — **but the gate is on the vessel, and never on what is inside it** *(amended 2026-12-08; the old "burns the vessel and leaves the thing inside" is struck as describing an outcome canon forbids, a Horcrux being unable to outlive its container)*.
+- **The gate is power invested in one piece of work, not category.** An Inferius is cheap per unit and burns readily; **a great Dark artefact is not, and that is what protects the five objects** — a founder's relic cannot be taken past magical repair by a caster beneath its maker. **A Horcrux is not above the gate; the artefact holding one is.** Nobody on our side outranks Voldemort, so the Horcrux hunt is untouched.
+- **Where the vessel is flesh there is no gate at all, only a body.** Lustrum consumes a carrier outright and the fragment goes with the host.
 - **DIV-025 stands for a different reason than I first wrote.** Neville's job survives not because the fire cannot touch the Inferi but because she cannot put a Lustrum down in a hall full of her own people. A wall of it behind him is a live candidate; whether she has the time is the scene's problem.
-- The ugly corollary is deliberate: someone could propose burning Harry to get at what is in him, and the answer is that it would kill him and fail (Q-111).
+- **The ugly corollary inverts, and the conclusion survives** *(amended 2026-12-08)*. It used to read: someone could propose burning Harry to get at what is in him, and it would kill him and fail. **It would now work** — identically to a knife, at the same price, and offering nothing the forest does not already demand (Q-111). *The sentence was backwards; the answer was always no.*
 
 
 ### Q-108 · Whose lore is the spell? (DIV-084)

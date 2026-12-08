@@ -33,7 +33,7 @@ status: open
 | Wave | Items | State |
 |---|---|---|
 | 1 | H-43 | **folded** 2026-12-08 |
-| 2 | H-47, H-48, H-12, H-13, H-14, H-15, H-16, H-17 | pending |
+| 2 | H-47, H-48, H-12, H-13, H-14, H-15, H-16, H-17 | **folded** 2026-12-08 |
 | 3 | H-20, H-21, H-22, H-23 | pending |
 | 4 | H-24 to H-34 | pending |
 | 5 | H-08, H-09, H-35 to H-40, H-42 | pending |
@@ -84,16 +84,16 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-44 | What Dumbledore actually got out of the B2 debrief (from H-03) | design | **closed** |
 | H-45 | Who knows Harry has a plan (from H-07) | design | **closed** · part deferred |
 | H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | **closed** · deferred |
-| H-47 | DIV-080: Lustrum "burns the vessel and leaves the thing inside" | 🔴 error 🔒 | **closed** |
-| H-48 | The parasite does nothing to Harry's psyche (from H-12) | design 🔒 | **closed** |
+| H-47 | DIV-080: Lustrum "burns the vessel and leaves the thing inside" | 🔴 error 🔒 | **folded** 2026-12-08 |
+| H-48 | The parasite does nothing to Harry's psyche (from H-12) | design 🔒 | **folded** 2026-12-08 |
 | **The big one** | | | |
-| H-12 | Q-173 answered: corrosion and capacity | design | **closed** |
-| H-13 | "Preparation, not substance" needs rewriting | chore | **closed** |
-| H-14 | What stops a Horcrux in a cat | 🔴 hole | **closed** |
-| H-15 | Herpo → Salazar → Riddle: the lineage the memory creates | design | **closed** |
+| H-12 | Q-173 answered: corrosion and capacity | design | **folded** 2026-12-08 |
+| H-13 | "Preparation, not substance" needs rewriting | chore | **folded** 2026-12-08 |
+| H-14 | What stops a Horcrux in a cat | 🔴 hole | **folded** 2026-12-08 |
+| H-15 | Herpo → Salazar → Riddle: the lineage the memory creates | design | **folded** 2026-12-08 |
 | **New mechanics to home** | | | |
-| H-16 | The tether, the deafness, and traceable wards | design | **closed** |
-| H-17 | Albania: the proximity rule's free dividend | opportunity | **closed** |
+| H-16 | The tether, the deafness, and traceable wards | design | **folded** 2026-12-08 |
+| H-17 | Albania: the proximity rule's free dividend | opportunity | **folded** 2026-12-08 |
 | H-18 | Who made the sword a Horcrux-killer, and where it is in B7 | 🟠 dependency | **closed** |
 | H-19 | Does the blade actually take venom on DIV-129's geometry | 🟡 check | **closed** |
 | **Slughorn** | | | |
@@ -284,7 +284,7 @@ So **DIV-022's *"faint hope … with that glimmer he marches to his death"* is t
 
 **Needs touching:**
 - **sketches/b6/horcruxes.md** — nothing. The objection was wrong and the lines stand.
-- **The vessel rule** goes into the Horcrux-destruction batch with **H-12, H-14 and H-47**, not into a home of its own: splitting it off would give the mechanic two homes, which is rule 3 broken on arrival.
+- **The vessel rule** — *destruction targets the fragment, and the object is collateral; the Stone still works because nothing ever attacked the Stone.* **Its carrier batch folded at wave 2 without it** (H-12, H-14 and H-47 are gone), so it no longer has a ride. **Wave 7 must put it into DIV-160 / DIV-080's material by hand**, not into a home of its own — splitting it off would give the mechanic two homes, which is rule 3 broken on arrival. *Also carry the rejected alternative, so it is not re-proposed:* that the Stone resists being subsumed because it is older and stronger. It would establish a power ranking between the Horcrux enchantment and its host, which turns Voldemort's selection criterion on him.
 - **[characters/albus-dumbledore.md](../../characters/albus-dumbledore.md)** — does not exist; create from the template. It takes **Ariana** (he fought a duel in anger, his sister died, and he never knew whose spell killed her; he never tells Harry, and the reader understands only in B7), which currently lives only in [scenes/b6/dumbledores-counsel.md](../../scenes/b6/dumbledores-counsel.md) and would be lost when H-01 deletes that file. It also takes the ring: he wears the dead thing, and the gesture at the close of this chapter is never explained.
 - **One new `Q-###`** — does the Stone reach B7, and does Harry refuse it? Record the author's lean above, and the constraint that the refusal only works if Harry can infer what he is refusing from this chapter alone.
 
@@ -449,256 +449,7 @@ Three things it does, worth logging now:
 
 *Touches:* 🔒 DIV-006 · DIV-021, DIV-022, DIV-023, DIV-025, DIV-026, DIV-048 · all of `scenes/b7/` · H-07, H-45.
 
-### H-47 · Lustrum leaves the thing inside — which canon forbids — **closed** 🔒
-
-**The author's finding, 2026-12-07.** DIV-080 and `setting/magic.md` close the power gate on the same clause: *the fire catches and cannot consume, burning the vessel and leaving the thing inside — **you would get the man and not the thing in him.*** **That cannot happen.** Canon's Horcrux is a reverse soul: **the fragment cannot outlive its container.** Destroy the vessel by any means and the thing in it goes too. The clause describes an outcome the rule it rests on forbids.
-
-**The author's fix, in their terms:** *yes, Lustrum would have removed the Horcrux, because the vessel is a boy — but so would stabbing Harry. It is not a real problem. It is only a problem for artefact-class Horcruxes.*
-
-**The amendment: the gate is on the vessel, never on what is inside it.**
-
-- **Where the vessel is flesh, the fire never has to beat the fragment — only the body.** And a carrier is the most flammable person alive, the fragment being the largest single deposit there is, which DIV-080 already says. So Lustrum does not scorch them, it consumes them, and the fragment goes with the host. **Nobody gains a weapon by this:** it kills the carrier, which a knife also does, and at the same price.
-- **Where the vessel is itself the work, there is no body to beat and the gate is the whole story.** A founder's relic cannot be taken past magical repair by a caster beneath its maker. **Every one of the five remaining Horcruxes is an artefact, so the hunt is untouched** — which is what the clause was there to protect, and it still does it.
-- **The Inferi are unaffected:** cheap per unit, perfectly burnable, stopped only by the floor of the Great Hall (DIV-025).
-
-**And it hands H-14 its second limiter.** A creature-class Horcrux is **inherently fragile, because its vessel can simply be killed** — which turns H-14's option 3 from an observation standing beside the argument into a principle underneath it, and gives the literature another reason not to recommend living vessels. **The exception is the one H-15 already names:** Herpo's vessel was a basilisk, and Voldemort's is a snake he keeps inside a protective sphere and never lets out of his sight. Everything else is something you can stab.
-
-**Three things move.**
-
-1. **Q-103's ugly corollary inverts.** It reads *someone could propose burning Harry to get at what is in him, and the answer is that it would kill him and fail.* It would now **work** — identically to a knife, at the same price, and offering nothing the forest does not already demand. The conclusion survives; the sentence is backwards.
-2. **Nagini becomes burnable on paper,** where *no Horcrux of his can be burned out of anything* was covering that for free. **It needs one line of why nobody does it,** and the bible already holds every part: nobody who can cast ever learns what she is; Lustrum is a siege weapon, useless against anything moving and shielded behind Voldemort; the hall is full of her own people; and by B7 McGonagall casts raw (Q-113).
-3. **Q-112's B7 conversation improves.** Hermione's limit stops being *Horcruxes cannot be burned* and becomes *Slytherin's locket cannot be burned by anyone under Slytherin* — a sharper reason to go to the Manor. Her vicewick sub-question then answers itself: **an enhancer misdirects the fire, it never makes the caster stronger, so no vicewick ever closes the gate.** And *the thing nobody says* gets worse rather than weaker — stated correctly in that room, the rule says Harry can be burned.
-
-**What does not move:** `continuity/timeline.md`'s November 1993 line and the same beat in McGonagall's file. *He would have gone up like a Death Eater* is still exactly true — and the thing in him would have gone with him, which she would never have known either.
-
-**Closed by the author, 2026-12-07.** *(Author:)* **a fitting way to plug that hole of my own making. It introduces no new mechanics and leverages canon instead, which is a good sign.**
-
-**That assessment checks out, and it is the reason this one is safe to take despite the 🔒.** The amendment adds nothing: *the gate is on the vessel, never on what is inside it* is a restatement of the power gate already in `setting/magic.md`, and *the fragment cannot outlive its container* is canon, held by rule 1. **Nothing new is invented, one clause is deleted, and the hunt the clause was protecting is protected by the half that survives.**
-
-**The fold list is complete — verified, 2026-12-07.** The dead clause (*burns the vessel and leaves the thing inside* / *you would get the man and not the thing in him*) occurs in exactly eight places in the repo, and all eight are in the list below: `setting/magic.md` (the gate bullet), DIV-080, DIV-025, `characters/lord-voldemort.md`, Q-103, Q-112, Q-173, and `problems/chamber-of-secrets.md`. There is no ninth.
-
-**And the strongest evidence for *hole of my own making* is inside `setting/magic.md` itself, two bullets apart.** *The wounded are the most flammable people on a battlefield. Cursed scars, a Dark Mark, **a fragment of somebody else's soul**: all of it catches* — followed shortly by *it burns the vessel and leaves the thing inside.* **The file already contradicted itself**, and has since DIV-080 was written. The fix does not introduce a conflict, it removes one that was standing (rule 7). **The flammability bullet is the load-bearing one and does not change; the gate bullet is what gives.**
-
-**Checked and unaffected, so the fold does not go hunting for it:** `characters/dracaena-malfoy.md`'s *It makes her tinder* entry. It never quotes the dead clause, and the amendment only strengthens it — her flammability and Harry's are now the same principle rather than two unrelated facts, which sharpens the B7 pairing already recorded there (McGonagall covers her while carrying the one weapon that would kill her outright, and neither of them knows it).
-
-**Needs touching:**
-- **`setting/magic.md`**, the power-gate bullet in the Lustrum section — the home. **The *wounded are the most flammable* bullet above it does not change.** Rewrite to the two cases above.
-- **DIV-080** — the matching bullet, same rewrite. *(settled; author only.)*
-- **DIV-025**, in `divergences.md` — *the gate only bites on concentrated work like a Horcrux or a great Dark artefact* → **a great Dark artefact.** A Horcrux is not above the gate; the artefact holding one is.
-- **`characters/lord-voldemort.md`** — *the one weapon that might have reached a Horcrux cannot … no Horcrux of his can be burned out of anything.* True of the five objects, not of Nagini or Harry. Rewrite as: **the gate shuts the door on the objects, the price shuts it on the living vessels.** Ripple 2's line lands here.
-- **Q-112** — *the power gate says a Horcrux cannot be burned* → the locket. Plus the vicewick answer, and the sharper version of *the thing nobody says*.
-- **Q-103** (answered) — both gate bullets and the corollary. An answered question carrying a wrong rule is a trap for a later session.
-- **Q-173** and **`problems/chamber-of-secrets.md`** — the *one false lead, closed* note quotes the dead clause. **Its substance stands and gets stronger:** still a consequence of the power gate, not an independent vessel/content law — the vessel/content law is canon's, and ours never needed one. Reword around the new phrasing.
-- **H-12's fourth bullet, in this file** — *it does not touch Lustrum's power gate* stays true of H-12, but the gate it does not touch has changed shape.
-
-*Touches:* DIV-080 *(settled, amended)*, DIV-025, DIV-079, DIV-147 · Q-103, Q-111, Q-112, Q-173 · `setting/magic.md`, `characters/lord-voldemort.md`, `characters/minerva-mcgonagall.md`, `continuity/timeline.md`, `problems/chamber-of-secrets.md` · H-12, H-14, H-15.
-
-### H-48 · The parasite does nothing to Harry's psyche *(from H-12)* — **closed** 🔒
-
-**Raised as a two-directions problem in H-12; closed by the author, 2026-12-08, with a much larger ruling.**
-
-*(Author:)* **this is something we have been carrying for quite a while, and it's time we struck it down. It's a tax we struck out when we settled that neither Harry nor Dracaena could be the diary's possession target, because it taints their character. This is another refuse that falls in the same category, so we remove it. The Horcrux in Harry has no bearing on his psyche: his anger and instability are entirely his own.**
-
-**It is the same refusal as DIV-144, applied to a second carrier.** There, the diary was not allowed to take Harry or Dracaena, because a possessed character's actions stop being theirs. **Here the fragment is not allowed to own a share of Harry's temper**, for the identical reason. **The bible has been quietly paying this tax in four places** and calling it an answer.
-
-**What survives, and it is better than what goes.** *(Author:)* **what the parasite *can* do is grow alongside Harry the more he uses his magic, and the more it grows the more of his power bleeds through and makes him stronger. It's a vicious cycle. But it never makes him do anything.**
-
-- **The cycle:** he casts, the fragment feeds and grows, more of **Voldemort's** power bleeds through into him, he is stronger, he casts more. **No will anywhere in it.** It is a feedback loop in a boy, not a passenger with opinions.
-- **And it closes H-12's flag properly.** The two directions are not an exchange, they are the **two halves of one cycle**: magic in keeps it stable and makes it grow; power out is what growth leaks. **The thing that looked like a contradiction is the mechanism.**
-- ***The stolen edge* stops being a draft.** `setting/magic.md` has carried *the piece of Voldemort in him, which gives him an edge (how: Q-027)* for a long time. **That is the how**, and it detaches from Q-027 entirely.
-
-**The corollary the author attached, and it is the part with weight.** *(Author:)* **Harry knows that after the Forest walk he'll be weaker. He doesn't know how much — he still has the Potter line in him, but he won't be as powerful. Which, for the finale, matters little: resonance is a multiplier and will carry the day.**
-
-- **He walks in knowing he will come out diminished, and goes anyway.** That is DIV-022 as H-07 amended it — **his own plan, not a faint hope** — with a price attached that he has worked out in advance and cannot measure.
-- **What he keeps is his:** the Potter line ([society](../../setting/society.md)). **What he loses was never his**, which is the only reading under which losing it is not a punishment.
-- **The finale is untouched, and 🔒 DIV-006 is the reason.** Resonance multiplies; a smaller number multiplied by that is still the number that wins. **Nothing here goes near the locked entry** — it leans on it.
-
-**The one unpaid bill, flagged and not decided** *(Claude)*: **canon's B5 is the largest surviving instance of the thing just struck.** The scar visions, the rage bleeding through all year, Nagini's attack on Arthur seen from inside, and the possession in the Atrium are canon's claim that the fragment reaches Harry's mind — and **rule 1 keeps all of it by default, because B5 has an outline and no canon-delta.** The ruling and canon's B5 cannot both stand unexamined.
-
-- **The reading that saves both, and Claude's recommendation:** *the parasite never acts* and *Voldemort can push on it when he chooses* are different claims. **The fragment has no will; the man it came from does.** The visions and the Atrium stay as **Voldemort using a door**, deliberately and from outside, which is also the only version where Harry's conduct in B5 remains his own — and it is what the author's *it never makes him do anything* already says.
-**Answered by the author, 2026-12-08: the door reading is taken, and B5 keeps every beat canon gives it.**
-
-*(Author:)* **the Horcrux is the connection between him and Voldemort, and B5 is full of intrusions from him into Harry's mind — which is why Harry will be told to learn Occlumency. The final proof that he was never possessed will be the same as canon, when Voldemort does it at the Ministry and can't stand it for more than a few seconds. Voldemort doesn't know the connection is a Horcrux, and doesn't need to: he already thinks he and Harry are bound in some way, like in canon, and he wouldn't suspect he unknowingly shed another piece of his soul. So at most what happens is exactly like canon — he *feels* something *of* Voldemort. But he's still very much himself.**
-
-**The distinction that holds all of it: episodes, not character.**
-
-- **The connection is the fragment**, so canon's B5 is kept entire by rule 1: the dreams, the corridor, the snake, Arthur, and the Occlumency that exists because of them.
-- **What comes down it is Voldemort's and arrives as Voldemort's.** Harry feels something **of** him — **foreign, and identifiable as foreign**, which is the only reason there is anything to resist or anything to be taught Occlumency against. **It is never a slow souring of his temper.** B5's short fuse is his own: Cedric, the isolation, a year of being called a liar.
-- **Possession is the proof, and canon supplies it free.** Voldemort takes him in the Atrium and cannot hold him for seconds. **In ours, the thing he cannot stand is the thing the finale runs on** (🔒 DIV-006) — so **B5 demonstrates the ending's rule three books early** and nobody has to name it.
-- **And he never works out what the door is, at no cost to us**, because **H-16's deafness rule already says he cannot feel his Horcruxes.** He believes they are bound, he has no mechanism to check, and he has no reason to imagine an eighth splitting he did not perform. **Earned by a rule we were writing down anyway, rather than asserted.**
-
-**So no `Q-###` after all.** B5's canon-delta inherits a settled position instead of an open one.
-
-**One live ripple it hands B5, and B5 should not find it by accident** *(Claude)*: **Snape teaches Occlumency twice that year.** DIV-020 has him teaching Dracaena over the summer, where he sees her memories of Harry (DIV-031, Q-043); canon has him teaching Harry from January. **[books/b5/outline.md](../../books/b5/outline.md) records only the first.** Same teacher, same subject, two pupils — and he has already been inside one of them and seen what he is about to be made to look at from the other side. **Not this review's to settle.**
-
-**Needs touching:**
-- **DIV-147** — the home, and `draft`, so no author's hand is needed. **Delete** *"why he is angrier than canon's Harry"*. **Add** the cycle, and **add** that the fragment has no bearing on his psyche, stated positively so it cannot be re-derived away.
-- **[setting/magic.md](../../setting/magic.md)**, the parasite entry — *"the extra power, **the shorter temper**, and the loss of both in the forest"*. The temper goes; the sentence keeps two halves instead of three.
-- **[setting/magic.md](../../setting/magic.md)**, *the stolen edge* bullet — drop *(how: Q-027)*, write in the cycle, and it stops being `draft` on this point.
-- **[characters/harry-potter.md](../../characters/harry-potter.md)** — the heaviest edit. *"which is where the extra power and the shorter temper both come from"* loses its second half, and **the line after it inverts**: *"how much is the parasite and how much is him is never settled on the page, and should not be"* → **it is settled, and it is all him.** What stays true is that **the page never raises the question**, because nothing in the book ever suggests otherwise. That is a different instruction and must not be left wearing the old words.
-- **[problems/chamber-of-secrets.md](../../problems/chamber-of-secrets.md)** — the same *angrier than canon's Harry* clause.
-- **Q-024 (answered)** — bullet 2 reads *"why he is harsher than canon's Harry, and where the edge in power comes from"*. **The first half is withdrawn**, the second is now fully answered. An answered question carrying a struck rule is a trap (same argument as H-47's Q-103).
-- **Q-027** — **loses the stolen-edge dependency and nothing else.** What the Dark Arts do to a caster is untouched and stays parked for the magic session.
-- **DIV-022** *(settled)* and the B7 material — the corollary: **he knows he will be weaker, and does not know by how much.** Author's hand, since the entry is settled.
-- **[books/b5/outline.md](../../books/b5/outline.md)** — the connection is the fragment, the intrusions are Voldemort's and arrive as foreign, the Atrium is the proof, and **Harry's temper is his own.** It goes into B5's canon-delta when the year is built; **no `Q-###`.**
-- **[characters/lord-voldemort.md](../../characters/lord-voldemort.md)** — one line: he believes they are bound and never suspects a Horcrux, and **H-16's deafness is why he cannot find out.**
-- **🔒 DIV-006** — **nothing.** Verified: the finale rests on resonance as a multiplier, which this does not touch. Recorded so no later session goes looking.
-
-## The big one
-
-### H-12 · Q-173 answered: corrosion and capacity — **closed**
-
-**Q-173 — *what a Horcrux is, and why it cannot be any random object* — has been parked for its own session since the Chamber work. This chapter answers it, and the answer is better than the shape we had sketched for it.**
-
-> The spell cannot stick to anything without rotting it. So the vessel must either be powerful enough to hold the corrosion back — an ancient artefact — or **capable of absorbing enough magic to stay stable**, which means a living thing, best of all one already attuned to Dark magic.
-
-Why it is the right answer:
-
-- **It converts Voldemort's vanity into specification**, which is precisely what Q-173 asked for: *"the reason Voldemort's choices look like vanity when they are specification."*
-- **It explains Harry for free.** A living magical boy has the capacity; what he lacks is the craft. DIV-147's parenthetical — *"there was no craft, so it never settled; it rides"* — stops being an available aside and becomes the second half of a stated rule.
-- **It answers canon's silence on why nobody else made more**, through Slughorn's *scarcity of vessels* — and it does it in a villain's mouth, as theory, never as narration.
-- **It costs the bible nothing.** It does not touch Lustrum's power gate, which Q-173 already closed off as a false lead.
-- **It gives the hunt a shape**: *ancient artefacts or living things* is why Dumbledore can narrow the field at all, which canon never earns.
-
-*Home when recorded:* `setting/magic.md`, as a DIV. Reaches Q-024, DIV-021, DIV-026, DIV-147, the forest and all six.
-
-**Closed by the author, 2026-12-07, with one amendment: the craft aside goes.** *(Author:)* **the "no craft" thing has to go, it does nothing whatever. Harry is a wizard, so magic flows into him on the regular, which is what keeps the Horcrux stable.**
-
-**What that does to the rule: one axis, not two.** A vessel must either be powerful enough to hold the corrosion back — an ancient artefact — or absorb enough magic to stay stable, which means a living thing. **Harry passes it.** He is a living magical vessel and his own magic is what keeps the thing in him stable. There is no second test that he fails. **The amendment deletes a rule rather than adding one, which is the second time in this review that has been the right move** (H-47).
-
-**It costs us an aside and buys the parasite a mechanism.** DIV-147's parasite was a metaphor with an available explanation bolted to it — *no craft, so it never settled; it rides.* The corrosion rule says **a living vessel stays stable by absorbing magic**, so the drawing-on is not a quirk of Harry's case: **it is what a living vessel does.** Nagini's does it to a snake and nobody minds; Harry's does it to Harry. **The term survives and is better founded than it was.**
-
-**And it sharpens premise 5.** The chapter never names Harry. With the aside gone, a reader holding *ancient artefacts or living things* has everything needed and is given no comfort — **a living magical boy qualifies, full stop.** Leaving him up in the air works precisely because nothing in the rule excludes him.
-
-**One thing the amendment does not settle, handed on rather than left to be discovered** *(Claude)*: **the flow now runs both ways.** The rule has magic going **into** the fragment to keep it stable; DIV-147 has the fragment's drawing-on as the source of **Harry's edge in power**. Both can be true — an exchange, not a leak — but they are opposite directions and nothing currently says how they sit together.
-
-**Answered the same day, and by a bigger ruling than the flag asked for: H-48.** It is a cycle rather than an exchange, and the psyche half of the parasite is struck out entirely.
-
-**What H-13 inherits:** *preparation, not substance* survives as a statement of **difference** and stops being a statement about **stability**. Nagini was made; Harry's landed. Nobody chose him, nobody paid a murder for him, and **his maker does not know he exists.** That is the whole of the dividing line now.
-
-**Needs touching:**
-- **A new `DIV-###`** — canon: nothing says why a Horcrux cannot be any object. Ours: the corrosion rule, in Slughorn's and Dumbledore's words. **Home: [setting/magic.md](../../setting/magic.md)**, in the Horcrux material, with **H-14's rider attached** (*and objects are the sane choice*) and **H-47's two cases standing beside it** (the gate is on the vessel, never on what is inside).
-- **Q-173** → **Answered**, pointing at the new entry. Its *the vessel is the craft* formulation is superseded: the vessel is a **capacity**, not a workmanship.
-- **DIV-147** — delete the craft parenthetical; rewrite the dividing-line sentence per H-13; add the one line that says what keeps Harry's stable.
-- **[setting/magic.md](../../setting/magic.md)**, the parasite entry — the same two changes.
-- **[problems/chamber-of-secrets.md](../../problems/chamber-of-secrets.md)** — the parasite passage and the Q-173 shape both carry the dead aside.
-- **Q-027** — **nothing from this item.** H-48 answers the two directions and detaches the stolen edge from it; Q-027 keeps only the crack.
-- **DIV-156** — the rule falls out of the current rather than being bolted on; it belongs in the ripple list.
-
-### H-13 · "Preparation, not substance" needs rewriting — **closed**
-
-Consequence of H-12, and a chore rather than a question. Three places say the Nagini/Harry dividing line is **"preparation, not substance"**:
-
-- `continuity/open-questions.md`, Q-173
-- `setting/magic.md`, the parasite entry
-- `continuity/divergences.md`, DIV-147
-- (and `problems/chamber-of-secrets.md`, twice)
-
-Under the corrosion rule there are **two axes**: *capacity* — can the vessel take the thing without rotting — and *craft* — does it sit housed or does it ride. Both still land exactly where we want them, and Harry fails the second while passing the first, which is a cleaner statement of the parasite than the one we have. **The one-line formula has to be rewritten in all of them.**
-
-**Closed by the author, 2026-12-07.** *(Author:)* **yep, especially in light of the craft thing, which goes.**
-
-**So the rewrite is not the two-axis version this item proposed.** With craft deleted there is one axis — capacity — and **Harry passes it**. The formula therefore keeps its words and loses a meaning: ***preparation, not substance* now says nobody made him one, and says nothing whatever about how well the thing sits in him.** Nagini is a vessel chosen, worked and paid for; Harry is the same kind of vessel with none of that done to it.
-
-**Five occurrences, four files**, each of which repeats the dead aside and has to lose it:
-
-**Needs touching:**
-- **[setting/magic.md](../../setting/magic.md)**, the parasite entry — *"with no craft in it at all. (Available: that may be the whole reason his rides instead of sitting housed — there was no craft, so it never settled.)"*
-- **DIV-147**, the matching bullet — same sentence, longer version.
-- **[problems/chamber-of-secrets.md](../../problems/chamber-of-secrets.md)**, the parasite passage — same.
-- **[problems/chamber-of-secrets.md](../../problems/chamber-of-secrets.md)**, the Q-173 shape — *"the dividing line is preparation, not substance"*, kept, with the stability reading removed.
-- **Q-173** — the same sentence, and the entry is being answered anyway under H-12.
-
-### H-14 · What stops a Horcrux in a cat — **closed**
-
-**Closed by the author, 2026-12-07: option 3, and H-47 won it for free.** *(Author:)* **you could make a cat host it, and what do you gain? Living Horcruxes are not ideal, unless you are Herpo and can spare a whole basilisk. The "it makes people" angle makes little sense for the cat case, so I'd lean on "it's fragile" — canon says the same: if your Horcrux can move on its own it's less effective, you might lose it. Artefacts are better in general.**
-
-**The answer was drafted inside H-47 before this item was reached.** The Lustrum amendment puts the gate on the vessel and never on what is inside it, so **a creature-class Horcrux is inherently fragile, because its vessel can simply be killed** — which promotes option 3 from an observation standing beside the argument to a principle underneath it. **The exception is the one H-15 names:** Herpo's vessel was a basilisk, and Voldemort's is a snake he keeps inside a protective sphere and never lets out of his sight. Everything else is something you can stab.
-
-**The plug needs both halves, so option 1 is promoted with it.** *The murder* is what makes Horcruxes vanishingly rare at all; *the fragility* is what makes the few who go through with it choose objects. On its own, *it can be stabbed* explains vessel choice and not scarcity. Together they close the hole the corrosion rule opened without adding a single new law.
-
-**Option 2 is dropped as the limiter, and DIV-141 is untouched by the drop.** *The splitting makes people* is not false — it is DIV-141, and it is the series' argument against Horcruxes. It simply does not answer the question asked: a man who will commit murder for a backup has already discounted that risk, so it explains why Horcruxes are a bad idea rather than why nobody puts one in a cat. **And there is a reason not to want it as the mechanism.** Claude's argument for it was that the mechanism and the theme would then be the same fact; that is a vice here rather than a virtue. H-24 protects the memory's thesis being *wrong* and the diary *refuting* it — an argument the book makes. Turn it into physics and it stops being an argument and becomes a rule the book enforces.
-
-**No capacity argument, deliberately.** It would be tempting to exclude the barn owl by saying it is not magically capacious enough to hold the corrosion back. **Don't.** The author concedes the cat outright — *you could* — and that is the cleaner position, because the moment capacity does the excluding the reader is invited to ask how magical is magical enough, and H-12's rule is clean of exactly that quibble. *You could, and it would be stupid* needs no threshold.
-
-**What the closure is worth, claimed here so it is not lost:**
-
-- **Nagini stops being a strange choice and becomes a concession.** *(Author:)* **it underlines Voldemort's decision to settle for Nagini as his last. He didn't think he'd get anything else.** A half-formed thing in an Albanian forest, with a murder to hand and no relic within reach, takes the vessel available to him. The man who chose Slytherin's locket and Hufflepuff's cup finished with a snake, and knew it.
-- **The protective sphere becomes evidence rather than precaution.** He keeps her inside it because he knows what he settled for.
-- **Harry is a living vessel, and the principle says so.** H-47 states it already: burning him would work, identically to a knife and at the same price. That is what the forest is about (DIV-022 as amended by H-07, DIV-026), so the rule reinforces the ending rather than threatening it. Logged so no later session re-derives it as a danger.
-
-**No entry of its own comes out of this item.** The fragility of living vessels is **canon, kept by rule 1**. What is ours is the *mechanism*, and that is already going into DIV-080's rewrite under H-47.
-
-**Needs touching:**
-- **Nothing of its own.** The principle rides H-47's `setting/magic.md` and DIV-080 rewrite, and H-12's eventual DIV carries the *ancient artefacts or living things* field with *and objects are the sane choice* attached to it.
-- **[characters/lord-voldemort.md](../../characters/lord-voldemort.md)** — one line, alongside H-47's ripple 2: Nagini was a concession made with nothing else to hand, and the sphere is him knowing it.
-
-### H-15 · Herpo → Salazar → Riddle: the lineage the memory creates — **closed**
-
-Unprompted, and worth claiming. The memory builds a clean descent that the bible does not currently state:
-
-- **Herpo the Foul** makes the first Horcrux and puts it in the first basilisk (canon, plus the sketch).
-- **Salazar** builds something better out of the same creature — a whole-soul transfer engine, venom primed to carry rather than merely destroy, a basilisk hatched to specification (DIV-139). *"Salazar invented something nobody has ever reproduced; Tom read a book and did it seven times."*
-- **Riddle** is put on Herpo's trail by Slughorn, finds the Chamber on his own, and ends up with the crude art and an envy of the good one.
-
-**It checks out and it should be written down**, because the two basilisk facts are easy to muddle later: *basilisk as Horcrux vessel* (Herpo) and *basilisk as soul-transfer vessel* (Salazar) are **not the same thing**, and the chapter correctly has Riddle reach for the first without mentioning the second (H-23).
-
-What it also does: **it puts Slughorn on the first rung of that ladder.** The man did not teach Riddle Horcruxes. He pointed him at the man who invented them. That is H-21's whole problem in one sentence.
-
-**Closed by the author, 2026-12-07: accepted as the chapter has it.** *(Author:)* **that was what I was going for.**
-
-**With one correction from H-23 folded in**, because it changes what Slughorn's rung is: **he is not the origin of anything.** By the date of this memory Riddle has the diary and the ring. The ladder is a ladder of **knowledge**, not of authorship — Herpo invents it, Salazar builds something better out of the same creature, Slughorn points a boy at the first and clears his way past the second murder, and Riddle ends up with the crude art and an envy of the good one.
-
-**The two basilisk facts must never be allowed to blur**, which is the whole reason to write this down: **Herpo's basilisk is a Horcrux vessel; Salazar's is a soul-transfer engine.** Different magic, same animal, and the chapter is right to have Riddle reach for the first while standing on the second (H-23).
-
-**Needs touching:**
-- **[setting/chamber-of-secrets.md](../../setting/chamber-of-secrets.md)** — the home, as the lineage in full *(Claude's recommendation; the author accepted the content, not the filing)*. It is the only file that already holds Salazar's engine, and the lineage exists to keep the engine distinct from the thing Herpo made.
-- **[setting/magic.md](../../setting/magic.md)**, in H-12's new Horcrux material — one line: **Herpo the Foul made the first, and put it in a basilisk.**
-- **[characters/tom-riddle.md](../../characters/tom-riddle.md)** — one line: he got the crude art from a book and a teacher, and the good one from the Chamber, and he never had both from the same source.
-- **The Slughorn DIV (H-20)** — his rung, in H-23's terms.
-- **[continuity/timeline.md](../../continuity/timeline.md)** — the memory as a dated beat, sitting after the 1943 Chamber line and after the Riddles.
-
----
-
 ## New mechanics to home
-
-### H-16 · The tether, the deafness, and traceable wards — **closed**
-
-Three rules arrive in this chapter that the bible does not have, and B7 will lean on all three:
-
-- **The tether weakens with distance.** A Horcrux has to stay relatively close to its maker. This is what stops the hunt being infinite.
-- **He cannot feel them.** No alarm when one dies — evidenced by his rage over the diary, which the chapter uses as proof. **This is the rule that makes the hunt survivable at all**, and canon asserts it without ever earning it.
-- **Magic leaves traces, and heavy warding can be located.** Which is what Dumbledore's year of travelling actually *was*, and canon never says.
-
-All three fall out of DIV-156 rather than being bolted on, which is the test. They want one DIV between them, homed in `setting/magic.md`.
-
-*One note for whoever records it:* the deafness is already half-stated in `characters/tom-riddle.md` — *"He never rejoined the whole and cannot feel his Horcruxes die, so Voldemort does not know he has already done it."* So the rule is in use in B2 and has never been written down as a rule.
-
-**Closed by the author, 2026-12-07: accepted, all three.** *(Author:)* **they were what I was going for.**
-
-**One DIV between them, homed in [setting/magic.md](../../setting/magic.md)**, and the test the item set is the one that matters: **all three fall out of DIV-156 rather than being bolted on.** A Horcrux is a deposit placed outside the body, so it stays in the current that made it (the tether), it is not wired to its maker (the deafness), and heavy warding is a disturbance somebody can find (the traces).
-
-**Needs touching:**
-- **A new `DIV-###`**, home **[setting/magic.md](../../setting/magic.md)** — the three rules, stated as consequences of DIV-156 and not as new laws.
-- **[characters/tom-riddle.md](../../characters/tom-riddle.md)** — the deafness line is already there and is the rule in use before the rule existed; link it rather than restating it.
-- **[characters/lord-voldemort.md](../../characters/lord-voldemort.md)** — the tether, with H-17's dividend attached.
-- **[characters/albus-dumbledore.md]** — **does not exist.** The traceable-wards rule is what his year of travelling *was*, and it has no home file to go to; it rides the new DIV until there is one.
-- **Q-112** and the B7 hunt material — the deafness is what makes the hunt survivable and is currently assumed there without being owned anywhere.
-
-### H-17 · Albania: the proximity rule's free dividend — **closed**
-
-The tether rule retroactively explains something canon leaves as atmosphere: **thirteen years in an Albanian forest, as far from every one of his anchors as he could get, is why he was reduced to a vapour possessing snakes** — and why coming home was not sentiment but necessity. Free, consistent, and never has to be stated. **Claim it or strike it, but do not lose it.**
-
-**Closed by the author, 2026-12-07: claimed.** *(Author:)* **that was what I was going for.**
-
-**It is free, which is the whole argument for taking it:** the tether (H-16) is being written down anyway, and thirteen years at the far end of Europe from every anchor he owns is what that rule predicts. **Albania appears nowhere in the bible yet**, so this is the first entry for it, and it arrives already explained.
-
-**And it must never be stated on the page.** The reader is told the rule in B6 and shown the vapour in B4; **the join is theirs to make.** Writing it down is for us.
-
-**Needs touching:**
-- **[characters/lord-voldemort.md](../../characters/lord-voldemort.md)** — the home. The thirteen years, the distance, and the return as **necessity rather than sentiment**, with *never stated on the page* attached to it in the house style the Narcissa entry already uses.
-- **H-16's new DIV** — one line, as the rule's first dividend.
-- **[continuity/timeline.md](../../continuity/timeline.md)** — the exile years get the reason, if they are not already there.
 
 ### H-18 · Who made the sword a Horcrux-killer, and where it is in B7 — **closed**
 
@@ -863,7 +614,7 @@ That is almost certainly right — he does not share, and the engine is the one 
 **Needs touching:**
 - **The Slughorn DIV and `characters/horace-slughorn.md` (H-20)** — *he cleared the hesitation, he did not make the man* is the spine of the entry, not a footnote in it.
 - **[characters/tom-riddle.md](../../characters/tom-riddle.md)** — the silence, as a fact about him in 1943: he does not share, and the engine is the one thing he has that Slughorn has not.
-- **H-15's lineage** — Slughorn's rung is *pointing at Herpo and clearing the way*, never authorship.
+- **H-15's lineage** — **folded at wave 2** into [setting/chamber-of-secrets.md](../../setting/chamber-of-secrets.md), which already states Slughorn's rung as *pointing at Herpo and clearing the way*, never authorship, and parks the *why he stays silent* half here. **Wave 3 writes that half into [tom-riddle](../../characters/tom-riddle.md) and DIV-162, and does not restate the lineage.**
 - **[continuity/timeline.md](../../continuity/timeline.md)** — the memory sits after the Chamber and after the Riddles, which the 1943 line does not yet say.
 
 ---

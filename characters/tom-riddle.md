@@ -26,7 +26,7 @@ The room he is trying to use, and the man he robbed to get it: [chamber-of-secre
 - **So Lucius spends eleven years discharging a debt to a master who never called it in, to a thing that was never his master.**
 - **And it prices the humiliation available at the end.** He did not merely take orders from a copy of a sixteen-year-old. He took orders from a **rival** of the man he was afraid of. Whether he ever learns: Q-177.
 - **His horizon is 1943.** He knows nothing after his own making except what he is told, which is what makes everything Lucius withholds genuinely withheld (DIV-143).
-- **He cannot be felt dying, and he never rejoined the whole** (canon), which is why Voldemort does not know in B6 that he has already said the same thing to the same girl (DIV-142).
+- **He cannot be felt dying, and he never rejoined the whole** (canon, and now the rule: DIV-161, the deafness), which is why Voldemort does not know in B6 that he has already said the same thing to the same girl (DIV-142). **The rule was in use here four books before it was written down.**
 
 ## The plan *(settled)* · DIV-142
 

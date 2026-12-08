@@ -122,9 +122,13 @@ What B4 leaves him with, and the shape his guilt takes from then on. Every other
 
 ## Harsher than canon *(draft)* · DIV-147
 
-Angrier and more willing to hurt people than the original, and **the thing in him is why.** Visible in the Durmstrang duel, which he wins too hard (DIV-029); in Montague (DIV-067); in going cold when Ron goes through his trunk, and leaving with her without answering the accusation (DIV-063); in forcing his way past Crabbe and Goyle at the hospital wing door; and in a sixth year spent furious.
+Angrier and more willing to hurt people than the original, **and it is entirely his own.** Visible in the Durmstrang duel, which he wins too hard (DIV-029); in Montague (DIV-067); in going cold when Ron goes through his trunk, and leaving with her without answering the accusation (DIV-063); in forcing his way past Crabbe and Goyle at the hospital wing door; and in a sixth year spent furious.
 
-**It is not just a Horcrux. It is a parasite** (DIV-147, Q-024 answered): a fragment with no vessel of its own, stuck to a living boy, **drawing on its host** — which is where the extra power and the shorter temper both come from, and why he loses both in the forest. **How much is the parasite and how much is him is never settled on the page, and should not be.**
+**The thing in him is not why** *(settled 2026-12-08)*. It is the same refusal as DIV-144, which would not let the diary take Harry or Dracaena because a possessed character's actions stop being theirs: **the fragment is not allowed to own a share of his temper, for the identical reason.** How much is the parasite and how much is him **is settled, and it is all him** — what stays true is that **the page never raises the question**, because nothing in the book ever suggests otherwise.
+
+**What the parasite does instead is a cycle with no will in it** (DIV-147, DIV-160, Q-024 answered): a fragment with no vessel of its own, stuck to a living boy, kept stable by the magic flowing through him and growing as he casts — and the more it grows, the more of **Voldemort's** power bleeds through into him. **That is where the extra power comes from, and why he loses it in the forest.** It never makes him do anything.
+
+- **B5 is the apparent exception and is not one.** The dreams, the corridor, the snake, Arthur and the Atrium are **Voldemort pushing down the connection from outside**, deliberately, and what arrives is **identifiable as foreign** — which is the only reason there is anything to resist, or any point in being taught Occlumency. **B5's short fuse is his own:** Cedric, the isolation, a year of being called a liar.
 
 ## Daydreaming, forward *(settled)* · DIV-043
 
