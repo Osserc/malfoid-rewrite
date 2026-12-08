@@ -12,6 +12,7 @@ Canon elements that break the plot or the ethics and have to be dealt with rathe
 | [Azkaban and the Dementors](azkaban.md) | Ethics | open | Mechanics: DIV-080. Policy: open |
 | [The Chamber of Secrets](chamber-of-secrets.md) | Plot + Ethics | resolved | DIV-139 to DIV-155, plus amendments to DIV-021, DIV-120, DIV-126, DIV-129 and DIV-131 |
 | [Prophecy, destiny and Felix Felicis](divination.md) | Plot + Theme | resolved | DIV-156 to DIV-159 |
+| [The Imperius Curse](imperius.md) | Plot + Ethics | open | open |
 
 ## Candidates
 
@@ -27,7 +28,7 @@ Suggested by Claude and not yet sorted. Promote a candidate to a file, or strike
 **Breaks the ethics or the theme**
 - Slytherin as the evil house. Central for us: Dracaena is a Slytherin, and DIV-008 gives purebloods a point. *(Largely answered by the Chamber work: the founder was not a cartoon villain, the creed had content the modern camp forgot, and B2's Malfoy comes out of the Chamber with half of it — DIV-139, DIV-140, DIV-151. What is left is the House's present-day reputation, which [house-unity](../threads/house-unity.md) carries.)*
 - Goblins: the banking stereotype.
-- Love potions and consent: Merope, Romilda.
+- Love potions and consent: Merope, Romilda. *(Adjacent to [the Imperius](imperius.md), which asks the general question: what mind control costs the caster, and whether the damage is reversible.)*
 - The Dursleys: Dumbledore leaves a child with abusers.
 - Snape bullying children as a teacher.
 - Werewolves and discrimination.

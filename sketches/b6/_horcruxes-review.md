@@ -11,6 +11,41 @@ status: open
 - Started 2026-12-07, from a read of the sketch against the ledger, the open questions, the B6 outline and scenes, `continuity/reveals.md`, `setting/magic.md`, `setting/chamber-of-secrets.md`, the B7 material and the Moody entries.
 - **Nothing is folded until the whole file has been worked and given one final pass** *(author, 2026-12-07)*. **Every closed item ends in a `Needs touching` list** — file by file, what changes — so that a dedicated agent can verify the batch in one go rather than trusting this file's prose.
 - **The author has said in advance that settled beats are in scope here.** Items that touch one are marked 🔒-adjacent so nothing gets changed by momentum.
+- **The fold runs in waves** *(author, 2026-12-08)*, not as one batch: items are folded in clusters that share a home or a new ID, their bodies deleted as they go, and the board row left marked **folded** so the manifest survives. The file goes when every row says folded.
+
+## IDs allocated for the fold
+
+**Fixed in advance, 2026-12-08**, because items cross-reference each other's unborn entries. **Use these numbers everywhere; never renumber.**
+
+| ID | What | Home | Wave |
+|---|---|---|---|
+| **DIV-160** | The corrosion rule: what a Horcrux can be made of (H-12, H-14) | [setting/magic.md](../../setting/magic.md) | 2 |
+| **DIV-161** | The tether, the deafness, traceable wards (H-16, H-17) | [setting/magic.md](../../setting/magic.md) | 2 |
+| **DIV-162** | Slughorn rebuilt: the enthusiast (H-20 to H-23) | `characters/horace-slughorn.md` | 3 |
+| **DIV-163** | Harry's B6 arc: the case, the silence, the rescue file (H-42) | [threads/harry-dracaena.md](../../threads/harry-dracaena.md) | 5 |
+| **Q-191** | How Dumbledore knows the memory is incomplete (H-22) | — | 3 |
+| **Q-192** | Katie, Hermione, or something else (H-42) | — | 5 |
+| **Q-193** | What the Hogsmeade walk ends up carrying (H-01) | — | 7 |
+| **Q-194** | Does the Stone reach B7, and does Harry refuse it (H-10) | — | 7 |
+
+## The wave plan
+
+| Wave | Items | State |
+|---|---|---|
+| 1 | H-43 | **folded** 2026-12-08 |
+| 2 | H-47, H-48, H-12, H-13, H-14, H-15, H-16, H-17 | pending |
+| 3 | H-20, H-21, H-22, H-23 | pending |
+| 4 | H-24 to H-34 | pending |
+| 5 | H-08, H-09, H-35 to H-40, H-42 | pending |
+| 6 | H-07, H-18, H-19, H-44, H-45, H-46 | pending |
+| 7 | H-01, H-02, H-03, H-04, H-05, H-06, H-10, H-11, H-41 | pending |
+
+**Carried into later waves from the completeness pass, 2026-12-08** — fold targets the items themselves do not name:
+
+- **Wave 6, with H-07:** the struck *faint hope / walks to die for Dumbledore's plan* also lives in [scenes/b7/kings-cross.md](../../scenes/b7/kings-cross.md) lines 16 and 30, [threads/harry-dracaena.md](../../threads/harry-dracaena.md) line 20, and [characters/harry-potter.md](../../characters/harry-potter.md)'s arc table **B7** row. `kings-cross.md` is named nowhere in this review.
+- **Wave 7, with H-01:** the cut placement also lives in [continuity/timeline.md](../../continuity/timeline.md) (the night-of-the-cave line) and [threads/harry-dracaena.md](../../threads/harry-dracaena.md)'s *Dumbledore's encouragement* bullet — a second summary distinct from the B6 arc row. **DIV-044's `Home:` field points at the file H-01 deletes** and needs a new target.
+- **Wave 7, blocking H-01 and H-02:** where beat 2 of the deleted scene goes — Harry's anger at Snape over the prophecy chain. **The author's call, and it blocks nothing before wave 7.**
+- **Still open, gates H-21, H-32, H-10 and H-01's Ariana rescue:** whether `characters/albus-dumbledore.md` is created at the fold. **Not needed for waves 1 and 2** — H-16's traceable-wards rule rides DIV-161, as the item itself provides for.
 
 ## The author's stated intent, recorded before it is lost
 
@@ -45,7 +80,7 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-11 | Harry nearly tells Dumbledore the breeding remark (Q-183) | 🟠 contradiction | **closed** |
 | **Spawned here** | | | |
 | H-42 | What Harry knows about her mission, and what he does with it | design | **closed** · part deferred |
-| H-43 | Rosmerta's control, and what it does to her | → problem | **closed** · becomes `problems/imperius.md` |
+| H-43 | Rosmerta's control, and what it does to her | → problem | **folded** 2026-12-08 |
 | H-44 | What Dumbledore actually got out of the B2 debrief (from H-03) | design | **closed** |
 | H-45 | Who knows Harry has a plan (from H-07) | design | **closed** · part deferred |
 | H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | **closed** · deferred |
@@ -338,60 +373,6 @@ In this chapter Harry gets most of the way there — *"And how he wanted to use 
 **Deferred to the B6 outline session:** placing any of it in [books/b6/outline.md](../../books/b6/outline.md) — the chase, the shut doors, the Slughorn-party chain, and **the Trelawney scene, which is not among the decided beats and needs to be.** The beats are decided and live in the thread; what is open is where they fall.
 
 *Touches:* DIV-011, DIV-015, DIV-023, DIV-027, DIV-043, DIV-046, DIV-047, DIV-063, DIV-066, DIV-067 · Q-187 · H-01, H-38, H-40, H-43.
-
-### H-43 · Rosmerta's control, and what it does to her — **closed: promoted to a canon problem**
-
-**Closed by the author, 2026-12-08.** Scope creep for a chapter review, and the question is larger than this book. **It is promoted to an open problem and its exact definition deferred. Nothing here is decided, and nothing goes into a bible file.**
-
-**At fold time this item becomes `problems/imperius.md`** — status `open`, kind **Plot + Ethics** — **plus its row in [problems/_index.md](../../problems/_index.md).** It is laid out below in the [problem template](../../templates/problem.md)'s own sections, so the move is a copy and not a rewrite. **Filed under the curse rather than under her name:** what is undecided — whether mind control costs the caster, and whether the damage is reversible — is general, and Rosmerta is the case that forces it. *Love potions and consent* stays in the index's Candidates, with a pointer.
-
-#### In canon
-
-Draco holds Madam Rosmerta under the Imperius Curse for most of the school year, from a castle she is not in, while carrying a full timetable and a murder to arrange. She passes his messages, sells the cursed necklace on to Katie Bell and poisons the mead. **The curse costs him nothing visible, is never detected, and when the year ends she is simply well again.** Canon neither prices the holding nor accounts for the damage.
-
-#### Why it matters for us
-
-- **Our Imperius already has a price, and it is settled.** DIV-086 and [setting/magic.md](../../setting/magic.md): *holding is upkeep — a strong will surfaces, and only a caster who is present, undistracted and relentless keeps it under.* **That is why Crouch spends the year in a trunk a few feet from Moody:** a year of it took an elite Death Eater's undivided attention. **A schoolgirl in a castle holding a publican down in the village for nine months is the thing that rule says cannot happen.** *(Author, 2026-12-07: the Imperius probably stays, but it has to be paid for. Rosmerta is no Moody — and canon simply never mentions the cost; we probably have to.)*
-- **And Sectumsempra breaks the hold.** *(Author:)* **a girl half gutted is maintaining nothing.** H-38 has her finishing the Cabinet wounded; she is in no state to hold anyone while she does it.
-- **The ethics, which is the heavier half.** Devastating the mind of an innocent is not a debt a love story can leave on the floor, **and B7 has to answer it.** It sits beside the index's standing candidates — the heroes using Unforgivables, love potions and consent.
-- **The bible asserts none of it yet.** Rosmerta appears only in passing ([dumbledores-counsel](../../scenes/b6/dumbledores-counsel.md), and inside DIV-086's reasoning), so the file starts clean and nothing has to be unpicked.
-
-#### Options
-
-**The mechanism** — the author's lean first:
-
-- **A potion she brews, that Rosmerta drinks regularly.** *(Author: the leading candidate is not a curse at all — and possibly not an Imperius at all by then.)* A Dark trinket out of Lucius's cellar is the alternative. **Why it is in character to the point of cruelty:**
-  - **Her craft is Snape's craft and it started *for mama*.** He has been her potions master since she was five (DIV-031) and what he was treating was Narcissa (DIV-030). **The talent built to keep her mother alive is turned on an innocent barmaid's mind.** The whole descent in one object, and it needs no commentary anywhere.
-  - **It is the same evasion as the necklace and the mead.** Her methods are *at a distance, through a proxy, so that she is never the one doing it*. **She avoids casting an Unforgivable and does something arguably worse** — buying her own innocence and paying for it with someone else's mind. *(Author: not a moral improvement, and that is the point.)*
-  - **And it is the self-deception H-28 ends.** The Crucio she cannot finish is where the distance runs out.
-- **A Dark trinket out of Lucius's cellar.** Same evasion, none of the characterisation.
-- **The curse itself, with a cost written for it.** Keeps canon's mechanism and pays the DIV-086 bill some other way.
-
-**The damage — the one thing to settle before any of this is adopted: does Rosmerta come back?**
-
-| | |
-|---|---|
-| **Reversible, slowly — and she does not know that it is** *(Claude's lean)* | She starts by telling herself it will wear off; that is the justification. By spring the dose has to keep rising and she can no longer believe it. **Maximum weight, no unpayable debt** — and the rising dose *is* the descent, on a scale the reader can count. |
-| **Permanent** | Honest, and enormous. It makes her a woman who destroyed someone, and B7 has to be built to carry it. |
-| **She is the one who undoes it** | The redemption beat, with the risk that it buys absolution cheaply. |
-
-#### Resolution
-
-_Open._ Deferred by the author, 2026-12-08, with nothing committed.
-
-#### Ripples
-
-- **A clock, where canon has none.** The dosing stops when she goes down, so **Rosmerta surfacing is a live hazard across the Hospital Wing days**. H-38 gains a sibling: *who doses her while Dracaena cannot?* If the answer is **Snape**, that is Snape maintaining an atrocity to protect her — exactly the man, exactly the year.
-- **A constraint on the dose.** The tower night needs Rosmerta functional enough to run a pub and pass a signal, so this is no vegetable. **She is there, serving, smiling, hollowed**, which is worse than absence.
-- **A clue nobody can read.** Rosmerta *not being herself* all year, with everyone putting it down to the war, the Dementors or bad trade. Hermione is the castle's noticer — she catches McGonagall's enhancer in B3 — and could register it and get precisely nowhere.
-- **H-42's parked `Q`** — *her methods are brewed and remote* is one of the arguments there for replacing the necklace rather than nerfing it.
-- **No `Q-###` of its own.** The problem file is the parking place, which is how the index already works.
-
-**Needs touching: nothing, now.** At fold: create `problems/imperius.md` from the sections above, add its row to [problems/_index.md](../../problems/_index.md) (*Kind:* Plot + Ethics · *Status:* open · *Fix:* open), and leave every other file alone.
-
-*Touches:* DIV-030, DIV-031, DIV-086 *(settled)* · [setting/magic.md](../../setting/magic.md) · H-28, H-38, H-42.
-
----
 
 ### H-44 · What Dumbledore actually got out of the B2 debrief — **closed**
 
@@ -1285,4 +1266,4 @@ All checked against the ledger and canon; all correct. Logged so the next sessio
 
 **3. `characters/albus-dumbledore.md`, which does not exist.** H-10 wants it created and loaded with Ariana and the ring; H-16 has the traceable-wards rule homeless and riding a DIV because the file is not there. **Building it is a session.** **The one part that cannot wait is Ariana** — he fought a duel in anger, his sister died, he never knew whose spell killed her, he never tells Harry, and the reader understands only in B7 — because [dumbledores-counsel](../../scenes/b6/dumbledores-counsel.md) is currently its only home and **H-01 deletes that file.** Rescue the paragraph during the fold; build the character later.
 
-**4. The problem file.** H-43 becomes `problems/imperius.md`, open, with its row in [problems/_index.md](../../problems/_index.md). Nothing about it is decided, by design.
+**4. The problem file — done, wave 1, 2026-12-08.** [problems/imperius.md](../../problems/imperius.md) exists, status `open`, with its row in [problems/_index.md](../../problems/_index.md) and a pointer from *Love potions and consent*. Nothing about it is decided, by design.
