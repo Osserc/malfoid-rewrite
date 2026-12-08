@@ -385,20 +385,32 @@ In canon, Rita follows the Second Task with a Witch Weekly piece casting Hermion
 
 In canon Harry gets detention for the rest of term, so he misses the last Quidditch match, and he hides the Prince's book in the Room of Requirement. The school knows. With the incident buried, what's left? How does Snape punish Harry without saying why, and what does Harry tell Ron and Hermione?
 
+**The dates are fixed** *(2026-12-08)*: Sectumsempra **Easter Sunday, 30 March 1997**; the Hospital Wing **Thursday 3 April**; Aragog's funeral and the Felix night **Monday 21 April**.
+
 *Partly answered:*
 - **Detention.** Snape gives Harry detention. Officially it's for screaming at Snape and for getting violent with Crabbe and Goyle, who bar his way to the Hospital Wing. They get off scot-free: self-defence. Candidate (author) for the screaming: he doesn't care about anything, he just wants to see her.
-- **Quidditch.** Harry is banned, one way or another.
-- **His friends.** He tells them eventually. They haven't seen him for four days, and he comes back to the common room looking like a zombie.
-- **The book** still ends up in the Room of Requirement, as in canon: hiding it there is how Harry spots the diadem in B7.
+- **The guard is Crabbe and Goyle, and they slip** *(author, 2026-12-08)*. Snape posts them on her door — **he has his own things to do and cannot play nanny to Harry for the rest of the year** — and **Harry gets in on day four when they slip.** That is [after-sectumsempra](../scenes/b6/after-sectumsempra.md) beat 1 as already written, with its one implausible part removed.
+- **Quidditch.** **He does not play the final. How is open** *(author: as far as we are concerned the facts are that Harry does not care about Quidditch and that Harry will not play the final; how exactly the second happens is not our concern as of now).*
+- **His friends.** He tells them in **the first days of April**, after the Hospital Wing — they haven't seen him for four days, and he comes back to the common room looking like a zombie. **Anchored on purpose**: by the Felix night, three weeks later, they have known for weeks, which is what makes Hermione's pushing him to spend the potion possible at all.
+- **The book** still ends up in the Room of Requirement, as in canon — **so Harry's sighting of the diadem moves to the end of March** rather than May. The Room is free: she is in the Hospital Wing.
 - **Her cover story** is official: an old enchanted mirror in a disused room shattered on her (DIV-043).
 
-Still open:
-- **What the detention is.** Options so far:
-  - *The leash* (Claude): every evening and every Saturday until the end of term, under Snape's eye. The point is surveillance, so Harry can't get near her; it's what he slips on day four ([after-sectumsempra](../scenes/b6/after-sectumsempra.md)). The final falls on a Saturday, so the ban comes with it.
-  - *What he does there:* nothing, sitting in silence while Snape works (Claude's pick); or pointless chores, like scrubbing cauldrons by hand.
+**Still open: what Snape actually does, and it deserves its own session** *(author)*.
+
+- **Saturdays alone are light for what actually transpired**, so the live question is the punishment itself rather than what happens to the Cup. **The candidates are listed unranked and unchosen, on purpose:** a weak idea written into a bible file acquires status by sitting there.
+  - Detentions covering Saturdays only; a ban on practice; Harry resigning; the team pushing him to it.
+  - *What he does there:* nothing, sitting in silence while Snape works; or pointless chores, like scrubbing cauldrons by hand.
   - *Legilimency* before the sentence (Claude): canon has Snape use it on Harry after Sectumsempra to find where the spell came from. Ours tears through his memories of her, a taste of what Voldemort did to her.
   - *Ruled out:* preparing her treatment (Snape would never let him help her, or trust him with it); canon's old detention records (pointless next to what he did).
-- **McGonagall** will want to know why Harry went berserk, and he can't tell her. Candidate (author): Snape won't let him see Dracaena. Claude: it works because it's true, minus one fact. Snape is her Head of House and can say she doesn't want to see Potter, which she'd confirm, and Dumbledore backs him (DIV-044). Option (Claude): the Quidditch ban comes from McGonagall herself.
+  - ***Struck, and not to be re-proposed: the leash*** — every evening under Snape's eye. **It was never taken** *(author: every evening is far too much even for Snape)*, and it collides with the two nights below.
+
+**The constraint any version inherits**, narrowed 2026-12-08:
+
+- **The Felix night (21 April) can take as much supervision by *people* as the punishment wants.** DIV-158 has the potion read the intentions of the people and creatures around the drinker, and everything between Harry and the grounds that night is a person who means to stop him: a caretaker, a portrait, a Head of House with a grudge. **This is the potion's best case, not a dispensation** — canon's Harry is lucky; ours is routed around people by an instrument that reads exactly those. He has the Cloak besides.
+- **What it cannot route around is a warded confinement**, because the potion is blind to anything nobody intends. **That is the only version of the punishment that would break the night.**
+- **The cave night keeps the constraint absolute:** Harry is not under the potion for that one, so **no version may put him under supervision then.**
+
+- **McGonagall** will want to know why Harry went berserk, and he can't tell her. Candidate (author): Snape won't let him see Dracaena. Claude: it works because it's true, minus one fact. Snape is her Head of House and can say she doesn't want to see Potter, which she'd confirm, and Dumbledore backs him (DIV-044).
 
 ### Q-061 · King's Cross: what's left of it? (DIV-048)
 
@@ -1102,6 +1114,13 @@ Three jobs compete for two objects: **(a)** destroy the locket at the Manor; **(
 - **What he thinks it is, finally** — and **whether he ever learns he spent eleven years taking orders from a copy of a sixteen-year-old, and worse, from a *rival* of the man he feared.** The humiliation shape is available and matches learning about Dobby from Hermione Granger (DIV-076, DIV-075).
 - **The double loss in June.** The diary coming back ruined is not a lost artefact but **his proof destroyed and a failure to explain**, in the same corridor and the same five minutes as the house-spirit he does not know he lost (DIV-076, DIV-148). **What it arms depends on what B5 does with him**, which may change.
 
+**The punishment is dated, and the beat is wanted rather than merely compatible** *(settled 2026-12-08)*. **Voldemort's fury over the lost diary falls in the winter of 1995–96**, and ours gives canon's throwaway a witness and a cost.
+
+- **Canon reports the fury in one sentence, in the B6 Horcruxes chapter, and never shows it.** Ours has **a girl noticing her father looks ill over the Christmas holidays**, and the reader joining it up fifteen months later when Dumbledore mentions it.
+- **He will not tell her why** *(author)*. **Not in the best of shape** is the whole of what she gets, and she does not press. **The evasion is the characterisation:** it is the Malfoy method of protecting someone — **tell them nothing** — which is precisely what she does to Harry all through B6, and **it is what damns them both.** Nobody ever points at it.
+- **B5 inherits the constraint:** Lucius must be at the Manor over Christmas 1995 in visible disrepair, and **she must be home to see it.** The dates hold — Voldemort has been back since June 1995, and Lucius is not in Azkaban until June 1996.
+- **She mentions it to Harry on her return**, in passing, undecoded. That is how it reaches him.
+
 ### Q-178 · B2's theme and logline (DIV-142, DIV-146)
 
 **Deferred on purpose** *(author)*: **not yet.** *"Birth is a debt, not a credit"* — Claude's offer — is neither accepted nor struck, and waits until there is more meat. **This is all bones for now.**
@@ -1168,6 +1187,12 @@ How much of canon's shape survives, and exactly what Snape carries away, are par
 
 With prophecy demoted to a reading, B5's engine changes: men die over a recording of one man's fear. Open — what the Hall is for, what the Unspeakables think they have, how much of the Ministry's reverence survives, and how Harry hearing the thing lands when it is a reading rather than a sentence. Neighbours Q-004 (the Time Room).
 
+**Constraints B5's design inherits, so it does not collide with them** *(added 2026-12-08)*:
+
+- **The year has to end with a Harry who is unimpressed.** He does not invest in the prophecy and knows Voldemort does — **which rules out a version where the reading lands as a sentence.** Load-bearing from here to the forest, and the bible states it from three other directions already (DIV-022, DIV-048, and his anger being pinned to the chain rather than the content).
+- **If B5 ends with Dumbledore naming the eavesdropper**, the B6 Trelawney scene has nothing left to deliver (DIV-163).
+- **Lucius must be at the Manor over Christmas 1995 in visible disrepair, and she must be home to see it** (Q-177).
+
 ### Q-189 · Do the DA still sip before the tower? (DIV-158)
 
 Canon has them share a dose and the curses miss. Under DIV-158 that is not luck: they feel where the intent is coming from, in a room full of people who mean to kill them.
@@ -1185,6 +1210,24 @@ Settled that he is, where the power came from, and that **neither man will face 
   - ***Part-answered, 2026-12-08: he does not say it, in B6 or anywhere yet.*** What is going on in the Horcruxes chapter is ***for the greater good* surfacing again** *(author)* — the motto he built with Grindelwald — **which makes it a trait with a history rather than a tactic in one chapter.** What is settled is that **he wants Harry on the mission**, and B6 is him bringing that about: he gives the boy a frame in which love means being spent and **lets him supply the conclusion himself.** [albus-dumbledore](../characters/albus-dumbledore.md).
   - **What survives is a choice between two named branches**, parked by the author so the next session argues between options instead of starting cold: **(a) canon's gamble** — *I guessed, but my guesses have usually been good*, **and in ours it would have failed**; or **(b) a man who decided to spend a child.** **B6 needs neither**, because he says nothing either way in that chair, and **the chapter is written so that both futures stay available** — which is the strongest argument for leaving the scene exactly as it is.
   - **And the manipulation is legible as manipulation in retrospect, not endorsed**, because the love-and-sacrifice frame is setup for **the thing Harry eventually refuses** (DIV-022).
+
+### Q-192 · Katie, Hermione, or something else (DIV-163)
+
+**Recorded as a possibility and not solved** *(author, 2026-12-08: the Hermione-or-Katie thing does not need to be solved now at all, just recorded)*.
+
+Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, and Ron, his best friend.** Ours keeps the structure; what is open is whether the stranger should be somebody Harry cares about.
+
+**The author's framing:** *Hermione is tempting, but Katie is out for a very long time and we cannot spend Hermione for most of the book.*
+
+**Three candidates, unranked:**
+
+- **Nerf the necklace** so its victim is hurt rather than removed for months.
+- **Add a third attempt.** *Against:* canon already gives Harry a stranger and his best friend; **the mead is the friend-hit**, and three failed murders in one year dilutes rather than compounds.
+- **Replace the necklace.** *If anything is replaced, this is the candidate* — her methods are **brewed and remote** ([imperius](../problems/imperius.md)), and **a bought trinket is the odd one out in her own file.**
+
+**A cheaper Hermione, if she is wanted at all:** one who works something out and is dismissed, or who is nearly hit rather than hit. **No months in a bed.**
+
+*Opened 2026-12-08 out of H-42 of the B6 "Horcruxes" review.*
 
 ### Q-191 · How Dumbledore knows Slughorn's memory is incomplete (DIV-162)
 

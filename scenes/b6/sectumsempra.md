@@ -1,7 +1,7 @@
 ---
 status: draft
 book: 6
-placement: Spring 1997, at night, in front of the Mirror of Erised, in a secluded part of the castle
+placement: Easter Sunday, 30 March 1997, at night, in front of the Mirror of Erised, in a secluded part of the castle — the last of a week of her visits to it
 pov:
 characters: [harry-potter, dracaena-malfoy, severus-snape, kreacher, poppy-pomfrey]
 threads: [harry-dracaena, sleeping-beauty, duelling-club]
@@ -31,7 +31,7 @@ Snape is keeping Dracaena out of the spotlight. An inquiry into a Death Eater's 
 
 - **Pomfrey.** After the Obliviation, Snape tells her Dark magic is still at work, so her dressings are never to be changed without him present. That covers him, and keeps the Mark on her left arm out of sight.
 - **Crabbe and Goyle.** Before leaving for the site of the duel, he summons them to the Hospital Wing as muscle to guard her. The first aid takes long enough for them to get in place. They don't know what happened. That first day, when Snape brings her in, Harry follows and tries to force his way past them, and gets violent.
-- **Harry.** Forbidden to come near her, on pain of death. Snape guards her door himself ([after-sectumsempra](after-sectumsempra.md)).
+- **Harry.** Forbidden to come near her, on pain of death. **Crabbe and Goyle hold the door** — Snape has his own business and will not play nanny for a fortnight — **and on day four they slip** ([after-sectumsempra](after-sectumsempra.md), Q-057).
 - **Detention.** Snape gives Harry detention. Officially it's for screaming at Snape and for getting violent with Crabbe and Goyle when they bar his way; they get off scot-free, having acted in self-defence. The details are open (Q-057).
 - **The official story** *(settled)*. An old enchanted mirror in a disused room shattered on her. It explains the slashes, the Dark magic and the place, and the evidence is really there. It's an accident with no culprit, so there's nothing for the Aurors to chase. Unspoken irony: it blames the dream, not Harry.
 - **What holds it up** *(settled)*. Pomfrey remembers Snape bringing her in. Snape found her on his night patrol. Dracaena tells the same story, since any spotlight threatens her mission. Dumbledore backs it: it's his Mirror, and he knows the truth.
@@ -48,7 +48,7 @@ The scene itself. It will be hard, and that's the point.
 
 **What it does for her is the larger half: it exonerates her completely and damns him completely.** She drew, she meant it, and she could not do it — **to him, in the middle of a fight she started, Marked, with the Cabinet unfinished and the tower still ahead of her.** It is **the last proof in the book that she is still in there**, and it is proof Harry gets three weeks too late. It is also what earns *"so you hate me this much...?"* the right to be asked.
 
-**Her visits** *(settled)*. She has visited the Mirror regularly since she found it, at night, on her way back from the Room of Requirement. She found it wandering the castle, thinking of ways to complete her mission and lamenting her lack of progress.
+**Her visits** *(settled)*. She has visited the Mirror regularly since she found it, at night, on her way back from the Room of Requirement. She found it wandering the castle, thinking of ways to complete her mission and lamenting her lack of progress. **This is the end of a week of them, over the Easter holidays** — and the holidays are the cover: with no lessons, nothing forces the two of them into the same room and nothing forces Harry to perform normality, and **a half-empty castle is what DIV-043's official story needs in order to survive contact with the school.**
 
 **The Mirror breaks** *(settled)*. A powerful symbol, and hopeful in a twisted way: the vision is gone, so if you want it now you have to work for it in the real world. Never spell it out: show it broken, and let readers work it out.
 

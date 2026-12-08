@@ -36,7 +36,7 @@ status: open
 | 2 | H-47, H-48, H-12, H-13, H-14, H-15, H-16, H-17 | **folded** 2026-12-08 |
 | 3 | H-20, H-21, H-22, H-23 | **folded** 2026-12-08 |
 | 4 | H-24 to H-34, **plus H-39** (its DIV-129 bullet was open in the same edit) | **folded** 2026-12-08 |
-| 5 | H-08, H-09, H-35 to H-38, H-40, H-42 | pending |
+| 5 | H-08, H-09, H-35 to H-38, H-40, H-42 | **folded** 2026-12-08 |
 | 6 | H-07, H-18, H-19, H-44, H-45, H-46 | pending |
 | 7 | H-01, H-02, H-03, H-04, H-05, H-06, H-10, H-11, H-41 | pending |
 
@@ -74,12 +74,12 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-05 | The monstrous body: Horcruxes, or the transformations (DIV-159) | 🔒 settled | **closed** |
 | H-06 | Rule 6: the Sirius/Pettigrew near-quote | 🔴 error | **closed** |
 | H-07 | DIV-022: "a faint hope" vs. "his own plan" | 🔒 settled | **closed** |
-| H-08 | Sectumsempra moved earlier: the B6 running order | 🟠 ripple | **closed** |
-| H-09 | The prophecy's absence, and what B5 left behind | 🟠 dependency | **closed** |
+| H-08 | Sectumsempra moved earlier: the B6 running order | 🟠 ripple | **folded** 2026-12-08 |
+| H-09 | The prophecy's absence, and what B5 left behind | 🟠 dependency | **folded** 2026-12-08 |
 | H-10 | The ring, and the demoted Hallows | 🟠 contradiction | **closed** |
 | H-11 | Harry nearly tells Dumbledore the breeding remark (Q-183) | 🟠 contradiction | **closed** |
 | **Spawned here** | | | |
-| H-42 | What Harry knows about her mission, and what he does with it | design | **closed** · part deferred |
+| H-42 | What Harry knows about her mission, and what he does with it | design | **folded** 2026-12-08 |
 | H-43 | Rosmerta's control, and what it does to her | → problem | **folded** 2026-12-08 |
 | H-44 | What Dumbledore actually got out of the B2 debrief (from H-03) | design | **closed** |
 | H-45 | Who knows Harry has a plan (from H-07) | design | **closed** · part deferred |
@@ -115,12 +115,12 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-33 | Harry's B6 perceptiveness → `harry-potter.md` | design | **folded** 2026-12-08 |
 | **Loose ends and chores** | | | |
 | H-34 | No scene file; the sketch's front matter is empty | chore | **folded** 2026-12-08 |
-| H-35 | Q-057: detention and a boy wandering the castle at night | 🟡 loose end | **closed** |
-| H-36 | Where the Quidditch Cup lands in the new order | 🟡 loose end | **closed** |
-| H-37 | Q-177: the sketch dates when Voldemort learned | chore | **closed** |
-| H-38 | Her mission after Sectumsempra: does the Cabinet still get built | 🟡 gap | **closed** |
+| H-35 | Q-057: detention and a boy wandering the castle at night | 🟡 loose end | **folded** 2026-12-08 |
+| H-36 | Where the Quidditch Cup lands in the new order | 🟡 loose end | **folded** 2026-12-08 |
+| H-37 | Q-177: the sketch dates when Voldemort learned | chore | **folded** 2026-12-08 |
+| H-38 | Her mission after Sectumsempra: does the Cabinet still get built | 🟡 gap | **folded** 2026-12-08 |
 | H-39 | The tackle and the mangled shoulder | 🟡 nit | **folded** 2026-12-08 |
-| H-40 | Ron and Hermione are not in this book's week | 🟡 gap | **closed** |
+| H-40 | Ron and Hermione are not in this book's week | 🟡 gap | **folded** 2026-12-08 |
 | **Verified, logged so nobody re-checks** | | | |
 | H-41 | The arithmetic, the dates and the canon beats | verified | closed |
 
@@ -226,48 +226,6 @@ So **DIV-022's *"faint hope … with that glimmer he marches to his death"* is t
 - **Q-176** is the mechanism's home and already points this way, written a month ago from the other end: *the parasite rule is the hypothesis; the basilisk is the specimen.* It gets the statement appended so the convergence is on the record.
 - **Who he tells is H-45**, spawned below.
 
-### H-08 · Sectumsempra moved earlier: the B6 running order — **closed**
-
-**Closed by the author, 2026-12-07: Easter Sunday it is, and the leash goes.**
-
-**The date.** Sectumsempra falls on **Easter Sunday, 30 March 1997**, at the end of a week in which she has been going to the Mirror at night. The holidays are the cover: with no lessons, nothing forces the two of them into the same room, nothing forces Harry to perform normality, and a half-empty castle is what DIV-043's official story needs in order to survive contact with the school. Four days later is **Thursday 3 April** ([after-sectumsempra](../../scenes/b6/after-sectumsempra.md)). Aragog's funeral and the Felix night stay on canon's **Monday 21 April**, three weeks later — long enough for Harry to have stewed, short enough that the wound is fresh for the cabin, Slughorn and Dumbledore.
-
-*Arithmetic checked, and logged with H-41 so nobody re-derives it:* Easter Sunday 1997 was 30 March; 30 March + 4 days is Thursday 3 April; 21 April 1997 was a Monday; and if the holidays end on Sunday 6 April the funeral falls a fortnight after term resumes.
-
-**The leash is struck, and it was never taken.** *(Author:)* **it was Claude's proposal sitting in Q-057's options list, and every evening is far too much even for Snape — he has his own things to do, he cannot play nanny to Harry for the rest of the year.** What Snape gets is **the detention**, which is what burying the whole event affords him. **The sustained guard on Dracaena is taken up by Crabbe and Goyle, and they eventually slip.**
-
-**That costs nothing and it fixes the one real collision the move created.** [after-sectumsempra](../../scenes/b6/after-sectumsempra.md) beat 1 already has the pair summoned by Snape at the door on day one, and already has Harry waiting for *"Snape's guard to slip"* — so this is the beat as written with its one implausible part removed. **And it frees the Felix night**, which under the leash would have fallen inside a nightly detention on the single evening Harry has to be out of the castle, at Hagrid's, and roaming until two in the morning. The same stroke answers **H-35**, and the cave with it.
-
-**One word is loosened rather than decided.** Q-057 and the outline both say Harry is ***banned*** from Quidditch, which presumes an authority doing the banning — the mechanism we have just agreed not to pick. Both become **he does not play the final**, and how is open. *(Author:)* **as far as we are concerned the facts are that Harry does not care about Quidditch and that Harry will not play the final. How exactly the second happens is not our concern as of now.**
-
-**The mechanism is deliberately not recorded.** The candidates aired — detentions covering Saturdays only, a ban on practice, Harry resigning, the team pushing him to it — go into Q-057's options list, unranked and unchosen, because the question underneath them is **what Snape does to punish Harry**, not what happens to the Cup: Saturdays alone are light for what actually transpired. *(Author:)* **the more we think about it, the more this should get its own session.** They stay out of every other file on purpose: a weak idea written into a bible file acquires status by sitting there, which is the thing H-01 has just finished undoing.
-
-**That session inherits one constraint**, which is what this item bought: **whatever the punishment turns out to be, it must not put Harry under supervision on the night of the funeral or the night of the cave.**
-
-**One ripple to carry.** The Prince's book still goes to the Room of Requirement straight after Sectumsempra (Q-057), so **Harry's sighting of the diadem moves to the end of March** rather than May — and the Room is free, because she is in the Hospital Wing. Where the Quidditch Cup lands is **H-36**; what the move does for her mission is **H-38**.
-
-**Struck, so it is not re-proposed:** the B5 Easter anniversary behind her Mirror visits. *(Author:)* **we don't need it, it might come up organically when writing, and nothing rests on it. We don't record it.** The Mirror still shows her the Yule Ball (DIV-032).
-
-**Needs touching:**
-- **[continuity/open-questions.md](../../continuity/open-questions.md), Q-057** — strike the *leash* option. Record the guard: Snape posts Crabbe and Goyle, and Harry gets in on day four when they slip. Change *"Harry is banned, one way or another"* to *he does not play the final; how is open.* Add to the still-open list that Saturdays-only is light for what happened, so what Snape actually does is the live question, with the aired candidates listed unranked — plus the constraint that no version may supervise Harry on the funeral night or the cave night.
-- **[books/b6/outline.md](../../books/b6/outline.md)** — the Sectumsempra beat takes its date (Easter Sunday); *"banned from Quidditch, one way or another"* becomes *does not play the final*; the decided beats go into the new order, with the Felix night and this chapter after *four days later*.
-- **[continuity/timeline.md](../../continuity/timeline.md)** — the B6 spring: 30 March, 3 April, 21 April.
-- **[scenes/b6/sectumsempra.md](../../scenes/b6/sectumsempra.md)** — placement: Easter Sunday night, the last of a week of her visits to the Mirror.
-- **[scenes/b6/after-sectumsempra.md](../../scenes/b6/after-sectumsempra.md)** — placement 3 April; beat 1 amended so the four-day guard is Crabbe and Goyle rather than Snape, and it is they who slip.
-- **No file records the Quidditch mechanism.**
-
-### H-09 · The prophecy's absence, and what B5 left behind — **closed**
-
-**Closed by the author, 2026-12-07: B5 is not outlined now, and it does not need to be.** *(Author:)* **I have ideas, but none of them impact what happens in this scene or in B6 in general, and I wrote it that way on purpose. We don't need to rush anything — it's what has burned us before. We only need to know that Harry himself does not put much stock in it, but is aware that Voldemort does.**
-
-**That is a decision about Harry rather than a deferral, and it is consistent rather than merely cheap.** It is the position the bible already states three times from other directions: H-02 puts his anger on the chain — Snape carried it, Voldemort acted on it — rather than on the prophecy's content; DIV-022 as amended by H-07 gives him his own plan instead of a destiny; DIV-048 sends him back for the girl and not for the job. **A Harry who invested in the prophecy would contradict all three.**
-
-**The other half has to stay intact for this to be safe.** The chapter's only prophecy content is Dumbledore describing **what Voldemort believed** — that he could not resist making his last Horcrux out of the death of his prophesied enemy. The plot runs on Voldemort's conviction, so **nothing depends on Harry's**, which is what lets Harry be unimpressed without the chapter losing its engine. Protect it: it is DIV-157 working exactly as designed.
-
-**Needs touching:**
-- **[characters/harry-potter.md](../../characters/harry-potter.md)** — one line: from the end of B5 he does not invest in the prophecy, and he knows Voldemort does. Load-bearing from B5 to the forest.
-- **[continuity/open-questions.md](../../continuity/open-questions.md), Q-187** — append the constraint, so B5's design inherits it instead of colliding with it: whatever the Hall turns out to be for, the year has to end with a Harry who is unimpressed, which rules out a version where the reading lands as a sentence. Same treatment H-37 gives Q-177.
-
 ### H-10 · The ring, and the demoted Hallows — **closed**
 
 **Closed by the author, 2026-12-07: the Stone is there on purpose, and the sketch needs no fix.** *(Author:)* **demoting that plotline doesn't mean the artefacts don't exist. The Hallows are Dumbledore's, and important characterisation for him.**
@@ -316,63 +274,6 @@ In this chapter Harry gets most of the way there — *"And how he wanted to use 
 ---
 
 ## Spawned here
-
-### H-42 · What Harry knows about her mission, and what he does with it — **closed; the beat placement deferred**
-
-**What H-01 turned into, and the larger of the two.** It is the spine of B6's year and the bible has almost none of it.
-
-**Closed by the author, 2026-12-08: the throughline is already right, and the item is a record rather than a design session.**
-
-*(Author:)* **I think this can actually be closed already. The throughline is that Harry knows *something* is up, but has no specifics. He works out it's a murder plot, but he still can't do anything about it. I don't think we need to add anything. The Hermione-or-Katie thing does not need to be solved now at all, just recorded as a possibility.**
-
-**Scoped down, 2026-12-08** *(author: scope creep — this has very little to do with the chapter)*. The item was folding a whole year into six files, four of those edits into `books/b6/outline.md`. **What it folds now is the arc; placing the beats is the B6 outline session's job and is handed on at the end of this file.** Nothing decided below is dropped.
-
-**The throughline, in one line, and it is what the fold has to carry:** *he knows something is up and never gets a specific; he gets as far as a murder plot and no further; and there is nothing he can do with it.*
-
-**He has a real case, and it is behaviour with no content:**
-
-- **The Map.** `setting/hogwarts.md` already carries the beat — he misses her on the Map, assumes the Malfoy room, lets himself in, finds it cold and dusty with his scarf still on the stand. The file records the **grief** and not the **deduction**, and the deduction is the better half: *neither room is on the Map, so an empty Malfoy room means she is in the other one.* **A clue with a false lead inside it**, which is more than canon ever gives him.
-- **The body.** She will not let him touch her from the start of term, and recoils whenever the left forearm is in play (DIV-043, [sleeping-beauty](../../threads/sleeping-beauty.md)).
-- **The guard.** Crabbe and Goyle on the corridor, Polyjuiced as little girls. **Free, and kept** — in ours it works *because* the Room is off the Map while the corridor is not.
-- **The poisoning**, which he puts on her.
-
-**What he never gets is confirmation, by design.** Canon's *Seer Overheard* hands him Snape at the keyhole **and** someone whooping with joy inside the Room. **Ours keeps the first and kills the second** — *our Dracaena would not gloat, ever; she hates what she is doing* (author). Trelawney is still thrown out of the Room, and nothing more; getting an intruder out fast and silent is what someone terrified of being caught does, and the gloating was always Malfoy-the-boy's. **So the tower is a genuine ambush**, and he walks to Hogsmeade with no clock on it. **And her spilling the beans is to the reader, not to Harry:** [after-sectumsempra](../../scenes/b6/after-sectumsempra.md)'s *Must keep* — *"'Mark me, too.' The reader catches it; Harry doesn't"* — stands, and reveals.md agrees.
-
-**And he takes it to no adult, all year** *(author)*. **This is the find.**
-
-- **It is rung two of DIV-047.** In B4 he kept Lucius's name from Fudge, and Dumbledore welcomed it (DIV-046). In B6 he holds a case against Lucius's daughter and takes it to nobody, for the same reason: handing it over means losing her. **The same act, four years older, with a corpse at the end of it.**
-- **It costs nothing in plot and everything in guilt.** Snape and Dumbledore already know all of it, so his silence changes not one event — but Harry cannot know that, and after the tower he will believe it changed everything. **Guilt without causation**, which is already this book's register (Cedric, Sirius).
-- **It deletes canon's nagging thread** and puts in its place a boy sitting on evidence. Better, and much worse.
-
-**The hinge, and it is why the two halves are one decision: Harry's case is a rescue file, not a prosecution file.** Canon's Harry wants Malfoy caught. Ours concluded early that she is coerced and wants her out. **Handing a rescue file to Dumbledore turns it into a prosecution**, so he hands it to nobody.
-
-**The year's engine** *(author, 2026-12-07)*. **Harry spends most of the book chasing her**, on one conviction: *if I can work out what she is doing, I can save her.* **Save** is the operative word — he can see her coming apart. Nothing he tries works. He confides in Ron and Hermione, who shut him down as in canon and **may even be glad the two of them are over**, which is friction between the three of them. The case he builds is what walks him into Sectumsempra.
-
-- **What the bible already holds for it:** the hollow weeks, quitting Quidditch, the drive gone (DIV-011, DIV-015); **Ron venting to Pansy about Harry, *obsessed with Dracaena all year*, is already the B6 row of [ron-pansy](../../threads/ron-pansy.md)**, so the friction is its cause and that row becomes a payoff rather than an addition; and the disapproval has history — the Order finds out and is appalled in B5, Sirius takes her side, and the three of them parted on a rift in B4 (DIV-063). **She can no longer cast a Patronus** (DIV-027) is the cruellest page in his file and is already on the books.
-- **Every door she is offered, she shuts** — Quidditch, the Duelling Club, Slughorn, the Felix (DIV-066, DIV-067, [the-breakup](../../scenes/b6/the-breakup.md), and *"Dracaena does not chase the prize"* in the outline). **Naming the pattern is the gain.** *(Author: Slughorn tries and she refuses.)* The one time she is through a door is **canon's exactly**: sneaking to the Room, snagged by Filch, and Slughorn *"saves"* her — **which is rung one of DIV-023.** The man who shields her in the finale first shields her from the caretaker. Free, and **never point at it**.
-- **The Slughorn party.** Canon: Filch hauls Draco in, and Harry under the Cloak later overhears Snape with him in a side room. Ours: Harry tries to reach her, **she screams at him to let her be and storms out**, and the room reads a bad break-up — everyone except the two of them. **It chains better than canon:** her storming out is what gives Harry a reason to follow her into the corridor, so the Snape conversation he overhears is **motivated** instead of stumbled into. Keep that order.
-- **Harry makes it worse through little fault of his own.** Protect that register: not clumsy, not stupid — standing in front of something he cannot see. A later session will want him to blunder.
-- **And the rebuttal of the whole project is already written:** *"Princes are supposed to save their princesses. Why couldn't he let her have her sweet dream?"* ([after-sectumsempra](../../scenes/b6/after-sectumsempra.md)). **The year is Harry trying to save her; the Hospital Wing is her telling him the attempt was the violation.** That makes B6's shape inevitable rather than episodic. **Nobody should ever spell it out.**
-- **The one calibration risk, and it is the book's.** A year of building a case must not read as a year of hardening hostility, or **Sectumsempra reads as intent** — which kills [sectumsempra.md](../../scenes/b6/sectumsempra.md)'s *"he casts it without knowing what it does"* and H-28's Crucio she cannot finish. What accumulates is **desperation and failure**, not suspicion curdling into enmity. The duel starts because she attacks him; the spell comes out of a book.
-
-**Two flags, both disposed of.**
-
-1. **What Harry decides the target is — a recommendation, and it rides the entry in one clause.** **Rule 1 hands us a specific by default**, because canon's Harry concludes that the necklace and the mead were both meant for Dumbledore. **If ours reaches that conclusion the silence changes character:** it stops being a rescue file and becomes a boy who believes the headmaster is being hunted and tells nobody. **The design already prevents it** — canon's Harry fixes on Dumbledore because he keeps carrying his suspicions **to Dumbledore** and is never denied, and **we cut those conversations** (H-01). What is left is two attempts that hit the wrong people, which points at *somebody in this castle* and no further. **Claude's recommendation: the target stays unfixed in his head.** He works out that she is an instrument and that someone is meant to die; **he never works out who.** The ignorance is what keeps the silence defensible — **self-sealing**, and sturdier than canon, which needs three adults to ignore him in sequence. *(If the author would rather he knows, it works, but the tower stops being an ambush and* guilt without causation *becomes guilt with some.)*
-2. **Whether he sees that she can no longer cast a Patronus (DIV-027) — answered, and the flag goes.** *(Author, 2026-12-08:)* **Harry does not know she can't cast a Patronus anymore, there are no occasions for it and it's not worth keeping anything open for it.** The reason is the year rather than a choice: **B6 gives nobody an occasion to cast one** — no DA, no Dementors at the castle, no lesson that calls for it. So it stays a fact about her state and does not become a beat, his case stays *behaviour with no content*, and **nothing is left open for it.**
-
-**Needs touching:**
-- **A new `DIV-###`, home [threads/harry-dracaena.md](../../threads/harry-dracaena.md)** — all of the above as the thread's B6 arc: the throughline, the case, the no-confirmation design, the silence as rung two of DIV-047, the rescue-file hinge, the shut doors, the party chain and the calibration note. **It is a year-long arc between the two of them, not a trait of his**, and a thread file holds beats, so this is its home — and the outline reads it off here later rather than storing a second copy (rule 3).
-- **[characters/harry-potter.md](../../characters/harry-potter.md)** — the one-line summary and a link.
-- **[continuity/reveals.md](../../continuity/reveals.md)** — a row: *her mission, and that it is nearly done*. **Harry: never before the tower** — a case, never a confirmation. Snape and Dumbledore: throughout. Reader: open.
-- **[setting/hogwarts.md](../../setting/hogwarts.md)** — the Map beat gains **the deduction**; it currently records only the grief.
-- **[threads/ron-pansy.md](../../threads/ron-pansy.md)** — one clause: the B6 row is a payoff of this rather than an addition.
-- **A new `Q-###`: Katie, Hermione, or something else.** **Recorded as a possibility and not solved**, per the author: *Hermione is tempting, but Katie is out for a very long time and we cannot spend Hermione for most of the book.* The three candidates unranked — **nerf the necklace, add a third attempt, replace the necklace** — with the arguments. *Against a third:* canon already gives Harry two victims, a stranger and his best friend; **the mead is the friend-hit**, and three failed murders in one year dilutes rather than compounds. *If anything is replaced, the necklace is the candidate*, because her methods are brewed and remote (H-43) and **a bought trinket is the odd one out in her own file**. *A cheaper Hermione:* one who works something out and is dismissed, or who is nearly hit rather than hit. No months in a bed.
-- **Q-187** — one line: if B5 ends with Dumbledore naming the eavesdropper, the Trelawney scene has nothing left to deliver.
-- **H-38** inherits the lot.
-
-**Deferred to the B6 outline session:** placing any of it in [books/b6/outline.md](../../books/b6/outline.md) — the chase, the shut doors, the Slughorn-party chain, and **the Trelawney scene, which is not among the decided beats and needs to be.** The beats are decided and live in the thread; what is open is where they fall.
-
-*Touches:* DIV-011, DIV-015, DIV-023, DIV-027, DIV-043, DIV-046, DIV-047, DIV-063, DIV-066, DIV-067 · Q-187 · H-01, H-38, H-40, H-43.
 
 ### H-44 · What Dumbledore actually got out of the B2 debrief — **closed**
 
@@ -511,87 +412,6 @@ Small, mechanical, and worth one line somewhere. Canon's Harry drives the sword 
 ---
 
 
-## Loose ends and chores
-
-### H-35 · Q-057: detention and a boy wandering the castle at night — **closed**
-
-**Closed by the author, 2026-12-08: not a real problem.** *(Author:)* **the Felix will handle it as does canon.**
-
-**And under our mechanism it is better than canon's answer rather than equal to it.** DIV-158 has the potion read **the intentions of the people and creatures around you**, and everything between Harry and the grounds that night is a person who means to stop him: a caretaker, a portrait, a Head of House with a grudge and a timetable. **This is the potion's best case, not a dispensation** — canon's Harry is lucky, ours is routed around people by an instrument that reads exactly those. He has the Cloak besides.
-
-**It also bounds H-08's constraint instead of leaving it absolute.** The potion is blind to anything nobody intends — a locked door, a ward, a charm set years ago. So:
-
-- **The Felix night can take as much supervision as Q-057 wants**, because people are the one thing a reading handles.
-- **What it cannot route around is a warded confinement**, and that is the only version of the punishment that would break the night.
-- **The cave night keeps H-08's constraint unchanged**, because Harry is not under the potion for that one.
-
-**Needs touching:**
-- **[continuity/open-questions.md](../../continuity/open-questions.md), Q-057** — the constraint as narrowed: the Felix night survives supervision by people and dies to a ward; the cave night keeps the original. Replaces the blanket version logged with H-08.
-- **DIV-158** — optional, one clause: B6 is where *superb in a room full of people* is demonstrated.
-
-### H-36 · Where the Quidditch Cup lands in the new order — **closed**
-
-**Closed by the author, 2026-12-07: the final does not move.** *(Author:)* **there's no point in moving it, it would be months. It remains far away, and it further reinforces just how little school games matter now.**
-
-With Sectumsempra on 30 March and the final left in canon's slot, **the Cup now lands after this chapter** rather than between Sectumsempra and the Felix night, which is where Claude leaned. What that costs is the hollow-triumph-in-the-worst-week rhyme with her hollow Cup in B5 (DIV-067). What it buys is better: **Harry shrugging at a Cup final after Dumbledore has handed him the war does not read as heartbreak, it reads as a boy who has already left school behind** — which is where B7 needs him. The friction with the team comes free: *(author:)* **someone else will make him realise he's going to miss it, later down the line, and he'll say he doesn't care.**
-
-**Needs touching:**
-- **[books/b6/outline.md](../../books/b6/outline.md)** — the Cup beat moves after this chapter in the decided-beats order, and carries the note that its job is now the distance rather than the timing.
-- *Covered by H-08:* the *banned* → *does not play* change, and the mechanism staying unrecorded.
-
-### H-37 · Q-177: the sketch dates when Voldemort learned — **closed**
-
-**Closed by the author, 2026-12-08: the line is a plant, not a date-stamp, and it is doing three jobs.**
-
-*(Author:)* **It was the most natural place *for Dracaena* (and thus Harry) to know that something happened to Lucius as a result of Voldemort's fury, which in canon exists only in this chapter and nowhere else. Our Lucius being an actual character needs a bit more on the page. Lucius of course won't tell her "dear, the Dark Lord tortured me because I lost his diary", he'll be evasive to protect her.**
-
-- **It gives canon's throwaway a witness and a cost.** Canon reports the fury in one sentence, in this chapter, and never shows it. **Ours has a girl noticing her father looks ill over the holidays**, and the reader joining it up fifteen months later.
-- **It gives Lucius a beat he needs.** He is in the files as decisions and errands; this is the one place the reader sees **what belonging to Voldemort actually does to him**, and it arrives second-hand, through his daughter, which is how a proud man's damage ought to be shown.
-- **And the evasion is the characterisation.** He does not tell her why. *Not in the best of shape* is the whole of what she gets, and she does not press. **It is the Malfoy method of protecting someone: tell them nothing** — which is precisely what she does to Harry all through B6, and it is what damns them both. **Nobody ever points at it.**
-
-**The dates hold and are logged** (H-41): she sees him over the Christmas holidays of 1995–96, mentions it to Harry on her return, Voldemort has been back since June 1995, and Lucius is not in Azkaban until June 1996.
-
-**B5 inherits a constraint**, the same treatment H-09 gave Q-187: **Lucius must be at the Manor over Christmas 1995 in visible disrepair, and she must be home to see it.**
-
-**Needs touching:**
-- **[continuity/open-questions.md](../../continuity/open-questions.md), Q-177** — the date is fixed (winter 1995–96) and the beat is **wanted** rather than merely compatible; B5's design inherits it.
-- **[characters/lucius-malfoy.md](../../characters/lucius-malfoy.md)** — the B5 arc row, and a line under *His daughter*: he protects her by telling her nothing, and the one time it shows is a Christmas he cannot hide.
-- **[characters/dracaena-malfoy.md](../../characters/dracaena-malfoy.md)** — she carries it, undecoded, and later does the same thing to Harry.
-- **[continuity/reveals.md](../../continuity/reveals.md)** — a row: *Voldemort punished Lucius over the diary*. Dracaena: the state, never the cause, from Christmas 1995. Harry: the state, from her, early 1996; the cause, this chapter, by assembling it himself. Reader: this chapter.
-- **The chapter's scene file (H-34)** — the beat, as an instance of H-33.
-
-### H-38 · Her mission after Sectumsempra — **closed**
-
-**Closed by the author, 2026-12-07: the Cabinet still gets finished, and she finishes it.** *(Author:)* **she still completes the Cabinet, working tirelessly while still wounded and recovering. She might even get out of the infirmary on her own, and Snape can't very well stop her.**
-
-**No stretch of time is pinned, and none is needed.** *(Claude's version of this gain leaned on a month of convalescence; that was an extrapolation and is withdrawn — nothing in the bible fixes her recovery.)* The gain does not depend on it: **the injury becomes a cost to the mission rather than a pause in it.** She works wounded, and Snape cannot keep her in a bed without explaining to somebody why she is in it.
-
-**She carries it to the Tower, once.** *(Author:)* **shortness of breath, which works better than coughs and reinforces the lasting damage. It's gone by B7 — Snape did a smashing job.** It is not a new device: [after-sectumsempra](../../scenes/b6/after-sectumsempra.md) beat 2 already has her struggling to breathe with the curse still fighting the potions, and beat 4 is a coughing fit, so **breath is already the wound's register** and the Tower is a callback to an established symptom.
-
-**Dosage is the only risk.** One instance, at the moment she has to commit, is a payoff; tracked through the scene it becomes an illness subplot competing with what she is actually doing. Breath over cough also because **a cough is a noise she cannot afford up there.** And if Harry is on the Tower under the Cloak as in canon, he hears it and knows exactly what he is hearing — Sectumsempra cashed at the one moment he can do nothing about it.
-
-**Needs touching:**
-- **[characters/dracaena-malfoy.md](../../characters/dracaena-malfoy.md)** — she finishes the Cabinet wounded and discharges herself; the shortness of breath is a B6 tell only, and is gone by B7.
-- **[books/b6/outline.md](../../books/b6/outline.md)** — a beat for the Cabinet being finished from a sickbed.
-- **The Tower scene** — does not exist yet. The single breath beat goes in when it is written; noted here so it is not lost.
-
-### H-40 · Ron and Hermione are not in this book's week — **closed**
-
-**Closed by the author, 2026-12-08: no longer a problem, and the item rested on Claude's arithmetic error.** *(Author:)* **they already know, the aftermath scene happened weeks ago. Otherwise it also contradicts Hermione egging him to use the Felix for this.**
-
-**The dates settle it.** Q-057's four days are the first week of April; the Felix night is **21 April** (H-08). **Three weeks apart.** The zombie in the common room, and him telling them, are long done — and canon's Hermione is pushing him to spend the potion on Slughorn's memory, which is impossible if he is not speaking to anybody.
-
-**So the chapter's isolation is a different thing from the one this item assumed, and the difference is worth keeping.** It is not *nobody to tell*. **It is nobody who can do anything.** They know everything and they shut him down all year (H-42), and at two in the morning he leaves the office carrying something he has been handed by the one adult who could help and must not repeat. **The loneliness at the end of this chapter is Dumbledore's doing, not his friends' absence.**
-
-**And it unblocks H-31's gift:** Hermione is in the week, so *what could be more important than that?* is available, with its answer sitting unsaid in Harry's head.
-
-**Needs touching:**
-- **[continuity/open-questions.md](../../continuity/open-questions.md), Q-057** — anchor *"He tells them eventually"* to the first days of April, so no later session floats it towards the Felix night.
-- **H-31** — the constraint is lifted; noted there.
-- **[books/b6/outline.md](../../books/b6/outline.md)** — the friends are back in play well before the Felix night.
-
----
-
 ## Verified, logged so nobody re-checks
 
 ### H-41 · The arithmetic, the dates and the canon beats — **closed**
@@ -615,14 +435,12 @@ All checked against the ledger and canon; all correct. Logged so the next sessio
 
 **What this review is deliberately not doing.** Each line below is decided or parked work waiting for a session of its own; **none of it blocks the fold**, and none of it should be done inside it. Recorded here so the final pass can see the whole shape of what leaves this file.
 
-**1. The B6 outline session.** [books/b6/outline.md](../../books/b6/outline.md) is named by five separate items in this review, each handing it a different edit. **It is one job, not five**, and it inherits:
+**1. The B6 outline session — mostly discharged at wave 5, 2026-12-08.** The dates, the running order, the Cup's new position, the Cabinet beat and the friends' anchoring are **all in [books/b6/outline.md](../../books/b6/outline.md) now**, and the year's arc is in [threads/harry-dracaena.md](../../threads/harry-dracaena.md) as DIV-163. **What still belongs to that session:**
 
-- **H-42's year** — the chase, the shut doors, the Slughorn-party chain (her storming out is what motivates the overheard corridor), and **the Trelawney scene, which is not among the decided beats and needs to be.** The beats themselves live in [threads/harry-dracaena.md](../../threads/harry-dracaena.md); what is open is where they fall.
-- **H-08's running order** — Sectumsempra on Easter Sunday 30 March 1997, the aftermath on 3 April, Aragog's funeral and the Felix night on 21 April; *banned from Quidditch* → *does not play the final*.
-- **H-36** — the Cup final stays in canon's slot, so it now lands after this chapter, and its job is the distance rather than the timing.
-- **H-38** — a beat for the Cabinet being finished from a sickbed.
-- **H-40** — Ron and Hermione are back in play well before the Felix night.
-- **The constraint already parked in Q-057** *(H-08)*: whatever Snape's punishment turns out to be, it may not put Harry under supervision on the night of the funeral or the night of the cave. **What Snape actually does is its own session too**, per the author.
+- **Placing H-42's beats in the book's structure** — the chase, the shut doors, the Slughorn-party chain. The beats are decided and live in the thread; **where they fall is open**, and `books/b6/outline.md` has them as decided beats without positions.
+- **The Trelawney scene, which is still not among the decided beats and needs to be.** It carries Q-187's dependency: if B5 ends with Dumbledore naming the eavesdropper, it has nothing left to deliver.
+- **`books/b6/canon-delta.md` does not exist**, and per *Planning a book* it comes before the acts.
+- **What Snape's punishment actually is — its own session**, per the author. The candidates are parked unranked in Q-057 with the constraint attached: **no version may put Harry under supervision on the night of the cave.** *(The funeral night is now bounded rather than absolute — the Felix routes around people and dies only to a ward.)*
 
 **2. The B7 ending session.** **🔒 DIV-006 is the constant; everything else serves it.** It inherits:
 

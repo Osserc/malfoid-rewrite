@@ -132,6 +132,16 @@ Angrier and more willing to hurt people than the original, **and it is entirely 
 
 - **B5 is the apparent exception and is not one.** The dreams, the corridor, the snake, Arthur and the Atrium are **Voldemort pushing down the connection from outside**, deliberately, and what arrives is **identifiable as foreign** — which is the only reason there is anything to resist, or any point in being taught Occlumency. **B5's short fuse is his own:** Cedric, the isolation, a year of being called a liar.
 
+## He doesn't invest in the prophecy *(draft)* · DIV-157
+
+**From the end of B5 he does not put much stock in it, and he knows Voldemort does.** Load-bearing from B5 to the forest, and consistent with everything else: his anger goes to **the chain** — Snape carried it, Voldemort acted on it — rather than to the prophecy's content; DIV-022 gives him his own plan instead of a destiny; DIV-048 sends him back for the girl and not for the job. **A Harry who invested in it would contradict all three.**
+
+- **The plot does not need him to.** What the B6 Horcruxes chapter runs on is **what Voldemort believed** — that he could not resist making his last Horcrux out of the death of his prophesied enemy. **Voldemort's conviction is the engine, so nothing depends on Harry's**, which is exactly what lets Harry be unimpressed without the chapter losing anything.
+
+## B6: the case he never hands over *(draft)* · DIV-163
+
+He spends the year chasing her on one conviction — *if I can work out what she is doing, I can save her* — builds a real case out of behaviour with no content, **gets as far as a murder plot and no further, and takes it to no adult.** His file is a **rescue file**, and handing it over would make it a prosecution. **A correct file and the wrong conclusion.** Full entry: [harry-dracaena](../threads/harry-dracaena.md), DIV-163.
+
 ## He can think for himself *(draft)*
 
 **Ours has a brain** *(author)*: *I really, really want Harry to be less of a useless jock in our version. I love him dearly, but he's sloshed around by circumstances most of the time and hangs slack-jawed as people explain the plot to him.* **No Sherlock Holmes, but not a dummy either.**

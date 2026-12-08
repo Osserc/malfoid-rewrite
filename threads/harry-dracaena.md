@@ -109,6 +109,23 @@ Through the summer of 1995 she writes to him at Privet Drive. Hedwig is far too 
 
 Canon's isolation stands and gets worse. The people who claim to be protecting him tell him nothing; the one person treating him like a person is a Death Eater's daughter, and his friends aren't writing because they were told not to — on top of the rift they parted on (DIV-063). The Order finds out eventually and is appalled. Sirius takes her side.
 
+## B6: the case, and the silence *(draft)* · DIV-163
+
+**The spine of the year, and the home for it.** *He knows something is up and never gets a specific; he gets as far as a murder plot and no further; and there is nothing he can do with it.*
+
+- **The engine** *(author)*: **Harry spends most of the book chasing her**, on one conviction — *if I can work out what she is doing, I can save her.* **Save** is the operative word; he can see her coming apart. **Nothing he tries works**, and the case he builds is what walks him into Sectumsempra.
+- **The case is behaviour with no content.** The Map and its false lead — *neither room is on the Map, so an empty Malfoy room means she is in the other one* ([hogwarts](../setting/hogwarts.md)); the body, which will not be touched and recoils when the left forearm is in play; the guard on the corridor, Polyjuiced as little girls, which works **because** the Room is off the Map and the corridor is not; and the poisoning, which he puts on her.
+- **No confirmation, ever, by design.** Canon's keyhole stays and **the gloating goes** — *our Dracaena would not gloat, ever; she hates what she is doing* *(author)*. **So the tower is a genuine ambush.**
+- **He never works out who the target is.** An instrument, and somebody meant to die, and no further. **The ignorance is what keeps the silence defensible.**
+- **And he takes it to no adult, all year.** His case is **a rescue file, not a prosecution file** — handing it to Dumbledore would turn it into one — so he hands it to nobody. **Rung two of DIV-047**, four years after he kept Lucius's name from Fudge. **It changes not one event, and after the tower he will believe it changed everything.**
+- **Ron and Hermione shut him down**, and may even be glad the two of them are over. That friction is the cause of [ron-pansy](ron-pansy.md)'s B6 row.
+- **Every door she is offered, she shuts.** The one she goes through is Filch catching her and Slughorn "saving" her — **rung one of DIV-023, and never pointed at.**
+- **The Slughorn party:** she screams at him to let her be and storms out, the room reads a bad break-up, **and that is what motivates him into the corridor** where he overhears Snape. Keep the order.
+- **The calibration, which is the book's whole risk here:** what accumulates is **desperation and failure**, never suspicion curdling into enmity. **If the year reads as hardening hostility, Sectumsempra reads as intent and the scene dies** (DIV-096). And **he makes it worse through little fault of his own** — not clumsy, not stupid, just standing in front of something he cannot see.
+- **The rebuttal is already written, and nobody states it:** *Princes are supposed to save their princesses. Why couldn't he let her have her sweet dream?* ([after-sectumsempra](../scenes/b6/after-sectumsempra.md)). **The year is Harry trying to save her; the Hospital Wing is her telling him the attempt was the violation.**
+
+Full entry: DIV-163. **Where these beats fall in the book is the B6 outline session's job**, including the Trelawney scene, which is not yet among the decided beats.
+
 ## Velvet gloves · DIV-054
 
 *(settled)* After the Manor, Harry isn't over Sectumsempra. He's afraid of hurting her, and handles her with velvet gloves: it shows in how gently he Apparates her ([apparate-dancing](../scenes/b7/apparate-dancing.md)).

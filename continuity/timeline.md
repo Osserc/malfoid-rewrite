@@ -160,10 +160,14 @@ _Marauders era, the first war. Not yet worked out._
 - **1996-09**: First Potions lesson with Slughorn. Harry smells her perfume in the Amortentia, and she doesn't bother to name it. Harry beats her at the Draught of Living Death using the Prince's notes. She and Hermione both notice his tricks resemble her technique. DIV-011, DIV-045, Q-042
 - **Late 1996-09** (tentative): Flitwick reopens the Duelling Club. Harry offers it as a date; she refuses, and their fight ends in the breakup. DIV-015, DIV-028, Q-031, [the-breakup](../scenes/b6/the-breakup.md)
 - **1996–97**: she can't cast a Patronus. DIV-027
-- **Spring 1997**: Sectumsempra, at night, in front of the Mirror of Erised, which breaks in the fight. Snape saves her too late to prevent the scars, which she bears for life, and buries the incident. DIV-032, DIV-043
-- **Spring 1997**: Gryffindor take the Quidditch Cup with Harry serving detention and her on no team. Two hollow Cups, one each. DIV-067, Q-057
-- **The same night**: Harry follows her to the Hospital Wing and attacks Crabbe and Goyle when they bar his way. In the days after he begs Snape, screams at him, and gets detention. Q-057
-- **Four days later**: Harry gets past Snape and visits her in the Hospital Wing. [after-sectumsempra](../scenes/b6/after-sectumsempra.md)
+- **1996-12 to 1997-03**: Harry builds a case about her out of behaviour with no content — the Map, the recoil from his touch, the guard on the corridor, the poisoning — **works out that she is an instrument and that somebody is meant to die, never who, and takes it to no adult.** Every door she is offered, she shuts. DIV-163
+- **1997-03-30, Easter Sunday, at night**: Sectumsempra, in front of the Mirror of Erised, at the end of a week of her visits to it. The Mirror breaks in the fight. **She begins the Cruciatus and cannot finish it**, and Harry does not see that. Snape saves her too late to prevent the scars, which she bears for life, and buries the incident. The holidays are the cover: a half-empty castle is what the official story needs. DIV-032, DIV-043, DIV-096
+- **The same night**: Harry follows her to the Hospital Wing and attacks Crabbe and Goyle when they bar his way. In the days after he begs Snape, screams at him, and gets detention. **Snape posts Crabbe and Goyle on her door.** Q-057
+- **1997-04-03, Thursday**: the guard slips and Harry gets in. She casts him as the Dark Lord's like, and his last hope dies. [after-sectumsempra](../scenes/b6/after-sectumsempra.md)
+- **Also end of March**: the Prince's book goes to the Room of Requirement, **so Harry's sighting of the diadem falls here** rather than in May. The Room is free; she is in the Hospital Wing. Q-057
+- **From early April**: she discharges herself and **finishes the Cabinet wounded**, working through the recovery. Snape cannot keep her in a bed without explaining to somebody why she is in it. DIV-043
+- **1997-04-21, Monday**: Aragog's funeral and the Felix night. Harry buys Slughorn's memory with his own crime, and the potion tells him all night that there is no way to reach her — **correctly**. Then Dumbledore's office: the Horcruxes. DIV-158, DIV-160, DIV-161, DIV-162, Q-188, [aragogs-funeral](../scenes/b6/aragogs-funeral.md), [horcruxes](../scenes/b6/horcruxes.md)
+- **Later in the term**: Gryffindor take the Quidditch Cup with Harry not playing the final and her on no team. Two hollow Cups, one each. **It falls after Dumbledore has handed him the war**, so his shrug is a boy who has already left school behind. DIV-067, Q-057
 - **The night of the cave**, end of term: on the walk to Hogsmeade, Dumbledore says something cryptic to Harry about her. DIV-044
 
 ## B7 · 1997–98

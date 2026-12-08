@@ -78,7 +78,7 @@ One gesture, three times, and the third one hurts because of the first two:
 | B5 | **Her half: the jumper.** Molly makes her one. **She gets the implications immediately** — Ron asked his mother to knit a Parkinson into the family's one annual ritual — and then has to decide what to do about it. **Working up the courage to say something is her next character beat**, and it is the second time in her life she has had to say a thing that costs her everything (the first being the Duelling Club, B2) | |
 | B5–B6 | **It becomes official**, in one of those two years, and never earth-shakingly. **They part on a hopeful note before B7** (Q-156) | |
 | B5 | Harry and Dracaena, over their own melodrama at last, tease the pair of them about it | |
-| B6 | Dracaena shuts Pansy out along with everybody else, somewhere around the poisoning. Ron vents to Pansy about Harry, who is obsessed with Dracaena all year. **Both sidekicks lose their best friend to the same couple in the same months, from opposite sides** | |
+| B6 | Dracaena shuts Pansy out along with everybody else, somewhere around the poisoning. Ron vents to Pansy about Harry, who is obsessed with Dracaena all year — **a payoff of DIV-163 rather than an addition to it**: Harry spends the year chasing her, confides in them, and is shut down. **Both sidekicks lose their best friend to the same couple in the same months, from opposite sides** | |
 | B7 | Pansy refuses the evacuation and fights (DIV-055). Her family is not why | [final-duel](../scenes/b7/final-duel.md) |
 
 ## Setups → payoffs

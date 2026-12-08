@@ -29,6 +29,15 @@ How his marriage works and what he knows about his daughter: Q-019 (the author h
 
 ## His daughter
 
+### He protects her by telling her nothing *(draft)* · Q-177
+
+**And the one time it shows is a Christmas he cannot hide.** Over the holidays of 1995–96, after Voldemort learns the diary is destroyed, **Lucius is punished for it** — and his daughter, home for Christmas, sees that her father is not in the best of shape and is told nothing about why.
+
+- **He is evasive to protect her.** He will not say *the Dark Lord tortured me because I lost his diary*; she gets the state and never the cause, and **she does not press.**
+- **It is the one place in the series where the reader sees what belonging to Voldemort actually does to him**, and it arrives **second-hand, through his daughter** — which is how a proud man's damage ought to be shown.
+- **And it is the method she inherits.** Telling someone nothing in order to protect them is what she does to Harry all through B6. **It damns them both, and nobody ever points at it.**
+- **She mentions it to Harry on her return**, in passing and undecoded. **He joins it up fifteen months later**, in Dumbledore's office, when the fury over the diary comes up (DIV-161, [horcruxes](../scenes/b6/horcruxes.md)).
+
 ### Why she is the way she is *(settled)* · DIV-030
 
 **He built her self-regard, and he did it by almost never telling her no.** That is the mechanism, and this is the reason for it: **she is the only child they will ever have.** The curse that was meant for him took the rest (DIV-030), so everything the house will ever be rests on one girl, and he is quietly terrified of losing her. Refusing her costs him something he cannot afford to spend.
@@ -195,7 +204,7 @@ Canon default.
 | B2 | **August: the bill arrives, and it is cheap.** Eleven years of monthly letters to a thing he has never opened, and the order is *put a book somewhere* — so he plants it blind in the second-hand bin at Flourish & Blotts, and in the same hour lets slip that he has a daughter (DIV-143, DIV-144). Then the row: he squares up to Arthur Weasley over the children, watches Potter catch his daughter and hold her back, and Narcissa defuses him in front of the whole shop (DIV-120) | **The year is complacency, not dread.** Every victim is a Mudblood, the arithmetic holds, and he removes Dumbledore as governor over attacks he is not remotely worried about. **The letters arrive in two versions and he reads past both** (DIV-130, DIV-146) | **June, in a quarter of an hour:** his proof destroyed, his elf lost, a Weasley in the Chamber, and his daughter in the infirmary over an injury he caused. Harry tricks him into freeing Dobby and he knows exactly what that means (DIV-076, DIV-148). **He calls it even**, hugs her, and cannot say what the relief is relief from. The Manor begins to go cold, and he never connects the two |
 | B3 | | Has Buckbeak condemned, fuelled by Dracaena's play-acting (DIV-017) | **Reads his own family's creed with his daughter, moved and proud for entirely wrong reasons** — and never learns the titles came to his house because a book talked to her (DIV-152) |
 | B4 | At the World Cup, hears a boy tell a room his daughter will become her mother, and says nothing (DIV-116, DIV-030) | Learns she's going to the Ball with Potter; Narcissa takes Harry's side (DIV-040). In the graveyard he takes back her ribbon and Stuns Avery to open Harry a way out (DIV-057) | Finds them asleep together on the train and declines to see it ([the-train-home](../scenes/b4/the-train-home.md)). Orders her to cut ties; she refuses, citing Harry's silence about him (DIV-047), and he comes up with the spy strategy (DIV-013, DIV-040) |
-| B5 | Tells Voldemort his daughter is a spy (DIV-020) | | Arrested at the Department of Mysteries (canon) |
+| B5 | Tells Voldemort his daughter is a spy (DIV-020) | **Christmas: punished over the lost diary, and his daughter sees the state of him and is told nothing** (Q-177) | Arrested at the Department of Mysteries (canon) |
 | B6 | In Azkaban (canon) | | |
 | B7 | | Defects during the Manor raid, when his daughter turns (DIV-052). Sees Dobby's true form and asks his forgiveness (DIV-050) | At Hogwarts for the battle; fights Bellatrix with Narcissa (DIV-053) |
 
