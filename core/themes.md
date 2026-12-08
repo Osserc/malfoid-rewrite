@@ -73,4 +73,4 @@ Harry opens the way to Voldemort's destruction, but he can't destroy him alone, 
 | B4 | *(draft)* Wanting is allowed, and winning costs. He is given permission to want it (DIV-089), takes it, and decides he is a misfortune — and what he gets back is not absolution but being wanted (DIV-092) |
 | B5 | _open_ |
 | B6 | _open_ |
-| B7 | _open_. Candidate: refusing despair. Canon's B7 is about accepting death. Ours turns on her keeping faith where in B6 she gave in (DIV-015, DIV-022), and on Harry choosing to live: he walks to his death for Dumbledore's plan, and at King's Cross goes back for her, not for the job (DIV-048) |
+| B7 | _open_. Candidate: refusing despair. Canon's B7 is about accepting death. **Ours refuses it.** It turns on her keeping faith where in B6 she gave in (DIV-015, DIV-022) — **and what she is keeping faith in has a lie under it, because he told her he was sure** — and on Harry choosing to live: **he walks out executing his own plan, not Dumbledore's**, and at King's Cross goes back for her, not for the job (DIV-022, DIV-048). **No sacrifice** |

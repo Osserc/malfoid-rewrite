@@ -13,7 +13,7 @@ sketch:
 
 ## Purpose
 
-The turn of Harry's arc. He walked into the forest to die for the purpose Dumbledore gave him. Here he chooses to live, for the girl he loves. It answers his walk to the forest the way her stand answers her B6 despair ([final-duel](final-duel.md)). The Manor was the rehearsal: there he first drops the plan for her ([malfoy-manor](malfoy-manor.md), DIV-049).
+**Not the turn of Harry's arc — the price of the technique** *(amended 2026-12-08)*. He did **not** walk into the forest for the purpose Dumbledore gave him: **he walked in executing his own plan** (DIV-022). That turn happened a chapter earlier, so what happens here is different and smaller and better: **limbo is still somewhere he could stay, and she is still why he does not.** It is **the proof that what he chose before the walk was real.** It answers his walk to the forest the way her stand answers her B6 despair ([final-duel](final-duel.md)). The Manor was the rehearsal: there he first drops the plan for her ([malfoy-manor](malfoy-manor.md), DIV-049).
 
 ## Beats
 
@@ -25,9 +25,9 @@ The turn of Harry's arc. He walked into the forest to die for the purpose Dumble
 ## Why he goes back *(settled)* · DIV-048
 
 - **Canon's reason is the job.** Harry goes back because the work isn't finished and his return may spare others. That keeps him what Dumbledore made him to the end: a means, whose life matters for what it's for.
-- **Ours completes his arc.** He goes from dying for a purpose handed to him by the man he trusted (Snape's memories, the walk to the forest), to dying so the people he loves can live, her first of all (he stops for her, DIV-022), to living for her, because he loves her and she's fighting alone.
+- **Ours completes his arc.** He goes from a boy executing a plan whose price he had worked out and could not measure (DIV-022), to living for her, because he loves her and she's fighting alone. **The turn away from Dumbledore's purpose is already behind him when he gets here** — what is left to choose is whether to stay.
 - **The job is no reason anyway.** His death protects no one, and he was never really chosen (DIV-026). Voldemort's defeat follows from his return, but it isn't why he returns.
-- **The seed is the forest.** He stops for her, which canon's Harry couldn't do for Ginny, and walks in with a glimmer of hope that Dumbledore may be wrong (DIV-022).
+- **The seed is the forest.** He stops for her, which canon's Harry couldn't do for Ginny — and he walks in **on his own plan, having lied to her about the odds** (DIV-022).
 - **It isn't a rescue.** She's back on her feet with her wand on Voldemort before she knows he's alive (DIV-023), and her turn has to be her own act (Q-013). He goes back to stand with her, not to save her.
 
 ## Must keep

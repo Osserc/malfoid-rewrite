@@ -37,8 +37,8 @@ status: open
 | 3 | H-20, H-21, H-22, H-23 | **folded** 2026-12-08 |
 | 4 | H-24 to H-34, **plus H-39** (its DIV-129 bullet was open in the same edit) | **folded** 2026-12-08 |
 | 5 | H-08, H-09, H-35 to H-38, H-40, H-42 | **folded** 2026-12-08 |
-| 6 | H-07, H-18, H-19, H-44, H-45, H-46 | pending |
-| 7 | H-01, H-02, H-03, H-04, H-05, H-06, H-10, H-11, H-41 | pending |
+| 6 | H-07, H-18, H-19, H-45, H-46; **H-44 in part** | **folded** 2026-12-08 |
+| 7 | H-01, H-02, H-03, **H-44's remainder**, H-04, H-05, H-06, H-10, H-11, H-41 | pending |
 
 **Carried into later waves from the completeness pass, 2026-12-08** — fold targets the items themselves do not name:
 
@@ -73,7 +73,7 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-04 | The venom was in Harry, and Dumbledore does not notice | not a problem | **closed** |
 | H-05 | The monstrous body: Horcruxes, or the transformations (DIV-159) | 🔒 settled | **closed** |
 | H-06 | Rule 6: the Sirius/Pettigrew near-quote | 🔴 error | **closed** |
-| H-07 | DIV-022: "a faint hope" vs. "his own plan" | 🔒 settled | **closed** |
+| H-07 | DIV-022: "a faint hope" vs. "his own plan" | 🔒 settled | **folded** 2026-12-08 |
 | H-08 | Sectumsempra moved earlier: the B6 running order | 🟠 ripple | **folded** 2026-12-08 |
 | H-09 | The prophecy's absence, and what B5 left behind | 🟠 dependency | **folded** 2026-12-08 |
 | H-10 | The ring, and the demoted Hallows | 🟠 contradiction | **closed** |
@@ -81,9 +81,9 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | **Spawned here** | | | |
 | H-42 | What Harry knows about her mission, and what he does with it | design | **folded** 2026-12-08 |
 | H-43 | Rosmerta's control, and what it does to her | → problem | **folded** 2026-12-08 |
-| H-44 | What Dumbledore actually got out of the B2 debrief (from H-03) | design | **closed** |
-| H-45 | Who knows Harry has a plan (from H-07) | design | **closed** · part deferred |
-| H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | **closed** · deferred |
+| H-44 | What Dumbledore actually got out of the B2 debrief (from H-03) | design | **part-folded**; rest at wave 7 |
+| H-45 | Who knows Harry has a plan (from H-07) | design | **folded** 2026-12-08 |
+| H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | **folded** 2026-12-08 |
 | H-47 | DIV-080: Lustrum "burns the vessel and leaves the thing inside" | 🔴 error 🔒 | **folded** 2026-12-08 |
 | H-48 | The parasite does nothing to Harry's psyche (from H-12) | design 🔒 | **folded** 2026-12-08 |
 | **The big one** | | | |
@@ -94,8 +94,8 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | **New mechanics to home** | | | |
 | H-16 | The tether, the deafness, and traceable wards | design | **folded** 2026-12-08 |
 | H-17 | Albania: the proximity rule's free dividend | opportunity | **folded** 2026-12-08 |
-| H-18 | Who made the sword a Horcrux-killer, and where it is in B7 | 🟠 dependency | **closed** |
-| H-19 | Does the blade actually take venom on DIV-129's geometry | 🟡 check | **closed** |
+| H-18 | Who made the sword a Horcrux-killer, and where it is in B7 | 🟠 dependency | **folded** 2026-12-08 |
+| H-19 | Does the blade actually take venom on DIV-129's geometry | 🟡 check | **folded** 2026-12-08 |
 | **Slughorn** | | | |
 | H-20 | Slughorn rebuilt: new DIV, new character file | design | **folded** 2026-12-08 |
 | H-21 | The dare, the winks, and Dumbledore's defence of him | 🟠 judgement | **folded** 2026-12-08 |
@@ -156,6 +156,16 @@ The beat survives intact and premise 7 is untouched: Harry is not angry about a 
 
 *Folds into:* one wording fix in [dumbledores-counsel.md](../../scenes/b6/dumbledores-counsel.md) beat 2, pinning the anger to the chain rather than to the prophecy's content, so that no later session reads it as Harry investing in the prophecy.
 
+**Closed by the author, 2026-12-08: beat 2 just goes. It is a cut, not a relocation.** *(Author:)* **the Snape part is canon, in Dumbledore's office, and they don't speak again about Dracaena — or at least I don't plan to have them do it. The anger toward Snape takes centre stage, which works with Dracaena's absence of gloating.**
+
+- **So H-01's deletion is unblocked and nothing has to be rehomed.** The prophecy-eavesdropper reveal happens where canon puts it — **Dumbledore's office, after the Trelawney conversation** — and the walk to Hogsmeade carries no conversation about her at all.
+- **The wording fix this item asked for therefore has no target**, and the concern it was protecting is answered by the cut rather than by a rewrite: **there is no beat left in which Harry could be read as investing in the prophecy.** What he carries into the cave is **anger at Snape**, which is canon's shape.
+- **And it chains with DIV-163.** Because she never gloats, the Trelawney scene delivers **only** the eavesdropper and no confirmation about her — so Snape is the whole of what that conversation leaves in Harry, and **the tower stays a genuine ambush.**
+
+**Needs touching:**
+- **Nothing of its own.** The beat dies with the file at **wave 7** (H-01).
+- **H-01** — record that beat 2 is cut rather than rehomed, so no later session goes looking for where it went.
+
 ### H-03 · Harry knows the Chamber is an engine and does not say so — **closed**
 
 **Closed by the author, 2026-12-07: the withholding is wrong, and it gets reverted cleanly.** Both options on the table were papering over a problem of our own making. **Harry has no reason to keep anything from Dumbledore.** He tells him what he heard in the Chamber. He explains it badly — he was twelve, bleeding, and Riddle delivered it as mockery (DIV-140) — but **Dumbledore is a perceptive man and pieces it together.** And canon already runs this way round: **the diary is what tips Dumbledore off that Voldemort made Horcruxes at all.** Ours gives him the diary *and* an eyewitness account of Salazar's machine, which is a better tip-off, not a worse one.
@@ -211,21 +221,6 @@ So **the line stays as written**, and DIV-159 is not contradicted: the transform
 - **Q-003** — add the recorded direction: the Shack as a wider Marauders' recollection rather than canon's Remus show; Sirius arriving for a murder and being ambushed by grief; the Animagus years as the proof of what they saw in Pettigrew; the quiet second line available there.
 - **characters/sirius-black.md** — does not exist. Create when B3 is taken up, not before.
 
-### H-07 · DIV-022: "a faint hope" vs. "his own plan" — **closed** 🔒
-
-**Closed by the author, 2026-12-07: it is his own plan, and the hoping goes.** *(Author:)* **every reference to Harry "hoping" he doesn't get got is cut, because we are not playing that game. The Forest is where our anti-Dumbledore crusade comes to a close. Harry survives because he found a way. No sacrifice for us — we hate it.**
-
-So **DIV-022's *"faint hope … with that glimmer he marches to his death"* is the thing that gives.** The amendment is narrower than it looks: **the action does not change at all.** He still walks out, he still stops for her, he still takes the curse, the parasite still dies and King's Cross still happens — so DIV-023, DIV-026, DIV-048 and the whole final sequence stand untouched. **What changes is the interior.** He is not going out on a glimmer that one man might be wrong; **he is executing something he built, with a mechanism he can name and odds he cannot.**
-
-**And it re-aims this chapter**, which is the reason it had to be settled now rather than in B7. Dumbledore's love-and-self-sacrifice speech is **not setup for the ending — it is setup for the thing Harry eventually refuses.** That is what makes the manipulation legible as manipulation rather than as wisdom (H-32, Q-190's last bullet: *the difference between a plan and a gamble with a child in it*). **Recorded now precisely so that no later session writes the forest as a sacrifice.**
-
-**The fold:**
-- **DIV-022** amended: the hope clause out, the plan in. Status stays settled; this is a deliberate change by the author.
-- **[core/themes.md](../../core/themes.md), the B7 row:** *"he walks to his death for Dumbledore's plan"* is now wrong and gets rewritten. The King's Cross half (DIV-048) is untouched and only gets stronger — he goes back for her **and** because he meant to.
-- **[scenes/b7/before-the-forest.md](../../scenes/b7/before-the-forest.md)** follows DIV-022.
-- **Q-176** is the mechanism's home and already points this way, written a month ago from the other end: *the parasite rule is the hypothesis; the basilisk is the specimen.* It gets the statement appended so the convergence is on the record.
-- **Who he tells is H-45**, spawned below.
-
 ### H-10 · The ring, and the demoted Hallows — **closed**
 
 **Closed by the author, 2026-12-07: the Stone is there on purpose, and the sketch needs no fix.** *(Author:)* **demoting that plotline doesn't mean the artefacts don't exist. The Hallows are Dumbledore's, and important characterisation for him.**
@@ -275,142 +270,20 @@ In this chapter Harry gets most of the way there — *"And how he wanted to use 
 
 ## Spawned here
 
-### H-44 · What Dumbledore actually got out of the B2 debrief — **closed**
+### H-44 · What Dumbledore actually got out of the B2 debrief — **closed; half folded at wave 6**
 
 **Closed by the author, 2026-12-07: he gets the full picture, and works it out himself.** The whole engine, DIV-139's last plank included — that taking a body is what the venom is *for*, and destroying a Horcrux is the same property seen from the other end. **reveals.md's cell can therefore say so plainly.**
 
-**And the damning reading is dismissed, correctly.** *(Author:)* **without the mechanism written down, there is no reason to pin anything on Dumbledore.** Knowing what the Chamber is does not hand anyone a way to get a boy out of the forest alive; that takes a technique nobody has built. The hunch rested on a single line about the basilisk being a clue, and a clue is not a plan. **Struck.**
+**And the damning reading is dismissed, correctly.** *(Author:)* **without the mechanism written down, there is no reason to pin anything on Dumbledore.** Knowing what the Chamber is does not hand anyone a way to get a boy out of the forest alive; that takes a technique nobody has built. **Struck.**
 
-**What the dismissal leaves needing one sentence,** and it is not a character charge: **why nobody found the technique earlier.** The answer is in the premises rather than in the man. **Dumbledore's plan requires the boy to die, so he was never looking for a way out, so he never found one.** Harry's side looks because it wants him alive. Same evidence, different question, different answer — which is the honest version and still delivers H-07 without anyone having to be a villain. One line in `characters/lord-voldemort.md` or at Q-176, wherever the theory ends up homed.
+**Folded at wave 6, 2026-12-08:** the B7 theory and the *nobody was looking* line are **in Q-176**, marked as a proposal, with the DIV-147 interposition check stated.
 
-**The author's B7 theory — a proposal, explicitly not a decision** *(author, 2026-12-07: it should remain a draft or a proposal; we may come up with something better as we keep writing)*. Recorded here so it is not lost, **and so that whoever folds it writes it down as a candidate rather than as the mechanism:**
-
-> **Harry consciously wields the Horcrux-parasite as a shield for the Killing Curse.** The lash strips the foreign soul out of him, and the shock is what sends both him and Voldemort into limbo. **It is a sleight of hand — a technique** — which is why Harry is not certain it will work. It requires a great deal of finesse. **What the basilisk's corpse supplies is a way to jostle souls in a body**, and it is where Hermione's Horcrux books get spent.
-
-Three things it does, worth logging now:
-- **It makes the forest active.** The anti-sacrifice position stops being a mood and becomes a procedure. He is not enduring something, he is *doing* something, and the uncertainty is craft risk rather than faith. That is H-07's whole argument, mechanised.
-- **It keeps every downstream beat and changes only their cause.** The curse still lands, the parasite still dies, limbo still happens for both men, DIV-023 and DIV-048 stand. **Voldemort goes down with him because the fragment is his** — the lash runs back along what connects them, which is the same logic DIV-021 and DIV-147 already run on (*a thing that answers*).
-- **It pays Q-176's risk instead of accepting it.** Q-176 worried that the carcass-as-specimen gives Hermione a second archive-and-method plot alongside Q-100. **It does, and now it buys something**: the books are where the finesse comes from, and without them the technique does not exist.
-
-*One check for whoever folds it, whenever it is folded:* DIV-147 says the venom cannot reach the fragment without annihilating the host first. **The theory is consistent with it** — the curse reaches the fragment because the fragment is deliberately *interposed*, and the finesse is interposing it without interposing himself. Worth saying out loud in the home file, because it reads like a contradiction until it is stated.
-
-**Needs touching:**
+**Needs touching — the remainder, at wave 7 with H-03**, because both write the same cell:
 - **continuity/reveals.md**, the *immortality engine* row — `Dumbledore: —` → **B2, from Harry's debrief in the office; he assembles it himself** (DIV-148). The school's cell unchanged.
 - **DIV-148** — say what the private words are for; the entry stages them and never says.
 - **DIV-139** — ripple list picks up `continuity/reveals.md`.
-- **Q-176** — the theory goes here, **marked proposal**, with the "nobody was looking" line and the DIV-147 interposition check.
 
-*Touches:* DIV-139, DIV-142, DIV-147, DIV-148 · reveals.md · Q-176, Q-100, Q-190 · H-03, H-07, H-45.
-
-### H-45 · Who knows Harry has a plan — **closed; the B7 design deferred**
-
-**Closed by the author, 2026-12-07, and the reason is not what either of us first put down. He does not tell her because she would not let him.** Not operational security, not sparing her, not nobility. *(Author, her voice:)* **what do you mean you want to juggle a soul-tumour and use it to tank a Killing Curse? Hell no, you are not doing that, Mr Potter — I am getting you out of here.** She would veto it on the spot and start dragging him off the grounds, and she would be **entirely within her rights.** It is a terrible plan. **So he has to deceive her, in a way.**
-
-**The instruction is cut.** Earlier in this item Harry handed her the war; that is out *(author: he should not ask her to fight Voldemort on her own — that is just her being dramatic)*. **What he gives her is a floor and nothing more:** keep fighting, whatever happens to me. **Her challenge in DIV-023 remains entirely hers**, unprompted and uninvited, which is what makes it the thing it is. DIV-023 needs no change; DIV-022 must simply not pre-authorise it.
-
-**What the deception is, and how small it can be** *(Claude's lean)*. He does not need to lie about anything except **the odds**. He can tell her he has a way, that he knows what he is doing, and that she has to let him walk — all true. **What he withholds is that it is a sleight of hand he is not sure of.** She lets him go because he sounded certain. That is the whole lie, it is one sentence wide, it is exactly the lie a bad liar can carry, and it is the one she will not forgive easily — **because she would have come with him if she had known.**
-
-**The parasite is what makes the deception possible, and this is free.** DIV-021: *until the forest, the fragment in Harry blocks resonance.* **He can hide an intention from her only because the thing he is about to weaponise is sitting between them.** And it is paid for in the same gesture that wins the war: the forest kills the host and therefore the parasite, so in DIV-023, when he closes his hand over hers on her wand, **the block is gone and she is inside his mind for the first time** — the plan, the lie and the odds he knew, **in the middle of the one thing she cannot stop doing.**
-
-**Scoped down, 2026-12-08** *(author: scope creep)*. **What this chapter forces is three one-line amendments to entries that already exist. The rest is B7 design and goes to the B7 ending session**, with H-46's demotions, since the battle is not written down fully and may expand a great deal.
-
-**Needs touching:**
-- **DIV-022** — amend: the hope clause out (H-07), the plan in, **and the deception recorded as the reason she is not told** — she would stop him. Keep *she doesn't know exactly what's going to happen*; it is now a thing he engineered rather than a thing he failed to explain. Drop any reading in which he hands her the war. *(settled; author's hand.)*
-- **DIV-021** — two clauses: **the parasite blocks resonance, therefore the deception is possible**; **the block ends in the forest, therefore DIV-023's wand-grip is where she learns.** Both are already implied by the entry and neither is written.
-- **DIV-023** — one clarifying line only: her challenge is unprompted. No change of substance.
-
-**Deferred to the B7 ending session:**
-- **[scenes/b7/before-the-forest.md](../../scenes/b7/before-the-forest.md)** — the goodbye becomes a man lying to her about his odds. Follows DIV-022.
-- **Q-028** — the new load: what passes between them when full resonance opens, and how much she gets. *Caution for that session:* **she has no time to react, and that is the point.** Played as a beat of dialogue mid-duel it would steal the duel; the reckoning belongs after the battle.
-- **The B6→B7 inversion, and it is the real prize here.** In B6 **she** shuts **him** out — brutally, to protect her family, and it ends at Sectumsempra (DIV-015). In B7 **he** shuts **her** out, for what he is sure is a good reason. **He does to her precisely what she did to him, and from the inside it feels like love.** The book's answer to B6's death of faith is not that she was wrong; it is that he does the same thing the moment he has her reasons. **Neither of them gets to be the one who was right.** It belongs in [threads/harry-dracaena.md](../../threads/harry-dracaena.md) as the thread's closing rhyme, and it costs nothing.
-- **[core/themes.md](../../core/themes.md), B7 row** — currently *refusing despair* plus *he walks to his death for Dumbledore's plan*. Both halves move: he does not walk for Dumbledore's plan (H-07), and what she refuses now has a lie under it.
-
-*Touches:* DIV-015, DIV-021, DIV-022 *(settled, amended)*, DIV-023, DIV-048 · Q-014, Q-028, Q-176 · H-07, H-42, H-46.
-
-### H-46 · Demote the pre-final-duel B7 material to draft *(from H-45)* — **closed; not folded now**
-
-**The author's proposal, 2026-12-07:** *the final battle is not written down fully and may expand a great deal; several stretches of the ending were built before we had the full picture.* **The constant is 🔒 DIV-006 — two hearts, one wand. Everything else serves it.** Only the author can change a status, so this is a list to approve rather than a finding.
-
-**Claude's recommendation: demote surgically, not by zone.** Three of these entries are the constant or its principles, and demoting them is how a later session writes the sacrifice back in.
-
-| | |
-|---|---|
-| **Demote to draft** | **DIV-022** — amended by H-07 anyway, and its goodbye is the stretch most exposed to an expanded battle. **[scenes/b7/before-the-forest.md](../../scenes/b7/before-the-forest.md)** with it. |
-| **Demote the staging, keep the ending** | **DIV-025.** The Inferi, the recalled Dementors, Gryffindor's voice and the Lustrum sequencing are exactly the specifics an expansion would re-cut. **Neville holding, rallying the DA, and letting Bellatrix go are the payoff** and should survive as settled. |
-| **Keep settled** | **🔒 DIV-006**, the pillar. **DIV-023**, which *is* the constant written out. **DIV-021**, resonance. **DIV-026** — *the sacrifice protects no one* is a principle, H-07 has just reinforced it, and it is the single entry whose demotion could let a sacrifice back in. **DIV-048**, in substance. |
-
-**Scoped down, 2026-12-08** *(author: scope creep)*. **The demotions are not part of this fold.** A status change earns its keep at the moment the session that will rewrite the material opens; done now it leaves settled B7 entries and all of `scenes/b7/` loose for an unknown stretch, with nothing working on them. **The table above stands as the recommendation and travels to the B7 ending session intact.**
-
-**One clause in DIV-048 does need looking at, and it is not a demotion, which is why it folds now.** Its **Why** reads *"from dying for the purpose Dumbledore handed him to living for the girl he loves."* **After H-07 he is not dying for Dumbledore's purpose at all** — that turn now happens before the forest, so King's Cross stops being where the arc turns. **It does not break; it relocates.** Limbo is still somewhere he could stay, and she is still why he does not. But the sentence describes a journey he finished a chapter earlier, and it should say what King's Cross is *now*: not the turn, but the price of the technique, and the proof that what he chose before the walk was real.
-
-**Needs touching:**
-- **DIV-048's *Why* clause** — rewritten as above. The one piece of this item that folds. *(settled; author's hand.)*
-
-**Deferred to the B7 ending session:** the demotions in the table, at the moment that session opens.
-
-*Touches:* 🔒 DIV-006 · DIV-021, DIV-022, DIV-023, DIV-025, DIV-026, DIV-048 · all of `scenes/b7/` · H-07, H-45.
-
-## New mechanics to home
-
-### H-18 · Who made the sword a Horcrux-killer, and where it is in B7 — **closed**
-
-The chapter's best thematic payload, and it has a B7 dependency nobody has checked.
-
-**The payload:** in ours the sword drank basilisk venom in a kill that **Dracaena directed** — she read the draw in the dark, called the Expelliarmus and hauled the blade through the head while Harry held on (DIV-129). So *the only means of destroying a Horcrux that our side possesses exists because of the Malfoy girl.* Harry half-gets there on the page already (*"she'd puff out her chest and remark that of course it was thanks to her"*), and the chapter is right not to let him finish the thought.
-
-**The dependency:** DIV-051 keeps the sword at Hogwarts for all of B7, waiting in the Hat for Neville. Q-176 parks what the Manor raid yields. **If this chapter establishes the sword as the canonical answer to "how do we destroy them", B7 has a weapon locked in a hat in a castle run by Death Eaters for three hundred pages.** That is either a problem or the best thing in the book, and it wants choosing rather than drifting.
-
-**Closed by the author, 2026-12-07: the dependency dissolves, because the sword was never the hunt's weapon.** *(Author:)* **the Sword stays at Hogwarts, and it is *one* way to destroy a Horcrux, not the only one. It already paid off off screen with Dumbledore destroying the ring. It stays there until Neville fishes it out; we most likely won't use it again before that. We already cut Snape playing gofer.**
-
-**So DIV-051 is untouched and nothing is locked in a hat.** The item's worry assumed the chapter crowns the sword as the answer to *how do we destroy them*; it does not have to, because **the means is basilisk venom and the sword is one container of it** — an unbreakable one that drank in the Chamber. DIV-051 already says *Snape never brings the sword*, so that half was closed before this review started.
-
-**The thematic payload survives entirely, and gets its off-page payoff named:** the sword drank venom in a kill **Dracaena directed** (DIV-129), and **the ring died of that kill.** Dumbledore's hand is the price of a Horcrux destroyed with a weapon the Malfoy girl charged, four years earlier, at twelve. **Nobody in the book ever says so**, and Harry gets within one thought of it on the page and stops.
-
-**One line in the sketch overstates it, and it is the author's prose, so it is listed and not changed** *(fixes-pass convention)*. The closing flourish — ***"the one means to destroy Voldemort's soul pieces resides in a Gryffindor relic soaked in Slytherin's monster's own toxin"*** — promotes the sword from *a container of the means* to *the means*, which is exactly the claim the author has just declined. The sentence before it already does the right thing (*one of the few substances in this world capable of harming a Dark object of that power*), so only the flourish is at fault:
-
-- **(a) Trim the flourish.** *the one means we have to hand* / *one of the few means*. Smallest change, keeps the rhetoric and the irony intact. **Recommended.**
-- **(b) Split means from instrument explicitly** — the venom is the answer, the sword is the vessel of it that we happen to own. Costs a clause, and keeps the Chamber's carcass visibly live for Q-176.
-- **(c) Leave it** as Dumbledore speaking loosely about what the two of them actually have. Cheapest, but it is the sentence a later session will quote back as a rule.
-
-**Needs touching:**
-- **DIV-051** — **nothing.** Verified untouched; recorded here so no later session re-opens it.
-- **Q-176** — one line: **the sword is not available in B7 and is not meant to be**, so the question is venom and where it is got. Its three competing jobs are unchanged.
-- **DIV-129** — one line: the sword's venom is **why Dumbledore could destroy the ring**, which is her kill cashed off-page. Ours, not canon's, and currently written down nowhere.
-- **[sketches/b6/horcruxes.md](horcruxes.md)** — **nothing. Closed below.**
-
-**The flourish stays, 2026-12-08.** *(Author:)* **it's not any kind of authorial statement, Dumbledore is being poetic. The same line already says there's more ways to get rid of one.**
-
-**Agreed, and no amendment** *(Claude)*. The qualifier is twenty words upstream and in the same breath — *one of the few substances in this world capable of harming a Dark object of that power* — and ***quite fitting, isn't it*** marks what follows as a flourish and not a specification. **Trimming it would also cost the joke**, which only lands at full absoluteness.
-
-**And the sentence is doing a second job worth keeping:** it pins the destroying agent to a **substance** rather than to the sword. So B7 can produce venom by another route without contradicting a word of this chapter — **which is the only risk the amendment was insuring against, and the line insures against it already.** Q-176 inherits the usable half: whatever the Manor or the carcass yields should be venom, or should very clearly be one of *the few*.
-
-### H-19 · Does the blade actually take venom on DIV-129's geometry — **closed**
-
-Small, mechanical, and worth one line somewhere. Canon's Harry drives the sword up through the roof of the mouth, which is how it gets venom on it. **Ours is different**: he gets the blade in, cannot drive it through one-handed, takes the bite, glues the sword to his hand, and her Disarming hauls the blade through the head. Plausibly the same contact — but the chapter now *depends* on it, so somebody should write down that it is.
-
-**Closed by the author, 2026-12-07: it works, and by the same route as canon's.** *(Author:)* **Harry sticks the sword somewhere non-lethal, Dracaena drags it through, and it severs whatever anatomy is responsible for supplying venom to the fangs, and it drinks it in. Easy.**
-
-**So the haul is what does it.** Harry's thrust lands where he can reach, one-handed and not fatally; **her Disarming is what carries the blade forward through the venom apparatus** — the glands and ducts feeding the fangs — and the sword drinks on the way through. **The kill and the charging are the same motion, and it is hers.** Which is the geometry the chapter is already leaning on (H-18) and now has a reason to.
-
-**One wrinkle to fix while the entry is open** *(Claude)*: **DIV-129 currently puts the blade in two places.** *"he gets the blade in and is not strong enough to drive it through the **neck** one-handed"*, then *"the blade goes through the **head**."* Those cannot both be the same cut. **The version that serves the author's ruling:** the thrust goes in high, at the join of head and neck, and the haul carries it forward through the skull — which is the kill, and which is the line that passes the venom apparatus.
-
-**Needs touching:**
-- **DIV-129** — the geometry made consistent, and one clause for what the haul passes through. **It is `draft`, so this does not need the author's hand.**
-- **[setting/chamber-of-secrets.md](../../setting/chamber-of-secrets.md)** — **checked: it does not repeat the geometry.** No change.
-- **H-18's DIV-129 line** lands in the same edit.
-
-**The oblique drag, 2026-12-08: the author's second option, and the better one.** *(Author:)* **Dracaena drags it obliquely and slices the skull clean open, which is more metal. Not even a decapitation, just mangling the thing. Which might be more indicated — she's good, but this is her twelve-year-old self under pressure.**
-
-**Taken, for that reason and one more.** DIV-129 says in terms that the win is **off the map** — *an accidental suicide attack, some presence of mind, and sadism* — and that they do not win by being better than they are. **A clean line through the skull is a surgical result and reads as mastery. A mangling reads as physics:** the charm hauls, the weight and the angle do the rest, and what is left is a ruined head.
-
-**It costs her nothing, which is the thing to be sure of.** DIV-129 calls directing that Disarming *the clearest statement yet of how good she actually is* — and **that claim is about aiming a charm at a sword in the dark and timing it**, not about where the blade comes out. The precision is in the cast; the mess is the consequence. **Twelve, under pressure, and the result is ugly** is the same sentence as *she is extraordinary*, which the rest of the entry needs.
-
-**And it charges the sword better.** The venom apparatus sits behind and above the jaw, so an oblique drag that opens the skull passes through **more** of it than a narrow thrust would. **The uglier version is the better supply line.**
-
-**Needs touching, amended:** DIV-129's geometry becomes — the thrust goes in where he can reach it one-handed and does not kill; **the haul takes the blade obliquely out through the skull and opens it**, which is the kill; and the blade passes the venom apparatus on the way and drinks. One clause each, and the *neck*/*head* wrinkle dissolves on its own.
-
----
-
+*Touches:* DIV-139, DIV-142, DIV-147, DIV-148 · reveals.md · Q-176 *(done)* · H-03, H-07, H-45.
 
 ## Verified, logged so nobody re-checks
 
@@ -442,12 +315,17 @@ All checked against the ledger and canon; all correct. Logged so the next sessio
 - **`books/b6/canon-delta.md` does not exist**, and per *Planning a book* it comes before the acts.
 - **What Snape's punishment actually is — its own session**, per the author. The candidates are parked unranked in Q-057 with the constraint attached: **no version may put Harry under supervision on the night of the cave.** *(The funeral night is now bounded rather than absolute — the Felix routes around people and dies only to a ward.)*
 
-**2. The B7 ending session.** **🔒 DIV-006 is the constant; everything else serves it.** It inherits:
+**2. The B7 ending session — the amendments are in, the design is not.** **🔒 DIV-006 is the constant; everything else serves it.** Folded at wave 6: DIV-022's rewrite (plan not glimmer, and the deception), DIV-021's two clauses, DIV-023's *her challenge is unprompted*, DIV-048's **Why**, DIV-129's geometry and the ring payoff, Q-176's load, and the four stale summaries. **What that session still inherits:**
 
-- **H-46's demotion table**, author's hand, at the moment it opens.
-- **H-45's deferred half** — the goodbye scene, Q-028's new load, the B6→B7 inversion for the thread, and `themes.md`'s B7 row.
-- **H-10's new `Q`** — does the Stone reach B7, and does Harry refuse it.
-- **H-18's line on Q-176** — the sword is not available in B7 and is not meant to be, so the question is venom and where it is got.
+- **H-46's demotion table**, author's hand, at the moment it opens:
+  - *Demote to draft:* **DIV-022** (amended anyway, and its goodbye is the stretch most exposed to an expanded battle) and **[scenes/b7/before-the-forest.md](../../scenes/b7/before-the-forest.md)** with it.
+  - *Demote the staging, keep the ending:* **DIV-025.** The Inferi, the recalled Dementors, Gryffindor's voice and the Lustrum sequencing are what an expansion would re-cut; **Neville holding, rallying the DA, and letting Bellatrix go are the payoff** and should survive as settled.
+  - *Keep settled:* **🔒 DIV-006**; **DIV-023**, which *is* the constant written out; **DIV-021**; **DIV-026** — *the sacrifice protects no one* is a principle, and **the single entry whose demotion could let a sacrifice back in**; **DIV-048** in substance.
+- **The goodbye scene itself** — the beats of a man lying to her about his odds.
+- **Q-028's new load** — what passes between them when full resonance opens at the wand-grip, and how much she gets. *Caution:* **she has no time to react, and that is the point.** Played as dialogue mid-duel it would steal the duel; **the reckoning belongs after the battle.**
+- **The B6→B7 inversion, for [threads/harry-dracaena.md](../../threads/harry-dracaena.md) as the thread's closing rhyme.** In B6 **she** shuts **him** out, brutally, to protect her family, and it ends at Sectumsempra. In B7 **he** shuts **her** out, for what he is sure is a good reason. **He does to her precisely what she did to him, and from the inside it feels like love.** The book's answer to B6's death of faith is not that she was wrong; it is that **he does the same thing the moment he has her reasons. Neither of them gets to be the one who was right.** It costs nothing and it is the prize.
+- **H-10's new `Q`** — does the Stone reach B7, and does Harry refuse it *(wave 7 opens it)*.
+- **Q-176 is now carrying the mechanism as a proposal**, not a decision. That session chooses.
 
 **3. `characters/albus-dumbledore.md` — done, wave 4, 2026-12-08.** Created as `draft` at the author's decision: *a Dumbledore character file, with the explicit note that what is in there is mostly draft, aside from what we established in the sketch-chapter itself.* It carries **Ariana** (rescued ahead of wave 7, which deletes its only other home), **the ring and the demoted Hallows**, ***almost pathologically forgiving*** (moved off the Slughorn file), ***for the greater good*** and **the traceable wards** (moved off DIV-161). Chapter-established material is tagged *(chapter)*; the rest is explicitly draft and will be refined when he gets a session.
 

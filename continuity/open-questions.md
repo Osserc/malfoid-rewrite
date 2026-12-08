@@ -1107,6 +1107,20 @@ Three jobs compete for two objects: **(a)** destroy the locket at the Manor; **(
 - **b and c are not the same use of the corpse.** A cache and a specimen can coexist, but only if somebody goes back down, which reopens what removing the fang trip was meant to close.
 - **And whoever reopens it is a character decision.** Canon has Ron reproduce a noise from memory; **ours has the girl with the ear** (DIV-011, DIV-109), who was standing next to him at the basin.
 
+**The convergence is now on the record** *(2026-12-08)*. This question was written a month ago from the other end — *the parasite rule is the hypothesis; the basilisk is the specimen* — and **DIV-022 has since been amended to say the same thing from the front: Harry walks out executing his own plan, not on a glimmer that Dumbledore might be wrong.** So the carcass's third job is no longer optional colour; **it is what the amended ending rests on.**
+
+**The sword is not available in B7, and is not meant to be.** DIV-051 keeps it at Hogwarts until Neville fishes it out, and *Snape never brings the sword* was already settled. **It already paid off off-page**, as the thing Dumbledore killed the ring with. **So the question here is venom and where it is got** — the means is the substance, and the sword is one container of it that we happen not to have. B6's chapter is written to allow that: it pins the destroying agent to ***one of the few substances in this world capable of harming a Dark object of that power***, so **B7 can produce venom by another route without contradicting a word of it.** Whatever the Manor or the carcass yields should be venom, or very clearly be one of *the few*.
+
+**A candidate mechanism for the forest — the author's, and explicitly a proposal rather than a decision** *(author, 2026-12-07: it should remain a draft or a proposal; we may come up with something better as we keep writing)*:
+
+> **Harry consciously wields the Horcrux-parasite as a shield for the Killing Curse.** The lash strips the foreign soul out of him, and the shock is what sends both him and Voldemort into limbo. **It is a sleight of hand — a technique** — which is why Harry is not certain it will work. It requires a great deal of finesse. **What the basilisk's corpse supplies is a way to jostle souls in a body**, and it is where Hermione's Horcrux books get spent.
+
+- **It makes the forest active.** The anti-sacrifice position stops being a mood and becomes a procedure: he is not enduring something, he is *doing* something, and the uncertainty is **craft risk rather than faith.**
+- **It keeps every downstream beat and changes only their cause.** The curse still lands, the parasite still dies, limbo still happens for both men; DIV-023 and DIV-048 stand. **Voldemort goes down with him because the fragment is his** — the lash runs back along what connects them, which is the logic DIV-021 and DIV-147 already run on.
+- **It pays this question's own risk instead of accepting it.** The worry above was that the carcass-as-specimen gives Hermione a second archive-and-method plot alongside Q-100. **It does, and now it buys something:** the books are where the finesse comes from, and without them the technique does not exist.
+- *One check for whoever adopts it:* **DIV-147 says the venom cannot reach the fragment without annihilating the host first.** The theory is consistent with it — **the curse reaches the fragment because the fragment is deliberately *interposed*, and the finesse is interposing it without interposing himself.** **Say that out loud in the home file**, because it reads like a contradiction until it is stated.
+- **And why nobody found the technique earlier is in the premises, not in anybody's character.** **Dumbledore's plan requires the boy to die, so he was never looking for a way out, so he never found one.** Harry's side looks because it wants him alive. **Same evidence, different question, different answer** — which delivers the amended DIV-022 without anyone having to be a villain.
+
 ### Q-177 · What Lucius thinks the diary was, and the double loss in June (DIV-143, DIV-141)
 
 **Parked.** Two linked questions about the same man.
