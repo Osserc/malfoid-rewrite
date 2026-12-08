@@ -48,7 +48,7 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-43 | Rosmerta's control, and what it does to her | 🔴 hole | open |
 | H-44 | What Dumbledore actually got out of the B2 debrief (from H-03) | design | **closed** |
 | H-45 | Who knows Harry has a plan (from H-07) | design | **closed** |
-| H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | open |
+| H-46 | Demote the pre-final-duel B7 material to draft (from H-45) | status change | **closed** |
 | H-47 | DIV-080: Lustrum "burns the vessel and leaves the thing inside" | 🔴 error 🔒 | **closed** |
 | H-48 | The parasite does nothing to Harry's psyche (from H-12) | design 🔒 | **closed** |
 | **The big one** | | | |
@@ -416,7 +416,7 @@ Three things it does, worth logging now:
 
 *Touches:* DIV-015, DIV-021, DIV-022 *(settled, amended)*, DIV-023, DIV-048 · Q-014, Q-028, Q-176 · H-07, H-42, H-46.
 
-### H-46 · Demote the pre-final-duel B7 material to draft *(from H-45)*
+### H-46 · Demote the pre-final-duel B7 material to draft *(from H-45)* — **closed**
 
 **The author's proposal, 2026-12-07:** *the final battle is not written down fully and may expand a great deal; several stretches of the ending were built before we had the full picture.* **The constant is 🔒 DIV-006 — two hearts, one wand. Everything else serves it.** Only the author can change a status, so this is a list to approve rather than a finding.
 
