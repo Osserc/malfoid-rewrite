@@ -1332,9 +1332,9 @@ Settled with it: **Ron is not there** (his wand has been broken since the Whompi
 
 **Answered by the author 2026-11-25: it kills the basilisk** · DIV-129.
 
-Harry gets the Sword of Gryffindor into the snake and cannot drive it through the neck one-handed. Dracaena shouts at him not to drop it, and he reads **Expelliarmus** in the movement of her wand by the light of her own Lumos. He glues the sword to his hand; she Disarms him; the charm takes the weapon and hauls the blade through the head.
+Harry gets the Sword of Gryffindor into the snake **where he can reach, high at the join of head and neck**, and one-handed he cannot drive it anywhere. Dracaena shouts at him not to drop it, and he reads **Expelliarmus** in the movement of her wand by the light of her own Lumos. He glues the sword to his hand; she Disarms him; **the charm takes the weapon and hauls it obliquely out through the skull, opening it** (geometry settled 2026-12-08). **The blade passes the venom apparatus on the way and drinks** — which is why it can destroy the diary, and why Dumbledore can destroy the ring with it four years later.
 
-- **His grit, her cunning, and neither one is enough alone.** Directing a Disarming that precisely is also the clearest statement of how good she is.
+- **His grit, her cunning, and neither one is enough alone.** Directing a Disarming that precisely is also the clearest statement of how good she is — **the precision is in the cast, and the mess is the consequence.** Twelve, under pressure: **a ruined head, not a surgical cut.**
 - **The gag is the kill.** The humiliation from the Duelling Club is what he reaches for, in the same book.
 - **It is an anti-Dumbledore beat, demonstrated.** The bird and the hat were never going to be enough; Harry dies down there without her.
 - **Afterwards:** the arm is ruined, he cannot raise the sword to destroy the diary, and **they drive it in together.** Then she hauls him out.
