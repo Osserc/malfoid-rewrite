@@ -77,15 +77,15 @@ Taken from the handover and not paraphrased away. These are the premises the rev
 | H-30 | Felix: Q-188 answered; what "there is no way" reads | design | **closed** |
 | H-31 | Felix night sequencing: the memory first, or her first | craft | **closed** |
 | H-32 | Dumbledore's manipulation on the page (Q-190) | design | **closed** |
-| H-33 | Harry's B6 perceptiveness → `harry-potter.md` | chore | open |
+| H-33 | Harry's B6 perceptiveness → `harry-potter.md` | design | **closed** |
 | **Loose ends and chores** | | | |
-| H-34 | No scene file; the sketch's front matter is empty | chore | open |
-| H-35 | Q-057: detention and a boy wandering the castle at night | 🟡 loose end | open |
+| H-34 | No scene file; the sketch's front matter is empty | chore | **closed** |
+| H-35 | Q-057: detention and a boy wandering the castle at night | 🟡 loose end | **closed** |
 | H-36 | Where the Quidditch Cup lands in the new order | 🟡 loose end | **closed** |
-| H-37 | Q-177: the sketch dates when Voldemort learned | chore | open |
+| H-37 | Q-177: the sketch dates when Voldemort learned | chore | **closed** |
 | H-38 | Her mission after Sectumsempra: does the Cabinet still get built | 🟡 gap | **closed** |
-| H-39 | The tackle and the mangled shoulder | 🟡 nit | open |
-| H-40 | Ron and Hermione are not in this book's week | 🟡 gap | open |
+| H-39 | The tackle and the mangled shoulder | 🟡 nit | **closed** |
+| H-40 | Ron and Hermione are not in this book's week | 🟡 gap | **closed** |
 | **Verified, logged so nobody re-checks** | | | |
 | H-41 | The arithmetic, the dates and the canon beats | verified | closed |
 
@@ -1031,7 +1031,7 @@ Harry bows to the Bloody Baron, asks where the headmaster is, has his answer in 
 4. **Both tracks, all night.** Every turn back to her: refused. Every turn to Slughorn: immediate and correct.
 5. **The tail is the chapter.** *For the umpteenth time that night*, the memory already in his pocket, still asking, still refused — and the last instruction he gets out of the night is a staircase.
 
-**Canon's line is a free gift, if Hermione is in the week** (H-40 is the constraint, not this item). *What could be more important than that?* is rhetorical in canon. **In ours it has an answer, Harry does not give it, and the reader has it.** Two lines, and the year is in them.
+**Canon's line is a free gift, and H-40 confirms she is in the week** — she has known for three weeks and is the one pushing him to spend the potion. *What could be more important than that?* is rhetorical in canon. **In ours it has an answer, Harry does not give it, and the reader has it.** Two lines, and the year is in them.
 
 **One craft note worth keeping** *(Claude)*: **the first refusal has to come before the reader has seen the potion work.** If its competence on Slughorn is established first, the refusals read as a limitation of the potion; if the refusal comes first, the competence reads as mockery. Same scene, opposite effect, and it costs nothing to get right.
 
@@ -1065,21 +1065,64 @@ Harry bows to the Bloody Baron, asks where the headmaster is, has his answer in 
 - **DIV-022 / H-07** — the cross-reference, so the forest and this hour are read together.
 - **H-21** — fold in the same pass.
 
-### H-33 · Harry's B6 perceptiveness → `harry-potter.md`
+### H-33 · Harry's B6 perceptiveness → `harry-potter.md` — **closed**
 
-Premise 6 is a characterisation shift and should be recorded, not left implicit: by B6 Harry runs structured recall under pressure, builds an argument from four separate observations, and gets most of the way to the conclusion before Dumbledore takes the floor. It is DIV-102/DIV-105 arriving, and it also makes the chapter a conversation rather than a lecture, which is the real reason canon's version is weaker.
+**Closed by the author, 2026-12-08: this is not a B6 observation, it is a standing commitment about the protagonist.**
+
+*(Author:)* **I really, really want Harry to be less of a useless jock in our version. I love him dearly, but he's sloshed around by circumstances most of the time and hangs slack-jawed as people explain the plot to him. Ours has a brain.**
+
+**So the item was filed at the wrong size.** It was written as *premise 6 should be recorded for this chapter*. It is a **rule about every book**, and the chapter is one instance of it.
+
+**What it says, in a form that can be applied rather than admired:**
+
+- **He is not told the plot.** Where canon stops the book so that somebody can explain things to Harry, ours has him arrive with most of it and be corrected on the rest. **This chapter is the model:** structured recall under pressure (H-27), an argument assembled from four separate observations, and most of the way to the conclusion before Dumbledore takes the floor.
+- **Which is why it is a conversation and not a lecture** — and that, rather than the prose, is the real reason canon's version of this scene is weaker.
+- **It is continuous with what the files already hold.** DIV-102 and DIV-105 put a doctrine in him; DIV-096 put permission in him. **This says what was handed over includes the thinking and not only the trigger.** H-27 and H-28 are that inheritance read twice in one book, and **H-37 is a third instance inside this chapter**: he holds a fifteen-month-old remark of hers about her father, hears Dumbledore mention Voldemort's fury over the diary, and joins them himself.
+- **The limit, which must be recorded with it or it eats the series:** **he is sharp, not omniscient.** He is wrong about people constantly, and the file already says so — *he doesn't read her* — and the whole of B6 is a boy with a correct file and the wrong conclusion (H-42). **Reasoning improves; judgement about her does not.** That line is what keeps him a character rather than a detective, and it is the one thing a later session will forget first.
+
+**Needs touching:**
+- **[characters/harry-potter.md](../../characters/harry-potter.md)** — **a section of its own**, settled: *he is not told the plot*. The author's reasoning verbatim, the B6 instance, and the limit. It is too big to live as a line in the arc table.
+- **The arc table, B6 row** — currently *"Angry all year, heart not in Dumbledore's lessons. The reflex comes due"*, which is canon's reading of him. It needs the other half: angry all year **and** the one building the case.
+- **DIV-102** — the ripple list, folded with H-27.
+- **The chapter's scene file (H-34)** — *Must keep*: Harry gets there first; Dumbledore confirms and corrects. **Nobody remarks on it.**
+- **A `DIV-###` of its own** *(Claude's recommendation, author's call at the fold)*: canon's Harry is explained to, ours works it out. That is a departure from canon's **method**, it governs all seven books, and without a ledger entry it is a character-file section that no later session will think to check.
 
 ---
 
 ## Loose ends and chores
 
-### H-34 · No scene file; the sketch's front matter is empty
+### H-34 · No scene file; the sketch's front matter is empty — **closed**
 
-Per the *Sketches* workflow: the sketch needs `scene:` filled in and the scene file needs a `sketch:` link back. **There is no `scenes/b6/horcruxes.md`.** Status stays `raw` until the ideas have been through the bible, then `mined`.
+**The author's question, 2026-12-08:** *Would this be a single, unified scene? I'm almost tempted to convert this to a live chapter, it has everything it needs. I'm not doing it because it's premature but I reckon it's basically complete, in terms of content. Maybe it will acquire some details as we figure out the story more, but I'm pretty satisfied with it.*
 
-### H-35 · Q-057: detention and a boy wandering the castle at night 🟡
+**Yes — one scene, and unusually cleanly so.** One night, one unbroken POV, one chain of rooms, one dramatic question. **The Pensieve is inside the scene rather than beside it:** the memory has the same two observers throughout and Harry argues with Dumbledore on both sides of it, so splitting it would cut a conversation in half. The material that would otherwise make it a sequence has already been given its own homes — **the funeral and the confession are `aragogs-funeral.md` (H-29), and the night's first half is framing in that file (H-31)** — and the chapter picks the night up at the castle door, with the memory already in Harry's pocket.
 
-Canon's Harry is in detention for the rest of term, which Q-057 keeps (*"Harry is banned, one way or another"*). The Felix night has him out of the castle, at Hagrid's, and then roaming it until the small hours. Canon manages this on a Saturday evening after detention is served. **Ours should check it survives the reordering**, and note that he has the Cloak.
+**So: `scenes/b6/horcruxes.md`**, slug from the sketch. Placement: **Monday 21 April 1997**, night into the small hours — the castle entrance, the stairs, the headmaster's office, and Slughorn's office in 1943.
+
+**On the chapter: the instinct is right and so is the brake, and the reason is specific rather than procedural.** The chapter's own text points at a scene that does not exist — *"the* other *thing he told him"* is the confession at the hut (H-29), which has no file, no beats and no agreed shape. **Writing it now means writing the callback before the thing it calls back to.** Two items in this review are still open and both of them (H-42, H-43) redesign the year around this chapter, B6 has no `canon-delta.md` and no acts, and the fold itself will add lines to the sketch: **H-21's missing clause** (that Slughorn ran from Voldemort and came back, which is what makes Dumbledore's defence hold) and **H-31's ordering**.
+
+**What *content-complete* buys, and it is worth saying so the gain is not lost:** when B6 drafting starts this is the one chapter with a finished base, so **the scene file should be written as a transcription of what is in the sketch**, beat by beat, rather than as a fresh outline. A scene file written from memory a month from now will quietly lose the things H-24 to H-27 were opened to protect.
+
+**Needs touching:**
+- **`scenes/b6/horcruxes.md`** — new, from the template. Beats transcribed from the sketch. *Must keep* carries **H-24** (the thesis and its refutation, unjoined), **H-25** (the Baron), **H-26** (the cursed sword), **H-27** (the debrief), **H-32** (he does not say it) and **H-33** (Harry gets there first).
+- **[sketches/b6/horcruxes.md](horcruxes.md)** — `scene:` filled in; `status: raw` → `mined` at the fold, not before.
+- **[books/b6/outline.md](../../books/b6/outline.md)** — the chapter table gains its first row.
+
+### H-35 · Q-057: detention and a boy wandering the castle at night — **closed**
+
+**Closed by the author, 2026-12-08: not a real problem.** *(Author:)* **the Felix will handle it as does canon.**
+
+**And under our mechanism it is better than canon's answer rather than equal to it.** DIV-158 has the potion read **the intentions of the people and creatures around you**, and everything between Harry and the grounds that night is a person who means to stop him: a caretaker, a portrait, a Head of House with a grudge and a timetable. **This is the potion's best case, not a dispensation** — canon's Harry is lucky, ours is routed around people by an instrument that reads exactly those. He has the Cloak besides.
+
+**It also bounds H-08's constraint instead of leaving it absolute.** The potion is blind to anything nobody intends — a locked door, a ward, a charm set years ago. So:
+
+- **The Felix night can take as much supervision as Q-057 wants**, because people are the one thing a reading handles.
+- **What it cannot route around is a warded confinement**, and that is the only version of the punishment that would break the night.
+- **The cave night keeps H-08's constraint unchanged**, because Harry is not under the potion for that one.
+
+**Needs touching:**
+- **[continuity/open-questions.md](../../continuity/open-questions.md), Q-057** — the constraint as narrowed: the Felix night survives supervision by people and dies to a ward; the cave night keeps the original. Replaces the blanket version logged with H-08.
+- **DIV-158** — optional, one clause: B6 is where *superb in a room full of people* is demonstrated.
 
 ### H-36 · Where the Quidditch Cup lands in the new order — **closed**
 
@@ -1091,11 +1134,26 @@ With Sectumsempra on 30 March and the final left in canon's slot, **the Cup now 
 - **[books/b6/outline.md](../../books/b6/outline.md)** — the Cup beat moves after this chapter in the decided-beats order, and carries the note that its job is now the distance rather than the timing.
 - *Covered by H-08:* the *banned* → *does not play* change, and the mechanism staying unrecorded.
 
-### H-37 · Q-177: the sketch dates when Voldemort learned 🟡
+### H-37 · Q-177: the sketch dates when Voldemort learned — **closed**
 
-*"last year, after the Christmas holidays, when Dracaena mentioned how her father had not been in the best of shape"* — January or February 1996. The timeline holds (Voldemort back since June 1995; Lucius not in Azkaban until June 1996).
+**Closed by the author, 2026-12-08: the line is a plant, not a date-stamp, and it is doing three jobs.**
 
-But **Q-177 parks the double loss in June and says *what it arms depends on what B5 does with him***, and this line quietly fixes a date on it. Log it against Q-177 so B5's work inherits the constraint instead of colliding with it.
+*(Author:)* **It was the most natural place *for Dracaena* (and thus Harry) to know that something happened to Lucius as a result of Voldemort's fury, which in canon exists only in this chapter and nowhere else. Our Lucius being an actual character needs a bit more on the page. Lucius of course won't tell her "dear, the Dark Lord tortured me because I lost his diary", he'll be evasive to protect her.**
+
+- **It gives canon's throwaway a witness and a cost.** Canon reports the fury in one sentence, in this chapter, and never shows it. **Ours has a girl noticing her father looks ill over the holidays**, and the reader joining it up fifteen months later.
+- **It gives Lucius a beat he needs.** He is in the files as decisions and errands; this is the one place the reader sees **what belonging to Voldemort actually does to him**, and it arrives second-hand, through his daughter, which is how a proud man's damage ought to be shown.
+- **And the evasion is the characterisation.** He does not tell her why. *Not in the best of shape* is the whole of what she gets, and she does not press. **It is the Malfoy method of protecting someone: tell them nothing** — which is precisely what she does to Harry all through B6, and it is what damns them both. **Nobody ever points at it.**
+
+**The dates hold and are logged** (H-41): she sees him over the Christmas holidays of 1995–96, mentions it to Harry on her return, Voldemort has been back since June 1995, and Lucius is not in Azkaban until June 1996.
+
+**B5 inherits a constraint**, the same treatment H-09 gave Q-187: **Lucius must be at the Manor over Christmas 1995 in visible disrepair, and she must be home to see it.**
+
+**Needs touching:**
+- **[continuity/open-questions.md](../../continuity/open-questions.md), Q-177** — the date is fixed (winter 1995–96) and the beat is **wanted** rather than merely compatible; B5's design inherits it.
+- **[characters/lucius-malfoy.md](../../characters/lucius-malfoy.md)** — the B5 arc row, and a line under *His daughter*: he protects her by telling her nothing, and the one time it shows is a Christmas he cannot hide.
+- **[characters/dracaena-malfoy.md](../../characters/dracaena-malfoy.md)** — she carries it, undecoded, and later does the same thing to Harry.
+- **[continuity/reveals.md](../../continuity/reveals.md)** — a row: *Voldemort punished Lucius over the diary*. Dracaena: the state, never the cause, from Christmas 1995. Harry: the state, from her, early 1996; the cause, this chapter, by assembling it himself. Reader: this chapter.
+- **The chapter's scene file (H-34)** — the beat, as an instance of H-33.
 
 ### H-38 · Her mission after Sectumsempra — **closed**
 
@@ -1112,15 +1170,37 @@ But **Q-177 parks the double loss in June and says *what it arms depends on what
 - **[books/b6/outline.md](../../books/b6/outline.md)** — a beat for the Cabinet being finished from a sickbed.
 - **The Tower scene** — does not exist yet. The single breath beat goes in when it is written; noted here so it is not lost.
 
-### H-39 · The tackle and the mangled shoulder 🟡
+### H-39 · The tackle and the mangled shoulder — **closed**
 
-Harry remembers her *tackling him to the ground in excitement* after the diary. DIV-129: the shoulder is still mangled at that point, *it is Pomfrey's job, and there is no lasting damage.*
+**Closed by the author, 2026-12-08: it happened, and it goes in the scene.** *(Author:)* **The tackle happened, we put it in the scene. It's cute, and it's a callback to her tormenting Harry on purpose, here it's accidental because she's on cloud nine.**
 
-**The nit is also the fix.** Either the hug was gentler than he remembers, or his memory is doing what memory does to the best ten seconds of your childhood. The second is better and costs nothing.
+**So the nit resolves against both options Claude offered**, and better than either: not a gentler hug, and not memory flattering itself. **It happened exactly as he remembers, and it hurt.**
 
-### H-40 · Ron and Hermione are not in this book's week 🟡
+- **[the-chamber](../../scenes/b2/the-chamber.md) beat 14 is already the place** — *"She hugs him with no reserve at all"* (DIV-131). **The hug is a tackle, and the shoulder is in it.**
+- **The role is inverted in one gesture.** Her whole register is deliberate injury dressed as play; this is injury with no deliberation in it whatsoever. **That is how the reader knows the role is off** — not because she is warm, but because she is careless.
+- **It costs nothing.** The shoulder is mangled, it is Pomfrey's job, and there is no lasting damage (DIV-129).
+- **And four years later he remembers it as the best ten seconds of his childhood, with the pain in it.** He remembers being hurt fondly. **That is the relationship in one image and nobody says so.**
 
-Q-057 says *"He tells them eventually. They haven't seen him for four days, and he comes back to the common room looking like a zombie."* This chapter has him come out of Dumbledore's office at two in the morning with the shape of the war in his head and nobody to tell. **Where that lands relative to the Felix night is open**, and the chapter currently implies he is entirely alone, which may be deliberate.
+**Needs touching:**
+- **[scenes/b2/the-chamber.md](../../scenes/b2/the-chamber.md), beat 14** — the hug is a tackle onto the bad shoulder; it hurts; neither of them minds.
+- **DIV-129**, the hug bullet — the same clause, so the B6 recollection has something to be accurate about.
+- **DIV-131** — the one accidental instance in the pattern.
+- **The chapter's scene file (H-34)** — the B6 memory points back at it.
+
+### H-40 · Ron and Hermione are not in this book's week — **closed**
+
+**Closed by the author, 2026-12-08: no longer a problem, and the item rested on Claude's arithmetic error.** *(Author:)* **they already know, the aftermath scene happened weeks ago. Otherwise it also contradicts Hermione egging him to use the Felix for this.**
+
+**The dates settle it.** Q-057's four days are the first week of April; the Felix night is **21 April** (H-08). **Three weeks apart.** The zombie in the common room, and him telling them, are long done — and canon's Hermione is pushing him to spend the potion on Slughorn's memory, which is impossible if he is not speaking to anybody.
+
+**So the chapter's isolation is a different thing from the one this item assumed, and the difference is worth keeping.** It is not *nobody to tell*. **It is nobody who can do anything.** They know everything and they shut him down all year (H-42), and at two in the morning he leaves the office carrying something he has been handed by the one adult who could help and must not repeat. **The loneliness at the end of this chapter is Dumbledore's doing, not his friends' absence.**
+
+**And it unblocks H-31's gift:** Hermione is in the week, so *what could be more important than that?* is available, with its answer sitting unsaid in Harry's head.
+
+**Needs touching:**
+- **[continuity/open-questions.md](../../continuity/open-questions.md), Q-057** — anchor *"He tells them eventually"* to the first days of April, so no later session floats it towards the Felix night.
+- **H-31** — the constraint is lifted; noted there.
+- **[books/b6/outline.md](../../books/b6/outline.md)** — the friends are back in play well before the Felix night.
 
 ---
 
