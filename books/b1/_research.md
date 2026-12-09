@@ -25,6 +25,7 @@ His terms, numbered so items can cite them. These are the premises the work runs
 6. **Which means she stumbles upon Fluffy as well.**
 7. **And that has plenty of ramifications.**
 8. **Process:** get this file down first. The implications and the options come after, in discussion. Nothing is to be planned out yet.
+9. **Second pass, same day: work backwards, from the ending.** The finale first, judged as an end goal on its own merits, before anything about how the book reaches it.
 
 ---
 
@@ -113,32 +114,38 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 |---|---|---|---|
 | **A** | **The central question** | | |
 | S-01 | What her job in B1 *is*, stated at book level | design | **closed** |
-| S-02 | The empty autumn, and whether her role lives there | design | open, narrowed |
+| S-02 | The empty autumn, and whether her role lives there | design | open, narrowed twice |
 | **B** | **The hinge and its ramifications** | | |
 | S-03 | The duel itself, once she turns up | design | **closed as a scene** |
 | S-04 | What drives them into the corridor without the tip-off | 🔴 hole | **closed** |
 | S-05 | Who is in the party, and whether she brings a second | 🟡 gap | **closed** |
 | S-23 | The Fluffy corridor: the door, and whether anyone touches anyone | 🟡 gap | open |
-| S-06 | She holds the Fluffy clue from the same minute — what she does with it | design | open |
-| S-07 | Collision: her B2 investigation "starts from nothing" | 🔒 🟠 | open |
-| S-08 | Collision: B1's climax must not pre-spend B2's descent | 🔒 🟠 | open |
-| S-09 | The finale under the trapdoor, and what happens to Ron's chess and Hermione's riddle | design | open |
-| S-10 | How Quirrell reaches her as the first of the three feats | 🔒 🟠 | open |
-| S-11 | What the finale may and may not put in front of Lucius | 🔒 🟠 | open |
-| S-12 | Reveals: who knows what about the Stone, and when | chore | open |
+| S-06 | She holds the Fluffy clue from the same minute — what she does with it | design | open, narrowed |
+| S-07 | Collision: her B2 investigation "starts from nothing" | 🔒 🟠 | **closed** |
+| S-08 | Collision: B1's climax must not pre-spend B2's descent | 🔒 🟠 | **closed** |
+| S-09 | The finale under the trapdoor, and what happens to Ron's chess and Hermione's riddle | design | **closed as a shape** |
+| S-10 | How Quirrell reaches her as the first of the three feats | 🔒 🟠 | **closed** |
+| S-11 | What the finale may and may not put in front of Lucius | 🔒 🟠 | **closed** |
+| S-12 | Reveals: who knows what about the Stone, and when | chore | open, scoped |
+| S-25 | The harp: what it is, what it is not, and where it is planted | design | open, bounded |
+| S-26 | How she gets to the trapdoor | 🔴 hole | open |
 | **C** | **The rest of the year** | | |
 | S-13 | The flying lesson and the Remembrall | 🔒 design | open, narrowed |
 | S-14 | Norbert, and the detention in the Forest | design | open |
 | S-15 | B1's first Quidditch match, and whether she flies this year | 🟠 dependency | open |
-| S-16 | Q-035's debt: B1 owes groundwork for the lake | 🟡 gap | open, part paid |
+| S-16 | Q-035's debt: B1 owes groundwork for the lake | 🟡 gap | open, further paid |
 | S-17 | Q-092: who tells Harry what the word means | 🟡 loose end | open |
-| S-18 | The leaving feast, and DIV-149's thrown-out payback | design | open |
+| S-18 | The leaving feast, and DIV-149's thrown-out payback | design | **closed** |
 | **D** | **The book above the beats** | | |
 | S-19 | B1's theme and logline | design | open |
 | S-20 | Quirrell's possession under rules written since | 🟠 mechanism | open |
 | S-21 | Two immortality engines in a row | opportunity | open |
 | S-22 | Build `canon-delta.md`, and the beats nobody has a verdict on | chore | open |
 | S-24 | Ripples the duelling lesson creates, to record when it leaves this file | chore | open |
+| **E** | **The change the finale forces on B2** | | |
+| S-27 | The hurdle changes from disproof to payback | 🔒 🟠 | **closed** |
+| S-28 | The ledger says Harry is outside the system | 🔒 🔴 | open |
+| S-29 | The B2 House Cup, and the two feasts as a pair | 🟡 gap | open, the author's lean |
 
 ---
 
@@ -170,11 +177,13 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 - **The prose rule** *(Claude's, standing unless struck)*: **the text never says toy, and never says owns.** That is the reader's word. style.md's warning about her hostility reading as an act is why.
 - **The finale stays parked** *(author)*, and whether the throughline governs it too is S-09.
 
-### S-02 · The empty autumn — open, narrowed
+### S-02 · The empty autumn — open, narrowed twice
 
 Inventory, stated as an item because it is where any answer to S-01 has to live. **Between the first Potions lesson in September and the Mirror in spring, the bible has nothing of hers.** Canon's autumn in that stretch holds the flying lesson, the duel challenge, Hallowe'en and the troll, Harry's first match, and the slow accumulation of Nicolas Flamel. **The hinge sits at the front of it** (5).
 
 **Narrowed 2026-12-09:** the answer to *whether her role lives there* is yes, and the autumn now has its anchor — the flying lesson and the duelling lesson, back to back, as one chain (S-13, S-03). **What else fills the term is still open**, and the candidates on the table are Hallowe'en and the troll, the first match (S-15), and Norbert (S-14).
+
+**Narrowed again, same day:** the autumn now has two jobs rather than one. **The harp has to be planted in it** (S-25), and **whatever puts her at the trapdoor in June probably starts in it** (S-26). The empty term is no longer a space to fill; it is the run-up to the ending.
 
 ---
 
@@ -241,53 +250,131 @@ Canon's four Gryffindors stand: Harry, Ron, Hermione and Neville. **She comes al
 
 Open with it: whether she does anything at all in that corridor or only reacts, and whether there is any contact in the room. The flight has none, by decision; this room was left up in the air. **If there is contact it should be command rather than fear** — shoving somebody aside — because being frightened belongs to 1994 (DIV-095).
 
-### S-06 · She has the clue too — open
+### S-06 · She has the clue too — open, narrowed
 
 **The ramification the framing points at (6, 7).** From that night she knows what Harry knows: a three-headed dog on the third floor, standing on a trapdoor. Open: what a Malfoy does with it.
 
 **What she has that Harry has not:** a family that knows how the world works, a father who is a school governor, and **Severus Snape, who has been her master since she was five** (DIV-031) and who in canon is the man shadowing Quirrell all year. **What Harry has that she has not:** the conviction that Snape is the villain.
 
-### S-07 · Collision with her B2 investigation — open 🔒 🟠
+**Narrowed 2026-12-09.** Half of it is answered by S-07: **what she does with it is not an investigation.** She is not after a secret and never was. What is left of the question — *what a girl who knows about that dog does between October and June* — is the entry problem, and it moves to S-26.
 
-**DIV-146 is settled and says this, in terms:** *"And she starts from nothing, with no prior habit to draw on, so the investigation is something she builds — badly, over seven months, by a twelve-year-old with no idea what she is doing."* The B2 delta and [dracaena-malfoy](../../characters/dracaena-malfoy.md) both carry it, and Q-179 is open on the strength of it.
+### S-07 · Collision with her B2 investigation — **closed** *(the author, 2026-12-09)* 🔒 🟠
 
-**If B1 gives her an investigation, that sentence is no longer true,** and B2's prosecution becomes a second run at a thing she already knows how to do. **Not a veto — a cost to be priced deliberately**, and the author's call either way. The options are visibly: B1 gives her something that is not an investigation; B1 gives her one and DIV-146 is amended; or B1 gives her one that fails in a way that teaches her nothing.
+**B1 gives her no investigation, because she is not after anything.** The author's terms: *B1 is also a mystery, in a sense, but Dracaena is not after any secret. She just wants excuses to be around Harry. B2 too, in a way, but she has a clearer goal and the detective work is the means.*
 
-### S-08 · Collision with B2's descent — open 🔒 🟠
+- **So DIV-146's *starts from nothing* stands untouched**, and Q-179 keeps its constraint. The seven months in B2 are still the first time she has ever tried any of it.
+- **And it rules something out for S-26:** whatever puts her at the trapdoor has to be **proximity-driven, not evidence-driven**. No thesis, no case, nothing collected.
 
-B2's climax is **four going down the pipe**, with her catching him at the basin, refusing to be sent away, *he concedes rather than consents*, and the charge that it is **the first thing anyone ever handed her with no contest attached** (DIV-146, DIV-129).
+### S-08 · Collision with B2's descent — **closed** *(the author, 2026-12-09)* 🔒 🟠
 
-**A B1 finale that puts her through the trapdoor with the trio runs the same shape a year early**, and the B2 beat spends its force. B2's delta flags that choreography as load-bearing in its own right, so the question is whether B1's version is a *different* shape or the same one twice. Open, and it is the one constraint most likely to decide S-09.
+**Closed by inversion rather than by avoidance.** B1 is *she goes, and is sent back*; B2 is *she catches him and will not be sent back*.
 
-### S-09 · The finale — open
+- **B2's beat is not spent, it is paid.** *You can come if you shut up and hurry* — conceded rather than consented (DIV-146) — is the exact opposite of being sent out, which is the only thing that could kill the belief B1 leaves her holding (S-27). **She gets no apology and does not need one.**
+- **The sword completes it without a word.** Sent out before the end in B1; **the kill is hers** in B2 (DIV-129).
 
-**The question the framing calls the question (4).** Canon's climax is three children through the trapdoor and a relay of obstacles: Devil's Snare, the keys, **Ron's chess game**, Hermione's potion riddle, and Harry alone at the Mirror with Quirrell.
+### S-09 · The finale — **closed as a shape** *(the author, 2026-12-09)*
 
-Open, and all of it:
-- Whether she is under the trapdoor at all, and if so, how she gets there and whose side the castle thinks she is on.
-- What happens to **Ron's chess game**, which is his one moment in the book and is already doing double duty in our B1 (DIV-121, the chess club).
-- What happens to **Hermione's riddle**, which is a potions puzzle in a book where the best potioneer in the castle is eleven years old and in the other house (DIV-011).
-- Whether Harry is alone at the Mirror, which is where the book's argument lands (DIV-072, DIV-073).
-- **And the alternative shape:** that her role in the finale is not to be in it. B1's other option is a girl who knows, and is elsewhere, and whose knowing costs something.
+**She is in it, all the way to the last door, and she is sent out through it.** Worked backwards from the ending (framing 9). The beats below are the author's unless marked.
 
-### S-10 · Quirrell as the first of the three feats — open 🔒 🟠
+#### The run
 
-**DIV-013 is settled:** *"Harry's feats (Quirrell, the basilisk, the Dementors) repair her opinion of him, because she prizes competence, daring and valour."* The basilisk she sees with her own eyes; the Dementors she is in the middle of. **Quirrell she has no stated access to at all.**
+1. **Fluffy is hers.** Canon has Harry play the flute Hagrid gave him, which is a contrivance for getting the trio past the dog. Ours: **Quirrell's enchanted harp is still playing when they arrive, and stops**; Harry is a disaster with the flute; **Dracaena remarks that the enchanted harp was playing badly** — not like a musician, well enough for a dog — and ***this is how it is done***, and puts him to sleep herself. **A clean, undisputed win**, and the room is surprised she can also do this (S-25).
+2. **Hermione keeps the Devil's Snare.**
+3. **The keys are Harry and Dracaena, flying together** — a year before the rivalry reaches the Quidditch pitch.
+4. **Ron keeps his chess match.** B1 has already planted it twice: he opts out of the Dessendre corridor because he is playing (DIV-121).
+5. **The troll is already down**, as in canon. **Dracaena says the whole gauntlet is silly** if four first-years can walk through it — DIV-070's taste doing the moral work — and **Hermione offers that it may be meant to slow a thief down long enough to catch him**, which acquits the adults of having built a machine that stops nobody. *(Claude's, standing unless struck:* nothing refutes the theory and **nobody comes**, so it reads as exoneration on the night and as an indictment on reflection. The adults are acquitted by Hermione, never by the narration.*)*
+6. **The flames, and Snape's trial.** The two of them trigger it. **She does not solve it:** it is a logic puzzle and a six-year head start in potions buys nothing. They read the verse out, and **Hermione solves it from the far side of the purple flames** — which means the bottles have to be described to her as well, so it is three voices through fire instead of canon's two in a room.
+7. **Hermione's line survives, repurposed** *(author)*. Canon's *you're a great wizard* is not ours to reproduce and we were never married to it. It becomes **a shout across the room about his courage**, and **the feud is what puts her on the far side of the flames** rather than in the room with him — the *Mudblood* in the spring earning its keep twice (DIV-074).
+8. **One swallow forward, one back** — canon's own arithmetic, so **exactly one person returns, and it has to be her**, because she is the only one who can get the dog down again. Harry sends her back to send Hedwig to Dumbledore. *(Claude's, standing unless struck:* **the best thing she does all night is what disqualifies her from the end of it**, and it is an argument she cannot win, because the fact is hers. Her virtuosity is the sentence.*)*
+9. **Hedwig.** She sends the owl, and the owl takes to her — a creature of his accepting her, eighteen months before Buckbeak (🔒 DIV-003).
+10. **So she is the one who fetches Dumbledore**, and on the facts she saves Harry's life. *(Claude's:* **nobody ever counts it, including her.***)*
+11. **Harry faces Quirrell alone;** Hermione tends Ron.
 
-So the finale has to leave something that reaches her, and open: what. **If she is in it, the feat is first-hand and the repair starts a book earlier than the thread currently has it.** If she is not, the book needs an account of what she hears and from whom — and note that she would be hearing it in the same days as whatever the leaving feast does (S-18).
+#### The aftermath, which is where the book lands
 
-### S-11 · What the finale may put in front of Lucius — open 🔒 🟠
+12. **The hospital wing, and she comes to collect** *(author: the visit; Claude's: the register)*. Not a vigil and not a visit — she comes for her account: to be told what happened and to hear her own part said out loud. **He tells her she did well, and that Dumbledore got there because of her.** For a few days it is right between them, which happens nowhere else in the book.
+13. **The leaving feast.** **Her fifty first**, in front of a house already certain of the Cup; then the four Gryffindor awards, and the Cup walks out. **The double sting:** she is the reason the others got past Fluffy, so she handed her own house its defeat — and the story the school tells is Potter's (S-18).
+14. **And the feast poisons the hospital wing backwards** *(Claude's, standing unless struck)*. Fifty points for playing an instrument, beside his for nerve, reads as a prize for coming second. So his kindness re-reads as **consolation**, consolation as condescension, and condescension as design — *he knew what the feast would be and got in first.* **She cannot take a kindness from him at face value**, which is the trait B4's [which-one-is-real](../../scenes/b4/which-one-is-real.md) is built on, and **this is where it is born.**
+15. **She goes home with a grievance,** and B2 is what she does with it (S-27).
 
-Two settled entries meet here.
+#### Why the shape holds
 
-- **DIV-143** *(settled)*, in [lucius-malfoy](../../characters/lucius-malfoy.md): *"Something came for the Stone at his daughter's school, he is a governor, and it is reasonable to read the would-be thief as Voldemort or Voldemort-adjacent. Over the same year he gets more obedient, not less."* **B1's ending is already a cause in B2's machine**, and it works by being public enough for a governor to hear.
-- **DIV-144** *(settled)*: through B2 Lucius is **complacent rather than afraid**, and removes Dumbledore as cold opportunism dressed as a father's alarm.
+- **It completes a pattern the book already runs three times.** The broom (*I only wanted to teach you…*), the duelling stance, and now the flute: **the third time she shows him how it is done, and the first time anybody is glad of it** — and it still ends with her sent out (S-01, S-03, S-13).
+- **It bookends the book on one gesture.** The train is a hand offered and refused over Ron; the trapdoor is her sent back while he goes on. **Same wound at both ends**, and it starts a ladder nothing else was paying for: B2 she refuses to be sent away (DIV-146), B4 she is the one he would miss most (🔒 DIV-005), B7 they go together (🔒 DIV-006).
+- **It gives Ron and Hermione more than canon does, not less.** Fluffy hers, the Snare Hermione's, the keys shared, the chess Ron's, the riddle Hermione's, the Mirror Harry's. Canon has Harry take three of the six.
 
-**A finale that puts his daughter visibly in mortal danger is hard to reconcile with a complacent B2**, given a man whose defining trait is that he has been hiding her since the day she was born (DIV-030, DIV-143). Compare B2's own handling: *"Lucius does not see his daughter and does not know she was down there"* until Snape tells him afterwards, **and the hug is the payoff** (DIV-148). **If B1 spends that, B2's loses it.** Open: what he is allowed to know, and when.
+#### What must survive, and never be pointed at
 
-### S-12 · Reveals — chore, open
+- **Her excellence is what excludes her.** Nobody in the scene says so, and she never says it either.
+- **She fetched Dumbledore.** Never claimed, never credited, never raised again by anyone.
+- **The kindness was real.** Harry means every word in the hospital wing, and **the reader has to be certain of it before the feast turns it over.**
 
-[reveals.md](../../continuity/reveals.md) has rows for the Dessendres and for *Mudblood*, and **nothing for the Stone, Fluffy, Flamel or Quirrell.** Whatever S-06 and S-09 settle, the table needs the four rows: reader, Harry, Dracaena, others.
+#### Rejected, so it is not re-proposed
+
+- **The alternative shape is struck.** This item used to carry *her role in the finale is not to be in it*. It is gone.
+- **She is not in the room with Quirrell**, and that is load-bearing for S-11 rather than a matter of taste.
+
+#### Still open
+
+- **How she gets to the trapdoor at all** — S-26, and the author named it first.
+- **The Cup arithmetic**, a chore for the outline: her fifty has to leave Slytherin unassailable, and Gryffindor's four awards still have to clear it.
+
+### S-10 · Quirrell as the first of the three feats — **closed** *(the author, 2026-12-09)* 🔒 🟠
+
+**First-hand to the last door, then withheld, then soured.** She flies the keys at his shoulder and the last thing she sees is him turning to the black fire alone. **The confrontation itself she gets from him, in the hospital wing** (S-09, beat 12), which is the one place in the book he tells her anything.
+
+- **The repair does not land in June**, because the feast takes it back the same week (S-09, beat 14). She spends the summer unable to put *he stopped the thing* and *he took my night* in the same head.
+- **So DIV-013's first feat credits itself slowly and against her will**, which is better than a bedside conversion and leaves B2's grievance clean (S-27).
+
+### S-11 · What the finale puts in front of Lucius — **closed** *(the author, 2026-12-09)* 🔒 🟠
+
+**What he has is what Dumbledore credits her with: she played her harp and she fetched the headmaster.** There is no trapdoor-and-a-dark-thing version of the night for him to hear, because that is not the version the school tells — and **she is never in the room with Quirrell** (S-09).
+
+- **It arms DIV-144 instead of bruising it.** That entry already has him converting the splinter's stated scope into a **guarantee**, *because he wants one*, and never said why he wanted one so badly. **Now it does.** In June 1992 something came for the Stone at his daughter's school with no warning at all; in August he is told in advance, and told the target class excludes her. ***This time*** he knows what is coming and she is supposed to be safe, **because she is a pureblood.**
+- **The irony doubles.** He is wrong the same way twice: both years the reassurance is about blood, and both years she goes down there on her own two feet.
+- **The cold opportunism survives.** B1 hands his removal of Dumbledore real material — *my daughter was under this school last June* — **without making him sincerely afraid of B2's attacks**, which is the state DIV-144 needs him in.
+- **DIV-148's hug is untouched**, because what he does not know in B2 is unchanged: that she was in the Chamber.
+
+### S-12 · Reveals — chore, open, scoped
+
+[reveals.md](../../continuity/reveals.md) has rows for the Dessendres and for *Mudblood*, and **nothing for the Stone, Fluffy, Flamel or Quirrell.** The rows the finale now needs, each as reader / Harry / Dracaena / others:
+
+- **Fluffy and the trapdoor**, from the duelling lesson on — two children knowing from the same minute (S-03, S-06).
+- **The Stone and Flamel**, and whether she ever has either.
+- **Quirrell**, which she gets second-hand in the hospital wing and does not credit until later (S-10).
+- **That she fetched Dumbledore** — who knows, and the answer is nearly nobody (S-09).
+- **What Lucius has**, which is its own row and is narrower than the castle's (S-11).
+
+### S-25 · The harp — open, bounded *(the author, 2026-12-09)*
+
+**An enchanted harp hairpin that can be grown to full size.** A gift from Lucius, and **the Malfoy half of the family's furniture**: Narcissa brought the Black traditions (DIV-064's sloughsilk), Lucius brings a family orchestra. **From this book on, Dracaena is a musician, for free.**
+
+**What it is:** she plays well. *(Author: the whole claim.)* The gang is surprised she can **also** do that — **a spoiled brat *and* competent**, which is the character in one beat.
+
+**What it is not** *(author)*. Not a power, not a focus, not a charm on people. **Fluffy sleeps for music because Fluffy is built that way**, and the difference between her and Quirrell's device is craft. *(Claude's, standing unless struck:* the moment it works on a **person** we have changed the magic system — `setting/magic.md`, *Other traditions*, has staves and instruments carrying whole traditions elsewhere and we do not want her in one — and every duel from B2 on goes murky. **Siren stays the reader's word and never the text's.***)*
+
+**What it buys without being asked to:**
+
+- **The hairpin solves the carrying problem.** It is jewellery, so it is always on her, and nothing has to be arranged for her to have it at midnight or in June.
+- **The Sleeping Beauty motif made into an object, the right way round.** **She is the one who casts the sleep** — three years before she is the one asleep at the bottom of the lake (🔒 DIV-005, [sleeping-beauty](../../threads/sleeping-beauty.md)). Never stated.
+- **A third channel for *gifted*,** next to potions and flying, and the only one with no competition attached.
+- **It costs no new rule.** Resizing an object is ordinary magic; the bible's growing-charm precedent is DIV-064 and it is not needed here.
+
+**Open:** **where it is planted.** It cannot first appear at the trapdoor, and S-02's empty autumn is where it goes. *(Author: how, not now.)* Where the family fact lives once it leaves this file is S-24.
+
+### S-26 · How she gets to the trapdoor — open 🔴 *(opened 2026-12-09, by the author)*
+
+**The one hole the shape leaves.** It is June 1992, after the Dessendre corridor: Harry has turned on her over *Mudblood* (DIV-074, Q-092), and Hermione's dislike of her is nine months old (DIV-011). **She cannot be invited, and she cannot be a tag-along who is tolerated** — that is canon's Draco, and it undoes S-05's *nerve, and in fact pride*.
+
+What any route has to satisfy:
+
+- **Proximity-driven, not evidence-driven** (S-07). No thesis, no case, nothing collected.
+- **It cannot spend B2's vanity engine** — *tells nobody because she wants it to be a surprise when she cracks it* belongs to DIV-130 and DIV-146 and must stay unspent.
+- **No adult is summoned**, for the reason S-03 already gives: Snape would act, and the finale dies.
+- **She is not frightened**, by DIV-095's date.
+- **It should pay the autumn back** (S-02), since that is where it would have to start.
+
+*(Claude's, on the table and not proposed:* two components that would cover it together — **the dog is hers before the night**, because she has been going back to the third floor since October, which plants the harp and fills the term; and **she goes down because Potter is about to accuse uncle Severus of theft** (DIV-031), which is an impulse rather than an investigation. It would also pair the two books: **down there with a reading that turns out right and is ignored, then with one that turns out wrong** (DIV-146).*)
 
 ---
 
@@ -311,19 +398,24 @@ Open: whether the dragon beat is in, what the detention becomes with a girl in i
 
 **Q-080 says, in terms: check this when B1 is planned.** Harry catches the Snitch during Quirrell's jinx, and under DIV-066 the Snitch has to be catchable by then, **so the match needs a score on it first.** [quidditch](../../threads/quidditch.md) also records that **she is not on a team in B1** while Harry is the youngest Seeker in a century — which is a fact about this year that nobody has made anything of, in a rivalry where the pitch is one of the two arenas.
 
-### S-16 · Q-035's debt — open, part paid
+### S-16 · Q-035's debt — open, further paid
 
 The turn at the lake wants moments in B1 where her sincerity shows and Harry dismisses it. **The corridor already has one** — the glassy eyes, the unsteady steps, nothing he can be sure of — and the question says B1 has nothing, which may now be stale.
 
 **Part paid 2026-12-09:** the duelling lesson is a deposit of exactly the required kind. **She turns up alone, at some risk, and spends the scene teaching him** — and he writes the entire evening off as her fault (S-03, beat 13). Sincerity shown, dismissed, and the reader is the only one holding it. Q-035's *"B1 and B2 have nothing yet"* is no longer true of B1 and will need rewording when this is recorded (S-24).
 
+**Further paid, same day:** the finale adds the mirror image, which the question did not ask for and wants anyway. **Harry is sincere in the hospital wing and she is the one who dismisses it**, retroactively, after the feast (S-09, beat 14). The lake needs Harry able to disbelieve her; it is cheaper to earn if the reader has already watched the two of them do it to each other in both directions.
+
 ### S-17 · Q-092 — open
 
 Already an open question; recorded here because it sits in B1's spring and the answer wants to be placed in the outline rather than left floating. Ron's absence from the corridor is what makes him available to be the one who tells him.
 
-### S-18 · The leaving feast — open
+### S-18 · The leaving feast — **closed** *(the author, 2026-12-09)*
 
-The outline carries this *thrown out rather than proposed*: whether B1 keeps canon's last-second humiliation of Slytherin. **If it does, B2's shared award pays it back in the same hall a year later** (DIV-149) — and nothing in B2 depends on it. [house-unity](../../threads/house-unity.md) keeps the same note. **The call is B1's.**
+**Canon's last-second humiliation of Slytherin stays, and it is hers.** Her fifty first, then the four awards, then the Cup walks (S-09, beat 13).
+
+- **DIV-149's *thrown out, not committed* is now committed.** B2's shared award is payback in the same hall, a year later, and earned — and the two feasts become a matched pair (S-29).
+- **What her House takes from it is a grievance, not the tell** — *she helped Potter and it cost us the Cup* — and **DIV-094 survives untouched**, because she spends the summer loudly hating him and means every word of it (S-27).
 
 ---
 
@@ -360,6 +452,54 @@ To be worked through *Recording a decision* when this leaves the file. Named now
 - **A scene file**, proposed slug `the-duelling-lesson`; and whether the flying lesson is a second file or the first half of the same one.
 - **Where the throughline's full entry lives** — [dracaena-malfoy](../../characters/dracaena-malfoy.md)'s hurdle table is the obvious home, and [harry-dracaena](../../threads/harry-dracaena.md)'s by-book table needs the rows.
 
+**From the finale** *(added 2026-12-09)*:
+
+- **The hurdle table's B2 and B3 rows**, and DIV-146's *Why* — S-27, and it is the biggest of these.
+- **The ledger**, in [dracaena-malfoy](../../characters/dracaena-malfoy.md) — S-28, and it is a conflict rather than a ripple.
+- **DIV-143 and DIV-144** gain B1 as their cause: *this time* he is told in advance (S-11).
+- **DIV-149** stops being *thrown out, not committed* (S-18), and [house-unity](../../threads/house-unity.md) carries the same note.
+- **DIV-013** · how the first of the three feats reaches her, which the entry never said (S-10).
+- **The harp needs a home** — the family fact in [lucius-malfoy](../../characters/lucius-malfoy.md), the motif in [sleeping-beauty](../../threads/sleeping-beauty.md), and `setting/magic.md` only if anyone ever asks it to do magic, which it does not (S-25).
+- **[reveals](../../continuity/reveals.md)** · five rows (S-12).
+- **[timeline](../../continuity/timeline.md)** · June 1992 as well as the October entries.
+- **Scene files**, at least for the trapdoor run and the feast; slugs not proposed yet.
+- **Q-179** is untouched and should be checked once more when S-27 is recorded.
+
+---
+
+## E · The change the finale forces on B2
+
+### S-27 · The hurdle changes from disproof to payback — **closed** *(the author, 2026-12-09)* 🔒 🟠
+
+**The settled sequence is *she is spurned* → *so she sets out to prove he was never special*** ([dracaena-malfoy](../../characters/dracaena-malfoy.md), the hurdle table; DIV-146). **It becomes *she is spurned, then humiliated* → *so she wants payback*,** and the year-long prosecution of Harry Potter is the **instrument** rather than the thesis.
+
+**The author's reasoning.** B1 is *get him to apologise and beg for my friendship* (S-01), and **the finale is what kills that strategy.** She tried being honest, useful and brilliant, and it ended with her handing her own house a defeat and her night to Potter. **So she abandons the approach and starts punishing him for a slight she believes she received.**
+
+- **Disproof is a thesis you can test from a distance. Payback needs him in the room.** DIV-131's engine wants pretexts a scorned Malfoy is permitted to have, and **a vendetta is the most permitted one there is** — so the motive finally produces the behaviour the book spends the year showing.
+- **And it is why the Chamber hits her where it does** *(author)*. ***He sent me back on purpose to humiliate me*** is what the whole year is built on, and **it can only die by being disproved in action.** B2 disproves it by taking her down — conceded rather than consented (DIV-146) — and **she can no longer hide behind it** (S-08).
+- **DIV-146's ending survives untouched.** *She needs him to be nothing or to be great and cannot tolerate the middle*, and *great* is the one verdict that makes wanting him allowable. Under payback the vendetta is the **cover** and the relief underneath is the real thing: the same engine with one more layer on it.
+- **It also leaves B1's own throughline intact.** S-01's unit — approach, comes out wrong, rebuff, escalate — runs all year and the finale breaks it. **The escalation stops being an instalment and becomes the whole strategy**, which is the handoff between the two books.
+
+**The guardrail** *(Claude's, standing unless struck)*: **the payback stays loud, petty and ineffective** — points, jeers, public humiliations, nothing that could actually damage him — or DIV-071's distinction collapses, which is that what she aims at Harry is a game and what she aims at anyone else is not. **The Heir prosecution is the one time it turns genuinely dangerous, and that weapon lands in her hands by accident, off her own conjured snake** (DIV-146). The escalation is what makes the reversal cost something.
+
+**Ripples:** S-24, and S-28 below is a conflict rather than a ripple.
+
+### S-28 · The ledger says Harry is outside the system — open 🔒 🔴
+
+**The conflict S-27 creates, and it is with a settled entry.** [dracaena-malfoy](../../characters/dracaena-malfoy.md), *The ledger*: ***"The one person outside the system is Harry**, and she does not notice that either. He has been refusing her, beating her and embarrassing her since they were eleven, and **none of it is ever entered**."* **A year of payback enters him.**
+
+*(Claude's repair, on the table:* he is entered **exactly once**, in B2, **and the account never balances** — no amount of tormenting him closes it, because it was never a debt. ***The one person outside the system*** becomes ***the one person the system cannot process***, which keeps what the line was for and explains B3's opening state better than the present wording does: **the account is closed by the Chamber without ever having been paid**, and she is left with no footing.*)
+
+**The author's standing reservation, recorded so it is not lost** *(2026-12-09)*. **The ledger formulation has always felt shaky** — not that it does not work, but that **it reduces a person with a principle to a mechanism that everything then has to be fitted into**, and something as innocent as *she wants payback* is what has it tying itself in knots. **It may well be scrapped and rebuilt as something less mechanical.** **Not now**, and nothing in this file waits on it; it is parked in [inbox.md](../../inbox.md) so it outlives this file.
+
+### S-29 · The B2 House Cup, and the two feasts — open, the author's lean
+
+**Checked, and the bible does not have it.** Nothing in B2 records a House Cup at all: DIV-149 settles the shared award and the public gloat and stops there. Canon gives it to Gryffindor for the second year running.
+
+- **The author's lean:** with the 200 points going to Dracaena as well, **Slytherin take it** — which is exactly the payback DIV-149 floated and hung on B1, *the Malfoy taking the credit back in the same hall, one year later, and earning it.* **B1's feast is what fills the slot** (S-18).
+- **The pair:** the Cup leaves her hands in the last thirty seconds of B1, and she carries it home in the same hall in B2. **Joy all round — and then Dobby.**
+- **The chore it leaves:** Q-101 fixes the order as **admiration first, then the elf**, and the feast now sits inside the admiration phase, so **where the Dobby discovery lands relative to the feast** wants settling when B2's ending is planned (Q-098, Q-101, DIV-148).
+
 ---
 
 ## Verified, logged so nobody re-derives it
@@ -373,3 +513,12 @@ Checked against the bible on 2026-12-09, correct as it stands, closed on arrival
 - **DIV-030's flashback already sits in B1** (the first Potions lesson frames it), so Narcissa's curse, mama's medicine and *uncle Severus* are all on the page in this book. Reveals rows exist for all three.
 - **Dobby is in B1 already**, fetching the Muggle books (DIV-010). He has no other B1 business and B2's warning is his first appearance to Harry.
 - **The timeline's B1 section has five entries** and ends at the first Potions lesson in September 1991. Everything after that in the year is unrecorded.
+
+Checked 2026-12-09, second pass:
+
+- **Canon's bottle arithmetic does the finale's work for us.** Snape's riddle leaves one swallow forward through the black flames and one back through the purple, so **exactly one person returns.** Nothing has to be invented to strand Harry on the far side alone (S-09).
+- **The B2 House Cup is unrecorded anywhere in the bible** (S-29). The B2 outline, the delta, DIV-149 and [house-unity](../../threads/house-unity.md) all stop at the shared award.
+- **There is no music anywhere in the bible.** No instrument, no singer, no musician, in any file. **The harp collides with nothing** (S-25).
+- **DIV-094 survives B1's feast.** *Slytherin starts to notice* is settled as starting in B2, in the common room, and what B1's feast hands the House is a grievance rather than the tell (S-18).
+- **DIV-148's hug is untouched** by the finale, because what Lucius does not know in B2 is unchanged (S-11).
+- **DIV-064 is the Black tradition** (sloughsilk, a baby's set, growing charms). The harp as the Malfoy counterpart is new ground and contradicts nothing in it (S-25).
