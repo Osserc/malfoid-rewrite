@@ -112,12 +112,13 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 | | Item | Kind | State |
 |---|---|---|---|
 | **A** | **The central question** | | |
-| S-01 | What her job in B1 *is*, stated at book level | design | open |
-| S-02 | The empty autumn, and whether her role lives there | design | open |
+| S-01 | What her job in B1 *is*, stated at book level | design | **closed** |
+| S-02 | The empty autumn, and whether her role lives there | design | open, narrowed |
 | **B** | **The hinge and its ramifications** | | |
-| S-03 | The duel itself, once she turns up | design | open |
-| S-04 | What drives them into the corridor without the tip-off | 🔴 hole | open |
-| S-05 | Who is in the party, and whether she brings a second | 🟡 gap | open |
+| S-03 | The duel itself, once she turns up | design | **closed as a scene** |
+| S-04 | What drives them into the corridor without the tip-off | 🔴 hole | **closed** |
+| S-05 | Who is in the party, and whether she brings a second | 🟡 gap | **closed** |
+| S-23 | The Fluffy corridor: the door, and whether anyone touches anyone | 🟡 gap | open |
 | S-06 | She holds the Fluffy clue from the same minute — what she does with it | design | open |
 | S-07 | Collision: her B2 investigation "starts from nothing" | 🔒 🟠 | open |
 | S-08 | Collision: B1's climax must not pre-spend B2's descent | 🔒 🟠 | open |
@@ -126,10 +127,10 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 | S-11 | What the finale may and may not put in front of Lucius | 🔒 🟠 | open |
 | S-12 | Reveals: who knows what about the Stone, and when | chore | open |
 | **C** | **The rest of the year** | | |
-| S-13 | The flying lesson and the Remembrall | 🔒 design | open |
+| S-13 | The flying lesson and the Remembrall | 🔒 design | open, narrowed |
 | S-14 | Norbert, and the detention in the Forest | design | open |
 | S-15 | B1's first Quidditch match, and whether she flies this year | 🟠 dependency | open |
-| S-16 | Q-035's debt: B1 owes groundwork for the lake | 🟡 gap | open |
+| S-16 | Q-035's debt: B1 owes groundwork for the lake | 🟡 gap | open, part paid |
 | S-17 | Q-092: who tells Harry what the word means | 🟡 loose end | open |
 | S-18 | The leaving feast, and DIV-149's thrown-out payback | design | open |
 | **D** | **The book above the beats** | | |
@@ -137,12 +138,13 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 | S-20 | Quirrell's possession under rules written since | 🟠 mechanism | open |
 | S-21 | Two immortality engines in a row | opportunity | open |
 | S-22 | Build `canon-delta.md`, and the beats nobody has a verdict on | chore | open |
+| S-24 | Ripples the duelling lesson creates, to record when it leaves this file | chore | open |
 
 ---
 
 ## A · The central question
 
-### S-01 · What her job in B1 is, stated at book level — open
+### S-01 · What her job in B1 is, stated at book level — **closed** *(the author, 2026-12-09)*
 
 **The framing (2, 3, 4).** Every other book answers this in one sentence and B1 has no sentence. B2 is *she spends the year prosecuting Harry Potter as the Heir of Slytherin, and it is what keeps her beside him while the castle leaves* (DIV-146, DIV-142). B3 is the play-acting and Buckbeak (DIV-017, 🔒 DIV-003). B4 is the Ball and the lake (🔒 DIV-004, 🔒 DIV-005). **B1 has four excellent scenes and no job.**
 
@@ -156,31 +158,88 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 
 **So B1's second half is the gap between the wound and the programme**, and whatever she does in it has to be a girl who has been refused and does not yet have a plan — DIV-131's engine, *a scorned Malfoy cannot go back and ask again, so she builds reasons to be near him that a scorned Malfoy is permitted to have.* The ledger already says the first of those reasons is in this book: *a hand put out in B1 while she fishes for an apology.*
 
-### S-02 · The empty autumn — open
+#### The throughline *(the author)*
+
+**She does not want Harry gone. She wants Harry to be *hers*.** She has never been told no and she will not accept his rejection, so she spends the year engineering ways to show him what he is missing and how wonderful she is — **trying to get him to apologise and beg for her friendship.** That unlocks the entirety of her interactions with him in this book.
+
+- **It is a consolidation, not an invention, and that is its strength.** DIV-131 already says it almost word for word — *a hand put out in B1 while she fishes for an apology* — and the hurdle table already has the wound. What was missing was the *why* under it, and the throughline supplies it.
+- **The correction that sharpens it** *(author)*: **Pansy is not a toy either.** Dracaena does not *play* with her, she takes her for granted. Crabbe, Goyle and Pansy are furniture, and she handles them without noticing she has (DIV-121, [dracaena-malfoy](../../characters/dracaena-malfoy.md), *Drilled manners*). **Harry is the only thing in her life she has ever actually wanted**, which is why the word only ever applies to one person.
+- **Why him.** She has no working model of a peer, because everyone she has is staff. The one thing in the world that has never been hers is the only thing she wants — ***and this toy bites back***, which is the whole of the fascination.
+- **The unit it produces, and it repeats all year:** she approaches → it comes out wrong in the delivery → he rebuffs her → she escalates. The flying lesson, the challenge, and — **already written, before the throughline was named** — the Dessendre corridor, where she guides them brilliantly and loses him with one word (DIV-073, DIV-074). **The spring already does this, so the autumn only has to match a shape the book has.**
+- **And it is what B2 inverts.** [open-questions](../../continuity/open-questions.md) already says it: *"B1 is her reaching for friendship, believing she has won, and discovering she has made it worse. B2 runs the same shape the other way: Harry is the one who does the damage, without meaning to and without knowing it."* Naming B1's throughline is what makes that mirror legible.
+- **The prose rule** *(Claude's, standing unless struck)*: **the text never says toy, and never says owns.** That is the reader's word. style.md's warning about her hostility reading as an act is why.
+- **The finale stays parked** *(author)*, and whether the throughline governs it too is S-09.
+
+### S-02 · The empty autumn — open, narrowed
 
 Inventory, stated as an item because it is where any answer to S-01 has to live. **Between the first Potions lesson in September and the Mirror in spring, the bible has nothing of hers.** Canon's autumn in that stretch holds the flying lesson, the duel challenge, Hallowe'en and the troll, Harry's first match, and the slow accumulation of Nicolas Flamel. **The hinge sits at the front of it** (5).
+
+**Narrowed 2026-12-09:** the answer to *whether her role lives there* is yes, and the autumn now has its anchor — the flying lesson and the duelling lesson, back to back, as one chain (S-13, S-03). **What else fills the term is still open**, and the candidates on the table are Hallowe'en and the troll, the first match (S-15), and Norbert (S-14).
 
 ---
 
 ## B · The hinge and its ramifications
 
-### S-03 · The duel itself — open
+### S-03 · The duel itself — **closed as a scene** *(the author, 2026-12-09)*
 
-Open: what actually happens in a trophy room at midnight when both parties turn up.
+**There is no duel.** Serpensortia in B2 stays their first, and no innocuous first-year spells are invented for them to know *(author)*. **What happens instead is that she teaches him how to duel**, and the content of the scene is the etiquette rather than the magic.
 
-**What the bible already fixes:**
-- **She is not an ordinary eleven-year-old.** Six years of private lessons with Snape, in the adult Snape's refined method (DIV-011, DIV-031) — though that is *potions*, and nothing says what her duelling is at eleven.
-- **Flitwick's Duelling Club does not exist until B2** ([duelling-club](../../threads/duelling-club.md) has B1 blank), so this would be the first time these two face each other with wands, more than a year before the thing that becomes their game (DIV-028).
-- **Harry knows nothing.** Six weeks of school.
-- **Her taste is her moral channel** (DIV-070) and **what she aims at Harry is a game, what she aims at anyone else is not** (DIV-071).
+**Why it holds:** it closes the circle on the flying lesson she failed to give him that afternoon; it is the second time in one day she tries to give him something and dresses it as contempt, which neither of them notices; and *(author)* **she is very nearly teaching him to dance.**
 
-### S-04 · What drives them into the corridor — open 🔴
+#### The beats
 
-**The tip-off is the plot's load-bearing lie and it is gone.** Canon's chain is *betrayal → Filch → blind flight → Fluffy*. Ours has no betrayal, so the flight needs a cause, or the discovery needs a different route entirely. **Nothing downstream in B1 works until this is answered**, because the trapdoor is where the book's mystery comes from.
+1. **The spur: the flying lesson** *(S-13, adopted from the inbox)*. Her broom obeys perfectly, she arrogantly offers a demonstration, his answers at the first *Up!*, and at his satisfied *Shut up, Malfoy* she barely holds back tears — *I only wanted to teach you…* The Remembrall chase stays. **But it was, in effect, a play date**, and the toy bit back, and it is the best time she has had since the shop.
+2. **The compliment that lands as an insult.** She tries to tell him she enjoyed herself and it comes out as a sneer. **Madam Malkin's engine again** (DIV-009): the real thing arrives and she cannot hand it over unlaundered.
+3. **The challenge.** *(Claude's, standing unless struck:* Harry's canon jab about being braver with his goons around does the provoking, and **Ron accepts on Harry's behalf** before Harry knows what a wizard's duel is — canon's own machinery, and it makes Ron the reason Harry is in that room at midnight, for the second time after the train.*)*
+4. **Crabbe is named as her second and sleeps through it** *(author)*. She does not wake him: **a lady does not enter the boys' dormitory, and fetching attendants is attendant work, which she does not do.** She has no mechanism to produce a second at all, and forfeiting is unthinkable, so she goes alone.
+   - **It is station, not convenience**, and it is what makes the rest of the night work: **she arrives having already lost twice that evening** — spurned on the lawn, defeated by her own rank at ten to midnight. That is why she is brittle when the Gryffindors turn up, and the brittleness is what the scene later needs (beat 8).
+5. **She is there first.** The four arrive and the room is not empty.
+6. **The lesson.** She knows the forms — the bow, the paces, the salute — because a Malfoy is taught them at eight, and Harry does not know how to stand. So she corrects him, appalled, **manhandling him into position** *(author)*: DIV-131's hands, a year before the bible currently starts them. Hermione is appalled for entirely different reasons; Ron wants to get on with it.
+7. **The laugh, which is the scene.** Harry is too flabbergasted to resist being handled, and he laughs *(author)*. **It is not mockery — it is a boy enjoying himself**, which is exactly what she came out at midnight to produce. **She reads it as being laughed at.** She gets precisely what she wanted and cannot keep it.
+8. **So she gets ruder**, and the rudeness is what tips the room: **Neville, backing out of the way, puts an armour over** *(author; what he hits is open)*. The duel's own choreography destroys the duel, so the ruin is nobody's fault and everybody's.
+9. **Filch comes and they all run.** She runs with them because Filch is between her and the dungeons and she has been in the castle under a fortnight. **Nobody touches anybody in the flight** *(author)*.
+10. **Fluffy.** Five children in the doorway instead of four. **She is the only one not frightened, and it is not courage** — she cannot conceive of being hurt, and DIV-095 dates that discovery to September 1994. What she feels is **affront**: *who keeps a three-headed dog like this?* **Hermione still gets the trapdoor.**
+11. **Getting home.** No adult and no kindness. **She asks a portrait for directions** — the first showing of her one real weapon, and a plant for DIV-073's Sir Nicholas six months later. Under it the joke: the portrait is asleep, or rude, or wants something first, so she reaches the dungeons at two in the morning having had to be **polite to a painting**, which she will remember as the real outrage of the evening.
+12. **Pansy waited up** *(author)*. She was not asked and would not have gone; **she only comes down to the common room once she works out that Dracaena actually went**; and **Dracaena never knows she was there.** First rung on the walkout (DIV-121, DIV-122, [the-walkout](../../scenes/b2/the-walkout.md)).
+13. **Harry comes out of it angrier, not warmer.** From his side she set the whole thing up and it nearly got them expelled, so the night is her fault — which is wrong, and completes the unit (S-01). *(Claude's, standing unless struck:* he half-turns at the portrait hole and Ron pulls him through. Nothing said, nothing done, and only the reader has it. **Not a leak** — DIV-117's gag is speech, and this is an unacted impulse.*)*
 
-### S-05 · Who is in the party — open
+#### What must survive, and never be pointed at
 
-Canon's room holds Harry, Ron, Hermione and Neville, and an absent Draco with Crabbe as his nominal second. Ours adds her, and open: whether she comes alone. **Coming alone is a choice with meaning in it**; bringing Crabbe or Goyle is the canon default and says something else. Note that Crabbe and Goyle are **her standing private evidence that her own class has thinned** (DIV-070), kept because they are useful and expected.
+- **She is there first.** A reader who knows the book is braced for an empty room, and the scene's whole job is to put a girl in it. **Nobody remarks on it.**
+- **The laugh is enjoyment and she is the only one who misreads it.**
+- **The dance.** B1's stance correction → 🔒 DIV-004's Yule Ball → DIV-054's *he dances her away* in B7. Three books, one gesture, never stated.
+- **The hands are hers.** This is DIV-131's origin. **DIV-120's grab stays unspent:** Harry does not take hold of her until the bookshop in B2.
+
+#### Rejected, so it is not re-proposed
+
+- **Snape is not summoned.** He is the one adult who could connect a Malfoy on the third floor at midnight with what is under it, and the one who would act on it. It would drag the finale in by accident. Keep it in reserve as a deliberate choice if it is ever wanted.
+- **Harry does not walk her back.** He does not know the way either, and the night has to end with him angrier. The impulse at the portrait hole is as far as it goes.
+- **They do not duel**, and no first-year spells are invented for them.
+
+#### Still open
+
+The Fluffy corridor is S-23. What Neville hits is a writing detail. **A scene file is now owed** — proposed slug `the-duelling-lesson`, rhyming with B4's [the-flying-lesson](../../scenes/b4/the-flying-lesson.md); see S-24.
+
+### S-04 · What drives them into the corridor — **closed** *(the author, 2026-12-09)*
+
+**The tip-off is the plot's load-bearing lie and it is gone.** Canon's chain is *betrayal → Filch → blind flight → Fluffy*; ours has no betrayal.
+
+**The replacement is noise, and it comes out of the scene rather than from clumsiness:** Dracaena, brittle and getting ruder, pushes the room to the point where **Neville backs into an armour** (S-03, beat 8). Filch is drawn by the ruckus.
+
+- **Dracaena does not alert Filch, by accident or otherwise** *(author)*. The accidental version is **reserved for the Norbert incident** (S-14).
+- *(Claude's, noted:* canon's Draco alerts Filch **deliberately**; ours does it **by accident**, a book-quarter later. Same act, malice removed — the rewrite in one gesture. Worth nobody pointing at.*)*
+
+### S-05 · Who is in the party — **closed** *(the author, 2026-12-09)*
+
+Canon's four Gryffindors stand: Harry, Ron, Hermione and Neville. **She comes alone**, and the reasoning is in S-03, beat 4 — Crabbe is named and sleeps, she will not enter the boys' dormitory and does not fetch, and the shame of forfeiting sends her out on her own.
+
+**It reads as nerve and is in fact pride**, which is the better version of *competent, and no coward* (DIV-011).
+
+### S-23 · The Fluffy corridor: the door, and the contact — open
+
+**Not committed** *(author)*: whether she is the one who gets the door shut. **What is kept is the reaction** — she looks at a Cerberus in a school and thinks *who keeps a three-headed dog like this* (DIV-070, her taste as her moral channel).
+
+Open with it: whether she does anything at all in that corridor or only reacts, and whether there is any contact in the room. The flight has none, by decision; this room was left up in the air. **If there is contact it should be command rather than fear** — shoving somebody aside — because being frightened belongs to 1994 (DIV-095).
 
 ### S-06 · She has the clue too — open
 
@@ -234,11 +293,13 @@ Two settled entries meet here.
 
 ## C · The rest of the year
 
-### S-13 · The flying lesson and the Remembrall — open 🔒
+### S-13 · The flying lesson and the Remembrall — open, narrowed 🔒
 
 **DIV-091 is settled and already treats this scene as an origin**: B4's exhibition lesson *"is a first years' flying lesson with Hooch, which is the scene that started Harry and started the two of them: same teacher, same lawn, three years on, and the text never points at it."*
 
-So B1's lesson is load-bearing for a scene three books later, and **the bible has never written it.** The inbox has a version (her broom obeys, she offers a demonstration, his obeys at the first *Up!*, *I only wanted to teach you…*, the Remembrall chase stays). Open: whether that is the one, and **whether it is also what produces the duel challenge** (5), as canon's does.
+So B1's lesson is load-bearing for a scene three books later, and **the bible has never written it.** The inbox has a version (her broom obeys, she offers a demonstration, his obeys at the first *Up!*, *I only wanted to teach you…*, the Remembrall chase stays).
+
+**Narrowed 2026-12-09:** the inbox version is adopted as beat 1 of S-03, and **yes, it is what produces the challenge.** The two scenes are one chain and should be planned together. What is still open is the writing of the lesson itself — it has no scene file and no beats of its own beyond the inbox sketch.
 
 ### S-14 · Norbert and the Forest — open
 
@@ -250,9 +311,11 @@ Open: whether the dragon beat is in, what the detention becomes with a girl in i
 
 **Q-080 says, in terms: check this when B1 is planned.** Harry catches the Snitch during Quirrell's jinx, and under DIV-066 the Snitch has to be catchable by then, **so the match needs a score on it first.** [quidditch](../../threads/quidditch.md) also records that **she is not on a team in B1** while Harry is the youngest Seeker in a century — which is a fact about this year that nobody has made anything of, in a rivalry where the pitch is one of the two arenas.
 
-### S-16 · Q-035's debt — open
+### S-16 · Q-035's debt — open, part paid
 
-The turn at the lake wants moments in B1 where her sincerity shows and Harry dismisses it. **The corridor already has one** — the glassy eyes, the unsteady steps, nothing he can be sure of — and the question says B1 has nothing, which may now be stale. Open: whether the corridor counts, and what else the year owes.
+The turn at the lake wants moments in B1 where her sincerity shows and Harry dismisses it. **The corridor already has one** — the glassy eyes, the unsteady steps, nothing he can be sure of — and the question says B1 has nothing, which may now be stale.
+
+**Part paid 2026-12-09:** the duelling lesson is a deposit of exactly the required kind. **She turns up alone, at some risk, and spends the scene teaching him** — and he writes the entire evening off as her fault (S-03, beat 13). Sincerity shown, dismissed, and the reader is the only one holding it. Q-035's *"B1 and B2 have nothing yet"* is no longer true of B1 and will need rewording when this is recorded (S-24).
 
 ### S-17 · Q-092 — open
 
@@ -281,6 +344,21 @@ B1's villain is a possessed man with a passenger on the back of his head. Since 
 ### S-22 · The delta — chore, open
 
 `books/b1/canon-delta.md` does not exist. Per CLAUDE.md's *Planning a book* it comes first: every beat of the original in our own words, marked keep / alter / cut, then the new beats. **A good deal of B1 has no verdict yet** — Ollivander, the Sorting, the troll at Hallowe'en, Snape's leg and Harry's suspicion of him, Flamel and the chocolate frog card, the Cloak at Christmas, Hagrid's secrets. **The delta is where they get one**, and most of them will be *keep*.
+
+### S-24 · Ripples the duelling lesson creates — chore, open
+
+To be worked through *Recording a decision* when this leaves the file. Named now so none of it is lost.
+
+- **DIV-131** · its origin moves to B1. The entry currently reads as though the rival's part is taken on *from B2*, with only *a hand put out in B1* before it; the duelling lesson is the first instance of her hands on him. **One clause, and the lap pillow is untouched** — B3's claim is the first touch *while composed, with the role declined*, and here the role is doing all the work.
+- **DIV-073** · the portrait is planted in the autumn, six months before Sir Nicholas.
+- **DIV-121, DIV-122, [ron-pansy](../../threads/ron-pansy.md)** · Pansy's vigil is the walkout's first rung, and Dracaena never learns of it.
+- **Q-035** · reword; B1 now has a deposit (S-16).
+- **DIV-091** · B4's flying lesson can now point at a B1 scene that exists.
+- **The dance motif** needs a home — [harry-dracaena](../../threads/harry-dracaena.md) or [sleeping-beauty](../../threads/sleeping-beauty.md) — spanning B1, 🔒 DIV-004 and DIV-054.
+- **DIV-009's engine** gets its second instance on the page, in the compliment that lands as an insult.
+- **[timeline](../../continuity/timeline.md)** · the B1 section stops at September 1991 and needs the October entries.
+- **A scene file**, proposed slug `the-duelling-lesson`; and whether the flying lesson is a second file or the first half of the same one.
+- **Where the throughline's full entry lives** — [dracaena-malfoy](../../characters/dracaena-malfoy.md)'s hurdle table is the obvious home, and [harry-dracaena](../../threads/harry-dracaena.md)'s by-book table needs the rows.
 
 ---
 
