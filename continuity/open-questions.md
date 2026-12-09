@@ -1460,7 +1460,7 @@ Harry finds him packing and is told plainly why he is going, and **does not prot
 
 - **Cho seeks him out** — on the train, in the Owlery, and the rest — and **Dracaena is lurking not far behind, every time.** Mostly played for gags, and the whole school works out what is happening. Harry does not.
 - **Harry's side of it is mild annoyance.** He wishes Dracaena would turn up and get him out of it — the same note as Fleur's teasing, where he can tell there is a war on around him and does not much mind ([the-little-basilisk](../scenes/b4/the-little-basilisk.md)).
-- **Not jealousy and not defence.** She knows she has won. Somebody presumed, in front of her, and that it came to nothing is beside the point ([dracaena-malfoy](../characters/dracaena-malfoy.md)).
+- **Not jealousy and not defence.** She knows she has won. Somebody presumed, in front of her, and the doctrine is that the answer has to be out of all proportion or it is not an answer ([dracaena-malfoy](../characters/dracaena-malfoy.md)).
 - *Also answered: the one time the lurking becomes an intervention.* **Cho asks Harry to teach her a spell and Dracaena takes his place** — *it boggles the mind that anybody would want Potter, of all people, to teach them a spell* — and teaches it by casting it at her across the room while every counter comes off the pin-shield for nothing. **Deniable rather than covert**, which is the DIV-013 voice applied to a teaching room, and Harry thinks she was helping. [teaching-cho](../scenes/b5/teaching-cho.md)
 - **And it settles the bigger thing:** by B5 there is no secret girlfriend. They are public essentially from the Ball and unmistakably so after the Second Task; the cover was only ever for Lucius and Voldemort (DIV-013, DIV-020, DIV-040).
 
@@ -1668,7 +1668,7 @@ Canon ages stay, so the sketch's young Snape advising Lucius is out. After schoo
 
 ### Q-005 · What makes Dracaena regret Buckbeak? (DIV-003)
 
-She realises her play-acting with the injury gave Lucius the fuel to have Buckbeak executed: a lesson in consequences (DIV-017). Lucius wants the beast dead because no one crosses House Malfoy. She finds punishing a creature for her own mistake petty and beneath a Malfoy, and can't stand the thought of Potter beating her at standing by his principles. → [scenes/b3/buckbeak-rescue.md](../scenes/b3/buckbeak-rescue.md)
+She realises her play-acting with the injury gave Lucius the fuel to have Buckbeak executed: a lesson in consequences (DIV-017). Lucius is applying the Malfoy doctrine — pay back more than was done to you, so that nobody else tries ([dracaena-malfoy](../characters/dracaena-malfoy.md)). **She does not reject the rule; she decides it does not apply**: she got what was coming to her, nothing was done to the family, and the creature is not paying for her own idiocy. And she can't stand the thought of Potter beating her at standing by his principles. → [scenes/b3/buckbeak-rescue.md](../scenes/b3/buckbeak-rescue.md)
 
 ### Q-090 · Where Harry's irreversibility flaw is tracked (DIV-072, DIV-073, DIV-032)
 

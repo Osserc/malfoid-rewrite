@@ -719,7 +719,7 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
 
 | | Caused by |
 |---|---|
-| Buckbeak | DIV-070's aesthetic objection, and Q-005's *beneath a Malfoy* |
+| Buckbeak | DIV-070's aesthetic objection, and Q-005's *the creature is not paying for my idiocy* |
 | The Mark being unsurvivable | Her Want, and the dream dying (DIV-015). The despair is not doctrinal |
 | Harry being exempt from it | The laundering engine (DIV-009), which needs no authority to overrule |
 | Souring on Harry while admiring him | Q-101 — the shared kill, then Dobby |
