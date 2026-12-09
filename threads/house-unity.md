@@ -39,7 +39,7 @@ Q-070 had already cleared the Squad objection — in B5 she is dreaming and bare
   - **What Dracaena grants is competence, and nothing else.** Not that Hermione is a person Harry loves; not regard. She grants that a witch with no power who drilled herself into skill is good at this — which is, awkwardly, exactly what her own side claims to value, the grievance having never been raw blood but the measure of a witch (DIV-008, Q-016). She concedes it through her teeth and follows it nowhere.
   - **And it quietly demolishes the conclusion she drew ten minutes earlier.** She decides the craft is dying because nobody in forty can copy her, then teaches one person, who learns. **The proof that the tradition is not dead is a Muggle-born under her own instruction.** Nobody says it, and she never notices.
   - **It is a truce, and it is what makes B6 expensive.** The relapse breaks something that existed; everybody thought there was a truce, and **she is the one who breaks it,** knowing what she is spending (DIV-015).
-  - **And it changes what Shell Cottage is for.** The debt from Hermione's sealing spell is still bookkeeping, and bookkeeping is still the only route someone like her has (Q-096) — but what it buys is **amends, not recognition.** She settled the personhood question at fifteen. **Settling a debt is the only language she has for *sorry*.**
+  - **And it changes what Shell Cottage is for.** The debt from Hermione's sealing spell is the pretext she needs (Q-096) — but what it buys is **amends, not recognition.** She settled the personhood question at fifteen. **A debt is a thing she can settle, and settling it is the only language she has for *sorry*.**
 - **What gets Pansy past her distaste for offensive magic** is not the cause. She is in danger whichever way her family goes, and **this time she was asked rather than dragged** — the same girl who walked out of the Duelling Club in B2, making the opposite choice (DIV-121, DIV-122).
 
 ### The people *(draft)* · DIV-082
@@ -111,7 +111,7 @@ The thread needs its ugliness owned by somebody, or Slytherin's cruelty reads as
 | B5 | **She teaches Hermione the snare**, because Harry asks — granting her competence and nothing warmer. The DA reads it as a truce (DIV-138, DIV-134) | [the-worse-copy](../scenes/b5/the-worse-copy.md) |
 | B5 | **First meeting: Harry's wall fails in front of the room and he retires it.** A good session, then a student asks for the thing that beat Krum; he tries it on her and it falls flat. She breaks it in seconds, and stays behind to tell him why she tried to have it ruled out a year earlier (DIV-136) | [the-worse-copy](../scenes/b5/the-worse-copy.md) |
 | B6 | **She breaks the truce**, knowing what she is spending — which is what makes the relapse a betrayal rather than a habit (DIV-015, DIV-138) | [the-breakup](../scenes/b6/the-breakup.md) |
-| B7 | Shell Cottage: Hermione's sealing spell saves Narcissa's medicine, and the debt gives Dracaena the only form of apology she has (DIV-138, Q-096) | [apparate-dancing](../scenes/b7/apparate-dancing.md) |
+| B7 | Shell Cottage: Hermione's sealing spell saves Narcissa's medicine, and the debt gives Dracaena the only form of apology she can bring herself to make (DIV-138, Q-096) | [apparate-dancing](../scenes/b7/apparate-dancing.md) |
 | B7 | Pansy and others refuse the evacuation and fight, alongside Slughorn. Balthier and Nola, out of school, come back for it | [final-duel](../scenes/b7/final-duel.md) |
 
 ## Setups → payoffs

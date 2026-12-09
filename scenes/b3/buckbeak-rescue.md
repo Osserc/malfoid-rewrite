@@ -18,7 +18,7 @@ Replaces the canon Time-Turner climax (DIV-002). It's her first real act against
 
 1. 🔒 Dracaena regrets getting Buckbeak condemned.
 2. She realises her weeks of play-acting with the injury gave Lucius the fuel for the execution (DIV-017).
-3. *(settled)* Lucius wants the beast dead because no one crosses House Malfoy. She finds punishing a creature for her own mistake petty and beneath a Malfoy.
+3. *(settled)* Lucius is applying the Malfoy doctrine — pay back more than was done to you, so that nobody else tries ([dracaena-malfoy](../../characters/dracaena-malfoy.md)). **She does not reject the rule; she decides it does not apply here.** She got exactly what was coming to her: she goaded a beast and was hurt for it, and nothing was done to the family at all. **The creature is not paying for her own idiocy**, and a house that kills one for her mistake makes itself ridiculous.
 4. *(settled)* Harry always stands by what he believes, and the thought of him beating her at that leaves her very upset.
 5. *(settled)* The Quidditch final taught her that playing straight works: she played it clean, lost, and got his hand and an afternoon of his company out of it — the one thing she wanted and couldn't take by force (DIV-069, [the-quidditch-final](the-quidditch-final.md)). The guilt makes her want to act; this makes her believe acting straight will get her somewhere.
 

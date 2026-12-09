@@ -57,7 +57,7 @@ Harry's answer doesn't lift the limit. She isn't carried, she's partnered, and i
 - **The sound.** On his own, Harry still cracks.
 - **After the war** she learns, and still makes him dance her ([dracaena-malfoy](../../characters/dracaena-malfoy.md)).
 - **The timer.** While they stay, Dracaena brews a batch of her mother's medicine, which Hermione's new sealing spell preserves. Once it's done, they leave to continue the quest. It also turns things between the two girls: Dracaena ends the stay in Hermione's debt ([narcissa-malfoy](../../characters/narcissa-malfoy.md)).
-  - **What the debt buys is amends, not recognition** *(draft)* · DIV-138. They had a truce in the DA, where Dracaena taught her the snare because Harry asked, and **Dracaena broke it in B6.** So this is not the moment she works out that Hermione is a human being — that was settled at fifteen. It is the moment she has a currency she understands for *sorry*, and uses it. **Whether anything is said out loud is open**, and the register should be bookkeeping rather than warmth (Q-096).
+  - **What the debt buys is amends, not recognition** *(draft)* · DIV-138. They had a truce in the DA, where Dracaena taught her the snare because Harry asked, and **Dracaena broke it in B6.** So this is not the moment she works out that Hermione is a human being — that was settled at fifteen. It is the moment she is handed something she can *do* in place of the apology she cannot say, and she takes it. **Whether anything is said out loud is open**, and the register should be a debt being settled rather than warmth — which is her saying sorry, and she would deny it (Q-096).
 
 ## Must keep
 
