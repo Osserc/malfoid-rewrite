@@ -144,7 +144,7 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 | S-24 | Ripples the duelling lesson creates, to record when it leaves this file | chore | open |
 | **E** | **The change the finale forces on B2** | | |
 | S-27 | The hurdle changes from disproof to payback | 🔒 🟠 | **closed** |
-| S-28 | The ledger says Harry is outside the system | 🔒 🔴 | open |
+| S-28 | The ledger says Harry is outside the system | 🔒 🔴 | **closed by excision** |
 | S-29 | The B2 House Cup, and the two feasts as a pair | 🟡 gap | open, the author's lean |
 
 ---
@@ -294,7 +294,8 @@ Open with it: whether she does anything at all in that corridor or only reacts, 
 
 12. **The hospital wing, and she comes to collect** *(author: the visit; Claude's: the register)*. Not a vigil and not a visit — she comes for her account: to be told what happened and to hear her own part said out loud. **He tells her she did well, and that Dumbledore got there because of her.** For a few days it is right between them, which happens nowhere else in the book.
 13. **The leaving feast.** **Her fifty first**, in front of a house already certain of the Cup; then the four Gryffindor awards, and the Cup walks out. **The double sting:** she is the reason the others got past Fluffy, so she handed her own house its defeat — and the story the school tells is Potter's (S-18).
-14. **And the feast poisons the hospital wing backwards** *(Claude's, standing unless struck)*. Fifty points for playing an instrument, beside his for nerve, reads as a prize for coming second. So his kindness re-reads as **consolation**, consolation as condescension, and condescension as design — *he knew what the feast would be and got in first.* **She cannot take a kindness from him at face value**, which is the trait B4's [which-one-is-real](../../scenes/b4/which-one-is-real.md) is built on, and **this is where it is born.**
+14. **And the feast poisons the hospital wing backwards** *(Claude's; **the mechanism became settled the same day**, see S-28)*. Fifty points for playing an instrument, beside his for nerve, reads as a prize for coming second. So his kindness re-reads as **consolation**, consolation as condescension, and condescension as design — *he knew what the feast would be and got in first.* **She cannot take a kindness from him at face value**, which is the trait B4's [which-one-is-real](../../scenes/b4/which-one-is-real.md) is built on, and **this is where it is born.**
+    - **[dracaena-malfoy](../../characters/dracaena-malfoy.md), *Pride*** now states both halves outright: ***a kindness she cannot repay makes her somebody's charity case***, and ***anything that comes from a person she can rationalise away*** — ***not even Harry is exempt from that.*** **B1 is the first instance of each**, three years before the Goblet turns out to be the one instrument that gets past it (🔒 DIV-005, DIV-104).
 15. **She goes home with a grievance,** and B2 is what she does with it (S-27).
 
 #### Why the shape holds
@@ -455,7 +456,7 @@ To be worked through *Recording a decision* when this leaves the file. Named now
 **From the finale** *(added 2026-12-09)*:
 
 - **The hurdle table's B2 and B3 rows**, and DIV-146's *Why* — S-27, and it is the biggest of these.
-- **The ledger**, in [dracaena-malfoy](../../characters/dracaena-malfoy.md) — S-28, and it is a conflict rather than a ripple.
+- ~~**The ledger**, in [dracaena-malfoy](../../characters/dracaena-malfoy.md)~~ — **struck**: the entry no longer exists, and its replacement endorses S-27 (S-28).
 - **DIV-143 and DIV-144** gain B1 as their cause: *this time* he is told in advance (S-11).
 - **DIV-149** stops being *thrown out, not committed* (S-18), and [house-unity](../../threads/house-unity.md) carries the same note.
 - **DIV-013** · how the first of the three feats reaches her, which the entry never said (S-10).
@@ -480,17 +481,21 @@ To be worked through *Recording a decision* when this leaves the file. Named now
 - **DIV-146's ending survives untouched.** *She needs him to be nothing or to be great and cannot tolerate the middle*, and *great* is the one verdict that makes wanting him allowable. Under payback the vendetta is the **cover** and the relief underneath is the real thing: the same engine with one more layer on it.
 - **It also leaves B1's own throughline intact.** S-01's unit — approach, comes out wrong, rebuff, escalate — runs all year and the finale breaks it. **The escalation stops being an instalment and becomes the whole strategy**, which is the handoff between the two books.
 
-**The guardrail** *(Claude's, standing unless struck)*: **the payback stays loud, petty and ineffective** — points, jeers, public humiliations, nothing that could actually damage him — or DIV-071's distinction collapses, which is that what she aims at Harry is a game and what she aims at anyone else is not. **The Heir prosecution is the one time it turns genuinely dangerous, and that weapon lands in her hands by accident, off her own conjured snake** (DIV-146). The escalation is what makes the reversal cost something.
+**The guardrail, which is now the character file's own sentence rather than a proposal** *(see S-28)*: **the payback stays loud, petty and ineffective** — points, jeers, public humiliations, nothing that could actually damage him. ***What he never gets is the ugly version — that is kept for everyone else, and the difference is visible from outside*** (*Pride*, DIV-071). **The Heir prosecution is the one time it turns genuinely dangerous, and that weapon lands in her hands by accident, off her own conjured snake** (DIV-146). The escalation is what makes the reversal cost something.
 
 **Ripples:** S-24, and S-28 below is a conflict rather than a ripple.
 
-### S-28 · The ledger says Harry is outside the system — open 🔒 🔴
+### S-28 · The ledger — **closed by excision** *(the author, 2026-12-09, outside this file)*
 
-**The conflict S-27 creates, and it is with a settled entry.** [dracaena-malfoy](../../characters/dracaena-malfoy.md), *The ledger*: ***"The one person outside the system is Harry**, and she does not notice that either. He has been refusing her, beating her and embarrassing her since they were eleven, and **none of it is ever entered**."* **A year of payback enters him.**
+**The conflict is gone, because the entry is.** The ledger was cut from [dracaena-malfoy](../../characters/dracaena-malfoy.md) and replaced by ***Pride*** *(settled)*, and the bible was swept with it — the ferret, Cho, Shell Cottage, Lupin's cover, Buckbeak, DIV-154 and DIV-151's creed all reworded off it. **This branch has been rebased onto that commit**, and nothing in it conflicted at the file level.
 
-*(Claude's repair, on the table:* he is entered **exactly once**, in B2, **and the account never balances** — no amount of tormenting him closes it, because it was never a debt. ***The one person outside the system*** becomes ***the one person the system cannot process***, which keeps what the line was for and explains B3's opening state better than the present wording does: **the account is closed by the Chamber without ever having been paid**, and she is left with no footing.*)
+**It does not merely clear S-27. It endorses it.** The new entry states the doctrine outright — ***pay back more than was done to you, so that nobody else tries***, **a rule of conduct** rather than temper or revenge — and then says the thing the old entry denied:
 
-**The author's standing reservation, recorded so it is not lost** *(2026-12-09)*. **The ledger formulation has always felt shaky** — not that it does not work, but that **it reduces a person with a principle to a mechanism that everything then has to be fitted into**, and something as innocent as *she wants payback* is what has it tying itself in knots. **It may well be scrapped and rebuilt as something less mechanical.** **Not now**, and nothing in this file waits on it; it is parked in [inbox.md](../../inbox.md) so it outlives this file.
+> **None of it is suspended for Harry. It runs hardest on him**, because he is the one she wants and the one who refused her. … **What he never gets is the ugly version.**
+
+- **So S-27 has a settled home before it is ever recorded.** The ripple shrinks to the hurdle table's B2 and B3 rows and DIV-146's *Why* (S-24) — **a wording change, not an argument.**
+- **And B1's own wound is now stated better than this file states it.** *Pride*: ***the one time she chose something for herself she was told no, and the wound is the whole series*** — *everything in her world yields and he did not, and she has never had anywhere to put that.* **The finale is its second instance**, and the two sit at either end of the book: the hand on the train, and the trapdoor (S-09).
+- **The reservation parked in `inbox.md` is deleted**, having been acted on within the day.
 
 ### S-29 · The B2 House Cup, and the two feasts — open, the author's lean
 
