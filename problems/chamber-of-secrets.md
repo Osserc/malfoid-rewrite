@@ -730,8 +730,7 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
 
 **What she keeps:** the original creed was about *passing down beautiful things and improving one's line* — not about holding on to what you were handed. **Descent is a debt, not a credit.** You owe the line something better than you received.
 
-- **It is permission from the most esteemed Slytherin who ever lived to want something of her own.**
-- **And it is the exit from the script that costs her nothing she loves.** [sleeping-beauty](../threads/sleeping-beauty.md) insists the script is not her family and not her name but *inheritance as the only source of worth*. This is the one formulation of the pureblood creed that is itself the door out: she gets to keep the house, the line and the nobility, and walk out of the cage, on the founder's own authority.
+- **It is ammunition, not a direction.** *(Downgraded 2026-12-09; the original claim is in the git history.)* This was written as her exit from the script, and it is not one: she was arriving at the position on her own, and the exit is Harry (DIV-009, DIV-070). **The creed changes her mind about nothing** — what it hands her is the founder's own words for what she already thinks, which nobody at her own table can argue with.
 - **Forward-looking, not contrite.** *Go and be great; you owe it to those who came before.*
 
 ### The critique of her own side
