@@ -77,7 +77,7 @@ She never becomes fond of Muggles, and she goes on tutting at the ones who get r
 
 **Burbage is a door, not a mentor** *(settled)*. Dracaena is good at the subject because she isn't an idiot and is genuinely invested in part of the curriculum — that, and nothing warmer, is what "best student" means. Burbage happens to be the teacher standing in front of the only things she wants. There's no bond, and Dracaena would be embarrassed by the suggestion of one.
 
-That makes B7 worse rather than softer. Burbage pleads with the student she believes she reached, and she's wrong about what she reached. The debt is real — that woman stood at the door out of the script Dracaena was born into — but Dracaena never filed it as fondness, so the whole bill arrives at once, at her family's table ([charity-burbage](../scenes/b7/charity-burbage.md), DIV-016).
+That makes B7 worse rather than softer. Burbage pleads with the student she believes she reached, and she's wrong about what she reached. **And there is no debt underneath to redeem it** — no bond, nothing owed, nothing she could have paid: a woman pleading for her life with somebody who was never what she thinks, at her family's table ([charity-burbage](../scenes/b7/charity-burbage.md), DIV-016).
 
 ## Echoes
 
