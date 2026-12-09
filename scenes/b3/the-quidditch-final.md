@@ -22,6 +22,8 @@ Gryffindor are ahead almost throughout and it never helps them. They need to be 
 1. **Flint's strategy.** Slytherin foul their way through it, as in canon, but here it's a plan. Flint knows his Chasers are the weaker side, so he stops playing for the match and plays for the aggregate: batter the Gryffindor Chasers, hold the margin under the Cup line, and have his Seeker end the game early. It costs him the match and would have won him the Cup.
 2. **Harry's job never changes:** stop her ending it. The phases belong to her, which is right, because she's the one the day changes.
 3. **Her phase one: hunting.** Catching the Snitch caps Gryffindor's margin and saves the Cup — losing the match on purpose. She does it willingly and hates it, and says so to Harry in a low voice mid-air: she doesn't want to win like this, some of them have dignity. Sincerity only he hears.
+   - **It comes out of a collision.** He cuts across her line to beat her to the Snitch, she is too surprised to correct, and she slams into him and grabs hold to keep from coming off her broom — *don't you dare drop me, Potter* — while Wood bellows the length of the pitch at him to let her fall. **She is in no hurry whatever to let go**, and stays clutching his flying gear a few moments past the need before she pushes off. Then: *thanks. And sorry, I didn't see you coming.*
+   - **The apology is real, and it is small enough that her pride can afford it** ([dracaena-malfoy](../../characters/dracaena-malfoy.md), DIV-154) — and the low-voiced line follows straight out of it, because the guard is still down. **It is the same leak as the B2 infirmary and the Chamber** (DIV-131), a hundred feet up with a stadium watching: she is startled, the role drops, and what comes out is her holding on to him.
 4. **Her phase two: marking.** Once Gryffindor reach the margin she can't take her eyes off him and has to mark instead of hunt. Her rage is at being contained, not at being confused.
 5. **The fake-out.** The margin comes within reach and Harry breaks for the Snitch. His fingers are on it when her own Chasers score, the line moves back a goal, and he has to let it go — saved by her team, who have no idea. He turns and gives her a smug look: *I could end this whenever I want.* She is incandescent.
 6. **The real duel** takes seconds. She sticks far closer this time, having seen what he has in reserve, and it still isn't enough.
@@ -65,6 +67,7 @@ Her house stops laughing over the course of the match (Q-081).
 
 ## Must keep
 
+- **The collision is an accident and the clinging is not.** Harry reads both as the same thing; the reader should not.
 - He is not being noble. He is happy, and the generosity is a by-product. Conscious kindness would read as pity and she'd throw it back at him.
 - She loses to *him*, and to herself — not to his equipment.
 - The mask goes back on the next morning, colder than ever (DIV-017's reflex), and Harry is confused and a little hurt by it. Nothing between them visibly changes for the rest of the year. Every soft beat at the lake raises the price of that reversal, which is why Hooch interrupts the last one.

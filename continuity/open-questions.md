@@ -196,7 +196,7 @@ A secret couple, secret friends, something unnamed? Who knows? And what about th
 
 *The Squad is a toy, not a job.* She's living the dream, and she has no intention of doing Umbridge's policing, least of all anything that would get Harry into real trouble. What the badge is for is leverage to invent excuses: errands to run, rules to catch him breaking, pretexts to bully him with. So canon's bust can't turn on her catching him.
 
-*Cho is settled* (DIV-041): nothing is ever planted between her and Harry, so what she tries in B5 is hers alone and goes nowhere. **Harry never notices. Dracaena notices every time**, and makes her sorry for it — not out of jealousy but out of bookkeeping (Q-134).
+*Cho is settled* (DIV-041): nothing is ever planted between her and Harry, so what she tries in B5 is hers alone and goes nowhere. **Harry never notices. Dracaena notices every time**, and makes her sorry for it — not out of jealousy: somebody presumed, in front of her (Q-134).
 
 Who knows, and who catches the DA instead, are still open.
 
@@ -923,7 +923,7 @@ If the Stunning Spell is about two centuries old, then before it there was no cl
 
 ### Q-135 · When she promises to treat his friends better (DIV-095, DIV-015, DIV-013)
 
-**Settled: after the Ball, never before.** The hospital wing in September lays the charge and she answers none of it — her ledger has no entry for amends, so she can only pay once she has decided she is allowed to want the thing she would be paying for ([dracaena-malfoy](../characters/dracaena-malfoy.md)). **Permission first, amends second.** Anything that has her mending in the autumn steals the balcony's question.
+**Settled: after the Ball, never before.** The hospital wing in September lays the charge and she answers none of it — apologising to Harry is admitting she cares what he thinks of her, so she can only pay once she has decided she is allowed to want the thing she would be paying for ([dracaena-malfoy](../characters/dracaena-malfoy.md)). **Permission first, amends second.** Anything that has her mending in the autumn steals the balcony's question.
 
 Open: where in the window it sits, and what it looks like.
 
@@ -938,7 +938,7 @@ Open: where in the window it sits, and what it looks like.
 
 ### Q-136 · Lupin's debt, and the end of B3 (DIV-017)
 
-Lupin reads her Boggart correctly, covers for her with a true and incomplete explanation, and never mentions it to anyone ([remedial-boggart](../scenes/b3/remedial-boggart.md)). She takes the cover and resents needing it: a kindness she can't repay is an open debt, and the ledger has no entry for one ([dracaena-malfoy](../characters/dracaena-malfoy.md)). Open:
+Lupin reads her Boggart correctly, covers for her with a true and incomplete explanation, and never mentions it to anyone ([remedial-boggart](../scenes/b3/remedial-boggart.md)). She takes the cover and resents needing it: a kindness she can't repay makes her somebody's charity case, and proves she needed rescuing ([dracaena-malfoy](../characters/dracaena-malfoy.md)). Open:
 
 - **The end of B3.** Lupin is outed and resigns. Canon Draco gloats that his father got him sacked; she can't, because the debt is unsettled. Whatever she does instead should be small and deniable, and we don't have the scene.
 - **The rest of the year.** Does it change how he treats her otherwise? At the June exam he takes her out of the trunk himself and hands her to Pansy without a word to anyone ([the-trunk](../scenes/b3/the-trunk.md)).
@@ -965,7 +965,7 @@ Not in B3: she is looking straight at it when she half-offers it at the lap pill
 - **It lands on a girl who spent a year hating him for an act he did not commit** (DIV-104), from a man who owes her one for a different failure than she thinks (DIV-086). Neither of them will ever have the whole shape of it.
 
 - **Whether he sits on it first**, and for how long. Sitting on it is in character: he has no idea what it would do to her and no particular wish to find out.
-- **Where it lands if he does.** She has no form for receiving amends — conceding and getting nothing back is not a transaction she can process ([dracaena-malfoy](../characters/dracaena-malfoy.md), DIV-095) — so an apology she cannot repay, relayed by the boy, from the man who bounced her down a corridor, is the most awkward gift in the series.
+- **Where it lands if he does.** She has no idea what to do with an apology — she cannot make one herself, and taking one means being pitied by the man who did it ([dracaena-malfoy](../characters/dracaena-malfoy.md), DIV-095) — so an apology she cannot repay, relayed by the boy, from the man who bounced her down a corridor, is the most awkward gift in the series.
 - **The timing is hostile.** In B5 she is running the spy cover for her father (DIV-013), which is the worst possible year to be handed an Auror's conscience.
 - **Whether Moody ever says it to her face** depends on where she is standing at the end of B5, and **that is not decided**: her being at the Department of Mysteries is an idea in [inbox](../inbox.md) with a known snag — fighting Death Eaters in front of Bellatrix is open treason, which collides with DIV-015. Nothing here should be built on it. **He is in that fight himself** (DIV-099), so if she is there too, they are in the same room.
 
@@ -1460,7 +1460,7 @@ Harry finds him packing and is told plainly why he is going, and **does not prot
 
 - **Cho seeks him out** — on the train, in the Owlery, and the rest — and **Dracaena is lurking not far behind, every time.** Mostly played for gags, and the whole school works out what is happening. Harry does not.
 - **Harry's side of it is mild annoyance.** He wishes Dracaena would turn up and get him out of it — the same note as Fleur's teasing, where he can tell there is a war on around him and does not much mind ([the-little-basilisk](../scenes/b4/the-little-basilisk.md)).
-- **Not jealousy and not defence.** She knows she has won. An affront was offered and the ledger does not care that it failed ([dracaena-malfoy](../characters/dracaena-malfoy.md)).
+- **Not jealousy and not defence.** She knows she has won. Somebody presumed, in front of her, and that it came to nothing is beside the point ([dracaena-malfoy](../characters/dracaena-malfoy.md)).
 - *Also answered: the one time the lurking becomes an intervention.* **Cho asks Harry to teach her a spell and Dracaena takes his place** — *it boggles the mind that anybody would want Potter, of all people, to teach them a spell* — and teaches it by casting it at her across the room while every counter comes off the pin-shield for nothing. **Deniable rather than covert**, which is the DIV-013 voice applied to a teaching room, and Harry thinks she was helping. [teaching-cho](../scenes/b5/teaching-cho.md)
 - **And it settles the bigger thing:** by B5 there is no secret girlfriend. They are public essentially from the Ball and unmistakably so after the Second Task; the cover was only ever for Lucius and Voldemort (DIV-013, DIV-020, DIV-040).
 

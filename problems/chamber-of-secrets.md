@@ -642,7 +642,7 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
 
 ### The kill, and the picture it makes
 
-- **They stab him together, without a word.** Her motive is personal and should stay that way: **she is not saving the school, she is deleting someone who called her livestock.** Her ledger working exactly as it always does (DIV-094).
+- **They stab him together, without a word.** Her motive is personal and should stay that way: **she is not saving the school, she is deleting someone who called her livestock.** Her pride working exactly as it always does, and for once it points the right way (DIV-094).
 - **Choreography** *(author's lean; the detail is out of scope for now)*. She is there as Fawkes works, having joined him immediately after the Expelliarmus. Then a look, her hand over his on the hilt, and the two of them drive it in without speaking.
 - **One consequence for [reveals](../continuity/reveals.md), and so for Q-165:** she is there for the tears, so **she has seen firsthand that phoenix tears neutralise basilisk venom.** Small, and the sort of thing that turns out to be worth something five books later.
 
@@ -719,7 +719,7 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
 
 | | Caused by |
 |---|---|
-| Buckbeak | DIV-070's aesthetic objection, and the two-way ledger's noblesse oblige |
+| Buckbeak | DIV-070's aesthetic objection, and Q-005's *beneath a Malfoy* |
 | The Mark being unsurvivable | Her Want, and the dream dying (DIV-015). The despair is not doctrinal |
 | Harry being exempt from it | The laundering engine (DIV-009), which needs no authority to overrule |
 | Souring on Harry while admiring him | Q-101 — the shared kill, then Dobby |
@@ -878,18 +878,18 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
 
 ## Restoration, not apology
 
-*(Not the creed's doing — this is her own ledger, and the creed only tells her she was right. It surfaced in B2's work and has no home yet.)*
+*(Not the creed's doing — this is her own pride, and the creed only tells her she was right. It surfaced in B2's work and has no home yet.)*
 
-**Apologising is pointless, and she is right that it is.** You say you are sorry; nothing has changed for the aggrieved. She apologises readily for small things, because small accounts settle cheaply — but for anything that actually cost somebody, a word offered in place of a remedy is an insult. **The only acceptable apology is restoration, and restoration has to be done rather than said.**
+**Apologising is pointless, and she is right that it is.** You say you are sorry; nothing has changed for the aggrieved. She apologises readily for small things — a collision in mid-air, a trodden foot — because a small sorry costs her nothing to say — but for anything that actually cost somebody, a word offered in place of a remedy is an insult. **The only acceptable apology is restoration, and restoration has to be done rather than said.**
 
 - **So the grand act *is* the apology**, and its size is measured against the damage rather than against the world. Saving one hippogriff changes nothing in the grand scheme; it restores the one thing she broke, which is the whole of the point (🔒 DIV-003).
-- **Her ledger had already priced apology at nothing** — *there is no entry for amends*, and conceding you were wrong while offering nothing but the concession is not a transaction she has a form for ([dracaena-malfoy](../characters/dracaena-malfoy.md)). **The creed does not give her that; it tells her she was right.** *You owe the line something better* is a demand for deeds, not for regret, which is why she takes to it so readily.
+- **Her pride had already priced apology at nothing** — saying you were wrong while offering nothing but the concession is being made small on purpose, which is the one thing it cannot do ([dracaena-malfoy](../characters/dracaena-malfoy.md)). **The creed does not give her that; it tells her she was right.** *You owe the line something better* is a demand for deeds, not for regret, which is why she takes to it so readily.
 - **Where restoration is impossible she substitutes a pledge.** You cannot un-call someone a Mudblood, so after the B4 corridor she stews: she agrees with the verdict and there is nothing to *do*. What she eventually offers is the promise about his friends — future conduct in place of a remedy, which is the same forward-facing shape (DIV-095, Q-135).
 - **And it is why Hermione waits until B7** (Q-096). Not an apology withheld but an act unavailable: nothing she could do would restore anything, until Shell Cottage hands her a debt. **A debt she can execute.**
 - **It is not an evasion, and the slap is the disproof.** She baits Hermione into hitting her and takes it without flinching, without drawing and without telling her father, because she thinks she has it coming (DIV-069, [the-slap](../scenes/b3/the-slap.md)). **Grovelling to Harry would be far cheaper than engineering a hippogriff's escape**, and she picks the hippogriff. Cost is not what she is minimising, and being seen small is not what she is avoiding.
 - **What separates the slap and the rescue from an apology is what the aggrieved walks away holding.** Hermione gets to hit her. Buckbeak gets to live. *Sorry* hands nobody anything. **The unacceptable settlement is the one that transfers nothing**, and she will pay in any currency that does — pride and personal danger included.
 - **The register is the tsundere engine, not pride management.** *I didn't do it for you, I was paying off what I owed.* She wants to put the thing right, and debt is the terms on which she is allowed to want that (DIV-009).
-- *(Claude, and it survives the above:)* **she sets the price.** The act, the currency and the amount are hers, and the aggrieved party is never consulted — a hippogriff cannot be, and Hermione is engineered into collecting rather than asked. Not an evasion; a ledger-keeper keeping the ledger.
+- *(Claude, and it survives the above:)* **she sets the price.** The act, the currency and the amount are hers, and the aggrieved party is never consulted — a hippogriff cannot be, and Hermione is engineered into collecting rather than asked. Not an evasion; pride setting the terms on which it will pay.
 
 ---
 
