@@ -114,7 +114,7 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 |---|---|---|---|
 | **A** | **The central question** | | |
 | S-01 | What her job in B1 *is*, stated at book level | design | **closed** |
-| S-02 | The empty autumn, and whether her role lives there | design | open, narrowed twice |
+| S-02 | The empty autumn, and whether her role lives there | design | open; the two jobs it had taken on are gone again |
 | **B** | **The hinge and its ramifications** | | |
 | S-03 | The duel itself, once she turns up | design | **closed as a scene** |
 | S-04 | What drives them into the corridor without the tip-off | 🔴 hole | **closed** |
@@ -127,11 +127,11 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 | S-10 | How Quirrell reaches her as the first of the three feats | 🔒 🟠 | **closed** |
 | S-11 | What the finale may and may not put in front of Lucius | 🔒 🟠 | **closed** |
 | S-12 | Reveals: who knows what about the Stone, and when | chore | open, scoped |
-| S-25 | The harp: what it is, what it is not, and where it is planted | design | open, bounded |
-| S-26 | How she gets to the trapdoor | 🔴 hole | open |
+| S-25 | The harp: what it is, what it is not, and where it is planted | design | **closed** |
+| S-26 | How she gets to the trapdoor | 🔴 hole | open — a proposal on the table, not committed |
 | **C** | **The rest of the year** | | |
 | S-13 | The flying lesson and the Remembrall | 🔒 design | open, narrowed |
-| S-14 | Norbert, and the detention in the Forest | design | open |
+| S-14 | Norbert, the hut and the Forest | design | **closed** |
 | S-15 | B1's first Quidditch match, and whether she flies this year | 🟠 dependency | open |
 | S-16 | Q-035's debt: B1 owes groundwork for the lake | 🟡 gap | open, further paid |
 | S-17 | Q-092: who tells Harry what the word means | 🟡 loose end | open |
@@ -184,6 +184,8 @@ Inventory, stated as an item because it is where any answer to S-01 has to live.
 **Narrowed 2026-12-09:** the answer to *whether her role lives there* is yes, and the autumn now has its anchor — the flying lesson and the duelling lesson, back to back, as one chain (S-13, S-03). **What else fills the term is still open**, and the candidates on the table are Hallowe'en and the troll, the first match (S-15), and Norbert (S-14).
 
 **Narrowed again, same day:** the autumn now has two jobs rather than one. **The harp has to be planted in it** (S-25), and **whatever puts her at the trapdoor in June probably starts in it** (S-26). The empty term is no longer a space to fill; it is the run-up to the ending.
+
+**Corrected 2026-12-10, by S-14: both of those jobs have gone away again.** The harp is planted at Madam Malkin's as jewellery and first played at Hagrid's in the spring, and the Forest detention is where any trapdoor route would now start. **So the autumn is back to what it was** — the flying lesson and the duelling lesson at the front of it, and Hallowe'en, the troll and the first match (S-15) still unaccounted for.
 
 ---
 
@@ -345,8 +347,10 @@ Open with it: whether she does anything at all in that corridor or only reacts, 
 - **Quirrell**, which she gets second-hand in the hospital wing and does not credit until later (S-10).
 - **That she fetched Dumbledore** — who knows, and the answer is nearly nobody (S-09).
 - **What Lucius has**, which is its own row and is narrower than the castle's (S-11).
+- **That music puts Fluffy down**, which she has from Hagrid months before the trio have it from the same mouth (S-14).
+- **That the Stone is at Hogwarts**, which she overhears from Firenze in the Forest in the same minute Harry does (S-14).
 
-### S-25 · The harp — open, bounded *(the author, 2026-12-09)*
+### S-25 · The harp — **closed** *(the author: the instrument 2026-12-09, the planting 2026-12-10)*
 
 **An enchanted harp hairpin that can be grown to full size.** A gift from Lucius, and **the Malfoy half of the family's furniture**: Narcissa brought the Black traditions (DIV-064's sloughsilk), Lucius brings a family orchestra. **From this book on, Dracaena is a musician, for free.**
 
@@ -361,7 +365,12 @@ Open with it: whether she does anything at all in that corridor or only reacts, 
 - **A third channel for *gifted*,** next to potions and flying, and the only one with no competition attached.
 - **It costs no new rule.** Resizing an object is ordinary magic; the bible's growing-charm precedent is DIV-064 and it is not needed here.
 
-**Open:** **where it is planted.** It cannot first appear at the trapdoor, and S-02's empty autumn is where it goes. *(Author: how, not now.)* Where the family fact lives once it leaves this file is S-24.
+**Where it is planted — answered** *(the author, 2026-12-10)*. **Two steps, and the autumn is needed for neither.**
+
+- **Seen from the start, as jewellery.** The hairpin is woven into descriptions from Madam Malkin's onwards. Nothing is explained and it is never the point of a sentence. *(An addition to a settled scene, so the author's call: [madam-malkins](../../scenes/b1/madam-malkins.md).)*
+- **First used at Hagrid's**, grown to a full harp in a one-room cabin, played and sung to a dragon that is soothed by it (S-14). **So the instrument's first demonstration and the Fluffy fact arrive in the same room**, and the finale inherits both.
+
+Where the family fact lives once it leaves this file is S-24.
 
 ### S-26 · How she gets to the trapdoor — open 🔴 *(opened 2026-12-09, by the author)*
 
@@ -377,6 +386,20 @@ What any route has to satisfy:
 
 *(Claude's, on the table and not proposed:* two components that would cover it together — **the dog is hers before the night**, because she has been going back to the third floor since October, which plants the harp and fills the term; and **she goes down because Potter is about to accuse uncle Severus of theft** (DIV-031), which is an impulse rather than an investigation. It would also pair the two books: **down there with a reading that turns out right and is ignored, then with one that turns out wrong** (DIV-146).*)
 
+**Half superseded 2026-12-10:** the harp no longer needs the autumn (S-25), so the third-floor habit has lost one of its two jobs. **The *uncle Severus* impulse is untouched** and could still ride on top of the proposal below.
+
+#### The author's proposal — on the table, **not committed** *(2026-12-10)*
+
+The author's own words: *I have an inkling this might be how she gets to the trapdoor at all, but I need to think about it some more.* **Recorded so none of it is lost, to be judged once Norbert is folded into the bible.** Nothing here is a decision, and the author is not committed to it.
+
+- **Why she is there.** She puts it together: the Forest gave her *the Stone is at Hogwarts* (S-14), she has known since October what stands on the third-floor trapdoor, she knows Harry is a daredevil — and **Dumbledore leaves.** She makes the same connection Harry makes, **or overhears him making it**, as she did at the hut.
+- **What she does with it.** She goes and stands guard at the door. **One inference, from facts that fell on her, acted on at once** — which is why it does not become an investigation (S-07).
+- **Why she would.** **Redemption after the dragon**, which she owes them and cannot say. And *(author)* **a proper adventure sounds fun.**
+- **The beat the author wants out of it:** they find her **crouched in front of the door, asleep**, and the creak of it wakes her.
+- **The problem it has to solve: she has no Cloak.** Candidates, none chosen — a crude concealment spell, which would pay off in B2, if a first-year may be allowed one; or a **camouflage potion** (invisibility potions are not in the books), wearing off in patches, so **Ron can tell her she looks strange when she wakes** *(author)*.
+- *(Claude's, two lines, since this is parked:* **the potion is the cheaper of the two.** Potions is already her channel and already paid for — Snape since she was five (DIV-031), the Draught of Living Death in September (DIV-011) — so it invents no capability and no rule, where a concealment charm in a first-year's hands has to be argued for and then lived with for six books.*)*
+- **What it would spend:** the Forest detention stops being spare. S-14 leaves *whether she says anything about the Stone* open precisely because this proposal runs on it.
+
 ---
 
 ## C · The rest of the year
@@ -389,11 +412,59 @@ So B1's lesson is load-bearing for a scene three books later, and **the bible ha
 
 **Narrowed 2026-12-09:** the inbox version is adopted as beat 1 of S-03, and **yes, it is what produces the challenge.** The two scenes are one chain and should be planned together. What is still open is the writing of the lesson itself — it has no scene file and no beats of its own beyond the inbox sketch.
 
-### S-14 · Norbert and the Forest — open
+### S-14 · Norbert, the hut and the Forest — **closed** *(the author, 2026-12-10)*
 
-Canon: Norbert, the midnight handover, the lost Cloak, detention in the Forbidden Forest with Draco, who runs screaming from the hooded figure. **Ours has a Dracaena who is competent and no coward** (DIV-011), and an inbox idea that she tags along because she badly wants to see a baby dragon and gets everyone caught by mistake.
+**She buys her way in with a threat she would never carry out, is very nearly accepted, and ruins it with the most sincere thing she does all year.** It fills the slot S-04 reserved for it, and it is the last thing that happens between her and Harry before June.
 
-Open: whether the dragon beat is in, what the detention becomes with a girl in it who does not run, and whether this is one dragon too many for a motif already carrying her name, Fleur's line, the hoard and the Patronus (Q-077).
+**Placement** *(author)*: **Norbert sits at the tail end of the book, and *Mudblood* lands shortly after the Christmas holidays.** The two sourings are months apart, the order is fixed — the word first, the dragon second — and **only the second one leaves a grievance that is actually fair.**
+
+#### The beats
+
+1. **She follows them to the hut and is caught at the window.** She comes in; she is not let in.
+2. **The blackmail** *(author)*. Access to the dragon is bought with a threat: let her come, or she tells. **She would not. They have no way of knowing that**, and the bluff is the whole point — **it is the only currency a scorned Malfoy has, because the alternative is asking** (DIV-131: she cannot go back and ask again). *(Claude's, standing unless struck:* **the text never confirms the bluff.** The reader may be sure; nobody in that hut ever is.*)*
+3. **She tells Hagrid off about the dragon**, in her father's register and entirely correctly: an illegal beast, in a wooden house, with children in it.
+4. **The Cerberus, off-handedly** *(author)* — *it's that Cerberus all over again* — **and Hagrid freezes.** It tells her nothing. It tells the reader everything.
+5. **The slip** *(author)*. Later, Hagrid lets out that music puts Fluffy down as well. **She has the fact months before the trio do**, who get it in June from the same mouth — and **Ron gets the sting:** *he even told Malfoy.*
+6. **The visits.** She comes constantly, and they find her playing: the hairpin grown to a full harp in a one-room cabin, and she sings to it. **The snobbery and the love run at the same time** *(author)* — appalled by the hut, the smell, the man, and besotted with the beast, and neither one gives way.
+7. **Nearly tolerable** *(author)*. They stop minding her. **Not nice:** she goes on jeering and sneering throughout. But the room gets used to her, **which is the most she has had since the shop**, and nobody says so.
+8. **One in the morning, and she sings it goodbye.** **Mrs Norris hears the song**, and Filch follows.
+9. **So she gets them caught by the one thing she does all year without calculation.** Not snobbery, not clumsiness, not malice — **her love for the creature is what ruins it**, and the Gryffindors are owed every bit of what they feel afterwards.
+
+#### The detention
+
+- **She does not run** (DIV-011), and it is not courage: it is the Fluffy reaction again — **affront**, with being frightened still three years off (DIV-095).
+- **What she makes of the hooded thing** *(author)*: **some kind of ghost or monster, filed away.** No thesis, so S-07 is untouched.
+- **Firenze** *(author)*. Canon has him tell Harry the Stone is at Hogwarts. **She is on horseback too and hears all of it** — putting her out of earshot would stretch credulity past breaking. **Whether she ever says a word about it is open**, and it is the fact the S-26 proposal runs on.
+- *(Claude's, noted:* the fact **falls on her**; she goes looking for nothing. Proximity, not evidence — S-07 holds for as long as nobody ever sends her hunting.*)*
+- *(Claude's, a writing detail:* Bane and Ronan object to a centaur carrying a human at all. **Two children is worse, not different**, so Firenze taking both is cheaper than inventing a second centaur who consents, and it deepens the herd's grievance for free.*)*
+
+#### What it pays for
+
+- **The harp is planted in use rather than in description, and planted doing the job it does in June** (S-25; S-09, beat 1): a beast put to sleep with music, so ***this is how it is done*** at the trapdoor is the second time, not a new trick.
+- **The music fact reaches her honestly**, out of Hagrid's own mouth, exactly as it reaches the trio in canon.
+- **It arms B3 instead of softening it.** She leaves B1 with first-hand proof that Hagrid keeps monsters he cannot handle — so her contempt for his competence in B3 is earned, and she is **right**, and a hippogriff dies of it (DIV-070, DIV-017, 🔒 DIV-003). The regret also costs more coming from a girl who has loved a beast before.
+- **The dragon motif starts here**, which is the option Q-077 already named.
+- **The gift of song** *(Claude's)*. Harry knows only the film, and the gift is the film's; her written versions have no such thing ([sleeping-beauty](../../threads/sleeping-beauty.md)). She sings because she sings, the reader hears which gift it is, and Harry hears something he half-knows and cannot place. **Never pointed at.** *(She owns a picture book of the film, so whether she knows what she is quoting is the scene's choice. It is better if she does not.)*
+- **Hagrid's loose mouth becomes a pattern the book shows twice** — the Cerberus to the trio, the music to a Malfoy — without anyone having to call him a fool for it.
+- **The secrecy is self-enforcing.** She cannot tell a soul about the hut without losing her own access, so **DIV-094 is untouched** and her House notices nothing until B2.
+
+#### What must survive, and never be pointed at
+
+- **The bluff.** She would never have told, and she never says so.
+- **It is her sincerity that wrecks it**, and nobody in the scene is in a position to know that.
+- **She is nearly accepted while still being unpleasant.** The warming is not a reform, and the text does not promote it into one.
+
+#### Rejected, so it is not re-proposed
+
+- **The bluff is not shown to be hollow** *(author, correcting a proposal)*. It is not made once and then visibly abandoned; it stands, and the Gryffindors live under it the whole time.
+- **The hut does not come before the slur.** Canon's placement stands, and the ordering is the point.
+
+#### Still open
+
+- **The points.** Canon takes 150 from Gryffindor and 20 from Draco. What ours takes, and from whom, belongs with the leaving feast's arithmetic (S-09).
+- **Where the goodbye is sung** — in the hut before they carry him up, or at the top of the tower. *(Claude's lean:* the tower. **The Cloak hides them and does nothing about sound**, which is the mechanism in one image, and canon already strands the Cloak up there.*)*
+- **Who is caught.** Canon catches Harry and Hermione coming down, Neville waiting below, and Draco separately. Ours has her in the party, so it is one catch — and whether Neville's errand survives is a delta question.
+- **Whether she says anything about the Stone** (S-26).
 
 ### S-15 · The first match, and whether she flies — open 🟠
 
@@ -466,6 +537,16 @@ To be worked through *Recording a decision* when this leaves the file. Named now
 - **Scene files**, at least for the trapdoor run and the feast; slugs not proposed yet.
 - **Q-179** is untouched and should be checked once more when S-27 is recorded.
 
+**From Norbert** *(added 2026-12-10)*:
+
+- **The harp's two homes**, now that the planting is settled: the family fact in [lucius-malfoy](../../characters/lucius-malfoy.md), the motif and the gift of song in [sleeping-beauty](../../threads/sleeping-beauty.md).
+- **[madam-malkins](../../scenes/b1/madam-malkins.md)** · the hairpin has to be in the description, and the scene is settled, so adding it is the author's call. **The Hagrid jeer in the same scene gets its answer nine months later, in his own house**, with her telling him off about a dragon and being right.
+- **Q-077** · answered in part: the motif starts at Norbert, which is the option the question names. The First Task callback and the Patronus payoff stay open.
+- **DIV-017, 🔒 DIV-003** · B3 gains a cause — she has loved a dangerous beast before, and she has first-hand reason to believe Hagrid cannot be trusted with one.
+- **DIV-094, [house-unity](../../threads/house-unity.md)** · the hut is a secret she cannot spend, so her House learns nothing from it.
+- **[timeline](../../continuity/timeline.md)** · the spring: *Mudblood* shortly after the Christmas holidays, then the hut visits, the handover and the detention at the tail end of the year.
+- **A scene file** for the hut, and whether the handover and the detention go with it or stand apart.
+
 ---
 
 ## E · The change the finale forces on B2
@@ -527,3 +608,10 @@ Checked 2026-12-09, second pass:
 - **DIV-094 survives B1's feast.** *Slytherin starts to notice* is settled as starting in B2, in the common room, and what B1's feast hands the House is a grievance rather than the tell (S-18).
 - **DIV-148's hug is untouched** by the finale, because what Lucius does not know in B2 is unchanged (S-11).
 - **DIV-064 is the Black tradition** (sloughsilk, a baby's set, growing charms). The harp as the Malfoy counterpart is new ground and contradicts nothing in it (S-25).
+
+Checked 2026-12-10:
+
+- **Canon's Norbert sequence sits in the last fifth of the book** — the egg, the hatching, Ron's bite, the midnight handover at the top of the tower, the Cloak left behind, and the detention in the Forest after it, with the finale weeks later. **Our placement is canon's.**
+- **Canon's music fact comes out of Hagrid's own mouth**, to the trio, in June. Ours has the same mouth and an earlier listener (S-14).
+- **Draco's canon route to the tower is cut.** He learns the plan by taking the book with Charlie's letter in it from Ron in the hospital wing; **ours is inside the plan**, so the theft and the sneaking go with it. **Ron's bite stays** — it gives the loudest grievance to the boy who accepted the duel on Harry's behalf (S-03).
+- **The gift of song is the film's.** [sleeping-beauty](../../threads/sleeping-beauty.md) records that Harry knows only the film and that her written versions differ from his, so a sung goodbye is **his** version of the tale and not hers (S-14).
