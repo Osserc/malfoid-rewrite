@@ -24,7 +24,7 @@ It also has to carry two things forward: **it is what produces the challenge** �
 1. **Her broom obeys at once**, and she offers a demonstration, arrogantly. She is enjoying herself and hiding it badly.
 2. **His answers at the first *Up!***. She is delighted, and that is the trouble: the delight has nowhere to go that is not condescension.
 3. **The toy bites back.** At his satisfied *shut up, Malfoy* she barely holds it together — ***I only wanted to teach you…***
-4. **The Remembrall chase stays**, and Harry is made Seeker for it. Nothing in canon's shape here changes.
+4. **The Remembrall chase stays**, and Harry is made Seeker for it. Nothing in canon's shape changes — **but her reason for snatching it does.** She is getting back at him and grabbing his attention, which is the afternoon's whole logic continuing by other means. **Nobody says so**, and to Harry it reads as ordinary spite.
 
 ### The challenge, on the tail of it
 

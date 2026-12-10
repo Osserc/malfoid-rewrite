@@ -1308,6 +1308,18 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 
 *Opened 2026-12-10, out of the B1 research pass.*
 
+### Q-196 · When does Snape start seating Harry next to Dracaena? (DIV-056)
+
+**Found while building B1's delta, 2026-12-10.** DIV-056 is settled as a thing Snape does — his best pupil parked at Harry's elbow as a punishment, which backfires and becomes most of what gives the two of them time together — **but the entry never says which year it starts.**
+
+**It matters, because B1 is built on the opposite.** The duelling lesson exists precisely because the two of them are almost never in a room together: she has to engineer every approach, and each one costs her something (DIV-164). **An hour a week at the same desk from September 1991 would dissolve that scarcity**, and with it the reason the autumn's two scenes carry the weight they do.
+
+- **It also competes with what B1's Potions lesson already does.** The first lesson has Snape firing the questions across the room at her while Harry flounders (DIV-011, DIV-031) — **which is a seating arrangement of its own**, and the opposite one.
+- **The cheap answer, not proposed:** it starts in B2, where the delta already lists it as a standing change and where the proximity is wanted. B1 keeps its scarcity; the punishment begins after a year of watching the two of them snipe.
+- **The expensive one:** it starts here, and B1 has to pay for the time they spend together some other way.
+
+**Nothing is blocked by it.** B1's beats stand either way; what changes is how much of the year they are already sitting next to each other.
+
 ## Answered
 
 ### Q-080 · Getting the rules on the page (DIV-066) — **answered**

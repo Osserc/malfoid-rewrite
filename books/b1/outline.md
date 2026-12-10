@@ -48,7 +48,7 @@ _Open._ **Deferred on purpose** *(author, 2026-12-10)*, on B2's precedent — th
 
 ## Acts
 
-_Open._ Built from `canon-delta.md` (create it from the template when work on this book starts).
+_Open._ To be built from [canon-delta.md](canon-delta.md), which now exists.
 
 ## Chapters
 
