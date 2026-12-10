@@ -114,13 +114,13 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 |---|---|---|---|
 | **A** | **The central question** | | |
 | S-01 | What her job in B1 *is*, stated at book level | design | **closed** |
-| S-02 | The empty autumn, and whether her role lives there | design | open; the two jobs it had taken on are gone again |
+| S-02 | The empty autumn, and whether her role lives there | design | **closed by parking** |
 | **B** | **The hinge and its ramifications** | | |
 | S-03 | The duel itself, once she turns up | design | **closed as a scene** |
 | S-04 | What drives them into the corridor without the tip-off | 🔴 hole | **closed** |
 | S-05 | Who is in the party, and whether she brings a second | 🟡 gap | **closed** |
-| S-23 | The Fluffy corridor: the door, and whether anyone touches anyone | 🟡 gap | open |
-| S-06 | She holds the Fluffy clue from the same minute — what she does with it | design | open, narrowed |
+| S-23 | The Fluffy corridor: the door, and whether anyone touches anyone | 🟡 gap | **closed — deferred to the scene** |
+| S-06 | She holds the Fluffy clue from the same minute — what she does with it | design | **closed** |
 | S-07 | Collision: her B2 investigation "starts from nothing" | 🔒 🟠 | **closed** |
 | S-08 | Collision: B1's climax must not pre-spend B2's descent | 🔒 🟠 | **closed** |
 | S-09 | The finale under the trapdoor, and what happens to Ron's chess and Hermione's riddle | design | **closed as a shape** |
@@ -128,24 +128,24 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 | S-11 | What the finale may and may not put in front of Lucius | 🔒 🟠 | **closed** |
 | S-12 | Reveals: who knows what about the Stone, and when | chore | open, scoped |
 | S-25 | The harp: what it is, what it is not, and where it is planted | design | **closed** |
-| S-26 | How she gets to the trapdoor | 🔴 hole | open — a proposal on the table, not committed |
+| S-26 | How she gets to the trapdoor | 🔴 hole | **parked, deliberately** — needs a `Q-###` before this file dies |
 | **C** | **The rest of the year** | | |
 | S-13 | The flying lesson and the Remembrall | 🔒 design | open, narrowed |
 | S-14 | Norbert, the hut and the Forest | design | **closed** |
-| S-15 | B1's first Quidditch match, and whether she flies this year | 🟠 dependency | open |
+| S-15 | B1's first Quidditch match, and whether she flies this year | 🟠 dependency | **closed** |
 | S-16 | Q-035's debt: B1 owes groundwork for the lake | 🟡 gap | open, further paid |
 | S-17 | Q-092: who tells Harry what the word means | 🟡 loose end | open |
 | S-18 | The leaving feast, and DIV-149's thrown-out payback | design | **closed** |
 | **D** | **The book above the beats** | | |
-| S-19 | B1's theme and logline | design | open |
-| S-20 | Quirrell's possession under rules written since | 🟠 mechanism | open |
-| S-21 | Two immortality engines in a row | opportunity | open |
+| S-19 | B1's theme and logline | design | **deferred, like B2** |
+| S-20 | Quirrell's possession under rules written since | 🟠 mechanism | **closed** |
+| ~~S-21~~ | ~~Two immortality engines in a row~~ | opportunity | **struck** |
 | S-22 | Build `canon-delta.md`, and the beats nobody has a verdict on | chore | open |
 | S-24 | Ripples the duelling lesson creates, to record when it leaves this file | chore | open |
 | **E** | **The change the finale forces on B2** | | |
 | S-27 | The hurdle changes from disproof to payback | 🔒 🟠 | **closed** |
 | S-28 | The ledger says Harry is outside the system | 🔒 🔴 | **closed by excision** |
-| S-29 | The B2 House Cup, and the two feasts as a pair | 🟡 gap | open, the author's lean |
+| S-29 | The B2 House Cup, and the two feasts as a pair | 🟡 gap | **closed — the lean adopted** |
 
 ---
 
@@ -177,7 +177,7 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 - **The prose rule** *(Claude's, standing unless struck)*: **the text never says toy, and never says owns.** That is the reader's word. style.md's warning about her hostility reading as an act is why.
 - **The finale stays parked** *(author)*, and whether the throughline governs it too is S-09.
 
-### S-02 · The empty autumn — open, narrowed twice
+### S-02 · The empty autumn — **closed by parking** *(the author, 2026-12-10)*
 
 Inventory, stated as an item because it is where any answer to S-01 has to live. **Between the first Potions lesson in September and the Mirror in spring, the bible has nothing of hers.** Canon's autumn in that stretch holds the flying lesson, the duel challenge, Hallowe'en and the troll, Harry's first match, and the slow accumulation of Nicolas Flamel. **The hinge sits at the front of it** (5).
 
@@ -186,6 +186,13 @@ Inventory, stated as an item because it is where any answer to S-01 has to live.
 **Narrowed again, same day:** the autumn now has two jobs rather than one. **The harp has to be planted in it** (S-25), and **whatever puts her at the trapdoor in June probably starts in it** (S-26). The empty term is no longer a space to fill; it is the run-up to the ending.
 
 **Corrected 2026-12-10, by S-14: both of those jobs have gone away again.** The harp is planted at Madam Malkin's as jewellery and first played at Hagrid's in the spring, and the Forest detention is where any trapdoor route would now start. **So the autumn is back to what it was** — the flying lesson and the duelling lesson at the front of it, and Hallowe'en, the troll and the first match (S-15) still unaccounted for.
+
+#### Closed by parking *(the author, 2026-12-10)*
+
+**This is on us, and canon gives us nothing of note here, which means we can do whatever we like with it.** There is no pressure on the term and no constraint to satisfy, so **it waits for scene ideas rather than being filled to a plan.** The two anchors at the front of it stand; the rest of the autumn is a space we fill when we have something to put in it.
+
+- **The book is not short of room.** *(Author, as a standing note:* **B1 is extremely short, and lengthening it to give our characters space is welcome — the same goes for B2 and B3.** So nothing in the autumn has to be justified by a slot it fills; a scene earns its place by being worth writing.*)* This outlives the file and needs a home — see S-24.
+- **What it leaves behind:** Hallowe'en and the troll, and the first match (S-15), remain unaccounted for. They are not holes. They are canon beats awaiting a verdict, which is the delta's job (S-22).
 
 ---
 
@@ -246,19 +253,33 @@ Canon's four Gryffindors stand: Harry, Ron, Hermione and Neville. **She comes al
 
 **It reads as nerve and is in fact pride**, which is the better version of *competent, and no coward* (DIV-011).
 
-### S-23 · The Fluffy corridor: the door, and the contact — open
+### S-23 · The Fluffy corridor: the door, and the contact — **closed** *(the author, 2026-12-10)*
 
 **Not committed** *(author)*: whether she is the one who gets the door shut. **What is kept is the reaction** — she looks at a Cerberus in a school and thinks *who keeps a three-headed dog like this* (DIV-070, her taste as her moral channel).
 
 Open with it: whether she does anything at all in that corridor or only reacts, and whether there is any contact in the room. The flight has none, by decision; this room was left up in the air. **If there is contact it should be command rather than fear** — shoving somebody aside — because being frightened belongs to 1994 (DIV-095).
 
-### S-06 · She has the clue too — open, narrowed
+**Closed, not needed** *(the author, 2026-12-10)*. **This has to wait for the actual scene; there is nothing to decide in advance.** Who shuts the door and whether a hand lands on anyone are writing choices, made at the desk with the paragraph in front of you, and settling them now would only commit the prose to a shape it has not earned.
+
+**What carries forward into the scene, and is not a decision to be remade:** the reaction is hers (DIV-070), and **any contact is command, never fear** (DIV-095).
+
+### S-06 · She has the clue too — **closed** *(the author, 2026-12-10)*
 
 **The ramification the framing points at (6, 7).** From that night she knows what Harry knows: a three-headed dog on the third floor, standing on a trapdoor. Open: what a Malfoy does with it.
 
 **What she has that Harry has not:** a family that knows how the world works, a father who is a school governor, and **Severus Snape, who has been her master since she was five** (DIV-031) and who in canon is the man shadowing Quirrell all year. **What Harry has that she has not:** the conviction that Snape is the villain.
 
 **Narrowed 2026-12-09.** Half of it is answered by S-07: **what she does with it is not an investigation.** She is not after a secret and never was. What is left of the question — *what a girl who knows about that dog does between October and June* — is the entry problem, and it moves to S-26.
+
+#### Closed *(the author, 2026-12-10)*
+
+**She does nothing with it, because she does not find it especially remarkable.** She comes from a wizarding family and is bound to have heard of stranger things than a Cerberus locked in a room. **The dog is not a mystery to her in October. It is a fact about the castle**, filed and left alone — which is what keeps her out of the investigation S-07 forbids, without anything having to hold her back.
+
+**It is cashed in the Forest, not in the autumn.** Firenze gives her *the Stone is at Hogwarts* in the same minute it reaches Harry (S-14), and **that is where the October fact turns into a conclusion**: there is a thing worth guarding in this castle, and she already knows what is standing on the trapdoor. **Fluffy is the guardian.**
+
+- **The inference is not what sends her after the Stone. It is what makes her certain Harry will go.** She knows he is a daredevil; she now knows what he knows. The clue's whole function in the book is to let her predict him.
+- **So the clue is held in the back pocket for nine months and spent once**, at the end — which costs the autumn nothing (S-02) and spends no vanity (DIV-130, DIV-146).
+- **It supplies S-26's first leg.** *Why she is there* is answered by this item; **how she gets in and what she does at the door are still parked** (S-26).
 
 ### S-07 · Collision with her B2 investigation — **closed** *(the author, 2026-12-09)* 🔒 🟠
 
@@ -372,7 +393,7 @@ Open with it: whether she does anything at all in that corridor or only reacts, 
 
 Where the family fact lives once it leaves this file is S-24.
 
-### S-26 · How she gets to the trapdoor — open 🔴 *(opened 2026-12-09, by the author)*
+### S-26 · How she gets to the trapdoor — **parked, deliberately** 🔴 *(opened 2026-12-09, parked 2026-12-10, both the author)*
 
 **The one hole the shape leaves.** It is June 1992, after the Dessendre corridor: Harry has turned on her over *Mudblood* (DIV-074, Q-092), and Hermione's dislike of her is nine months old (DIV-011). **She cannot be invited, and she cannot be a tag-along who is tolerated** — that is canon's Draco, and it undoes S-05's *nerve, and in fact pride*.
 
@@ -399,6 +420,14 @@ The author's own words: *I have an inkling this might be how she gets to the tra
 - **The problem it has to solve: she has no Cloak.** Candidates, none chosen — a crude concealment spell, which would pay off in B2, if a first-year may be allowed one; or a **camouflage potion** (invisibility potions are not in the books), wearing off in patches, so **Ron can tell her she looks strange when she wakes** *(author)*.
 - *(Claude's, two lines, since this is parked:* **the potion is the cheaper of the two.** Potions is already her channel and already paid for — Snape since she was five (DIV-031), the Draught of Living Death in September (DIV-011) — so it invents no capability and no rule, where a concealment charm in a first-year's hands has to be argued for and then lived with for six books.*)*
 - **What it would spend:** the Forest detention stops being spare. S-14 leaves *whether she says anything about the Stone* open precisely because this proposal runs on it.
+
+#### Parked *(the author, 2026-12-10)*
+
+**Deliberately parked, not abandoned.** The proposal above stands as written and is not committed.
+
+- **One leg of it is no longer open:** *why she is there* is settled by S-06 — the Forest gives her *the Stone is at Hogwarts*, the October fact tells her what guards it, and she is certain Harry will go. **What stays parked is how she gets in and what she does at the door.**
+- **Of the two concealment candidates, the potion is gaining** *(author: "I'm liking the chameleon potion more and more")*. Wearing off in patches, so Ron can tell her she looks strange when she wakes. **Not committed**, and the concealment charm is not struck.
+- **This is the one item that must not die with the file.** It is a 🔴 hole in the book's ending with a proposal attached, so **it becomes a `Q-###`** when this file is folded out (S-24).
 
 ---
 
@@ -466,9 +495,29 @@ So B1's lesson is load-bearing for a scene three books later, and **the bible ha
 - **Who is caught.** Canon catches Harry and Hermione coming down, Neville waiting below, and Draco separately. Ours has her in the party, so it is one catch — and whether Neville's errand survives is a delta question.
 - **Whether she says anything about the Stone** (S-26).
 
-### S-15 · The first match, and whether she flies — open 🟠
+### S-15 · The first match, and whether she flies — **closed** *(the author, 2026-12-10)*
 
 **Q-080 says, in terms: check this when B1 is planned.** Harry catches the Snitch during Quirrell's jinx, and under DIV-066 the Snitch has to be catchable by then, **so the match needs a score on it first.** [quidditch](../../threads/quidditch.md) also records that **she is not on a team in B1** while Harry is the youngest Seeker in a century — which is a fact about this year that nobody has made anything of, in a rivalry where the pitch is one of the two arenas.
+
+#### Closed — the match is played properly *(the author, 2026-12-10)*
+
+**The match goes on the page as a real contested game, with a score on it.** Two reasons, both the author's:
+
+- **We already want Quidditch more involved than canon has it**, so a first match that is actually played is a given rather than a cost.
+- **It avoids handing Harry a crazy win this early that will never happen again.** Canon's first match is a miracle he performs alone; under our rules it would set an expectation the next six books spend their time climbing down from.
+
+**She does not fly this year.** Unchanged, and settled in [quidditch](../../threads/quidditch.md): she makes the Slytherin team in B2. **Nothing in this close touches that.**
+
+#### The arithmetic, which forces the shape *(checked 2026-12-10)*
+
+**Canon's result is impossible under DIV-066, and that is the useful part.** Canon ends 170–60: twenty in goals to Gryffindor plus a 150-point Snitch. At 30, the same goals give **50–60 and Gryffindor lose.** Catching it forty behind is a concession, not a win (DIV-066, *the closing move*).
+
+- **So Gryffindor's Chasers have to do the work before Harry can end it.** To win off the catch they must be within 30 when he takes it. An illustrative line, **not committed**: **40–60, and Harry's catch finishes it 70–60** — a combined 100, comfortably inside the thread's ordinary 60–120, so the Snitch is well within reach by then.
+- **Which inverts canon's shape, in our favour.** In canon the team is irrelevant and Harry wins it despite them. In ours **the team keeps Gryffindor in touch while he is fighting the broom, and his catch finishes a match they made winnable.** That is DIV-066's whole argument — *the other six players finally have a reason to exist* — demonstrated in the first match we show.
+- **The ending is a genuine contest.** At a margin of 20 the rule says **both** Seekers want it: Harry's catch wins 70–60, Slytherin's wins 90–40. Canon's Seeker is unopposed; ours has somebody to beat.
+- *(Claude's, flagged and not proposed:* **the jinx comes with a free clock.** While Harry is out of control he is not marking his opposite number, and an unmarked Seeker costs nothing early and everything late — so the danger grows with every goal Gryffindor score to get back into it. **The thing that saves them is also the thing that arms Slytherin.** Available if the scene wants it; it needs no new rule.*)*
+
+**What it settles for Q-080:** B1 now carries the rules twice — Wood's rundown explains them, and the first match demonstrates the burden and the closing move in front of the reader. **Q-080's B1 line can be answered** when this is recorded (S-24).
 
 ### S-16 · Q-035's debt — open, further paid
 
@@ -493,17 +542,34 @@ Already an open question; recorded here because it sits in B1's spring and the a
 
 ## D · The book above the beats
 
-### S-19 · B1's theme and logline — open
+### S-19 · B1's theme and logline — **deferred** *(the author, 2026-12-10)*
 
 Both are `_open_` in [outline.md](outline.md), and `core/themes.md`'s by-book table has B1 blank. **B2's precedent is useful here:** it has no theme either, deferred on purpose, **but it does have an axis** — *Harry's isolation from the castle* — and the axis is what told the outline where the pressure comes from. **B1 has neither.** Whether this book gets an axis before it gets an argument is itself a decision.
 
-### S-20 · Quirrell under the rules written since — open 🟠
+#### Deferred, like B2 *(the author, 2026-12-10)*
+
+**The theme and the logline stay open on purpose, and the outline says so** rather than leaving two blanks that read as unfinished work. The argument a book makes is not something to fix before the book exists — which is the same call B2 took, for the same reason.
+
+- **B1 may not be as short of an axis as this item claimed.** S-01 gives the book a throughline — ***get him to apologise and beg for my friendship***, and a finale that kills the strategy — and that is doing the job B2's axis does: it says where the pressure comes from. **Not recorded as the axis**, only noted, so a later session does not open this as a hole.
+- **Nothing is blocked by it.** The delta and the fold-out both run without a theme (S-22, S-24).
+
+### S-20 · Quirrell under the rules written since — **closed** *(the author, 2026-12-10)*
 
 B1's villain is a possessed man with a passenger on the back of his head. Since then the bible has written **DIV-141** (the diary is its own person), **DIV-147** (what is in Harry is a parasite, not just a Horcrux), **DIV-161** (the tether and the deafness), and the Chamber work on what possession costs the host. **Nobody has checked Quirrell against any of it.** Not Dracaena's problem, and it has to be done before the delta.
 
-### S-21 · Two immortality engines in a row — opportunity, open
+#### Closed — nothing is spelled out *(the author, 2026-12-10)*
+
+**No mechanism goes on the page, because the page already carries what the reader needs.** Canon's own text establishes two things in this book: **Voldemort can take and ride a thing that is not his body**, and **Quirrell has to drink unicorn blood to keep from buckling.** That is a cost and a host, shown rather than explained, and it is enough.
+
+- **The working understanding, for us and not for the reader:** it is a process of the same family as Horcrux-binding. **Voldemort is eating at him.** The host is being consumed to keep the passenger upright, which is why the blood is needed and why there is nothing left of Quirrell at the end.
+- **It collides with nothing already written.** DIV-141, DIV-147 and DIV-161 describe other instances of the same appetite, not a rule Quirrell has to be squared with. **No `DIV` is needed**; if anything ever wants one, it will be the book that asks for it.
+- **This is a standing B1 decision rather than a beat**, so its only home is the delta's treatment of Quirrell (S-22).
+
+### ~~S-21 · Two immortality engines in a row~~ — **struck** *(the author, 2026-12-10)*
 
 **DIV-139** makes the Chamber an immortality engine with the basilisk as its vessel. **B1's plot is Voldemort chasing immortality through a stone.** Back-to-back books on the same want, by two different methods, with the second one secretly older — free, unclaimed, and nobody has looked at whether it is worth claiming. **Flagged, not proposed.**
+
+**Struck** *(the author, 2026-12-10)*: **not interesting, and there is nowhere for it to go on the page.** The rhyme is real but it is a thing only the author can see — no character is in a position to notice it, and nothing in either book would be said differently because of it. **A pattern with no scene to live in is not an asset.** Not to be re-proposed.
 
 ### S-22 · The delta — chore, open
 
@@ -547,6 +613,16 @@ To be worked through *Recording a decision* when this leaves the file. Named now
 - **[timeline](../../continuity/timeline.md)** · the spring: *Mudblood* shortly after the Christmas holidays, then the hut visits, the handover and the detention at the tail end of the year.
 - **A scene file** for the hut, and whether the handover and the detention go with it or stand apart.
 
+**From the closing pass** *(added 2026-12-10)*:
+
+- **S-26 becomes a `Q-###`** — how she gets in at the trapdoor, with the author's proposal and the chameleon-potion lean recorded in it. **This is the one parked item that is a hole rather than a space**, and it must not die with the file.
+- **The lengthening note needs a home** — *B1 is extremely short, and lengthening it, B2 and B3 to give our characters space is welcome* (S-02). It governs three books, so [core/style.md](../../core/style.md) is the likely place, not a book outline. **The author's call.**
+- **S-06's close is a beat decision, not just a close** — the October fact is held and spent once, in the Forest. It wants a line in [dracaena-malfoy](../../characters/dracaena-malfoy.md) or the outline, and it is half of what S-26's `Q` will rest on.
+- **S-20's close is a delta note, not a `DIV`** — Quirrell's possession is left unexplained on the page, with *Voldemort is eating at him* as our understanding only (S-22).
+- **S-02's parking is itself a decision** — the autumn is deliberately not planned. The outline should say so, or a later session will read the gap as unfinished work and fill it.
+- **Q-080's B1 line can be answered** (S-15): the rundown explains the rules and the first match demonstrates them. **[quidditch](../../threads/quidditch.md)'s B1 row needs the match**, which it does not currently have, and the *setups → payoffs* table can point B5's stolen lead and B4's Krum at a B1 scene rather than at a rundown alone.
+- **S-19's deferral goes in the outline as a deferral**, not as two blanks — and `core/themes.md`'s B1 row with it.
+
 ---
 
 ## E · The change the finale forces on B2
@@ -578,13 +654,21 @@ To be worked through *Recording a decision* when this leaves the file. Named now
 - **And B1's own wound is now stated better than this file states it.** *Pride*: ***the one time she chose something for herself she was told no, and the wound is the whole series*** — *everything in her world yields and he did not, and she has never had anywhere to put that.* **The finale is its second instance**, and the two sit at either end of the book: the hand on the train, and the trapdoor (S-09).
 - **The reservation parked in `inbox.md` is deleted**, having been acted on within the day.
 
-### S-29 · The B2 House Cup, and the two feasts — open, the author's lean
+### S-29 · The B2 House Cup, and the two feasts — **closed** *(the author, 2026-12-10)*
 
 **Checked, and the bible does not have it.** Nothing in B2 records a House Cup at all: DIV-149 settles the shared award and the public gloat and stops there. Canon gives it to Gryffindor for the second year running.
 
 - **The author's lean:** with the 200 points going to Dracaena as well, **Slytherin take it** — which is exactly the payback DIV-149 floated and hung on B1, *the Malfoy taking the credit back in the same hall, one year later, and earning it.* **B1's feast is what fills the slot** (S-18).
 - **The pair:** the Cup leaves her hands in the last thirty seconds of B1, and she carries it home in the same hall in B2. **Joy all round — and then Dobby.**
 - **The chore it leaves:** Q-101 fixes the order as **admiration first, then the elf**, and the feast now sits inside the admiration phase, so **where the Dobby discovery lands relative to the feast** wants settling when B2's ending is planned (Q-098, Q-101, DIV-148).
+
+#### Closed — the lean adopted *(the author, 2026-12-10)*
+
+**Slytherin take the B2 Cup.** The author, leaning harder the longer it sat: *"we don't really care about the Cup anyway."*
+
+- **That indifference is the reasoning, not an aside.** The Cup is not a prize the books invest in, so **nothing is lost by moving it and something is gained** — DIV-149's payback becomes concrete, and the two feasts become the matched pair the item describes.
+- **It is also why this cost nothing to decide.** No thread depends on who holds it, which is exactly why canon's second Gryffindor win can go.
+- **Where it lands:** DIV-149 and [house-unity](../../threads/house-unity.md) when B2's ending is recorded (S-24). **The wording is the author's to approve there**, this file only fixes which way it goes.
 
 ---
 
