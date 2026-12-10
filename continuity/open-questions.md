@@ -292,6 +292,11 @@ Voldemort raises every body in the Great Hall as an Inferius, on both sides, so 
 
 At the lake, Harry's opinion of her turns because four things add up ([buckbeak-rescue](../scenes/b3/buckbeak-rescue.md)). That needs groundwork in B1–B3: moments where her sincerity shows and he dismisses it. So far: Potions (DIV-017), the lap-pillow smile, her Patronus study, her unguarded smiles at the Duelling Club (DIV-028). More are needed.
 
+*B1 now has three, where this question used to say it had none* **(added 2026-12-10)**:
+- **The duelling lesson** (DIV-164). She turns up alone, at some risk, and spends the scene teaching him — and **he writes the entire evening off as her fault.** Sincerity shown, dismissed, and the reader is the only one holding it.
+- **The hut** (DIV-165). She is besotted with the dragon and tells Hagrid the truth about it, and what the Gryffindors keep is that she got them caught.
+- **And the mirror image, which this question did not ask for and wants anyway** (DIV-166): **Harry is sincere in the hospital wing and *she* is the one who dismisses it**, retroactively, after the feast. The lake needs Harry able to disbelieve her; it is cheaper to earn if the reader has already watched the two of them do it to each other **in both directions.**
+
 *Partly answered:* the Duelling Club trophies (DIV-059). She has been hoarding his things since their second year, in plain sight of a boy who thinks she's collecting scalps. It only reads as sincerity in B4, when he sees where they ended up.
 
 *And B3's two strongest, both from DIV-069:* the slap, where he's close enough to see her face and isn't sure what he saw ([the-slap](../scenes/b3/the-slap.md)), and the final ([the-quidditch-final](../scenes/b3/the-quidditch-final.md)). The final works by giving him two incompatible readings of the same thing: she tells him in private that she won't win dirty, and then in public screams at her own Beater about *her* match being stolen. The sincere half is the one only he heard, and he has every reason to discount it — which is exactly the shape this question wants. Same book, same day, he also sees how ugly her anger is when it isn't aimed at him (DIV-071), so what's accumulating isn't a soft picture of her.
@@ -533,19 +538,12 @@ In her room Harry sleeps. At Privet Drive he's alone, cut off, and the one thing
 B4 is the book with actual dragons in it, and we have never used that. She is named for a she-dragon, her Patronus will be one, Fleur concedes to "a fierce dragon" in February, and Lucius sees a dragon guarding its hoard in June ([sleeping-beauty](../threads/sleeping-beauty.md)). The First Task currently passes without her.
 
 - **Does she get a beat at the First Task?** Something small: her reaction to the Horntail, or to Harry facing it.
-- **Where the motif starts.** The inbox has her tagging along to see Norbert in B1 because she badly wants to see a baby dragon. If that's in, the First Task is its callback and the Patronus is its payoff.
+- **Where the motif starts — answered 2026-12-10.** It starts at Norbert (DIV-165), which is the option this bullet named, and it is more than a tag-along: **she blackmails her way into the hut and falls in love with the beast**, and the sincerity of it is what gets everyone caught. **The First Task callback and the Patronus payoff stay open**, and the risk below applies to them unchanged.
 - **The risk.** The motif is already carried by her name, Fleur's line, the hoard and the Patronus. One more may be one too many. Echoes go where they carry weight, not everywhere.
 
 ### Q-079 · Montague, the twins and the Vanishing Cabinet (DIV-067)
 
 Montague is the one Harry and George beat up after the first match. Canon also has the twins shove him into the Vanishing Cabinet later that year, which is how the cabinet ends up broken and useful in B6. The order still works (brawl → ban → cabinet → they leave), but it wants checking when B5 is planned, along with whether a second Montague incident is one too many.
-
-### Q-080 · Getting the rules on the page (DIV-066)
-
-Where the reader learns how the game works, without a rulebook.
-- **B1, Wood's rundown.** Canon already has him explain Quidditch to Harry, so it carries the burden, the 30 and the two Cups.
-- **B4, the World Cup.** Krum ending a match he can't win demonstrates the closing move, and the delta already keeps the beat.
-- **B1's first match.** Harry catches the Snitch during Quirrell's jinx. Under the new rules it has to be catchable by then, so the match needs a score on it first. Check when B1 is planned.
 
 ### Q-081 · Her house turns on her (DIV-069, DIV-067, DIV-015)
 
@@ -1288,7 +1286,51 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 
 *Opened 2026-12-08, out of the B6 "Horcruxes" sketch review.*
 
+### Q-195 · How Dracaena gets to the trapdoor (DIV-166)
+
+**Parked deliberately by the author, 2026-12-10**, with a proposal on the table and nothing committed.
+
+**The hole:** it is June 1992, after the Dessendre corridor. Harry has turned on her over *Mudblood* (DIV-074, Q-092) and Hermione's dislike is nine months old (DIV-011). **She cannot be invited, and she cannot be a tag-along who is tolerated** — that is canon's Draco, and it undoes what DIV-164 buys.
+
+**One leg is no longer open.** *Why she is there* is settled: Firenze gives her *the Stone is at Hogwarts* in the Forest (DIV-165), she has known since October what stands on the third-floor trapdoor (DIV-164), and the two resolve into **Fluffy is the guardian** — which does not send her after the Stone. **It makes her certain Harry will go.** What stays open is **how she gets in, and what she does at the door.**
+
+**What any route has to satisfy:**
+- **Proximity-driven, not evidence-driven.** No thesis, no case, nothing collected — B2's investigation has to start from nothing (DIV-146).
+- **It cannot spend B2's vanity engine.** *Tells nobody because she wants it to be a surprise when she cracks it* belongs to DIV-130 and DIV-146 and must stay unspent.
+- **No adult is summoned.** Snape would act, and the finale dies (DIV-164).
+- **She is not frightened** (DIV-095).
+
+**The author's proposal, recorded and not committed:** she makes the connection herself, or overhears Harry making it, when **Dumbledore leaves** — and **goes and stands guard at the door.** One inference, from facts that fell on her, acted on at once, which is why it never becomes an investigation. **Why she would:** redemption after the dragon, which she owes them and cannot say; and *(author)* **a proper adventure sounds fun.** **The beat the author wants out of it:** they find her **crouched in front of the door, asleep**, and the creak of it wakes her.
+
+**The problem it has to solve: she has no Cloak.** Two candidates, neither chosen, with **the author leaning harder on the potion the longer it sits**:
+- **A chameleon potion**, wearing off in patches, so **Ron can tell her she looks strange when she wakes.** Invisibility potions are not in the books. **It is the cheaper of the two** — potions is already her channel and already paid for (DIV-011, DIV-031), so it invents no capability and no rule.
+- **A crude concealment spell**, which would pay off in B2 — if a first-year may be allowed one, which has to be argued for and then lived with for six books.
+
+*Opened 2026-12-10, out of the B1 research pass.*
+
+### Q-196 · When does Snape start seating Harry next to Dracaena? (DIV-056)
+
+**Found while building B1's delta, 2026-12-10.** DIV-056 is settled as a thing Snape does — his best pupil parked at Harry's elbow as a punishment, which backfires and becomes most of what gives the two of them time together — **but the entry never says which year it starts.**
+
+**It matters, because B1 is built on the opposite.** The duelling lesson exists precisely because the two of them are almost never in a room together: she has to engineer every approach, and each one costs her something (DIV-164). **An hour a week at the same desk from September 1991 would dissolve that scarcity**, and with it the reason the autumn's two scenes carry the weight they do.
+
+- **It also competes with what B1's Potions lesson already does.** The first lesson has Snape firing the questions across the room at her while Harry flounders (DIV-011, DIV-031) — **which is a seating arrangement of its own**, and the opposite one.
+- **The cheap answer, not proposed:** it starts in B2, where the delta already lists it as a standing change and where the proximity is wanted. B1 keeps its scarcity; the punishment begins after a year of watching the two of them snipe.
+- **The expensive one:** it starts here, and B1 has to pay for the time they spend together some other way.
+
+**Nothing is blocked by it.** B1's beats stand either way; what changes is how much of the year they are already sitting next to each other.
+
 ## Answered
+
+### Q-080 · Getting the rules on the page (DIV-066) — **answered**
+
+**Settled 2026-12-10**, with B1's first match. [quidditch](../threads/quidditch.md), DIV-066.
+
+- **B1 carries the rules twice.** Wood's rundown explains them, as in canon, **and the first match demonstrates them in front of the reader** — the burden and the closing move, both played rather than described.
+- **The match is played properly, with a score on it** *(author)*: Quidditch is more involved in ours than in canon, and **it avoids handing Harry a crazy win this early that will never happen again.**
+- **Canon's result is impossible under DIV-066, which is the useful part.** Canon ends 170–60 — twenty in goals plus a 150-point Snitch. At 30 those same goals give **50–60 and Gryffindor lose**: catching it forty behind is a concession, not a win. **So the Chasers have to put Gryffindor within 30 before Harry can end it**, which inverts canon's shape — **the team keeps them in touch while he is fighting the broom, and his catch finishes a match they made winnable.** That is DIV-066's own argument demonstrated in the first match we show.
+- **B4's World Cup** still demonstrates the closing move at full size, and the delta keeps the beat.
+
 
 ### Q-188 · Harry's Felix night in B6, and Dracaena's part in it — **answered**
 

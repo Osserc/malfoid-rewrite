@@ -23,7 +23,7 @@ Canon's Snitch is worth 150 points, which makes the Seeker a lottery ticket and 
 - **The deadlock.** A scoreless match never weighs the Snitch down and never ends. That is where the legendary months-long games came from: nobody scored, so nobody could finish. Whimsy, not a plot point.
 - **The broom is not the player** (DIV-068). Power and obedience come together, so a great broom amplifies whatever the rider already is, in both directions. Money buys amplification, not performance, and the gap between two top brooms shows only at an edge almost nobody flies at.
 - **Assistance versus obedience.** A Nimbus manages the small corrections for you and declines what it reads as a mistake, which is what a cerebral flier wants. A Firebolt does nothing for you and refuses nothing, so it is a standing tax on attention and nothing is off the table. The better broom is the more tiring one (DIV-068).
-- **On the page.** Wood's rundown in B1 carries most of it, and Krum demonstrates the rest at the World Cup (Q-080).
+- **On the page.** Wood's rundown in B1 carries most of it, **B1's first match plays it in front of the reader**, and Krum demonstrates the rest at the World Cup (Q-080, answered).
 
 ## The three arenas *(settled)*
 
@@ -49,7 +49,8 @@ The uneven two matter most to whoever loses them. She keeps coming back to the o
 
 | Book | Beat | Where |
 |---|---|---|
-| B1 | Wood's rundown explains the game, ours included (Q-080). She isn't on a team yet; Harry is the youngest Seeker in a century (canon) | |
+| B1 | Wood's rundown explains the game, ours included (Q-080, answered). She isn't on a team yet; Harry is the youngest Seeker in a century (canon) | |
+| B1 | **The first match is played properly, with a score on it** *(author)*: Quidditch is more involved in ours than in canon, and **it avoids handing Harry a crazy win this early that will never happen again.** **Canon's 170–60 is impossible under our rules** — twenty in goals plus a 30-point Snitch is 50–60, and Gryffindor lose — **so the Chasers have to put them within 30 before Harry can end it.** The team keeps them in touch while he is fighting Quirrell's jinx, **and his catch finishes a match they made winnable.** An illustrative line, not committed: **40–60, finishing 70–60.** At a margin of 20 both Seekers want it, so the ending is a contest rather than a lottery (DIV-066) | |
 | B2 | She makes the Slytherin team, and loses to Harry | |
 | B3 | The final is the thread's first payoff: she plays clean while her house fouls, duels him the length of the match, loses fairly, and is left alone on the pitch until he comes back and offers her his hand (DIV-069). Flint's fouling is a plan to hold Gryffindor under the Cup margin rather than win the match, which is what gives the Seekers their job. Her house turns on her over the course of it (Q-081), and Harry gets his one clear look at her real cruelty (DIV-071). Mid-match she flies into him by accident and clings a good deal longer than falling requires, then apologises for it — small enough that her pride can afford it (DIV-131). Before it, she uses her injury to delay the match against him, to practise, because she wants to beat him fairly (DIV-017). Crabbe and Goyle pull the fake-Dementor prank at the Ravenclaw match on their own, and she disapproves (DIV-017). Her tsun excuse in the lap-pillow scene is their match. Her evidence about who he loves is not gathered at a match at all: it is three years of watching who stands next to him, and it points at Hermione (DIV-041). Gryffindor take the Cup | [the-quidditch-final](../scenes/b3/the-quidditch-final.md) · [the-slap](../scenes/b3/the-slap.md) · [lap-pillow](../scenes/b3/lap-pillow.md) |
 | B4 | The World Cup: Krum ends a match he can't win, which under our rules is dignity, not vanity. She approves of the calculation; Harry is appalled that you'd end your own match while losing. No school season (canon: cancelled for the Tournament) | |
@@ -69,11 +70,11 @@ The uneven two matter most to whoever loses them. She keeps coming back to the o
 | B5 the accusation (DIV-067) | Her house watching her cheer for Gryffindor, abandon her post and take his hand at the B3 final (Q-081) | B3, the final |
 | B3 her Buckbeak decision (DIV-003) | Proof that playing straight gets her what she wants | B3, the final |
 | B5 she's accused of throwing the match (DIV-067) | That she has never beaten him, and minds it less each year. Her house's first doubts at the B3 final (Q-081) | B2, B3 |
-| B5 Harry steals it off a lead (DIV-067) | The rules: the Snitch at 30, the burden, the closing move | B1, Wood's rundown (Q-080) |
-| B4 Krum ends a match he's losing | The closing move as ordinary play rather than vanity (DIV-066) | B1 (Q-080) |
+| B5 Harry steals it off a lead (DIV-067) | The rules: the Snitch at 30, the burden, the closing move | B1, Wood's rundown **and the first match, which plays them** (Q-080) |
+| B4 Krum ends a match he's losing | The closing move as ordinary play rather than vanity (DIV-066) | B1, the first match (Q-080) |
 | B6 her quitting (DIV-015) | B5 taking the joy out of it for her (DIV-067) | B5 |
 | B6 his captaincy is hollow | Her watching him, and him watching her, for four books | B2–B5 |
 
 ## Open
 
-Q-079 (Montague and the Vanishing Cabinet) · Q-080 (getting the rules on the page) · Q-081 (her house turning on her) · Q-082 (less abrasive, from B3 on)
+Q-079 (Montague and the Vanishing Cabinet) · Q-081 (her house turning on her) · Q-082 (less abrasive, from B3 on)

@@ -28,6 +28,13 @@ _Open._ Not afraid of the hard beats (Sectumsempra, Burbage).
 
 Otherwise _open._
 
+## Length
+
+*(author, 2026-12-10)* **B1 is extremely short, and lengthening it to give our characters room is welcome. The same goes for B2 and B3.**
+
+- **So nothing has to be justified by a slot it fills.** A scene earns its place by being worth writing, not by filling a gap in a term.
+- It is why B1's autumn is **deliberately unplanned** past the flying lesson and the duelling lesson: it waits for scene ideas rather than being filled to a plan ([books/b1/outline.md](../books/b1/outline.md)).
+
 ## Writing Dracaena
 
 See [her character file](../characters/dracaena-malfoy.md), which holds how her tsundere side works.
