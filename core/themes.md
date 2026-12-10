@@ -67,7 +67,7 @@ Harry opens the way to Voldemort's destruction, but he can't destroy him alone, 
 
 | Book | What it argues |
 |---|---|
-| B1 | _open_ |
+| B1 | _open_. **Deferred on purpose** *(author, 2026-12-10)*, on B2's precedent: the argument a book makes is not something to fix before the book exists. **It may already have its axis** — *she wants him to take the refusal back, and the finale kills the strategy* (DIV-164, DIV-166, [dracaena-malfoy](../characters/dracaena-malfoy.md), *What she is doing all year in B1*) — **noted, not adopted** |
 | B2 | _open_. **Deferred on purpose** *(author)*: Q-178. *Birth is a debt, not a credit* is neither accepted nor struck. What the book does have is an **axis** — Harry's isolation from the castle (DIV-142, [books/b2/outline.md](../books/b2/outline.md)) |
 | B3 | _open_ |
 | B4 | *(draft)* Wanting is allowed, and winning costs. He is given permission to want it (DIV-089), takes it, and decides he is a misfortune — and what he gets back is not absolution but being wanted (DIV-092) |

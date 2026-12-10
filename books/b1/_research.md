@@ -106,6 +106,37 @@ Not canon, not proposals, recorded here so the discussion has them to hand:
 
 ---
 
+## Folded out, 2026-12-10
+
+**The first pass is done.** What left this file and where it went:
+
+| Items | Became |
+|---|---|
+| S-03, S-04, S-05, S-13, S-23 | **DIV-164** · home [the-duelling-lesson](../../scenes/b1/the-duelling-lesson.md) |
+| S-14 | **DIV-165** · homes [norbert](../../scenes/b1/norbert.md) and [the-forbidden-forest](../../scenes/b1/the-forbidden-forest.md), both chapter-length |
+| S-09, S-10, S-11, S-18, S-06 *(the clue's spending)* | **DIV-166** · homes [the-trapdoor](../../scenes/b1/the-trapdoor.md), [the-leaving-feast](../../scenes/b1/the-leaving-feast.md) |
+| S-25 | **DIV-167** · home [dracaena-malfoy](../../characters/dracaena-malfoy.md), *The harp* |
+| S-01 | [dracaena-malfoy](../../characters/dracaena-malfoy.md), *What she is doing all year in B1*, and the hurdle table |
+| S-27 | DIV-146's motive, and the hurdle table's B1-end and B2 rows |
+| S-29 | DIV-149, and [house-unity](../../threads/house-unity.md) |
+| S-15 | **Q-080 answered** · [quidditch](../../threads/quidditch.md)'s B1 rows |
+| S-26 | **Q-195**, opened and parked |
+| S-16 | Q-035 reworded — B1 now has three deposits |
+| S-02 | [outline](outline.md), *The autumn is deliberately unplanned* · [style](../../core/style.md), *Length* |
+| S-19 | [outline](outline.md) and [themes](../../core/themes.md), both deferred on purpose |
+| S-12 | Eight rows in [reveals](../../continuity/reveals.md) |
+| S-20 | Nothing in the ledger, by decision — it is a delta note (S-22) |
+| S-24 | DIV-013, DIV-131, DIV-146, DIV-149 amended · [timeline](../../continuity/timeline.md)'s B1 section · four threads · [lucius-malfoy](../../characters/lucius-malfoy.md) |
+
+**What is left before this file can be deleted:** S-22 (the delta), S-17 (already Q-092), and **two things awaiting the author** — see *Still with the author*, below.
+
+### Still with the author
+
+- **The hairpin at Madam Malkin's.** DIV-167 says it is in the description from the shop onwards, and [madam-malkins](../../scenes/b1/madam-malkins.md) is a settled beat, **so adding it is the author's call and has not been done.**
+- **S-20's working understanding** — *Voldemort is eating at him*, Horcrux-adjacent — **is recorded nowhere yet**, by decision: it is not a `DIV` and its only home is the delta's treatment of Quirrell.
+
+---
+
 ## Status board
 
 Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose end/gap · 🔒 touches settled · design · asset · opportunity · chore · verified.
@@ -216,7 +247,7 @@ Inventory, stated as an item because it is where any answer to S-01 has to live.
 7. **The laugh, which is the scene.** Harry is too flabbergasted to resist being handled, and he laughs *(author)*. **It is not mockery — it is a boy enjoying himself**, which is exactly what she came out at midnight to produce. **She reads it as being laughed at.** She gets precisely what she wanted and cannot keep it.
 8. **So she gets ruder**, and the rudeness is what tips the room: **Neville, backing out of the way, puts an armour over** *(author; what he hits is open)*. The duel's own choreography destroys the duel, so the ruin is nobody's fault and everybody's.
 9. **Filch comes and they all run.** She runs with them because Filch is between her and the dungeons and she has been in the castle under a fortnight. **Nobody touches anybody in the flight** *(author)*.
-10. **Fluffy.** Five children in the doorway instead of four. **She is the only one not frightened, and it is not courage** — she cannot conceive of being hurt, and DIV-095 dates that discovery to September 1994. What she feels is **affront**: *who keeps a three-headed dog like this?* **Hermione still gets the trapdoor.**
+10. **Fluffy.** Five children in the doorway instead of four. **She is the only one not frightened, and it is not courage** — she cannot conceive of being hurt, and DIV-095 dates that discovery to September 1994. **What she feels is perplexity** *(author, 2026-12-10, correcting* affront *as too loaded)*: *who keeps a three-headed dog like this?* — **bafflement at the choice, not indignation at it.** **Hermione still gets the trapdoor.**
 11. **Getting home.** No adult and no kindness. **She asks a portrait for directions** — the first showing of her one real weapon, and a plant for DIV-073's Sir Nicholas six months later. Under it the joke: the portrait is asleep, or rude, or wants something first, so she reaches the dungeons at two in the morning having had to be **polite to a painting**, which she will remember as the real outrage of the evening.
 12. **Pansy waited up** *(author)*. She was not asked and would not have gone; **she only comes down to the common room once she works out that Dracaena actually went**; and **Dracaena never knows she was there.** First rung on the walkout (DIV-121, DIV-122, [the-walkout](../../scenes/b2/the-walkout.md)).
 13. **Harry comes out of it angrier, not warmer.** From his side she set the whole thing up and it nearly got them expelled, so the night is her fault — which is wrong, and completes the unit (S-01). *(Claude's, standing unless struck:* he half-turns at the portrait hole and Ron pulls him through. Nothing said, nothing done, and only the reader has it. **Not a leak** — DIV-117's gag is speech, and this is an unacted impulse.*)*
@@ -377,7 +408,7 @@ Open with it: whether she does anything at all in that corridor or only reacts, 
 
 **What it is:** she plays well. *(Author: the whole claim.)* The gang is surprised she can **also** do that — **a spoiled brat *and* competent**, which is the character in one beat.
 
-**What it is not** *(author)*. Not a power, not a focus, not a charm on people. **Fluffy sleeps for music because Fluffy is built that way**, and the difference between her and Quirrell's device is craft. *(Claude's, standing unless struck:* the moment it works on a **person** we have changed the magic system — `setting/magic.md`, *Other traditions*, has staves and instruments carrying whole traditions elsewhere and we do not want her in one — and every duel from B2 on goes murky. **Siren stays the reader's word and never the text's.***)*
+**What it is not** *(author)*. Not a power, not a focus, not a charm on people. **Fluffy sleeps for music because Fluffy is built that way**, and the difference between her and Quirrell's device is craft. *(Claude's, standing unless struck:* the moment it works on a **person** we have changed the magic system — `setting/magic.md`, *Other traditions*, has staves and instruments carrying whole traditions elsewhere and we do not want her in one — and every duel from B2 on goes murky.*)*
 
 **What it buys without being asked to:**
 
@@ -461,7 +492,7 @@ So B1's lesson is load-bearing for a scene three books later, and **the bible ha
 
 #### The detention
 
-- **She does not run** (DIV-011), and it is not courage: it is the Fluffy reaction again — **affront**, with being frightened still three years off (DIV-095).
+- **She does not run** (DIV-011), and it is not courage: it is the Fluffy reaction again — **not frightened, and not brave either**, with being frightened still three years off (DIV-095).
 - **What she makes of the hooded thing** *(author)*: **some kind of ghost or monster, filed away.** No thesis, so S-07 is untouched.
 - **Firenze** *(author)*. Canon has him tell Harry the Stone is at Hogwarts. **She is on horseback too and hears all of it** — putting her out of earshot would stretch credulity past breaking. **Whether she ever says a word about it is open**, and it is the fact the S-26 proposal runs on.
 - *(Claude's, noted:* the fact **falls on her**; she goes looking for nothing. Proximity, not evidence — S-07 holds for as long as nobody ever sends her hunting.*)*
