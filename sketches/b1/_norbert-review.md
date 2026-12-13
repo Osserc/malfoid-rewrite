@@ -28,15 +28,15 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 
 | | Item | Kind | State |
 |---|---|---|---|
-| N-01 | The instrument: a thing she holds, not furniture she sits at | 🔒 design | open |
-| N-02 | The hairpin itself: keep, and what it is when small | 🔒 design | open |
-| N-03 | Harry's role in the last stretch: he crosses the floor and sits down | design | open |
-| N-04 | The half-known tune is missing, and it is a must-keep | 🔴 | open |
+| N-01 | The instrument: a thing she holds, not furniture she sits at | 🔒 design | **closed — the lyre** |
+| N-02 | The hairpin itself: keep, and what it is when small | 🔒 design | **closed** |
+| N-03 | Harry's role in the last stretch: he crosses the floor and sits down | design | **closed** |
+| N-04 | ~~The half-known tune is missing~~ | 🔒 chore | **struck — becomes an amendment, N-17** |
 | N-05 | Ron is not accounted for | 🟡 | open |
 | N-06 | The opening four lines: which match, and what "chasing her" is | 🟡 | open |
 | N-07 | The bluff is invisible in this stretch, and it is supposed to stand | 🟠 🔒 | open |
-| N-08 | She hands two Gryffindors the way into her own common room | opportunity | open |
-| N-09 | What her House makes of the catch | 🟠 🔒 | open |
+| N-08 | She hands two Gryffindors the way into her own common room | opportunity | **closed** |
+| N-09 | What her House makes of the catch | 🟠 🔒 | **closed** |
 | N-10 | Cosmin, and the shape of his refusal | asset | open |
 | N-11 | Harry's lullaby slip, and Hermione's interrupted catch | asset | open |
 | N-12 | The levitation relay, and Hermione's plan | asset | open |
@@ -44,7 +44,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-14 | The goodbye is sung at the tower | verified | **closed** |
 | N-15 | Match arithmetic, Cloak party, one catch, Cerberus silence | verified | **closed** |
 | N-16 | The two missing scenes, and where the chapter breaks | scene-level | open |
-| N-17 | Chores: scene front matter, sketch link | chore | open |
+| N-17 | Chores, and the N-04 amendment | chore | open |
 
 ---
 
@@ -73,25 +73,19 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 
 **The principle that resolves it:** *what comes out of her hair should be something she **holds**, not something she **sits at**.* Furniture is the Manor's; the pin is hers.
 
-**Options.**
+**Decided: a lyre** *(author, 2026-12-13)*. The rejected options are struck rather than kept — a lute was the near miss, and it lost on the hairpin shape. What the lyre buys:
 
-- **(a) A lyre.** *Claude's recommendation.*
-  - **The shapes rhyme.** A lyre is two curved arms and a crossbar — that is already the silhouette of an ornamental pin. In her hair it reads as a Malfoy ornament; grown, it is itself. **Nothing has to be explained, which is exactly what DIV-167 asks of the pin.**
-  - **Held in the left arm against the chest.** Standing, sitting, crouched at a crate, on a step with Harry beside her, in a corridor in two seconds. Jobs 2, 4 and 5 all fall out at once.
-  - **Chords and voice:** blocked chords and arpeggios under a sung line. It is the self-accompanying singer's instrument and has been for about three thousand years.
-  - **Finesse, concretely:** on a lyre every string rings until it is stopped, so clean playing is **two-handed — one hand plucks, the other damps.** A bad player is a wash of noise. That is a checkable craft fact and it **upgrades the June line**: Quirrell's device is a machine that cannot damp anything, so it is a smear of sound — *well enough for a dog* — and she plays it clean. Better than "it played badly".
-  - **Register:** old, plain, slightly archaic. Wizarding Britain lives two centuries behind; an old English house keeping a lyre is more Malfoy than a drawing-room harp, which is only rich. (The pedigree is Anglo-Saxon and Welsh, not Greek — **never put that on the page**, just never say Orpheus either.)
-  - **Lucius keeps everything.** The **house harp stays in the Manor drawing room**, so the family orchestra is untouched — and the pin becomes *the travelling one*, a gift meant so she could play away from home. Warm, free, and nobody says it.
-  - **June gets a better contrast, not a worse one.** The adults' answer is a large automatic machine; hers comes out of her hair. **Not a bigger instrument — a better player.** Canon's harp stays exactly where canon left it, at no cost.
-- **(b) A lute.** Best in class for chords, voice and legible finesse, and the aristocratic accomplishment of an older England. **Against it:** a lute as a hairpin is a shape that rhymes with nothing, it wants a lap or a strap, the neck sits where Harry wants to sit, it is slow to bring up, and it carries a faint minstrel comedy a reader will hear whether we want it or not.
-- **(c) Keep the word *harp*, shrink the harp** — a lap harp on the knee. **Zero ledger churn** and the June mirror stays exact. **Against it:** it half-solves the problem. It is still an instrument you sit down and settle with, and *harp* summons the big one whatever adjective you put in front of it, which is the author's complaint restated.
-- **(d) A psaltery, as a silver comb whose teeth become the strings.** The prettiest rhyme and the best geometry for Harry beside her. **Against it:** readers cannot picture it, and it is a lap instrument again.
+- **The shapes rhyme.** A lyre is two curved arms and a crossbar — that is already the silhouette of an ornamental pin. In her hair it reads as a Malfoy ornament; grown, it is itself. **Nothing has to be explained, which is exactly what DIV-167 asks of the pin.**
+- **Held in the left arm against the chest.** Standing, sitting, crouched at a crate, on a step with Harry beside her, in a corridor in two seconds. Jobs 2, 4 and 5 all fall out at once.
+- **Chords and voice:** blocked chords and arpeggios under a sung line. It is the self-accompanying singer's instrument and has been for about three thousand years.
+- **Finesse, concretely:** on a lyre every string rings until it is stopped, so clean playing is **two-handed — one hand plucks, the other damps.** A bad player is a wash of noise. That is a checkable craft fact and it **upgrades the June line**: Quirrell's device is a machine that cannot damp anything, so it is a smear of sound — *well enough for a dog* — and she plays it clean. Better than "it played badly".
+- **Register:** old, plain, slightly archaic. Wizarding Britain lives two centuries behind; an old English house keeping a lyre is more Malfoy than a drawing-room harp, which is only rich. (The pedigree is Anglo-Saxon and Welsh, not Greek — **never put that on the page**, just never say Orpheus either.)
+- **Lucius keeps everything.** The **house harp stays in the Manor drawing room**, so the family orchestra is untouched — and the pin becomes *the travelling one*, a gift meant so she could play away from home. Warm, free, and nobody says it.
+- **June gets a better contrast, not a worse one.** The adults' answer is a large automatic machine; hers comes out of her hair. **Not a bigger instrument — a better player.** Canon's harp stays exactly where canon left it, at no cost.
 
-**Recommendation: (a), with the house harp kept at the Manor.** It solves the staging, it pays for the finale, it costs Lucius nothing, and it makes the June line sharper than it is now.
+**Cost.** About a dozen files, nearly all of it one word: DIV-167 (title and body) · [dracaena-malfoy](../../characters/dracaena-malfoy.md) *The harp* · [lucius-malfoy](../../characters/lucius-malfoy.md) *The family orchestra*, and the two B1 lines that say *she played her harp* · [madam-malkins](../../scenes/b1/madam-malkins.md) beat 2 and the closing note · [the-trapdoor](../../scenes/b1/the-trapdoor.md) beat 1 · [norbert](../../scenes/b1/norbert.md) beat 6 · [sleeping-beauty](../../threads/sleeping-beauty.md) B1 row · [timeline](../../continuity/timeline.md) · [reveals](../../continuity/reveals.md) · [b1/outline](../../books/b1/outline.md).
 
-**Cost if adopted.** About a dozen files, nearly all of it one word: DIV-167 (title and body) · [dracaena-malfoy](../../characters/dracaena-malfoy.md) *The harp* · [lucius-malfoy](../../characters/lucius-malfoy.md) *The family orchestra*, and the two B1 lines that say *she played her harp* · [madam-malkins](../../scenes/b1/madam-malkins.md) beat 2 and the closing note · [the-trapdoor](../../scenes/b1/the-trapdoor.md) beat 1 · [norbert](../../scenes/b1/norbert.md) beat 6 · [sleeping-beauty](../../threads/sleeping-beauty.md) B1 row · [timeline](../../continuity/timeline.md) · [reveals](../../continuity/reveals.md) · [b1/outline](../../books/b1/outline.md).
-
-**Closed:**
+**Closed** *(author, 2026-12-13)*: **the lyre it is.** The lute could have worked and lost on the hairpin shape. The house harp stays at the Manor; the pin is the travelling one.
 
 ### N-02 · The hairpin itself 🔒 DIV-167 *(settled)*
 
@@ -102,7 +96,7 @@ Two sub-questions if N-01 moves:
 - **What it looks like small.** With a lyre, the pin is the instrument in miniature — and the author may want it to read as **ornament first, instrument second**, so that the first growing is a small shock. The current sketch line (*reached for her silver hairpin … held it in front of her*) already does this.
 - **Whether it grows at all.** A lyre is roughly 50 cm; a pin is 10. It still grows — but it grows into something she can hold, which is the whole of N-01. No new rule either way: resizing is ordinary, and DIV-064's growing charm is precedent that is not even needed.
 
-**Closed:**
+**Closed** *(author, 2026-12-13)*, with the detail that makes the object work: **in pin form the strings are real silver, and they stringify when it is grown.** The small version is therefore a solid piece of jewellery with silver wire across it — **ornament first, instrument second** — and the growing is not a change of scale alone, which is what stops it reading as a toy. It also means **nothing about it looks playable until it is**, which is how six years of description can carry it without one word of explanation.
 
 ### N-07 · The bluff is invisible in this stretch 🟠 🔒 DIV-165 *(settled)*
 
@@ -124,11 +118,15 @@ Two sub-questions if N-01 moves:
 
 **The problem the sketch surfaces.** The hut stays secret, yes — but she is **caught out of bed at one in the morning with Harry Potter and Hermione Granger**, loses Slytherin points for it, and then serves a detention in the Forest with them. **Her House sees all three of those.** That is not nothing, and DIV-094 says the noticing starts a year later.
 
-**Options.** (i) She has a cover and it is a good one: *I was catching Potter out of bed and Filch got the lot of us.* It is her register exactly, it is the kind of thing a Malfoy is believed about, and — **this is the prize — it is the B2 prosecution of Harry Potter rehearsed a year early, by accident, out of her own mouth.** (ii) The points are taken privately, by McGonagall, from three students of three different years, and nobody does the arithmetic until the feast. (iii) Accept the noticing and amend DIV-094.
+**Closed** *(author, 2026-12-13)*, and the author's version beats every option that was on the table, because **she never has to lie: her House writes the story for her.**
 
-**Recommendation: (i), and never point at it.** It protects DIV-094, it is free, and it hands B2 a loaded gun.
+**Slytherin furnishes the explanation itself** — *she lured them out of bed to lose Gryffindor the points* — and **it worked**, at a cost of fifty of her own against their hundred. That is a trade that House admires, it requires no input from her, and **it accounts for everything anybody saw**, so DIV-094 is untouched: nobody wonders about her, because they already have an answer they like better.
 
-**Closed:**
+**She cannot correct it** without saying where she really was, which costs her the hut — the same lock DIV-165 already runs on the blackmail. **So she takes credit in her own House for the worst night of her year**, and goes home with a reputation she did not earn and cannot refuse.
+
+**And it reaches Harry, which is what the beat is for:** he hears the Slytherin version and **takes it as confirmation that this was the plan all along.** Hermione's accusation on the tower was a guess; this is corroboration from the other side. **His anger stops being a feeling and becomes something he knows.**
+
+**The pattern it completes, never to be pointed at:** in one chapter **she is twice credited with a malice she has not got — the threat and the lure — and both times the correction would cost her the thing she actually wants.** Her silence is taken for confirmation on both counts. That is the chapter.
 
 ---
 
@@ -155,19 +153,17 @@ Two sub-questions if N-01 moves:
 - **She falters for one bar when he sits down**, then recovers, and nobody remarks on it. **Recommended, if it can be done in half a sentence.**
 - **He is the one who stops listening to the castle.** If anyone was placed to hear a cat on the stair, it was the boy who had nothing to do but listen, and he was listening to her instead. **Offered, flagged as possibly too neat** — it risks shifting the fault off her sincerity, which DIV-165 says must stay where it is.
 
-**Closed:**
+**Closed** *(author, 2026-12-13)*: he sits — it gives the home stretch its material, **and it supplies the thing the staging was actually missing: a reason Harry is not alarmed when she starts to sing.** He is not caught out and he does not fail to stop her. **He wanted to listen.** That is the difference between a boy who made a mistake and a boy who made a choice, and it is what the last page spends.
 
-### N-04 · The half-known tune is missing 🔴 DIV-165 *(settled must-keep)*
+### N-04 · ~~The half-known tune~~ — **struck, and the bible is wrong** *(author, 2026-12-13)*
 
-**What the bible requires**, in DIV-165's *must never be pointed at* list and again in [sleeping-beauty](../../threads/sleeping-beauty.md): ***the gift of song** — the gift is the film's, and Harry knows only the film, so he hears something he **half-knows and cannot place**.*
+**The finding is withdrawn, and so is the thing it was measured against.** DIV-165 lists among its must-keeps: *the gift of song — the gift is the film's, and Harry knows only the film, so he hears something he half-knows and cannot place.*
 
-**What the sketch does.** *Harry and Hermione couldn't make out the foreign words, but they didn't need to.* There is no recognition anywhere — Harry hears a sad foreign song by a girl he is starting to like. **The scene's single largest motif payload is currently not in it.**
+**It cannot happen: Dracaena has never seen the film.** [sleeping-beauty](../../threads/sleeping-beauty.md) records exactly what she owns — many versions of the tale, **plus a picture book of the film**, which is where she gets the purple-eyed princess. **A picture book has no soundtrack.** There is no route by which she could have a tune Harry would recognise, knowingly or not.
 
-**And the fix is already half-built.** The foreign words are not the obstacle, they are the **solution**: the **words** are hers, old, family, unintelligible; the **tune** is the one the Muggles later put words to. **He knows the tune and not the words** — which is precisely the half-knowledge the ledger asks for, and it keeps *better if she does not know what she is quoting* intact, because she has it from her own side.
+**And nothing hangs on it.** The motif's B1 work is the object, not the melody: **she is the one who casts the sleep** — the dragon here, Fluffy in June — and that is untouched. The tune carried no payload, and keeping it would have forced an explanation for how she came by it. **Losing it does less harm than keeping it.**
 
-**What to add: one sentence, twice.** At the hut, first hearing: the tune snags on something and will not come loose, and he gives up. At the tower: it snags again and he still cannot place it, and then he stops trying because he is listening. **Nothing more, ever. It is never solved, in this book or any other.**
-
-**Closed:**
+**Struck. It becomes an amendment, filed under N-17.**
 
 ### N-14 · Where the goodbye is sung — **closed on arrival** ✅
 
@@ -180,6 +176,8 @@ Two sub-questions if N-01 moves:
 - **If the instrument changes (N-01), the June line changes with it**, and for the better — but [the-trapdoor](../../scenes/b1/the-trapdoor.md) beat 1 currently reads *the enchanted harp was playing badly*. With a lyre the sentence wants to become *a machine that cannot stop a string*, which is a sharper claim and **has to be written down somewhere, or a later session will flatten it back to "badly".**
 - **If she keeps the house harp at the Manor**, that is a new furnishing fact and it belongs in [lucius-malfoy](../../characters/lucius-malfoy.md) with the family orchestra, not invented twice.
 - **If Harry sits down (N-03)**, B1's ladder gains a rung the outline does not have: *the first time he chooses her company*, in spring, immediately revoked. Worth a line in [harry-dracaena](../../threads/harry-dracaena.md), because B2's *she is the one person whose behaviour never changes* is paid for partly here.
+- **N-09 opens the biggest one: how long Harry holds the lure story.** If he believes she engineered the whole spring, **that belief has to survive the Forest detention and still get him to the trapdoor with her in the party** — which is [the-trapdoor](../../scenes/b1/the-trapdoor.md)'s parked **Q-195**, *how she gets to the trapdoor at all*, now carrying more than it was when it was parked. **It also raises the price of the hospital wing** (DIV-166): what he takes back in June is not a coolness, it is an accusation.
+- **And it touches the feast's arithmetic.** The lure story is credible *because the trade is good* — fifty against a hundred is a good start. Whatever the points finally are ([the-leaving-feast](../../scenes/b1/the-leaving-feast.md)), **they have to stay a trade a Slytherin would boast about**, or her House's explanation stops explaining anything.
 
 ---
 
@@ -228,7 +226,10 @@ She gives them the landmark, the knock and the rhythm — **the way into the Sly
 
 **And [the-duelling-lesson](../../scenes/b1/the-duelling-lesson.md) has already planted the hook:** *Pansy waited up and she never knows.* A second cloaked exit at midnight, a second Pansy who says nothing — **or who this time asks where she goes, and is lied to.** Offered, not recommended; it may belong in the visits scene rather than here.
 
-**Closed:**
+**Closed** *(author, 2026-12-13)*, on both halves:
+
+- **Nothing is handed over. The knock is a code** — her rhythm, agreed beforehand, so that whoever is behind the wall knows it is them. **The sketch does not make that clear and should**, because as written it reads as the entrance being given away. The item dissolves.
+- **Pansy does not belong on this page.** The duelling lesson works because **Pansy knew she was going out**; here she knows nothing, and putting her on the stair would hand her information this night is supposed to deny her. **Her question comes later, in a scene that does not exist yet:** why was Dracaena out with Potter and Granger — **which lands on the story her House has already written for her** (N-09).
 
 ---
 
@@ -238,7 +239,16 @@ She gives them the landmark, the knock and the rhythm — **the way into the Sly
 
 - [norbert](../../scenes/b1/norbert.md) front matter: `sketch:` is empty and wants a link to this sketch.
 - The sketch's own front matter: `scene:` is empty, wants `norbert`. Status stays `raw` until this review closes.
-- Once N-01 and N-04 close, the one-line summaries in [b1/outline](../../books/b1/outline.md), [timeline](../../continuity/timeline.md) and [reveals](../../continuity/reveals.md) need the pass, not just the home files.
+- Once N-01 goes into the bible, the one-line summaries in [b1/outline](../../books/b1/outline.md), [timeline](../../continuity/timeline.md) and [reveals](../../continuity/reveals.md) need the pass, not just the home files.
+
+**The N-04 amendment** *(from the struck item)*. **Three files say the gift of song is the film's and that Harry half-knows the tune. All three come out:**
+
+- [continuity/divergences.md](../../continuity/divergences.md), DIV-165, *What must survive, and must never be pointed at* — strike the fourth clause. The other three stand.
+- [scenes/b1/norbert.md](../../scenes/b1/norbert.md), *Must keep* — strike **The gift of song** entire, *whether she knows what she is quoting* included, which was the uneasy half of it anyway.
+- [threads/sleeping-beauty.md](../../threads/sleeping-beauty.md), the second B1 row — **the last sentence only.** The rest of that row is the object half and is untouched: the instrument, and she is the one who casts the sleep.
+- **What stays, and is now load-bearing:** that same thread's *The versions* bullet — she owns a **picture book** of the film, not the film. **That is the reason the tune had to go**, so it must not be quietly upgraded to *she has seen it* by a later session.
+
+**The N-09 material needs homes, and they are not all in this scene:** [house-unity](../../threads/house-unity.md) (its B1 row says only that the hut is a secret she cannot spend) · [reveals](../../continuity/reveals.md) (a false belief, held by her House and by Harry) · [the-forbidden-forest](../../scenes/b1/the-forbidden-forest.md) (he serves the detention believing it) · and **a Pansy beat with no scene yet** (N-08).
 
 ---
 
