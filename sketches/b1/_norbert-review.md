@@ -47,9 +47,9 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-17 | Chores, and the N-04 amendment | chore | open |
 | N-18 | B4: Norberta, and Miruna sings to her | opportunity | **closed — in the inbox** |
 | N-19 | B4: Harry gives her the miniature Horntail | opportunity | **closed — in the inbox** |
-| N-20 | The hour: the sketch says midnight, the bible says one | 🟠 🔒 | open |
-| N-21 | *He leaned toward her* — what is the lean? | design 🔒 | open |
-| N-22 | Nobody tells her she can be heard | opportunity | open |
+| N-20 | The hour: the sketch says midnight, the bible says one | 🟠 🔒 | **closed — midnight** |
+| N-21 | *He leaned toward her* — what is the lean? | design 🔒 | **closed** |
+| N-22 | Nobody tells her she can be heard | opportunity | **closed — adopted** |
 | N-23 | The last stretch, checked beat by beat against the bible | verified | **closed** |
 
 ---
@@ -208,11 +208,11 @@ Everything the handover is required to do is now on the page:
 
 ### N-20 · The hour: midnight or one in the morning 🟠 🔒 DIV-165 *(settled)*
 
-**Straight contradiction, and trivial to fix in whichever direction.** The sketch has *midnight drew closer* and *a mere five minutes left on the clock* — **canon's hour.** DIV-165, [timeline](../../continuity/timeline.md), [b1/outline](../../books/b1/outline.md) and [norbert](../../scenes/b1/norbert.md) all say **one in the morning**, four times over, with no reason given anywhere for the change.
+**Straight contradiction.** The sketch has *midnight drew closer* and *a mere five minutes left on the clock*. DIV-165, [timeline](../../continuity/timeline.md), [b1/outline](../../books/b1/outline.md) and [norbert](../../scenes/b1/norbert.md) all say **one in the morning**, four times over.
 
-**Recommendation: the sketch wins, and the bible is amended to midnight.** Nothing was ever built on the extra hour, canon's midnight is the appointment Charlie's people would actually keep, and four files saying *one* with no argument behind it is a stray that will outlive the reason it was written.
+**Where the hour came from, logged so it is not re-derived** *(author, 2026-12-13)*: **it is canon.** It is McGonagall's, said in her office once she has them in front of her — in canon with Neville dragged in as well, **which our version most likely does not have.** It was never our invention and never argued for; it was carried across with the beat.
 
-**Closed:**
+**Closed** *(author, 2026-12-13)*: **midnight, and the four files are amended.** And it is not only harmless, it is **more correct**: **Cosmin's people arrive on time and are gone inside five minutes**, and **she does not sing for an hour** — a few minutes, like the handover. **The extra hour had nothing in it to spend.**
 
 ### N-21 · *He leaned toward her* — what is the lean? design 🔒 🔒 DIV-004
 
@@ -230,7 +230,7 @@ Everything the handover is required to do is now on the page:
 
 **Whichever way it goes, the lean is doing the right structural job: it is the largest thing the catch interrupts**, and the bigger it is the more the next page costs.
 
-**Closed:**
+**Closed** *(author, 2026-12-13)*: **(i)**, done in three words — *he leaned toward her **to have a better look***. The watery eyes now motivate the lean out loud, B1 takes on no beat it has not earned, and **what Filch interrupts is a boy checking whether a girl is crying** — which neither of them could have named afterwards even if the night had gone differently.
 
 ### N-22 · Nobody tells her she can be heard · opportunity
 
@@ -246,7 +246,7 @@ Everything the handover is required to do is now on the page:
 
 **Recommendation: adopt, with the mitigation.** If the risk is not worth it, the stretch is complete without it.
 
-**Closed:**
+**Closed** *(author, 2026-12-13)*: **adopted, and placed better than the recommendation.** Hermione's *if someone hears her we're done for* is whispered to Harry **while she is tugging his sleeve to leave — before he crosses the floor.** So the warning is not background he lets pass: **it is the last thing said to him before he chooses**, and he walks away from it to sit down. **Dracaena's eyes are closed and she never hears a word of it**, so the sincerity is untouched and the choice is entirely Harry's, which is where the chapter wants it.
 
 ---
 
@@ -327,6 +327,10 @@ She gives them the landmark, the knock and the rhythm — **the way into the Sly
 - [scenes/b1/norbert.md](../../scenes/b1/norbert.md), *Must keep* — strike **The gift of song** entire, *whether she knows what she is quoting* included, which was the uneasy half of it anyway.
 - [threads/sleeping-beauty.md](../../threads/sleeping-beauty.md), the second B1 row — **the last sentence only.** The rest of that row is the object half and is untouched: the instrument, and she is the one who casts the sleep.
 - **What stays, and is now load-bearing:** that same thread's *The versions* bullet — she owns a **picture book** of the film, not the film. **That is the reason the tune had to go**, so it must not be quietly upgraded to *she has seen it* by a later session.
+
+**The N-20 amendment.** **One in the morning becomes midnight** in four places: DIV-165 · [timeline](../../continuity/timeline.md) · [b1/outline](../../books/b1/outline.md) · [norbert](../../scenes/b1/norbert.md). **Log the reason in none of them** — the hour is canon's and now it is canon's other hour; there is nothing to explain.
+
+**Not a chore, but not to be lost either:** *(author's aside, 2026-12-13, not a decision)* — **our version most likely does not have Neville.** That is the open question [norbert](../../scenes/b1/norbert.md) and [b1/canon-delta](../../books/b1/canon-delta.md) both carry as *whether Neville's errand survives, now that the catch is one catch rather than two*, and this is the nearest it has come to a verdict. **It stays open** and belongs with the delta, not here.
 
 **The N-09 material needs homes, and they are not all in this scene:** [house-unity](../../threads/house-unity.md) (its B1 row says only that the hut is a secret she cannot spend) · [reveals](../../continuity/reveals.md) (a false belief, held by her House and by Harry) · [the-forbidden-forest](../../scenes/b1/the-forbidden-forest.md) (he serves the detention believing it) · and **a Pansy beat with no scene yet** (N-08).
 
