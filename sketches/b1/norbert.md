@@ -102,7 +102,7 @@ The bearded wizard broke into an apologetic smile and shook his head, looking do
 
 Then Malfoy closed her eyes and started singing. Harry and Hermione couldn't make out the foreign words, but they didn't need to; they understood perfectly well it was a goodbye. Dracaena's voice kept going up and up as Norbert and his new handlers went further and further toward the horizon. Dracaena was still singing well after the group disappeared in the distance, with only Harry and Hermione as her audience.
 
-"We should go, Harry. Leave her to her own business," whispered Hermione tugging at Harry's sleeve, but he stood firm, listening to the girl's farewell.
+"We should go, Harry. Leave her to her own business," whispered Hermione tugging at Harry's sleeve, but he stood firm, listening to the girl's farewell. "If someone hears her we're done for."
 
 Then, much to Hermione's displeasure, he walked up to Dracaena and sat down cross legged in front of her. Malfoy opened her eyes and they went wide as she realized she now had Harry's complete attention. Her voice faltered for a second, but Harry could see that her fingers bore no signs of hesitation as they kept plucking on, working the lyre. Harry did not comment, and simply listened. He had a feeling he had to. A few more minutes passed, with Hermione looking around nervously, and finally Malfoy stopped playing, and let the hand holding the lyre slowly fall.
 
@@ -114,7 +114,7 @@ Harry slowly stood up while she touched the tip of one of the lyre's crossbars t
 
 "It's only natural," she scoffed, "I've been practicing for years."
 
-Harry could swear her eyes were a bit watery, but he couldn't be sure in the dark. He leaned toward her, but the sound of the Tower's trapdoor opening made him freeze. Three pair of eyes snapped towards it, only to see the familiar figure of Argus Filch come into view, holding a lantern.
+Harry could swear her eyes were a bit watery, but he couldn't be sure in the dark. He leaned toward her to have a better look, but the sound of the Tower's trapdoor opening made him freeze. Three pair of eyes snapped towards it, only to see the familiar figure of Argus Filch come into view, holding a lantern.
 
 "You were right, my dear. Three students out of bed at night, having a grand old concert," he gloated.
 

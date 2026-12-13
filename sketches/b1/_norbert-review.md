@@ -32,7 +32,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-02 | The hairpin itself: keep, and what it is when small | 🔒 design | **closed** |
 | N-03 | Harry's role in the last stretch: he crosses the floor and sits down | design | **closed** |
 | N-04 | ~~The half-known tune is missing~~ | 🔒 chore | **struck — becomes an amendment, N-17** |
-| N-05 | Ron is not accounted for | 🟡 | open |
+| N-05 | Ron is not accounted for | 🟡 | **closed** |
 | N-06 | The opening four lines: which match, and what "chasing her" is | 🟡 | open |
 | N-07 | The bluff is invisible in this stretch, and it is supposed to stand | 🟠 🔒 | open |
 | N-08 | She hands two Gryffindors the way into her own common room | opportunity | **closed** |
@@ -45,6 +45,12 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-15 | Match arithmetic, Cloak party, one catch, Cerberus silence | verified | **closed** |
 | N-16 | The two missing scenes, and where the chapter breaks | scene-level | open |
 | N-17 | Chores, and the N-04 amendment | chore | open |
+| N-18 | B4: Norberta, and Miruna sings to her | opportunity | **closed — in the inbox** |
+| N-19 | B4: Harry gives her the miniature Horntail | opportunity | **closed — in the inbox** |
+| N-20 | The hour: the sketch says midnight, the bible says one | 🟠 🔒 | open |
+| N-21 | *He leaned toward her* — what is the lean? | design 🔒 | open |
+| N-22 | Nobody tells her she can be heard | opportunity | open |
+| N-23 | The last stretch, checked beat by beat against the bible | verified | **closed** |
 
 ---
 
@@ -169,6 +175,79 @@ Two sub-questions if N-01 moves:
 
 [norbert](../../scenes/b1/norbert.md) left it open: the hut or the tower. **The sketch chooses the tower and the choice is correct**, because Mrs Norris prowling a staircase is free and Filch outdoors at one in the morning is not. Fold into the scene file and strike the open item.
 
+
+### N-18 · B4: Norberta, and Miruna sings to her — **closed** ✅
+
+**Filed to [inbox.md](../../inbox.md)** *(author, 2026-12-13)*, which is its home: a B4 idea surfaced by B1 work, not a decision. One line of Charlie's at the dragon enclosure — *sometimes we have to send for Miruna to sing at her* — and **Dracaena's affection turns out to have had a tangible effect on something**, with neither of them in the room. **Never say where the trick came from.**
+
+### N-19 · B4: Harry gives her the miniature Horntail — **closed** ✅
+
+**Filed to [inbox.md](../../inbox.md)** *(author, 2026-12-13)*. He hands it over instead of keeping it, and it is the natural carrier for N-18. **A dragon, given to a girl named for one.** Placement before the Ball rather than after.
+
+---
+
+## The last stretch, as rewritten
+
+### N-23 · Beat by beat against the bible — **closed on arrival** ✅
+
+Everything the handover is required to do is now on the page:
+
+- **One catch, three students, Filch, Mrs Norris** ✅ · **the Cloak left behind, unremarked in the last line** ✅ · **the song is what brought the cat** — Filch's *grand old concert* carries it, and **her voice going *up and up* is the mechanism, already written** ✅
+- **Her sincerity is what wrecks it**, and nobody in the scene can know ✅ · **the text never confirms the bluff** ✅ · **she tries to deny it and the words die** ✅
+- **N-01 landed:** the lyre is drawn from her hair, held to the chest, played standing-to-seated with no furniture anywhere, and shrunk by a touch to a crossbar ✅
+- **N-03 landed:** he crosses, sits, and *had a feeling he had to* survives into the new blocking; **the faltered bar is in**; **the steady fingers are in**; **the thank-you is for staying** ✅
+- **N-05 and N-08 solved themselves in the writing** ✅
+- **N-09 is seeded in-scene**, before Dracaena can speak: *of course it was all a trick, how could he ever think otherwise?* ✅
+
+**New assets, which a later pass could flatten:**
+
+- **"Her audience of one."** It pays off *with only Harry and Hermione as her audience* a few lines earlier, and it is the whole of what she gets that night. **Never explain it.**
+- **The armour goes back on, and he leans in anyway.** The order is vulnerable → *thank you, for staying* → **armour** (*it's only natural, I've been practicing for years*) → the lean. **He is not responding to the soft version.** He gets the real one back first and leans in regardless, which is the only thing in B1 that prefigures B4. **Never point at it.**
+- **The trapdoor.** It is the Astronomy Tower's, and it is the word the book uses again in June for the thing that takes her away from him. Free, and it should stay free: **never make anything of it.**
+- **Hermione tugging his sleeve and being ignored.** One gesture, and the Gryffindor side of the night is complete.
+
+### N-20 · The hour: midnight or one in the morning 🟠 🔒 DIV-165 *(settled)*
+
+**Straight contradiction, and trivial to fix in whichever direction.** The sketch has *midnight drew closer* and *a mere five minutes left on the clock* — **canon's hour.** DIV-165, [timeline](../../continuity/timeline.md), [b1/outline](../../books/b1/outline.md) and [norbert](../../scenes/b1/norbert.md) all say **one in the morning**, four times over, with no reason given anywhere for the change.
+
+**Recommendation: the sketch wins, and the bible is amended to midnight.** Nothing was ever built on the extra hour, canon's midnight is the appointment Charlie's people would actually keep, and four files saying *one* with no argument behind it is a stray that will outlive the reason it was written.
+
+**Closed:**
+
+### N-21 · *He leaned toward her* — what is the lean? design 🔒 🔒 DIV-004
+
+**The one thing in the new material that could overcommit.** After *you play very well*, the armour, and *her eyes were a bit watery*, the sketch has **he leaned toward her**, and Filch's trapdoor stops him.
+
+**Why it needs a decision rather than a shrug.** An unspecified lean, in the dark, at the end of a scene like this one, **reads as an almost-kiss by default** — and the author's own brief for this chapter was *no romance, just him admiring her caring side*, with 🔒 DIV-004 holding the turn for the Yule Ball three books later. **Harry is eleven.** Left unnamed, the reader will name it, and will name it bigger than B1 wants.
+
+**And the sketch has already supplied the answer, one sentence earlier.** *Harry could swear her eyes were a bit watery, but he couldn't be sure in the dark.*
+
+**Options.**
+
+- **(i) It is a look.** He leans in to see her face, because he thinks she is crying and cannot tell in the dark. **Claude's recommendation** — the motive is already on the page, it costs one clause, it keeps B1 free of a beat it has not earned, and **it is crueller than the alternative**: Filch interrupts him checking whether she is all right, which is a tenderness neither of them could have named, so nothing is left behind that either of them could later admit to.
+- **(ii) He leans to say something, and never gets to.** The reader never learns what. **Against it:** an unspecified lean still defaults romantic, so this buys the ambiguity without paying for it.
+- **(iii) Leave it exactly as written**, accepting the almost-kiss reading at eleven as deliberate.
+
+**Whichever way it goes, the lean is doing the right structural job: it is the largest thing the catch interrupts**, and the bigger it is the more the next page costs.
+
+**Closed:**
+
+### N-22 · Nobody tells her she can be heard · opportunity
+
+**As written, no one in the scene registers that singing at the top of a tower at midnight is dangerous** — not Hermione, who has objected to everything else all night, and not Harry, who crosses the floor to listen. Then Filch arrives because of the noise, and Hermione's *you did it on purpose* is the first time the sound is treated as a risk at all.
+
+**The strongest single addition left to the stretch: Hermione says it, and is overruled.** One line while Dracaena is still playing — *someone will hear her* — and Harry does not back her up. It buys three things at once:
+
+- **Harry's share becomes explicit.** He was told, and he chose the song. *Too angry at her, and himself* gets its second meaning for free, next to the trick-theory one he already has.
+- **Hermione's fury at the end is fully loaded.** She warned them, out loud, and was ignored by both.
+- **It arms N-07** — the Gryffindor who never stopped complying under duress is also the only one who was right.
+
+**The risk, and it is real:** if Dracaena hears the warning and sings on, the beat shades from *without calculation* toward *reckless*, and DIV-165 is specific that her sincerity is the whole mechanism. **Mitigation: she must not hear it.** Hermione says it to Harry, quietly, from where she is standing — **Dracaena has her eyes closed** (already in the sketch) **and is singing.** Then the choice is Harry's alone, which is where this chapter wants it.
+
+**Recommendation: adopt, with the mitigation.** If the risk is not worth it, the stretch is complete without it.
+
+**Closed:**
+
 ---
 
 ## Holes the new material opens
@@ -200,6 +279,7 @@ The sketch is the third movement. Missing, and both load-bearing:
 
 - **The hut** — caught at the window, the blackmail, telling Hagrid off and being right, the Cerberus slip, *music puts Fluffy down*.
 - **The visits** — the instrument's first appearance, the snobbery and the love running at once, **nearly tolerable**.
+- **The library** *(author, 2026-12-13)* — named as the second of the two still to come. **Which of DIV-165's opening beats it carries is not yet clear**, and it matters, because *caught at the window* and **the blackmail** have to live somewhere: either the library scene is how she gets onto the trail in the first place (canon put the discovery in a library, by a route our delta cut), or there is a third scene and the hut is still unaccounted for.
 
 [norbert](../../scenes/b1/norbert.md) already lists *where the chapter breaks* as open. **The sketch suggests its own answer:** the handover opens with the three of them lost in the dungeons, which is a cold open with its own momentum and reads like a chapter start. Worth deciding once the other two exist, not now.
 
@@ -209,7 +289,7 @@ The sketch is the third movement. Missing, and both load-bearing:
 
 **And it is worth more than a clause of housekeeping:** the person with the fairest grievance against Dracaena in the entire book is lying in a bed missing the night, and finds out in the morning that she was there and he was not.
 
-**Closed:**
+**Closed** *(author, 2026-12-13)*, and the sketch does better than the clause this item asked for. **Ron's absence is not housekeeping any more: it is evidence.** Harry works it into the case against her on the walk down — *it must have been thanks to Norbert's viciousness that Ron was not up there with them … otherwise she would have nabbed three Gryffindors instead of two.* **A fact that exonerates her is read as a shortfall in her plan**, which is N-09's mechanism running inside a single sentence. Never point at it.
 
 ### N-06 · The opening four lines: which match, and what "chasing her" is 🟡
 
