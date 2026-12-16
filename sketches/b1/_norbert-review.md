@@ -20,6 +20,14 @@ status: open   # open until the file is deleted
 5. **The leadup is solid.** It gets in an **early "leak" of Harry** — no romance, him admiring her caring side — and **fixes the conspicuous absence of *Wingardium Leviosa*** in moving the crate.
 6. **Nothing is committed to the harp-hairpin if there is a better alternative.**
 
+## The author's stated intent, round two — the middle stretch *(2026-12-16)*
+
+7. **The middle stretch exists now**: the breakfast, and the hatching at the hut. **He is stuck at the hand on the wound** and does not know how to follow it.
+8. **That beat is almost done.** What it still needs: **somebody brings up Charlie — not necessarily Harry — and Dracaena begrudgingly accepts it.**
+9. **The moot is cut.** *They convene a moot at Hagrid's* was a margin note; there is **nothing for them to do in a formal planning scene** beyond *we box him and haul him up*, and **the plan is already revealed as it goes**, which the last stretch does. **It becomes a summary.**
+10. **He fears he has overdone Dracaena sticking to Harry.** The intent was **her showing her softer side so Harry lowers his guard**.
+11. **The *Mudblood* reaction is to be "nerfed":** **Harry ignoring her is wrong — he should be angry instead.**
+
 ---
 
 ## Status board
@@ -51,6 +59,16 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-21 | *He leaned toward her* — what is the lean? | design 🔒 | **closed** |
 | N-22 | Nobody tells her she can be heard | opportunity | **closed — adopted** |
 | N-23 | The last stretch, checked beat by beat against the bible | verified | **closed** |
+| N-24 | She is not caught at the window any more | 🟠 🔒 | open |
+| N-25 | The Cerberus and *music puts Fluffy down* have no home left | 🔴 🔒 | open |
+| N-26 | Who says Charlie, and what she accepts — the stuck beat | design | open |
+| N-27 | The moot becomes a bridge, not a scene | design | open |
+| N-28 | Dracaena sticking to Harry: the quantity is not the problem | design | open |
+| N-29 | The *Mudblood* reaction: anger, not silence | 🟠 | open |
+| N-30 | Harry never sees her play before the tower | 🟠 🔒 | open |
+| N-31 | Her House sees her skip a whole day of lessons | opportunity | open |
+| N-32 | The fixes pass on the middle stretch | chore | open |
+| N-33 | Assets in the middle stretch | asset | open |
 
 ---
 
@@ -134,6 +152,62 @@ Two sub-questions if N-01 moves:
 
 **The pattern it completes, never to be pointed at:** in one chapter **she is twice credited with a malice she has not got — the threat and the lure — and both times the correction would cost her the thing she actually wants.** Her silence is taken for confirmation on both counts. That is the chapter.
 
+### N-24 · She is not caught at the window any more 🟠 🔒 DIV-165 *(settled)*
+
+**What the bible says.** *She follows them to the hut and is caught at the window. She comes in; she is not let in.* The blackmail is made **to the trio**, and they live under it all spring.
+
+**What the sketch does.** She gets there on her own: Hagrid's borrowed dragon books, a chimney smoking at the end of April, **and Harry's own slip that Hagrid always wanted a dragon**. She goes to Hagrid alone, days before the hatching, and threatens **him**. The trio arrive to find her already installed in the best chair, with the egg on a deep green cushion she evidently supplied.
+
+**What it buys, and it is a lot.**
+
+- **She is clever on the page instead of being asserted as clever.** The deduction is four clues long and every one of them is fair.
+- **Harry handed her the last one.** *I should have kept my mouth shut* — and the chapter's closing line is already *too angry at her, and at himself*. **The self-blame now has two floors**, planted a hundred lines apart, and neither needs a word of explanation.
+- **She is there first**, which is the trophy room running a second time six months on (DIV-164). Nobody remarks on it either time.
+- **It costs Hagrid nothing he had not already lost.** Canon's Hagrid gives himself away; ours gives himself away to the one person who was watching.
+
+**What it costs.** **The threat is now reported, in Hagrid's mouth, in the past tense, to a seated room** — the flattest possible delivery of the thing DIV-165 calls *the only currency a scorned Malfoy has*. And **the Gryffindors are no longer the ones it binds.** N-07 asked why the bluff is invisible by the tower; the middle stretch answers it — **it was never aimed at them**, which takes the last support out from under *you did it on purpose*.
+
+**Options.**
+
+- **(i) Amend DIV-165 to the deduction route, and re-arm the threat in this scene, present tense, aimed at the trio** — at the beat the author is stuck on (N-26).
+- (ii) Keep the deduction, restore the window: she turns up at the window **during** the hatching rather than days before. Costs the green cushion, the morning's wait and most of what the stretch is good at.
+- (iii) Revert to the bible.
+
+**Recommendation: (i).** The deduction is better than what it replaces and should be kept. The threat does not need a scene of its own; it needs **one live airing in front of the people it holds** — see N-26, where it is also the thing that unblocks the beat.
+
+**Closed:**
+
+### N-25 · The Cerberus and *music puts Fluffy down* have no home left 🔴 🔒 DIV-165 *(settled)*
+
+Both belong in the hut, and both are load-bearing: the Cerberus is the reader's tell, and the music fact is what the entire finale stands on (DIV-166). **The hut scene has now been written and neither is in it**, and the bridge notes at lines 132–139 do not carry them either. **This is the one real hole the new material opens.**
+
+**The constraint that makes it awkward.** DIV-165: *she has it months before the trio, who get it in June from the same mouth.* So the slip cannot simply be made to everybody, or the trio have it in April and June loses its ground.
+
+**The cheapest arrangement that satisfies all of it:**
+
+- **The Cerberus goes in this scene.** The natural prompt is Hagrid fretting about being found out: *it's that Cerberus all over again*, said idly, **and she is not interested.** Hagrid freezes. It tells her nothing and the reader everything.
+- **The music fact is said in front of all four of them, and only she keeps it.** Hagrid says it about **Fluffy**, in a hut with a hatching dragon in it, to three children who have no reason on earth that day to care about a dog. **They hear it and do not file it.** In June he says it again and one of them remembers — and *he even told Malfoy* is still Ron's sting, sharper for being his own fault too.
+- **A plant nobody notices being planted beats a secret**, and it keeps the slip on the page, where DIV-165 wants it, rather than buried in the bridge (N-27).
+
+**Closed:**
+
+### N-30 · Harry never sees her play before the tower 🟠 🔒 DIV-165, DIV-167 *(settled)*
+
+**The author's margin note** (line 135): Ron reports that she plays the lyre for Norbert, and **it is important Harry never witnesses it before the Astronomy Tower.**
+
+**What the bible says.** DIV-165: *the visits, and the harp — she comes constantly, and they find her playing.* DIV-167: *first used at Hagrid's … the gang is surprised she can **also** do that.*
+
+**It is a better arrangement than the bible's, and it costs one clause in each entry.**
+
+- **The tower stops being only an emotional scene and becomes a reveal.** The first time Harry sees the instrument is the night it is a goodbye, so the object and the grief arrive together and he has nothing to measure it against.
+- **Ron carries it instead** — the third job the bridge can do, after the bite and the growing — and **secondhand is funnier.** A Malfoy sitting in Hagrid's hut playing a harp at a dragon, reported by a boy with a poisoned hand, is comedy; staged, it is a set piece, and then the tower has to beat it.
+- **DIV-167's *she can also do that* survives, redistributed:** Ron and Hagrid get it in April, Harry on the tower, Hermione twice.
+- **The June line is untouched.** *This is how it is done* was always Harry's second time; now it is only his second time at all.
+
+**What it costs, and it must be written down or a later session will cut it.** Harry hears her **sing** twice before the tower — dozing in the hut, and at the crate on the way out. **Singing is not playing**, so the note holds, but *never witnesses her* will be read as *never hears her* unless the ledger says which.
+
+**Closed:**
+
 ---
 
 ## New material to record
@@ -183,6 +257,85 @@ Two sub-questions if N-01 moves:
 ### N-19 · B4: Harry gives her the miniature Horntail — **closed** ✅
 
 **Filed to [inbox.md](../../inbox.md)** *(author, 2026-12-13)*. He hands it over instead of keeping it, and it is the natural carrier for N-18. **A dragon, given to a girl named for one.** Placement before the Ball rather than after.
+
+### N-26 · Who says Charlie, and what she accepts — the stuck beat · design · *the author's question (intent 8)*
+
+**Where it stands.** Harry has said *you have to get rid of it*; she has taken his wounded hand and pressed it on the wound; *I thought you Gryffindors were all about bravery, not abandoning defenceless creatures to their fate.* **Hagrid is pleading, she is cold, and Harry is pinned.**
+
+**Why it will not finish: Harry cannot be both the accused and the rescuer.** If he produces Charlie himself, the pressure is released by the person it was applied to, inside two lines, and **the only moment in the chapter where she holds the high ground lasts half a page.** That is the whole of what is wrong with it, and it is why the author's instinct — *not necessarily Harry* — is right.
+
+**Recommendation: Ron says the name; Harry makes the offer.**
+
+- **Ron has the fact and nobody else does.** His brother, in Romania, with dragons — **the one time in B1 a Weasley is the resource rather than the embarrassment**, and he gets to say it in front of a Malfoy.
+- **He is not doing it for her.** He does it for Hagrid, mid-row, and it should sound like interrupting rather than helping.
+- **Then Harry turns it into the answer to her charge** — *Ron's brother works on a dragon reserve* — because **she will take it from Harry and would not take it from Weasley**, and because the concession stays his: he said *get rid of it*, she told him what that meant, and he found the version that is not that.
+- **And it sets Ron up to miss the night.** The boy who solved it is in the hospital wing when it happens (N-05), and finds out in the morning that she was there and he was not. **Never point at it.**
+
+**What her acceptance is, and what it is not.**
+
+- **She does not concede that Harry was right.** She concedes what she had already told Hagrid before any of them arrived: he cannot keep it. **She was never arguing for the dragon staying — she was arguing with the phrasing.** The line that lets her win while agreeing is hers to find: a dragon is not *got rid of*. A dragon is **placed**.
+- **She interrogates the plan first, in her father's register, and is right again.** Who runs the reserve, is it licensed, who are these friends, what are their names. **It is the third time in the chapter her snobbery produces the correct question** (DIV-070) — and Ron answering a Malfoy's questionnaire about his own brother is free comedy.
+- **She accepts on terms, and the terms are the author's own next note** (line 133): **she is to be written to.** That is the begrudging acceptance — **not a yes, a price.** It is also the second blackmail, made in the present tense, to the people it actually binds, which is exactly what N-24 says the stretch is missing. *Letters. Every week. Or I tell.*
+- **And it is a lie about itself.** She calls it surety; what she wants is the post. **She thinks they are quillpals** (line 137), and she has arranged it as a hostage-taking, **because the alternative is asking** (DIV-131). Nobody in the room notices, including her.
+
+**The hand.** The beat opens with her pressing his wound and should close with her letting go of it. **Smallest version, recommended:** she lets go once she has her terms and **nothing is said about the blood.** Offered and flagged as possibly too soft: she notices it, and does something graceless about it.
+
+**Closed:**
+
+### N-27 · The moot becomes a bridge, not a scene · design · *the author's question (intent 9)*
+
+**Agreed, and the reasons are stronger than *nothing cool for them to do*.**
+
+- **The plan is the last stretch's best possession.** The knock code, Hermione's one-caster-two-steerers relay, the route Dracaena walked in advance, the fire-proofed crate — **every one of them arrives as a surprise while being used.** A planning scene spends all four in advance and turns the handover from an operation into the execution of something the reader has already been told. **It would be the most expensive page in the chapter.**
+- **Canon does it in a paragraph**, and canon has less to protect.
+- **Nobody is in character in a committee.** She cannot sit at a table with Granger and agree things; the chapter's entire account of her is that she buys and bullies her way into rooms.
+
+**What the bridge has to carry, because nothing else will:**
+
+1. **The weeks.** Norbert to dog-size, the hut getting worse, the visits piling up. The chapter's only passage of time.
+2. **The warming — *nearly accepted*** (DIV-165). **The one thing a summary is bad at, and the one thing the chapter cannot do without**, since both the tower's warmth and Harry's hurt rest on it. **The bridge is probably not enough on its own here.** Either one visit stays dramatised, or the warming lands as an image rather than a report: *they stopped minding her* is a report; **Hagrid laying a fourth place at the table, unremarked**, is not.
+3. **Ron's bite, and Ron's report of the lyre** (N-30). **The music slip is better in the hatching scene than in summary** (N-25).
+4. **Credit for where the plan came from**, because the relay is Hermione's and the route is Dracaena's, and the last stretch needs the reader to know it (N-12).
+
+**And it answers an open item for free.** [norbert](../../scenes/b1/norbert.md) carries *where the chapter breaks* as open (N-16). **The bridge is the seam:** breakfast and hatching close on her terms being accepted, the bridge runs the month, and the handover opens cold in the dungeons — which already reads like a chapter start.
+
+**Closed:**
+
+### N-28 · Dracaena sticking to Harry: the quantity is not the problem · design · *the author's question (intent 10)*
+
+**The read: the clinging is fine, and the escalation inside it is deliberate and good.** Invitation (*hop on here, Potter*), then the arm, then the vice grip at the hatching, then **the hand on the wound**, which is not affection at all. **The stretch turns possession into violence by itself**, and that is the chapter's argument about her rendered as blocking. **Keep all of it.**
+
+**Three things are overdone, and none of them is the touching.**
+
+1. **The vanilla, three times.** The hut smells of it; it *got clearer now that he was next to Malfoy*; *the vanilla enveloping him was so soothing*. **A boy who catalogues a girl's smell twice is a boy the reader has been told something about**, and B1 has not earned it — **this is N-21's argument arriving by another road**, and it was closed there on *B1 takes on no beat it has not earned*. **Recommendation: once.** Keep the first and leave it unattributed — the hut smells of vanilla and Harry never works out why — and cut both that join it to her. **The soothing is already being done by her voice.**
+2. **Ron and Hermione leave the room for fifteen lines.** One look of disapproval, then nothing until the egg moves — and the narration admits it (*he did not notice Hagrid, Ron and Hermione standing awkwardly around the table*), which is charming and is also the stretch telling you it has run long. **One line from Ron in the middle of the lecture puts three people back in the hut and costs nothing.**
+3. **Harry's guard is down before the scene starts — and this is the real answer to the worry.** The intent was *she shows her softer side so Harry lowers his guard*; as written **he arrives with it already lowered**, watching her across the Great Hall with open fondness. So her softness has nothing to work against and reads as indulged rather than earned. **If he walks in still cross with her** — he takes the seat to avoid a scene, not because he wants it — **every beat stays exactly as written and changes temperature.** The clinging becomes a girl pushing at a boy who has not forgiven her; *maybe she wasn't so bad, after all* becomes an event instead of a mood; and **the dozing off is where his guard actually drops**, which is where the scene wanted it all along. See N-29.
+
+**Keep above everything else: he falls asleep to her voice.** Twenty lines from the end of the chapter, on the tower, he says *I always wondered what being sung a lullaby to felt like*. **He nearly got one, in April, in a hot room**, and neither he nor the text ever joins it up. **Never point at it, and never cut the doze for pace.**
+
+**One to watch rather than fix.** *Unlike Hermione, who sounded like a talking encyclopedia even when going on about her interests.* **It is the first time Harry prefers something of Dracaena's to the same thing of Hermione's**, it is unflagged, and it does DIV-041's work from the only side the reader ever gets. Excellent — and **it is also the sharpest thing he thinks about Hermione in the book**, so it should stay a comparison of *manner* and never become one of worth.
+
+**Closed:**
+
+### N-29 · The *Mudblood* reaction: anger, not silence 🟠 · *the author's question (intent 11)*
+
+**The home file already agrees with the author.** DIV-074: *he finds out later, off the page or on it, and is **furious with her***. **Nothing in the bible says he ignores her**, so this is not a change of substance — **it is a change of shape, and the shape is Q-092, which is open**: who tells him, how much later, whether it is its own scene, and whether Hermione is in the room.
+
+**Why the instinct is right, in her terms.** **Being shouted at is contact. Being unpersoned is the train again.** A freeze-out is the worst thing that can be done to Dracaena Malfoy in this book, and it is also the one thing the spring cannot survive: **a boy who has stopped speaking to her is not available to be half-complimented in the library six weeks later**, and the whole chapter runs on her still having access to him. **A row is survivable. Silence would have ended the year.** It also keeps DIV-164's unit turning — *she approaches, it comes out wrong, he rebuffs her, she escalates* — and **a rebuff has to be delivered to her face**, or there is nothing to escalate from.
+
+**The ripple, and it is the one that matters for this sketch. Anger has a half-life; silence does not.** The slur lands shortly after the Christmas holidays (DIV-165); the hatching is the end of April. **Four months.** So *he's still angry about the mudblood insult* (line 13) is asking a row to do something a row cannot do that long after the fact.
+
+**Recommendation: it is not still hot, it has set.** Not a temper he is carrying but **a verdict he has filed**: she is a person who says things like that. **Which is worse for her and better for the chapter**, because the hut's job is to make the verdict wobble — *maybe she wasn't so bad, after all* is a verdict moving, not a temper cooling. The stub line wants rewording to match; **the row itself belongs in Q-092 with the rest of it.**
+
+**One opportunity, offered.** [harry-dracaena](../../threads/harry-dracaena.md) runs *he goes to her when he is angriest at her, and never once notices he has done it*, and says it starts at Flourish & Blotts in B2. **If Harry walks into that hut still holding a verdict against her and sits down beside her anyway, and crosses a tower floor to her six weeks later, the pattern starts a book early and twice over.** Whether B1 should spend it is the author's call: the thread is explicit that it *runs three times*, and four is a different claim.
+
+**Closed:**
+
+### N-31 · Her House sees her skip a whole day of lessons · opportunity
+
+She runs out of breakfast and is in the hut **all morning and all afternoon** — Dracaena Malfoy, missing a full day of lessons, with Pansy Parkinson watching her go and *a bewildered expression* already on the page. **The sketch has quietly produced the concrete instance N-08 parked.** Pansy's question now has something to start from, in April rather than after the catch. **Offered, not recommended:** it belongs in whatever scene answers N-08, and the note here exists only so the missing day is not lost.
+
+**Closed:**
 
 ---
 
@@ -269,6 +422,18 @@ Everything the handover is required to do is now on the page:
 - **The crate's reply.** She whispers to Norbert and gets *a small puff* back. Keep.
 - **Both arms taken.** Hermione has one, Dracaena spots it and takes the other and *looks pleased with herself*. That is DIV-131 operating in its first year, undeclared. Hagrid seeing *his small friend with the two girls clutching both his arms* is the reader's tell and Harry's blind spot in the same image. **Never point at it.**
 
+### N-33 · Assets in the middle stretch · asset
+
+- **The green card and the green cushion.** Her summons comes on dark green parchment, and the egg sits on a deep green pillow, *rather strange for Hagrid*. **She furnished the dragon's nest and arranged her own alert, and nobody says so** — Harry notices the colour of both and joins up neither. **Never explain it.**
+- **The beam, and the scowl two words later.** *"Potter!" she beamed* — and then she sees Granger and Weasley coming in behind him. **DIV-009's engine in one line:** the real thing gets out before she can launder it, and she spends the rest of the sentence taking it back.
+- **Hedwig draws blood at breakfast, and that wound is what she presses a hundred lines later.** A prop planted in comedy and spent as menace, with no sentence connecting the two.
+- **The one-word letter.** *hatching*. Nothing else in the chapter is that economical, and it is what gets Ron out of his seat.
+- **Hagrid's *I reckon she likes dragons, too*, and she shifts uncomfortably.** Being seen kindly, in public, by a man she has spent a fortnight sneering at. One stage direction, no comment.
+- **"Norbert… it's a strong, noble name."** A Malfoy sincerely approving a half-giant's taste, out loud, on the one subject where her snobbery has nothing to say.
+- **She answers Hermione's question before Hagrid can, and she is right, and then goes straight back to the beast.** **She is not scoring a point** — which is the tell that she means it.
+- **Nobody at her own table follows her out.** Crabbe and Goyle eat; Pansy watches, bewildered. [house-unity](../../threads/house-unity.md) rendered as a breakfast and never mentioned (see N-31).
+- **Ron is funny here** — the poker-face line about winning the egg at cards — **which the chapter needs before it takes him off the board.**
+
 ---
 
 ## Scene-level work
@@ -333,6 +498,32 @@ She gives them the landmark, the knock and the rhythm — **the way into the Sly
 **Not a chore, but not to be lost either:** *(author's aside, 2026-12-13, not a decision)* — **our version most likely does not have Neville.** That is the open question [norbert](../../scenes/b1/norbert.md) and [b1/canon-delta](../../books/b1/canon-delta.md) both carry as *whether Neville's errand survives, now that the catch is one catch rather than two*, and this is the nearest it has come to a verdict. **It stays open** and belongs with the delta, not here.
 
 **The N-09 material needs homes, and they are not all in this scene:** [house-unity](../../threads/house-unity.md) (its B1 row says only that the hut is a secret she cannot spend) · [reveals](../../continuity/reveals.md) (a false belief, held by her House and by Harry) · [the-forbidden-forest](../../scenes/b1/the-forbidden-forest.md) (he serves the detention believing it) · and **a Pansy beat with no scene yet** (N-08).
+
+### N-32 · The fixes pass on the middle stretch · chore
+
+Intent 1 deferred the typo and register sweep while scenes were missing. **The middle stretch is now the longest thing in the file and still moving**, so the list is parked here rather than applied, and goes in on the author's word. **It covers the whole sketch**, not only the new material — four of the typos below are in the handover.
+
+**Clear errors, to be fixed in place:**
+
+- ***What she saw left him astounded*** → **what *he* saw.** It is Harry looking at her. The only one of these that changes a meaning.
+- *stil* → still *(line 13 only — do not sweep the string, it is inside every* still *in the file)* · *exlaimed* → exclaimed · *giveway* → giveaway · *slighlty* → slightly · *positevely* → positively · *handrwiting* → handwriting *(margin note)* · *otherwies* → otherwise · *awakwardly* → awkwardly · *costant* → constant · *drection* → direction
+- *his musing **where** cut short* → **were** · *a much more **measure** way* → **measured** · *the memory **of of** the girl* → **of**
+- *with **distrusts** in its prominent, orange eyes* → **distrust**
+- *as he watched try to take a few tentative steps* → **watched it try**
+- *the scent of vanilla he felt when Hagrid **welcomed*** → **welcomed them** *(and see N-28: this sentence is one of the two to cut)*
+- *scooting a little bit away from her perch, **and patted*** → tense disagreement; and *away from her perch* reads as her leaving the chair she is inviting him onto
+- **Americanisms:** *defenseless* → defenceless · *color* → colour · *favorite* → favourite *(line 177)* · *toward* → towards *(four, and line 243 already has both)* · *practicing* → **practising** *(line 241 — the British verb, not an -ise/-ize preference)*
+- **-ise/-ize is a choice, not an error:** *realize, apologize, vocalize* are all valid British spelling. **Pick one convention for the manuscript and apply it in the sweep**; it is not a per-line fix.
+
+**Register and word choice, as options with a recommendation each — never changed silently:**
+
+- ***her voice gelid.*** Exact and very cold, and it is the narrator's word rather than hers. Options: keep · *her voice gone flat* · *in a voice with nothing in it*. **Recommendation: keep** — it is the one word in the stretch that sounds like the Manor.
+- ***a brown, shaggy barn owl.*** Barn owls are pale and sleek; brown and shaggy is a tawny, or simply a school owl. **Recommendation: drop *barn*** and keep the rest.
+- ***ungraciously*** **then** ***ungraceful*** in consecutive sentences. **Recommendation: keep the second**, change the first.
+- ***large enough to wrap him, like a bat*** — *him* reads as Harry. **Recommendation:** make it the dragon wrapping itself.
+- ***sitting on his throne of silk*** is good, and the egg was in a cushioned basket two paragraphs earlier. **Recommendation: pick one and plant it in the first description.**
+- ***I bet no one in the castle ever saw one*** → **has ever seen one.**
+- **Dialogue punctuation is inconsistent** across the stretch (*Harry shrugged, "well, I was curious*). **One convention, chosen once, applied in the sweep.** Not a line-by-line fix.
 
 ---
 
