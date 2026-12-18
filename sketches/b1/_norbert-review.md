@@ -661,11 +661,9 @@ Intent 1 deferred the typo and register sweep while scenes were missing. **The m
 **Register and word choice, as options with a recommendation each — never changed silently:**
 
 - ***her voice gelid.*** Exact and very cold, and it is the narrator's word rather than hers. Options: keep · *her voice gone flat* · *in a voice with nothing in it*. **Recommendation: keep** — it is the one word in the stretch that sounds like the Manor.
-- ***a brown, shaggy barn owl.*** Barn owls are pale and sleek; brown and shaggy is a tawny, or simply a school owl. **Recommendation: drop *barn*** and keep the rest.
 - ***ungraciously*** **then** ***ungraceful*** in consecutive sentences. **Recommendation: keep the second**, change the first.
 - ***large enough to wrap him, like a bat*** — *him* reads as Harry. **Recommendation:** make it the dragon wrapping itself.
 - ***sitting on his throne of silk*** is good, and the egg was in a cushioned basket two paragraphs earlier. **Recommendation: pick one and plant it in the first description.**
-- ***I bet no one in the castle ever saw one*** → **has ever seen one.**
 - **Dialogue punctuation is inconsistent** across the stretch (*Harry shrugged, "well, I was curious*). **One convention, chosen once, applied in the sweep.** Not a line-by-line fix.
 
 ---
