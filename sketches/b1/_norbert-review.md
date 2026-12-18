@@ -47,7 +47,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-02 | The hairpin itself: keep, and what it is when small | 🔒 design | **closed** |
 | N-03 | Harry's role in the last stretch: he crosses the floor and sits down | design | **closed** |
 | N-04 | ~~The half-known tune is missing~~ | 🔒 chore | **struck — becomes an amendment, N-17** |
-| N-05 | Ron is not accounted for | 🟡 | **closed** · lost if Ron goes on the tower (N-35 path A) |
+| N-05 | Ron is not accounted for | 🟡 | **closed** · survives: Ron stays off the tower (N-35) |
 | N-06 | The opening four lines: which match, and what "chasing her" is | 🟡 | open |
 | N-07 | The bluff is invisible in this stretch, and it is supposed to stand | 🟠 🔒 | open |
 | N-08 | She hands two Gryffindors the way into her own common room | opportunity | **closed** |
@@ -77,7 +77,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-32 | The fixes pass on the middle stretch | chore | **closed — applied to the sketch 2026-12-18** |
 | N-33 | Assets in the middle stretch | asset | open |
 | N-34 | Harry gets the hand her mother gets — and it answers Q-167 | 🟠 opportunity | open |
-| N-35 | Hagrid's yes, and where the blackmail comes from — the stuck beat | design | open — **the author's bite move; where the bite lands, and Ron's path (A/B), to decide** |
+| N-35 | Hagrid's yes, and where the blackmail comes from — the stuck beat | design | **part-closed — Ron off the tower by his own choice; telling-off and owl pretext struck; the author's bite sequence and common room proposed** |
 | N-36 | Charlie has not been burnt "years ago" | 🟡 | open |
 
 ---
@@ -573,9 +573,81 @@ She runs out of breakfast and is in the hut **all morning and all afternoon** �
 
 **The Forest decides it, and the Forest doesn't need a fourth.** With three children, someone has to be paired off for the search. Hermione and Dracaena can't be paired (the feud), and nobody goes alone. **So Harry goes with her, and has no choice about it, the night after he decided she lured them.** Canon's swap gets to the same result the long way round. (The pairing is the Forest's open question and the delta's call; this only shows that three children are enough.)
 
-**How (B) keeps Ron off the tower without two weeks in the hospital wing:** he is out of the wing in days, and **she benches him.** Norbert has bitten him once and goes wild whenever Ron is near the crate, so the boy he bit stays away from it. It is an expert's verdict, it is in character, and Ron protests loudly without being sorry in the least. **She also takes Ron's place on the operation**, a quiet B1 rhyme with 🔒 DIV-005. Never point at it. **One clause covers it**, in Hermione's whine at the start, or nowhere at all, since Harry's last paragraph already gives the reason.
+~~**How (B) keeps Ron off the tower without two weeks in the hospital wing:** he is out of the wing in days, and **she benches him.** Norbert has bitten him once and goes wild whenever Ron is near the crate, so the boy he bit stays away from it. It is an expert's verdict, it is in character, and Ron protests loudly without being sorry in the least. **She also takes Ron's place on the operation**, a quiet B1 rhyme with 🔒 DIV-005. Never point at it. **One clause covers it**, in Hermione's whine at the start, or nowhere at all, since Harry's last paragraph already gives the reason.~~ *(struck, author 2026-12-18: Ron excuses himself; see below)*
 
 **Recommendation: adopt the move, put the bite on Ron's line before she accepts, and take (B).** (A) buys canon's arithmetic and a canon-shaped Forest, both of which three children already cover, and it pays with the Cloak and the most finished stretch in the sketch.
+
+### N-35 continued · the author's staging *(2026-12-18)*
+
+**The author's reasoning, in the author's terms.**
+
+- **The bite cannot go on Ron's line.** It breaks the sequence of Hermione connecting the name: Ron's injury would knock her off track.
+- **Dracaena would not care that Ron got hurt.** She would probably praise Norbert for it.
+- **So if the bite goes in, it is for Hagrid's benefit only**: in the gap, after she has accepted.
+- **Does she concede too quickly?** The author's own answer: she knows she has dug herself into a hole, and Hermione has just handed her a way out. *Sending Norbert among other dragons* is better than leaving him alone.
+- **Ron does not take part in the operation, and not only for logistics.** **Norbert has tasted him and knows by smell when he is around**, and **Ron excuses himself** once he sees that the dragon thinks he is a treat. **Dracaena does not bench him.** It also shows Hagrid once more that he cannot keep the dragon.
+
+**Closed in part** *(author, 2026-12-18)*: **Ron is off the tower, by his own choice**, for the reason above. Path (B) with the author's mechanism; path (A) is rejected. The benching, and the DIV-005 rhyme that rested on it, are struck from the section above.
+
+**Why the author's version is better than mine.**
+
+- **She praises Norbert while Ron bleeds.** That is the right temperature: it keeps her from being softened in the one scene where she has been at her most exposed (style.md's caution).
+- **The venom comes out of her as a boast, and Hagrid hears it as a verdict.** She isn't warning anyone. She is showing off the dragon (*even the hatchlings are venomous*), and that is exactly the fact that makes him impossible to keep. **Her love for the creature produces the evidence against keeping it.** It is the tower's mechanism (her sincerity is what wrecks things) running in miniature, two weeks early. Never point at it.
+- **Line 94 still pays.** *"And then the fangs—"* is the lecture Harry dozed through.
+- **Ron excusing himself beats being benched.** It keeps her out of it, it is Ron being funny about his own cowardice, and Hagrid is watching.
+
+**Recommendation on the bite: put it in the gap.**
+
+- **Norbert has to have tasted Ron before the smell beat can happen**, so the bite has to come before the fortnight anyway. In the gap it also does the Hagrid job that was stuck.
+- **It starts the chain the author laid out:** Ron goes to the hospital wing → Hermione covers his feeding turn and walks in on her playing (N-25, with Hermione in Ron's place) → Ron comes back → Norbert goes after him → Ron excuses himself.
+- **Anywhere else, Hagrid's yes needs another engine**, and we are back where intent 15 started.
+
+**The order in the gap:** Harry's *what do you think, Hagrid?* → Hagrid wavers → Ron argues, waving his hands → the bite → she praises Norbert, with the venom as a boast → Hagrid looks at Ron's hand → yes → *I want updates.*
+
+**The one settled beat still without a home:** DIV-165's *she tells Hagrid off about the dragon, in her father's register and entirely correctly*, which is also where the scene file's *Must keep* puts the answer to the jeer at Madam Malkin's. Praising Norbert is not a telling-off. **Cheapest home: let the boast do both jobs**, admiring towards the dragon and contemptuous towards the man, with one clause aimed at Hagrid alongside the venom fact. Otherwise the beat needs a slot of its own, or DIV-165 gives it up.
+
+**On the concession: agreed, it is not too quick.** That speed is right for an eleven-year-old who has just been thrown a rope. If it *reads* as quick, the reason is that her motive is not on the page: *among other dragons* is only implied by Hermione's *right at home*, and Harry's *among his kind* comes after she has agreed. **Cheapest fix, if one is wanted: she whispers it.** The device is already hers: *"Norbert…" Harry heard Malfoy whisper* (line 114). One more whisper (*other dragons…*) before *acceptable* shows what she is hearing. **Nobody ever says *alone*.** Optional.
+
+**Knock-ons, small:**
+
+- **Harry's last paragraph** credits *the injury the dragon gave him*. That is still true at one remove, since the bite is how Norbert learned the smell, so it can stand as it is or take half a clause.
+- **Ron's exit has to happen on or near the page**, in a moment with Ron near Norbert after he leaves the hospital wing. That belongs to the bridge: Hermione's report in the common room, or a line of Ron's own.
+
+### N-35 continued · the author's bite sequence, and the common room *(2026-12-18)*
+
+**Struck** *(author)*: **the telling-off.** *It serves no real purpose.* DIV-165's *she tells Hagrid off about the dragon, in her father's register and entirely correctly* goes, and so does its payoff, the answer to the jeer at Madam Malkin's. **The jeer stays what madam-malkins already calls it: incidental, and she never notices it landing.** Amendments, to fold in with the rest of DIV-165's:
+
+- [divergences](../../continuity/divergences.md), DIV-165: the bullet.
+- [norbert](../../scenes/b1/norbert.md): beat 3, and the *Must keep* line about the Malkin's jeer.
+- [madam-malkins](../../scenes/b1/madam-malkins.md), the closing note: the sentence *the Hagrid jeer gets its answer in his own house*.
+- [b1/canon-delta](../../books/b1/canon-delta.md) beat 30a: the first sentence only. The Cerberus stays.
+- [b1/outline](../../books/b1/outline.md) and [timeline](../../continuity/timeline.md): one clause each.
+- **Nothing that leans on it breaks.** N-24's *her threat is consistent with a position she has stated* loses one support, but she has already threatened Hagrid once, days earlier, which is enough. DIV-165's *she leaves B1 with first-hand proof that Hagrid keeps monsters he cannot handle* gets stronger, because she now watches one poison a boy on its first day.
+
+**Struck** *(author)*: **the owl pretext.** *A Malfoy does not explain herself, she demands and that's it.* She names Harry as the one who writes and gives no reason. *(My reading: this strikes the pretext only, not the bluff underneath. "The alternative is asking" is about why she threatens, not about explaining herself.)*
+
+**The author's sequence for the gap:** Harry asks Hagrid → before Hagrid can answer, **Norbert puffs sparks** (canon gives him that at hatching) → **Ron uses it as an argument**, gets carried away with his hands, and **is bitten on the finger** → **Dracaena gloats** and tells them about the venom; it is already swelling and changing colour, on top of being a nasty bite → **Hagrid: all right, they'll ask Charlie** (*he's a good bloke*) → **her ultimatum closes the scene.**
+
+**It works, and it is better than anything above it.** The causality is clean and all of it comes from Ron. Hagrid gets three pieces of evidence in ten seconds (fire, teeth, venom) without anyone arguing with him. It comes after her acceptance, so Hermione's beat is untouched. And what he agrees to is small: *ask* Charlie. Notes, none of them structural:
+
+- **The venom acts on the spot, so someone has to be moving Ron.** If the ultimatum is the last line, deliver it while Hermione is already steering Ron to the door. The coldest line in the scene then lands over an emergency, and the reader isn't left wondering why nobody is helping. A stage direction, nothing more.
+- ***Always liked hanging out with me*** is American, and modern. For Hagrid, options: *always had time for me* · *used to come down here every week* · *spent half his free periods down here*. **Recommendation: *always had time for me*.** It is warm, and it is Hagrid's view of what counts as friendship.
+- **She can collect on line 94** (*"And then the fangs—"*) as she gloats, or leave it for the reader. Either way the narration never joins it up.
+- **If Ron's argument mentions the wooden hut,** it pairs with Hermione's *made of wood … breathes fire* at the handover. That's fine if you want the echo; otherwise give Ron a different argument.
+- **Pomfrey:** canon's cover story (a dog bite) still serves, off the page.
+
+**The common room, the author's version:** Hermione sees Dracaena sing at the hut. When she gets back to the common room, Ron is already back, and he gets the lines about what Norbert does to him: *of course he loves Malfoy, they're both awful creatures; like recognises like.* He describes how Norbert reacts to him, and he is relieved he doesn't have to go near him again.
+
+**One timing knot, and a fix that needs no time tricks.** If Hermione covers Ron's turn because **he is in the hospital wing**, he can't have Norbert stories by the evening she gets back. **If she covers because Norbert goes for him**, it all lines up: hatching → a couple of days in the wing, off the page → Ron goes back once, Norbert goes for him, and Hagrid sees it (off the page, told later) → Hermione takes his turns → the hut scene → the common room. **The common room tells all of it after the fact**, so no extra scene is needed. Ron's relief is then literally the reason Hermione was at the hut. **Recommendation: this.** It replaces the first link of the chain in the section above.
+
+**What the common room now carries, so none of it gets dropped:** the gloat about touching Norbert in her letter, with Hermione confirming it · her handwriting, described idly and without comment (N-34) · Ron's report, which sets up his exit from the operation, and Hagrid's knowledge that he can't keep the dragon · **and Hermione not mentioning the lyre** (N-30).
+
+**Two guardrails on Hermione:**
+
+- **Impressed, not warmed.** She has just watched Dracaena sing a dragon to sleep, and she says nothing when Ron calls Dracaena an awful creature. **Her silence must read as declining to volunteer anything, not as a change of heart.** N-27 rests on Ron and Hermione never warming to her: that is what lets *you did it on purpose!* be an opinion confirmed rather than a friendship betrayed. *Why do I always run into you, Granger?* keeps the temperature right at the hut, and nothing in the common room should raise it.
+- **One silence covers both things.** She doesn't contradict Ron and she doesn't mention the lyre: it is the same withholding, and it needs no reason given. Never explain it.
+
+**Ron's line is ours, not canon's** (rule 6). Canon's equivalent stays out.
 
 **Closed:**
 
