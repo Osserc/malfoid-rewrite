@@ -139,7 +139,7 @@ Harry wondered why she was so upset over a dragon all of a sudden. Sure, he didn
 
 "I can handle him, I've dealt with worse. I'm sure it won't be that bad—"
 
-"Hagrid, my brother Charlie's colleagues get burned on the regular, I've seen the pictures," said Ron, worried, "and they're dragon tamers! You are not!"
+"Hagrid, my brother Charlie's colleagues get burned all the time, I've seen the pictures," said Ron, worried, "and they're dragon tamers! You are not!"
 
 Malfoy looked ready to burst as she snapped towards Ron, but before she could say anything Harry heard Hermione let out a gasp, as if she had just had a fantastic idea.
 
@@ -157,23 +157,23 @@ Harry breathed a sigh of relief. Now it was only a matter of persuading Hagrid t
 
 "What do you think, Hagrid? He'll be happy among his kind. I'm sure."
 
-But before the giant had time to speak, Norbert sneezed a few sparks out of his snout, before starting to explore the table, emboldened. The dragon's sudden interest in the rest of the hut immediately set off ron, who started gesticulating wildly, pointing at the creature.
+But before the giant had time to speak, Norbert sneezed a few sparks out of his snout, before starting to explore the table, emboldened. The dragon's sudden interest in the rest of the hut immediately set off Ron, who started gesticulating wildly, pointing at the creature.
 
 "Look! If he can already produce sparks it's only a matter of time before he accidentally sets something on- OW!"
 
 With an extremely sharp movement, Norbert snatched one of Ron's fingers which strayed too close to him, and gave it a nasty bite. The boy retracted his hand with a hiss, holding his finger tight. Hagrid rushed to him with a "Ron!", and went pale as soon as he saw the deep gash that Norbert's fangs left. He wasted no time going through his cupboard to fetch what appeared to be a bottle of brandy.
 
-"This is strong stuff Ron, it will burn but it should help," he warned, before pouring a swig on the boy's wound.
+"This is strong stuff, Ron, it will burn but it should help," he warned, before pouring a swig on the boy's wound.
 
-Harry and Hermione recoiled as Ron let out a powerful scream as the spirit touched his open flesh, and gratefully accepted a Hermione taking out her handkerchief and pressing on the wound to help quell the pain. Then came a small laugh, from none other than Malfoy.
+Harry and Hermione recoiled as Ron let out a powerful scream as the spirit touched his open flesh, and gratefully let Hermione take out her handkerchief and press it on the wound to help quell the pain. Then came a small laugh, from none other than Malfoy.
 
-"You better get that checked out, Weasley," she added, "even newborn Ridgebacks have venom in their teeth."
+"You'd better get that seen to, Weasley," she added, "even newborn Ridgebacks have venom in their teeth."
 
-Hagrid gently pulled away Hermione's hand to get a better look, and judging by how the finger was starting to swell already and the skin around the wound was already starting to turn green, Malfoy was right. The gamekeeper let out a weary sight.
+Hagrid gently pulled away Hermione's hand to get a better look, and judging by how the finger was starting to swell already and the skin around the wound was already starting to turn green, Malfoy was right. The gamekeeper let out a weary sigh.
 
 "I get it. Let's write to Charlie," he conceded, "he's a good bloke, he always made time to visit me."
 
-Harry silently vowed to himself to get Ron something nice for his sacrifice. He figured a trip to Madam Pomfrey and some pain in exchange for Hagrid's agreement to ditch Norbert was a very good bargain. He was not confident they'd have managed to convince Hagrid to part with the dragon otherwise.
+Harry silently vowed to himself to get Ron something nice for his sacrifice. He reckoned a trip to Madam Pomfrey and some pain in exchange for Hagrid's agreement to ditch Norbert was a very good bargain. He was not confident they'd have managed to convince Hagrid to part with the dragon otherwise.
 
 "We should get him to Pomfrey. Hermione, can you make something up? We can't exactly tell her a dragon bit him," asked Harry.
 
@@ -193,13 +193,13 @@ He turned to her, but didn't speak.
 
 "And don't use Hedwig, she's too pretty, she'll attract unwanted attention."
 
-Harry examined his options, but it was clear that Malfoy had all the cards, and he was in no poition to bargain. If anything, any opposition could have give her more ideas. With one last scornful look, Harry nodded, grumbling. Dracaena Malfoy's smug smile was still taunting him as he made his way back to the castle.
+Harry examined his options, but it was clear that Malfoy had all the cards, and he was in no position to bargain. If anything, any opposition could have given her more ideas. With one last scornful look, Harry nodded, grumbling. Dracaena Malfoy's smug smile was still taunting him as he made his way back to the castle.
 
 *Great, as if Hermione's study sessions weren't enough work...*
 
 __________________________________
 
-Dracaena Malfoy was in an excellent mood, despite the fact that she was sitting in a servant's hut, plucking away at her magical lyre. In any other circumstance, she'd have sneered and complained constantly, but she was having too much fun singing a lullaby to the now rather large dragon sitting obediently on a savaged pillow. Norbert had taken to her surprisingly well, to the point that he even let her pet him, much to Hagrid's chagrin, who had not forgotten what had happened to Ron Weasley. Yet, in a short amount of time, Dracaena had even managed to get Norbert to gently snatch a small chunk of meat from her hand without so much as grazing her. Meanwhile, everyone but her had to contend with the dragon's very foul - and rapidly worsening - temper every time they tried to feed him something, or keeping him away from anything particularly flammable.
+Dracaena Malfoy was in an excellent mood, despite the fact that she was sitting in a servant's hut, plucking away at her lyre. In any other circumstance, she'd have sneered and complained constantly, but she was having too much fun singing a lullaby to the now rather large dragon sitting obediently on a savaged pillow. Norbert had taken to her surprisingly well, to the point that he even let her pet him, much to Hagrid's alarm, who had not forgotten what had happened to Ron Weasley. Yet, in a short amount of time, Dracaena had even managed to get Norbert to gently snatch a small chunk of meat from her hand without so much as grazing her. Meanwhile, everyone but her had to contend with the dragon's very foul — and rapidly worsening — temper every time they tried to feed him something, or to keep him away from anything particularly flammable.
 
 __________________________________
 

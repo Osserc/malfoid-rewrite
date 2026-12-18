@@ -77,8 +77,9 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-32 | The fixes pass on the middle stretch | chore | **closed — applied to the sketch 2026-12-18** |
 | N-33 | Assets in the middle stretch | asset | open |
 | N-34 | Harry gets the hand her mother gets — and it answers Q-167 | 🟠 opportunity | open |
-| N-35 | Hagrid's yes, and where the blackmail comes from — the stuck beat | design | **part-closed — Ron off the tower by his own choice; telling-off and owl pretext struck; the author's bite sequence and common room proposed** |
-| N-36 | Charlie has not been burnt "years ago" | 🟡 | open |
+| N-35 | Hagrid's yes, and where the blackmail comes from — the stuck beat | design | **written — the hatching ends on the ultimatum; proposed for closing** |
+| N-36 | Charlie has not been burnt "years ago" | 🟡 | **closed — the line is about his colleagues now** |
+| N-37 | Her POV scene: the Cerberus, the slip, and Hermione at the door | design | open |
 
 ---
 
@@ -528,7 +529,7 @@ She runs out of breakfast and is in the hut **all morning and all afternoon** �
 **Guardrails:**
 
 - **Her case to Hagrid must not be *the Ministry will kill him*.** If it is, the threat two lines later gives itself away: reporting Hagrid would be killing Norbert, so she would never do it, and DIV-165 says the text never confirms the bluff. **Argue the hut, the size and Hagrid's own neck.** The last one earns its place: she has just told him what being reported would cost **him**, so the threat needs no explaining.
-- **She says the line to Harry.** As written it doesn't name him, and N-24, N-27 and N-34 all need the letters to be his. A stage direction is enough. **If she needs a pretext, one is lying around: he is the only one of the three with an owl.** Either way, Hedwig carries his replies to her for a fortnight, which is why *Hedwig takes to her* in June (DIV-166) does not come from nowhere. Never point at that either.
+- **She says the line to Harry.** As written it doesn't name him, and N-24, N-27 and N-34 all need the letters to be his. A stage direction is enough. ~~**If she needs a pretext, one is lying around: he is the only one of the three with an owl.** Either way, Hedwig carries his replies to her for a fortnight, which is why *Hedwig takes to her* in June (DIV-166) does not come from nowhere.~~ *(struck: no pretext, and the sketch now bans Hedwig from the correspondence)*
 - **If the hatching becomes its own chapter (intent 12), her line is its last line, and nobody answers it.** It is a very good last line. **The absurdity of *daily* is shown in the bridge, not remarked on in the hut:** the next chapter can open on the first letter, and *she uses it to send him innocent letters* (line 166) means she probably writes first, which is the joke.
 
 **Alternatives:**
@@ -649,6 +650,46 @@ She runs out of breakfast and is in the hut **all morning and all afternoon** �
 
 **Ron's line is ours, not canon's** (rule 6). Canon's equivalent stays out.
 
+### N-35 continued · the ending as written *(2026-12-18)*
+
+**It works, and it closes the stretch:** the sparks, Ron's hands, the bite, the brandy, her laugh and the venom, *let's write to Charlie*, the others out of the door, and the ultimatum to Harry alone. Typos are fixed in place. What it does that a later pass must not flatten:
+
+- **The ultimatum is private.** Ron and Hermione have gone and Harry is alone at the door. **The arrangement is between the two of them from its first minute**, which is what N-34 needs (her own hand is his). Never point at it.
+- **She answers his protest with another demand.** *Daily? You can't be serious!* gets no answer, only *and don't use Hedwig.* That is the author's rule in action: a Malfoy does not explain herself, she demands. **It is better than my advice that nobody answer the line**: the absurdity is heard and brushed aside.
+- ***Don't use Hedwig*** is the green card's tradecraft again: school owls, nothing traceable. A snowy owl landing at the Slytherin table every morning is exactly what DIV-094 needs not to happen. ***She's too pretty*** is the only compliment she pays all chapter, and she pays it to his owl. Never point at it.
+- **The comedy carries the injury.** The brandy, the scream, Harry's private *very good bargain* and his vow to get Ron something nice keep a poisoned boy from turning the chapter grim, and the last line goes back to exams.
+
+**Closed:**
+
+### N-37 · Her POV scene: the Cerberus, the slip, and Hermione at the door · design · *the author's question (2026-12-18)*
+
+**The author's plan.** She plays, and Norbert is receptive but not lulled. *It's like that Cerberus all over again* is what unlocks Hagrid's secret. **Then** Hermione arrives, to find Hagrid blanched and Dracaena almost hugging a half-asleep dragon. He perks up at the smell of Ron on her (the two are often together), and Dracaena settles him again with a couple of sung lines. Hermione's errand: Charlie's letter has come, and she is there to share the plan. **The open question is how to plant the Cerberus line.**
+
+**Verified on arrival ✅: *receptive, not lulled* protects DIV-167.** Music is not a power, and **Fluffy sleeps for it because Fluffy is built that way**. A dragon that only settles proves it without a word, and it matches the crate and the tower, where Norbert settles and goes quiet but never sleeps.
+
+**The line is hers, and it is bafflement, not a jibe at Hagrid.** *That Cerberus* is an outsider's phrase; Hagrid would say *Fluffy*. She has seen the dog (DIV-164), and what she felt then was **perplexity: who keeps a three-headed dog like this?** So the line is October's question asked again: *what is it with this castle and monsters?* **She doesn't know the dog is Hagrid's.** That is how it *tells her nothing*: she sneers at an owner she can't see, and he is standing right in front of her.
+
+**What prompts it: Hagrid fretting.** The opening paragraph already has the material: his bandaged hands, Norbert's temper, the flammables, the size. Hagrid grumbles fondly about it, and she makes the comparison without looking up from the strings. **Hagrid freezes.** The reader knows why (canon's first slip is kept, beat 23), and she doesn't notice, because she is watching the dragon.
+
+**What unlocks the slip: the music in front of them.** The Cerberus line puts Fluffy in Hagrid's head, and the lyre puts music there. **He joins the two out loud.** He can't let a sneer at his dog stand, so he defends Fluffy, and the defence comes out as a comparison with what he is watching: Fluffy would be snoring by now, he's a big softie who drops off at the first bit of music, **not like this one.** **It isn't a confession; it is a proud owner comparing pets**, which is exactly how canon's Hagrid gives things away. Then he hears what he has said, and he is the blanched man Hermione finds.
+
+**How she files it: as a verdict on taste.** N-25's limit holds: no theory, and she goes back to the dragon. But a Malfoy who hears that a dog sleeps for *any* music has an opinion ready: **then it has no ear.** That is all she thinks, and **it plants June's line**: *well enough for a dog* (DIV-166) is that verdict, two months later, put to use. Never join them up.
+
+**A free irony for the reader who knows canon.** Hagrid won this egg from a stranger who asked about Fluffy (beat 28), and in June he admits what he told him. **So he gives the same secret away twice for the same dragon**: once to win the egg, and once to the girl singing to what hatched from it. *He even told Malfoy* (DIV-165) lands harder for it. Never point at it.
+
+**Hermione's arrival.**
+
+- **The pretext is right, and the errand is Hagrid's, not Dracaena's.** Charlie has answered, and she has come to tell Hagrid. Finding Malfoy there is bad luck, hence *why do I always run into you, Granger?* **One guardrail: she brings the news, not the method.** The knock code, the relay and the route are for the handover to reveal as they are used (N-27), so the scene should stop at *Charlie says yes, Saturday at midnight*, or before.
+- **Where Harry is.** He is the one writing to her, and he sent the letter, so a reader will ask. One clause from Hermione covers it. Optional.
+- **The smell beat shows on the page what the common room was going to report.** Norbert perks up at Hermione because she smells of Ron, and Ron never has to appear. **Let Dracaena say it**, as a gloat: he can smell Weasley on her, and he would like seconds. That is her expertise and her cruelty in one line, and the reader learns why Ron stays away. **Ron's lines in the common room can then be lighter**: *like recognises like* and his relief, with no need to describe the attacks.
+- **Her arms are full of dragon, so the lines she sings are unaccompanied, and that is an opportunity.** If the lyre is out of sight when Hermione walks in, **Hermione hears singing and never sees the instrument**, and she meets it on the tower alongside Harry. **N-30's withholding problem disappears**: Hermione has no lyre to keep quiet about in the common room, only singing, which N-30 already allows. Nobody but Hagrid sees the instrument before the tower. **Recommendation.**
+- **The role snaps back with her line to Hermione** (DIV-131), and the dragon is the only thing she is gentle with while Hermione is in the room. Calming Norbert protects Hermione too, but **that is not why she does it**, and nothing should suggest it is.
+
+**Guardrails for the POV: the old three, plus one.**
+
+- N-25's three hold: **she never asks herself whether she would really tell · she does not think about Harry warmly, letters included · no theory about the Cerberus.**
+- **New: the lyre never grows or shrinks on the page, and is never connected to the pin.** Her POV takes her own instrument for granted, so the scene can open with it out and have it *put away* without a word about where. **The tower then keeps the first growing for the reader as well as for Harry**: the reader knows she has a lyre, and learns on the tower that it has been in her hair since Madam Malkin's (N-02).
+
 **Closed:**
 
 ---
@@ -751,7 +792,6 @@ Everything the handover is required to do is now on the page:
 **Added 2026-12-18, from the row:**
 
 - ***He did nothing to merit an execution!*** 🔒 DIV-003. In B3 she gets an innocent beast condemned to exactly that. DIV-165 already says the regret costs more coming from a girl who has loved a beast before, and **this line proves it, eighteen months early.** **Never point at it.** Whether B3 ever lets anyone remember it is for B3 to decide, not this scene.
-- **Charlie's burns come from a Horntail.** That is the First Task's dragon, planted by name in B1 inside a worried aside (Q-077). It costs nothing. Never point at it.
 - **The Dudley beat.** Harry reaches for the only reference he has for being hurt, and drops it for two reasons that are exactly right: she is doing it on someone else's behalf, and **she is the one who is hurt.** **It is the most accurate thing he thinks about her all year**, and by the tower he has lost it. Never point at it.
 - ***Of course you'd rush to defend him, Granger.*** Ron at breakfast (*the girlfriend's side*) and Dracaena in the hut: **two readings of Harry and Hermione in one chapter, one of them jealous.** DIV-118 running from both sides. Never point at it.
 - ***Something else 'fascinating', I bet*** calls back to the Dessendre corridor, where *fascinating* is now Hermione's word (DIV-074). The same charge both times: a living thing treated as a curio. Never point at it.
@@ -826,9 +866,7 @@ She gives them the landmark, the knock and the rhythm — **the way into the Sly
 
 ### N-36 · Charlie has not been burnt "years ago" 🟡
 
-*My brother Charlie still has burn marks from years ago from a Horntail.* **By canon's dates Charlie left Hogwarts in the summer of 1991** (born December 1972, seventh year 1990–91), so in April 1992 he has been in Romania for less than a year. Nothing in the ledger moves him.
-
-**Options:** drop *from years ago* · turn it into Ron's point: *and he's only been out there since last summer*, a professional burnt inside a year. **Recommendation: the second**, if Ron's line can carry the length; if not, just drop the phrase. Either fix also gets rid of the doubled *from … from*.
+**Closed** *(author, 2026-12-18)*: Ron's line now speaks of **Charlie's colleagues** getting burnt, with photographs as his evidence, so Charlie's own dates never come into it. The Horntail plant goes with it, and nothing depended on it.
 
 ---
 
