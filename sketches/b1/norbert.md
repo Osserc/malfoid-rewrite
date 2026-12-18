@@ -139,15 +139,15 @@ Harry wondered why she was so upset over a dragon all of a sudden. Sure, he didn
 
 "I can handle him, I've dealt with worse. I'm sure it won't be that bad—"
 
-"Hagrid, my brother Charlie still has burn marks from years ago from a Horntail," said Ron, worried, "and he's a dragon tamer! You are not!"
+"Hagrid, my brother Charlie's colleagues get burned on the regular, I've seen the pictures," said Ron, worried, "and they're dragon tamers! You are not!"
 
 Malfoy looked ready to burst as she snapped towards Ron, but before she could say anything Harry heard Hermione let out a gasp, as if she had just had a fantastic idea.
 
-"Charlie! Of course! Why didn't I think of that?!"
+"Charlie! Of course! Why didn't I think of that sooner?!"
 
 Everyone turned to look at her, and she wasted no time in explaining what her sudden revelation was.
 
-"Your brother works with dragons! We could write to him, ask him if he can take it off our hands!" Then she turned towards Malfoy, trying her best to adopt a conciliatory tone, "Ron's brother is in Romania, working with dragons. I'm sure Norbert will be right at home."
+"Your brother works with dragons! We could write to him, ask him if he can take it off our hands!" Then she turned towards Malfoy, trying her best to adopt a conciliatory tone, "Ron's brother is in Romania, studying dragons. I'm sure Norbert will be right at home."
 
 Harry saw a lot of emotions dance across Malfoy's face in the span of a few moments. He saw her open her mouth, about to say something, and watched her reconsider. She looked down at her balled-up fists, then relaxed her hands as she seemed to have regained control of herself. She smoothed her robes down before answering.
 
@@ -157,15 +157,49 @@ Harry breathed a sigh of relief. Now it was only a matter of persuading Hagrid t
 
 "What do you think, Hagrid? He'll be happy among his kind. I'm sure."
 
-<Missing>
+But before the giant had time to speak, Norbert sneezed a few sparks out of his snout, before starting to explore the table, emboldened. The dragon's sudden interest in the rest of the hut immediately set off ron, who started gesticulating wildly, pointing at the creature.
 
-"I want updates. Daily. If this is a trick, I'll report Hagrid immediately."
+"Look! If he can already produce sparks it's only a matter of time before he accidentally sets something on- OW!"
 
-Intermission where Ron gets bitten and he also tells Harry and Hermione that Dracaena plays the lyre for Norbert (it's important Harry never witnesses her before the Astronomy Tower)
+With an extremely sharp movement, Norbert snatched one of Ron's fingers which strayed too close to him, and gave it a nasty bite. The boy retracted his hand with a hiss, holding his finger tight. Hagrid rushed to him with a "Ron!", and went pale as soon as he saw the deep gash that Norbert's fangs left. He wasted no time going through his cupboard to fetch what appeared to be a bottle of brandy.
 
-She uses it to send him innocent letters (she thinks they're quillpals now), Harry gets the non-performative handwriting (slanted, extremely dense cursive with tall strokes)
-When he gets Charlie's letter back they convene a moot at Hagrid where they hatch the plan
-Then we flash forward to the final stretch
+"This is strong stuff Ron, it will burn but it should help," he warned, before pouring a swig on the boy's wound.
+
+Harry and Hermione recoiled as Ron let out a powerful scream as the spirit touched his open flesh, and gratefully accepted a Hermione taking out her handkerchief and pressing on the wound to help quell the pain. Then came a small laugh, from none other than Malfoy.
+
+"You better get that checked out, Weasley," she added, "even newborn Ridgebacks have venom in their teeth."
+
+Hagrid gently pulled away Hermione's hand to get a better look, and judging by how the finger was starting to swell already and the skin around the wound was already starting to turn green, Malfoy was right. The gamekeeper let out a weary sight.
+
+"I get it. Let's write to Charlie," he conceded, "he's a good bloke, he always made time to visit me."
+
+Harry silently vowed to himself to get Ron something nice for his sacrifice. He figured a trip to Madam Pomfrey and some pain in exchange for Hagrid's agreement to ditch Norbert was a very good bargain. He was not confident they'd have managed to convince Hagrid to part with the dragon otherwise.
+
+"We should get him to Pomfrey. Hermione, can you make something up? We can't exactly tell her a dragon bit him," asked Harry.
+
+Hermione nodded and put her arm around Ron's shoulder, and guided him out of the hut.
+
+"I'll send a letter to Charlie right away," he told Hagrid, "we'll be back to check on Norbert later. See you!"
+
+But before he could step out of the dwelling, Dracaena stopped him.
+
+"Potter!"
+
+He turned to her, but didn't speak.
+
+"I want updates. Daily. If this is a trick, I'll report Hagrid immediately," she threatened.
+
+"Daily? You can't be serious!"
+
+"And don't use Hedwig, she's too pretty, she'll attract unwanted attention."
+
+Harry examined his options, but it was clear that Malfoy had all the cards, and he was in no poition to bargain. If anything, any opposition could have give her more ideas. With one last scornful look, Harry nodded, grumbling. Dracaena Malfoy's smug smile was still taunting him as he made his way back to the castle.
+
+*Great, as if Hermione's study sessions weren't enough work...*
+
+__________________________________
+
+Dracaena Malfoy was in an excellent mood, despite the fact that she was sitting in a servant's hut, plucking away at her magical lyre. In any other circumstance, she'd have sneered and complained constantly, but she was having too much fun singing a lullaby to the now rather large dragon sitting obediently on a savaged pillow. Norbert had taken to her surprisingly well, to the point that he even let her pet him, much to Hagrid's chagrin, who had not forgotten what had happened to Ron Weasley. Yet, in a short amount of time, Dracaena had even managed to get Norbert to gently snatch a small chunk of meat from her hand without so much as grazing her. Meanwhile, everyone but her had to contend with the dragon's very foul - and rapidly worsening - temper every time they tried to feed him something, or keeping him away from anything particularly flammable.
 
 __________________________________
 
