@@ -47,7 +47,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-02 | The hairpin itself: keep, and what it is when small | 🔒 design | **closed** |
 | N-03 | Harry's role in the last stretch: he crosses the floor and sits down | design | **closed** |
 | N-04 | ~~The half-known tune is missing~~ | 🔒 chore | **struck — becomes an amendment, N-17** |
-| N-05 | Ron is not accounted for | 🟡 | **closed** |
+| N-05 | Ron is not accounted for | 🟡 | **closed** · lost if Ron goes on the tower (N-35 path A) |
 | N-06 | The opening four lines: which match, and what "chasing her" is | 🟡 | open |
 | N-07 | The bluff is invisible in this stretch, and it is supposed to stand | 🟠 🔒 | open |
 | N-08 | She hands two Gryffindors the way into her own common room | opportunity | **closed** |
@@ -67,17 +67,17 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-22 | Nobody tells her she can be heard | opportunity | **closed — adopted** |
 | N-23 | The last stretch, checked beat by beat against the bible | verified | **closed** |
 | N-24 | She is not caught at the window any more | 🟠 🔒 | **closed — the hostage is Hagrid** |
-| N-25 | The Cerberus and *music puts Fluffy down* have no home left | 🔴 🔒 | **closed — the bite scene, in her POV** |
+| N-25 | The Cerberus and *music puts Fluffy down* have no home left | 🔴 🔒 | **closed — the bite scene, in her POV** · Hermione replaces Ron if N-35's move is taken |
 | N-26 | Who says Charlie, and what she accepts — the stuck beat | design | **part-closed — her reframe stands; the sketch now answers who says it and the hand; striking Harry's annex proposed** |
 | N-27 | The moot becomes a bridge, not a scene | design | **closed — no moot, no visits, no group warming; daily letters** |
 | N-28 | Dracaena sticking to Harry: the quantity is not the problem | design | **part-closed — vanilla cut, line 13 cut; *entranced* softened in the sketch, proposed for closing** |
 | N-29 | ~~The *Mudblood* reaction: anger, not silence~~ | 🟠 | **struck — line 13 goes; it belongs to Q-092** |
-| N-30 | Harry never sees her play before the tower | 🟠 🔒 | **closed** |
+| N-30 | Harry never sees her play before the tower | 🟠 🔒 | **closed** · gains a constraint under N-35 |
 | N-31 | ~~Her House sees her skip a whole day of lessons~~ | opportunity | **struck — it is one morning** |
-| N-32 | The fixes pass on the middle stretch | chore | open |
+| N-32 | The fixes pass on the middle stretch | chore | **closed — applied to the sketch 2026-12-18** |
 | N-33 | Assets in the middle stretch | asset | open |
 | N-34 | Harry gets the hand her mother gets — and it answers Q-167 | 🟠 opportunity | open |
-| N-35 | Hagrid's yes, and where the blackmail comes from — the stuck beat | design | open |
+| N-35 | Hagrid's yes, and where the blackmail comes from — the stuck beat | design | open — **the author's bite move; where the bite lands, and Ron's path (A/B), to decide** |
 | N-36 | Charlie has not been burnt "years ago" | 🟡 | open |
 
 ---
@@ -538,6 +538,45 @@ She runs out of breakfast and is in the hut **all morning and all afternoon** �
 
 **Recommendation: (i)**, with (ii)'s sparks if you want a prop.
 
+### N-35 continued · the author's version: Ron's bite moves into the hatching *(2026-12-18)*
+
+**The proposal, in the author's terms.** Ron is arguing with Hagrid and waving his hands, and Norbert goes for the thing that moves erratically. Small as he is, he leaves a nasty gash. **That gives Hagrid a stronger reason**: he has just put a friend in danger, *and* Ron has to go to Pomfrey, because Dracaena declares that Ridgeback fangs carry venom even in hatchlings. **That may be what moves her, too.** The cost is Ron's report on her, and Hermione takes it over: with Ron in the hospital wing, she covers his feeding turn and walks in on Dracaena singing and playing (*why do I always run into you, Granger?*). That gives her *I still can't believe she can do that* real weight on the tower. Then Harry's POV, late, in the common room: Hermione comes back to find him writing the day's letter. In the letter he has just read, Dracaena gloats about touching Norbert, and Hermione confirms it. **The snag:** Ron does not stay in the hospital wing for two weeks, so he is back for the operation.
+
+**This is (ii) turned into somebody's choice, and it keeps everything (i) was for, provided she is the one who says *venom*.**
+
+- **The lecture Harry slept through was the warning.** *"And then the fangs—ah! It's time!"* is already on the page (line 94). She was about to tell them, the egg cut her off, and Harry was dozing anyway. **Some forty lines later a boy is bleeding from exactly that.** Leave it unremarked, or let her collect on it in character (*which I'd have told you, if Potter had been awake*). Then the self-blame that N-24 and N-03 build gains a third floor. Either way, the narration never points at it.
+- **DIV-165's telling-off now lands on evidence.** *An illegal beast, in a wooden house, with children in it*, and there is a child bleeding on the table. She is right, in her father's register, about the one subject she really knows (DIV-070). **Her expertise, not Hagrid's guilt, is what sends Ron to Pomfrey.**
+- **Ridgeback venom is canon.** Canon's Ron goes to the hospital wing with exactly that, and canon's cover story (a dog bite) is still available. She invents nothing.
+- **The reader will ask why Hagrid's bitten finger didn't matter** (line 112). One clause answers it: size. Hagrid can take a dose that would put a boy in the hospital wing.
+
+**If the bite is to move her, it has to come before she accepts.** As written, she has already conceded (*acceptable*) by the time the gap opens, so a bite there moves only Hagrid. **The cheaper placement is also the stronger one: the bite lands on Ron's own line**, *and he's a dragon tamer! You are not!*, while he is waving. Then *venom*, then Hermione's *Charlie!*, then her face and the sniffle. That changes what her acceptance rests on: **Granger no longer talks her round. She has just watched the thing she loves put a boy in the hospital wing**, and Granger only supplies where he goes. The sniffle earns more. Ron's line also becomes a perfectly timed joke at his expense: he gets a dragon injury mid-sentence while warning about them. (N-36 still applies to the line.)
+
+**After that, Hagrid's yes needs no argument at all.** He looks at Ron's hand, and his yes is an apology to Ron. That doesn't bring back N-26's problem: Harry hasn't solved anything, Norbert has.
+
+**What it does to closed items.** None of them are settled in the bible, but they were closed here, so reopening them is the author's call.
+
+- **N-25** (the bite scene, in her POV) **survives, with Hermione in Ron's place.** Hagrid's slip still comes before anyone arrives, so the music fact stays hers (DIV-165). The three hard limits hold, and one needs restating now that the letters are running: **she does not think about Harry warmly, letters included.**
+- **N-30** (Harry never sees her play): **it holds, with one added constraint.** Hermione has now seen the instrument. **She must not mention it to Harry in the common room**, or the tower has nothing left to reveal. No reason needs stating: a girl who has just been called *Granger* in that tone is not going to go back and praise Malfoy's playing. The tower's *started **singing*** already reads as Harry hearing it for the first time. **The one reason it must not be: that she has noticed Harry's interest.** That would run DIV-118's triangle backwards (N-28's worry about *entranced*, arriving by another road).
+- **The common-room scene is where N-34 gets its page.** Harry has the letter in his hand, and her own handwriting, described idly and without comment, belongs there more than anywhere else.
+- **The handover's summary of her gloating** (*eager to rub their noses in her strangely great ability…*, line 178) repeats itself once the letter has shown it. Trim it later, not now.
+
+**Ron and the operation: this is the real decision.** There are two paths:
+
+| | **(A) Ron is on the tower** | **(B) Ron is kept off the tower by the bite** |
+|---|---|---|
+| The Cloak | **Breaks.** Three children and a crate is already tight (N-15), and canon only manages two and a crate. Four and a crate is not credible, and the staging of the crate run depends on the Cloak | Untouched |
+| The last stretch | Rewritten: the relay, the blocking, Filch's *three students* | **Untouched.** Harry's *thanks to Norbert's viciousness … Ron was not up there … due to the injury the dragon gave him* stays literally true |
+| N-05's asset | Lost: the fact that clears her, read as a gap in her plan | Kept |
+| Points | 150 from Gryffindor, **exactly canon's number**, with Ron in Neville's slot | 100, as N-09 has it now |
+| The Forest | **Four, as in canon**, and canon's pairing mechanism comes back: Ron and Dracaena can't be left together, so Harry is swapped in | Three |
+| Ron's grievance | First-hand | Doubled: bitten, then benched |
+
+**The Forest decides it, and the Forest doesn't need a fourth.** With three children, someone has to be paired off for the search. Hermione and Dracaena can't be paired (the feud), and nobody goes alone. **So Harry goes with her, and has no choice about it, the night after he decided she lured them.** Canon's swap gets to the same result the long way round. (The pairing is the Forest's open question and the delta's call; this only shows that three children are enough.)
+
+**How (B) keeps Ron off the tower without two weeks in the hospital wing:** he is out of the wing in days, and **she benches him.** Norbert has bitten him once and goes wild whenever Ron is near the crate, so the boy he bit stays away from it. It is an expert's verdict, it is in character, and Ron protests loudly without being sorry in the least. **She also takes Ron's place on the operation**, a quiet B1 rhyme with 🔒 DIV-005. Never point at it. **One clause covers it**, in Hermione's whine at the start, or nowhere at all, since Harry's last paragraph already gives the reason.
+
+**Recommendation: adopt the move, put the bite on Ron's line before she accepts, and take (B).** (A) buys canon's arithmetic and a canon-shaped Forest, both of which three children already cover, and it pays with the Cloak and the most finished stretch in the sketch.
+
 **Closed:**
 
 ---
@@ -711,40 +750,6 @@ She gives them the landmark, the knock and the rhythm — **the way into the Sly
 **Not a chore, but not to be lost either:** *(author's aside, 2026-12-13, not a decision)* — **our version most likely does not have Neville.** That is the open question [norbert](../../scenes/b1/norbert.md) and [b1/canon-delta](../../books/b1/canon-delta.md) both carry as *whether Neville's errand survives, now that the catch is one catch rather than two*, and this is the nearest it has come to a verdict. **It stays open** and belongs with the delta, not here.
 
 **The N-09 material needs homes, and they are not all in this scene:** [house-unity](../../threads/house-unity.md) (its B1 row says only that the hut is a secret she cannot spend) · [reveals](../../continuity/reveals.md) (a false belief, held by her House and by Harry) · [the-forbidden-forest](../../scenes/b1/the-forbidden-forest.md) (he serves the detention believing it) · and **a Pansy beat with no scene yet** (N-08).
-
-### N-32 · The fixes pass on the middle stretch · chore
-
-Intent 1 deferred the typo and register sweep while scenes were missing. **The middle stretch is now the longest thing in the file and still moving**, so the list is parked here rather than applied, and goes in on the author's word. **It covers the whole sketch**, not only the new material — four of the typos below are in the handover.
-
-**Clear errors, to be fixed in place:**
-
-- ***What she saw left him astounded*** → **what *he* saw.** It is Harry looking at her. The only one of these that changes a meaning.
-- *exlaimed* → exclaimed · *giveway* → giveaway · *slighlty* → slightly · *positevely* → positively · *handrwiting* → handwriting *(margin note)* · *otherwies* → otherwise · *awakwardly* → awkwardly · *costant* → constant · *drection* → direction · *intervented* → intervened
-- *with **distrusts** in its prominent, orange eyes* → **distrust**
-- *scooting a little bit away from her perch, **and patted*** → tense disagreement; and *away from her perch* reads as her leaving the chair she is inviting him onto
-- **Americanisms:** *defenseless* → defenceless · *color* → colour · *favorite* → favourite *(line 206)* · *toward* → towards *(seven now, at lines 62, 122, 144, 150, 258, 272, 282; line 272 already has both)* · *practicing* → **practising** *(line 270 — the British verb, not an -ise/-ize preference)* · *who could have possibly **written her*** → **written to her** *(line 16)*
-
-**Added 2026-12-18, from the new stretch and from lines the first pass missed:**
-
-- *Dudley never raised a hand **on** him* → **to** him *(the English idiom)*
-- *She looked down at her balled up fists, and then **relax** her hands* → **relaxed**
-- *as if she **just had** a fantastic idea* → **had just had**
-- *and the **barn** owl delivering the weird green letter* (line 80) → drop *barn*, to match line 16
-- *before **sitting up** and running out* (line 16) → **getting up**. *Sitting up* means rising from lying down
-- *which Dracaena **clung** to her chest* → **clutched**. You cling *to* a thing; you clutch a thing *to* your chest
-- *the enraged **snow owl*** → **snowy owl**
-- ***greeted him Harry*** (line 202) and ***greeted them a tall, dark haired wizard*** (line 244) → *Harry greeted him* · *a tall, dark-haired wizard greeted them*. The inversion works after *said* and not after *greeted*
-- *Three **pair** of eyes* → **pairs** · *looked down at **caretaker's** feet* → **the** caretaker's
-- **-ise/-ize is a choice, not an error:** *realize, apologize, vocalize* are all valid British spelling. **Pick one convention for the manuscript and apply it in the sweep**; it is not a per-line fix.
-
-**Register and word choice, as options with a recommendation each — never changed silently:**
-
-- ***her voice gelid.*** Exact and very cold, and it is the narrator's word rather than hers. Options: keep · *her voice gone flat* · *in a voice with nothing in it*. **Recommendation: keep** — it is the one word in the stretch that sounds like the Manor.
-- ***sitting on its throne of silk*** is good, and the egg was in a cushioned basket two paragraphs earlier. **Recommendation: pick one and plant it in the first description.**
-- **Dialogue punctuation is inconsistent** across the stretch (*Harry shrugged, "well, I was curious*). **One convention, chosen once, applied in the sweep.** Not a line-by-line fix.
-- ***now that he can be a trophy in your memory*** *(2026-12-18)*. The meaning is *you've seen him hatch, so you're done with him*, and the line doesn't quite say it. Options: keep · *now you've had your look at him* · *now you've seen him hatch*. **Recommendation: *now you've had your look at him*.** It makes the accusation (that she treats the dragon as a curiosity) in Dracaena's register.
-- ***Something else 'fascinating', I bet.*** The quotation marks throw Hermione's own word back at her, but she never says it. Options: plant it, with one *fascinating* from Hermione at the hatching · drop the quotation marks. **Recommendation: plant it.** A word thrown back is a better jab than a word invented.
-- ***slamming her fist on her palm*** reads as a comic-book gesture more than an English one. Options: keep · *clapping her hands together* · cut it and let the gasp carry it. **Recommendation: let the gasp carry it.**
 
 ### N-36 · Charlie has not been burnt "years ago" 🟡
 

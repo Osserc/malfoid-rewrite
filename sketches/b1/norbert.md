@@ -13,19 +13,19 @@ Harry is distracted by what Malfoy told him after the match
 
 __________________________________
 
-A few days later, at breakfast, Harry's attention was focused entirely on Dracaena Malfoy. She had received post from a brown, shaggy owl that Harry was sure belonged to the school, which was unusual. He knew she had an eagle owl, so who could have possibly written her? He watched the girl tear open the envelope and reveal a dark green sheet of parchment, which Dracaena clung to her chest in excitement before sitting up and running out of the Great Hall in a hurry, a big smile on her face. No one at her table bothered to chase after her: Crabbe and Goyle were too busy stuffing their faces, and Parkinson only followed her friend's departure with a bewildered expression. Harry was so astonished by the scene that he did not notice his own Hedwig swoop down from the high windows, not until she started pecking his ears impatiently, annoyed at being ignored. Ron and Hermione snickered in the background, clearly amused by the spectacle.
+A few days later, at breakfast, Harry's attention was focused entirely on Dracaena Malfoy. She had received post from a brown, shaggy owl that Harry was sure belonged to the school, which was unusual. He knew she had an eagle owl, so who could have possibly written to her? He watched the girl tear open the envelope and reveal a dark green sheet of parchment, which Dracaena clutched to her chest in excitement before getting up and running out of the Great Hall in a hurry, a big smile on her face. No one at her table bothered to chase after her: Crabbe and Goyle were too busy stuffing their faces, and Parkinson only followed her friend's departure with a bewildered expression. Harry was so astonished by the scene that he did not notice his own Hedwig swoop down from the high windows, not until she started pecking his ears impatiently, annoyed at being ignored. Ron and Hermione sniggered in the background, clearly amused by the spectacle.
 
-"Ow, ow! I get it, will you stop now?" he complained, offering the enraged snow owl a slice of bacon as a peace offering.
+"Ow, ow! I get it, will you stop now?" he complained, offering the enraged snowy owl a slice of bacon as a peace offering.
 
-Hedwig looked at it with suspicion before gobbling it up with a snap, making a point of pricking his fingers with her beak before lifting her leg to show him his own mail. He untied the letter, and Hedwig took off with a powerful ruffle, sending the contents of his plate all over the table. Harry looked at her with resentment, sucking his own finger to stem the bleeding she caused, before he turned to his friends who were now openly laughing at his expense.
+Hedwig looked at it with suspicion before gobbling it up with a snap, making a point of pricking his fingers with her beak before lifting her leg to show him his own post. He untied the letter, and Hedwig took off with a powerful ruffle, sending the contents of his plate all over the table. Harry looked at her with resentment, sucking his own finger to stem the bleeding she had caused, before he turned to his friends who were now openly laughing at his expense.
 
 "You could have taken the letter yourselves and spared me all this," he scolded them, waving his injured hand.
 
-"And miss this spectacle? No way mate," said Ron with a laugh. "Besides, I like my fingers intact, thank you."
+"And miss this spectacle? No way, mate," said Ron with a laugh. "Besides, I like my fingers intact, thank you."
 
-"And, you were too busy spying on Malfoy to pay any attention to us," scoffed Hermione, having noticed him looking at the Slytherin table.
+"And you were too busy spying on Malfoy to pay any attention to us," scoffed Hermione, having noticed him looking at the Slytherin table.
 
-Harry shrugged, "well, I was curious, she got mail from a school owl, and the letter was written on green paper. Who could-"
+Harry shrugged. "Well, I was curious. She got post from a school owl, and the letter was written on green paper. Who could—"
 
 "Who cares, Harry! Let's see what Hedwig's got you, maybe it's from Hagrid!" interrupted Ron impatiently.
 
@@ -33,33 +33,33 @@ Snorting, Harry started opening the letter, carefully working the seal with the 
 
 "Let's go right now!"
 
-Hermione immediately vetoed the idea with a stern look, "we have Herbology in a few minutes! We can't miss a lesson!"
+Hermione immediately vetoed the idea with a stern look. "We have Herbology in a few minutes! We can't miss a lesson!"
 
 "Come on Hermione, do you really want to miss a dragon hatching? I bet no one in the castle has ever seen one!"
 
 "We can't afford a detention when exams are near! Right, Harry?" she asked, grabbing his arm and looking him straight in the eye with an expression that reminded Harry of Professor McGonagall.
 
-"We can go after Herbology, Ron. I'm sure the egg will wait a couple hours," he said, with a sigh.
+"We can go after Herbology, Ron. I'm sure the egg will wait a couple of hours," he said, with a sigh.
 
-He'd rather witness the birth of a dragon instead of fighting Sprout's horrific plants, but he feared challenging Hermione over the matter of schoolwork even more.
+He'd rather witness the birth of a dragon than fight Sprout's horrific plants, but he feared challenging Hermione over the matter of schoolwork even more.
 
-"Of course you'd take the girlfriend's side..." grumbled Ron, looking away to avoid having Hermione hearing. Harry cuffed him playfully while Hermione smiled smugly, happy Harry saw reason for once.
+"Of course you'd take the girlfriend's side..." grumbled Ron, looking away to avoid Hermione hearing. Harry cuffed him playfully while Hermione smiled smugly, happy Harry had seen reason for once.
 
 __________________________________
 
 Despite her earlier protests, Hermione was the first to drop her trowel once the bell rang, and the three ran out of the greenhouse and to the hut at the edge of the castle grounds. Hagrid was not waiting for them outside, but they could still see smoke coming from his house's chimney. When they knocked they heard a cry of alarm from Hagrid inside, the sound of a chair being knocked over and a smaller, angry voice airing its owner's displeasure. The gamekeeper slowly opened the door and looked at them, suspicious, before breaking into a huge smile. There was a strange vanilla scent wafting from the interior.
 
-"You guys made it! Quickly, get in!"
+"You made it! Quickly, get in!"
 
 As Hagrid ushered them inside Harry immediately noticed... Dracaena Malfoy. She was perched on an oversized chair, doing her best to appear dignified despite the beads of sweat dripping from her face due to the sweltering heat of the dwelling.
 
 "Potter!" she beamed, but her expression soon turned into a scowl as she spied his two companions trailing in behind him, "and of course you two are here, too."
 
-The three Gryffindors were taken aback by Malfoy's presence, Ron the first to vocalize his confusion.
+The three Gryffindors were taken aback by Malfoy's presence, Ron the first to vocalise his confusion.
 
 "What are *you* doing here?!"
 
-"Oh, I was enjoying a delightful chat with our gamekeeper. What do you think I'm here for, Weasley? Of course it's the dragon," she said, nodding toward the black, weakly wobbling stone-looking egg, sitting on a cushioned basket at the center of the table. The pillow itself was a deep green, rather strange for Hagrid.
+"Oh, I was enjoying a delightful chat with our gamekeeper. What do you think I'm here for, Weasley? Of course it's the dragon," she said, nodding towards the black, weakly wobbling stone-looking egg, sitting on a cushioned basket at the centre of the table. The pillow itself was deep green silk, rather strange for Hagrid.
 
 "How did you even find this out?" asked Harry with a hint of worry in his voice.
 
@@ -71,29 +71,29 @@ The three Gryffindors were taken aback by Malfoy's presence, Ron the first to vo
 
 "Blackmail, how classy," said Hermione, to which Malfoy just shrugged.
 
-"I'm sorry Hagrid," apologized Harry, "I should have kept my mouth shut."
+"I'm sorry, Hagrid," apologised Harry, "I should have kept my mouth shut."
 
-"Ah, don't mind it Harry. Malfoy here has kept her word, she even got here as soon as she got my card. I reckon she likes dragons, too," said Hagrid, as Malfoy shifted uncomfortably.
+"Ah, don't mind it, Harry. Malfoy here has kept her word, she even got here as soon as she got my card. I reckon she likes dragons, too," said Hagrid, as Malfoy shifted uncomfortably.
 
-"*Your* card?!", exlaimed Ron.
+"*Your* card?!" exclaimed Ron.
 
-Harry's mind went back to the morning, and the barn owl delivering the weird green letter to Malfoy. That must have been some kind of secret message to inform her of the hatching, without leaving any trace behind.
+Harry's mind went back to the morning, and the school owl delivering the weird green letter to Malfoy. That must have been some kind of secret message to inform her of the hatching, without leaving any trace behind.
 
 "Of course it was *my* idea, Weasley. I told him to send me the green note as soon as the egg started showing the signs," interjected Dracaena, "I've been here since this morning, I wouldn't miss this for the world."
 
-He looked at her, and could not suppress a smile at the memory of the girl sprinting out of the Great Hall without even finishing her breakfast just to hang around in a cramped hut, waiting for a dragon egg to hatch. Maybe she wasn't so bad, after all. Dracaena noticed his gaze and averted her eyes, before scooting a little bit away from her perch, and patted the now empty space beside her, beckoning him over.
+He looked at her, and could not suppress a smile at the memory of the girl sprinting out of the Great Hall without even finishing her breakfast just to hang around in a cramped hut, waiting for a dragon egg to hatch. Maybe she wasn't so bad, after all. Dracaena noticed his gaze and averted her eyes, before shuffling along her perch and patting the now empty space beside her, beckoning him over.
 
 "Hop on here, Potter, there's plenty of room. And maybe you'll learn something too, for a change."
 
-Not wanting to ruin a rare occasion where Dracaena did not try to get under his skin, he made his way to the big chair and sat down, which earned him looks of disapproval from Ron and Hermione. Dracaena however inched closer, and casually grabbed his arm with one hand, and then started pointing excitedly at the egg with her free one. Could she really be turning over a new leaf? His mind went back to the library, where she half-complimented his flying, which was strange of her. But he did like it.
+Not wanting to ruin a rare occasion where Dracaena did not try to get under his skin, he made his way to the big chair and sat down, which earned him looks of disapproval from Ron and Hermione. Dracaena however inched closer, and casually grabbed his arm with one hand, and then started pointing excitedly at the egg with her free one. Could she really be turning over a new leaf? His mind went back to the library, where she had half-complimented his flying, which was strange of her. But he did like it.
 
-"See these ridges here? This is how you tell a Ridgeback from a Hebridean. The color is very similar, but those are a giveway. And then-"
+"See these ridges here? This is how you tell a Ridgeback from a Hebridean. The colour is very similar, but those are a giveaway. And then—"
 
-*She really doesn't shut up, does she?* thought Harry, as Dracaena started inundating him with facts about the finer differences between various dragon breeds. It was surprisingly pleasant though, the girl certainly had a way with words, unlike Hermione who sounded like a talking encyclopedia even when going on about her interests. After a few minutes of the cabin's heat and Dracaena's voice he felt himself dozing off, and he did not notice Hagrid, Ron and Hermione standing awkwardly around the table, watching the Slytherin talk his ear off while waiting for the egg to do anything but shaking feebly. It was nice though, letting Dracaena fill the silence and occasionally nodding along as his eyelids got heavier, the warmth from the fireplace was so comforting he just wanted to close his eyes and-
+*She really doesn't shut up, does she?* thought Harry, as Dracaena started inundating him with facts about the finer differences between various dragon breeds. It was surprisingly pleasant though, the girl certainly had a way with words, unlike Hermione, who sounded like a talking encyclopedia even when going on about her interests. After a few minutes of the cabin's heat and Dracaena's voice he felt himself dozing off, and he did not notice Hagrid, Ron and Hermione standing awkwardly around the table, watching the Slytherin talk his ear off while waiting for the egg to do anything but shake feebly. It was nice though, letting Dracaena fill the silence and occasionally nodding along as his eyelids got heavier, the warmth from the fireplace was so comforting he just wanted to close his eyes and—
 
-"And then the fangs- ah! It's time! Look, look!"
+"And then the fangs—ah! It's time! Look, look!"
 
-Harry suddenly jolted awake at Malfoy gripping his arm in a vice and almost shouting, and looked at the egg, sitting on its throne of silk. It was positevely thrashing. Everyone crowded around the table, and Hagrid almost knocked it over when he slammed both hands on it with great enthusiasm. Harry gave Dracaena a look, but the girl was too engrossed in the sight of the egg about to hatch to complain about manners, or lack thereof.
+Harry suddenly jolted awake at Malfoy gripping his arm in a vice and almost shouting, and looked at the egg, sitting on its throne of silk. It was positively thrashing. Everyone crowded around the table, and Hagrid almost knocked it over when he slammed both hands on it with great enthusiasm. Harry gave Dracaena a look, but the girl was too engrossed in the sight of the egg about to hatch to complain about manners, or lack thereof.
 
 *Crack.*
 
@@ -101,13 +101,13 @@ One of the fissures on the side of the egg started widening.
 
 *Thud. Thud. Thud.*
 
-*Is it... headbutting it?*, wondered Harry, but his musings were cut short when with one last *crack!* the egg split open, and its inhabitant slammed rather ungraciously on the table, with an explosion of shards all around him, and he could get a better look at the creature. Whatever he pictured, this wasn't it. He expected to see a miniature version of one of the monsters in Dudley's video games, but what was now watching them all with distrusts in its prominent, orange eyes was anything but dignified.
+*Is it... headbutting it?* wondered Harry, but his musings were cut short when with one last *crack!* the egg split open, and its inhabitant slammed rather ungraciously on the table, with an explosion of shards all around it, and Harry could get a better look at the creature. Whatever he had pictured, this wasn't it. He had expected to see a miniature version of one of the monsters in Dudley's video games, but what was now watching them all with distrust in its prominent, orange eyes was anything but dignified.
 
-If anything, it was decidedly inelegant. Its two disproportionate wings made its body appear even smaller than it actually was: they were large enough to wrap it, like a bat. Unlike a bat, however, it had a very long snout, and when it opened it Harry saw a row of already razor sharp teeth. Hagrid could not contain a squeal of delight as he watched it try to take a few tentative steps, and falling under its own weight, hitting the base of its jaw on the table with a plop.
+If anything, it was decidedly inelegant. Its two disproportionate wings made its body appear even smaller than it actually was: they were large enough to wrap it, like a bat. Unlike a bat, however, it had a very long snout, and when it opened it Harry saw a row of already razor-sharp teeth. Hagrid could not contain a squeal of delight as he watched it try to take a few tentative steps and fall under its own weight, hitting the base of its jaw on the table with a plop.
 
-"He's so majestic!" he squeaked, trying to pet the dragon's head with a finger, which he quickly retreated when the creature tried to bite it with a sudden snap of its jaws.
+"He's so majestic!" he squeaked, trying to pet the dragon's head with a finger, which he quickly withdrew when the creature tried to bite it with a sudden snap of its jaws.
 
-The three Gryffindors exchanged a look. "Majestic" was not the word they had in mind to describe what was clearly already a tiny winged terror, who would be more than happy to have them all for a snack in a few years. Harry then looked at Dracaena, already dreading her reaction. What she saw left him astounded. Malfoy was staring at the creature with sparkling eyes, her mouth slighlty agape. As if the dragon was indeed the most wonderful sight she ever witnessed.
+The three Gryffindors exchanged a look. "Majestic" was not the word they had in mind to describe what was clearly already a tiny winged terror, who would be more than happy to have them all for a snack in a few years. Harry then looked at Dracaena, already dreading her reaction. What he saw left him astounded. Malfoy was staring at the creature with sparkling eyes, her mouth slightly agape. As if the dragon was indeed the most wonderful sight she had ever witnessed.
 
 "I'm going to call him Norbert!" exclaimed Hagrid, tears in his eyes as "Norbert" finally managed to bite his huge finger and clearly did not intend to let go.
 
@@ -117,39 +117,39 @@ The three Gryffindors exchanged a look. "Majestic" was not the word they had in 
 
 "It will be as big as Hagrid's dog in about a month, I'd wager," piped up Dracaena, looking at Hermione, before once more resting her glittering eyes on the beast. "By then they can also spit flame already."
 
-"Hagrid..." started Ron, but couldn't finish the thought. Harry did it for him, with a firm tone, "you have to get rid of it."
+"Hagrid..." started Ron, but couldn't finish the thought. Harry did it for him, in a firm tone. "You have to get rid of it."
 
-Both the gamekeeper and Dracaena turned toward him.
+Both the gamekeeper and Dracaena turned towards him.
 
 "He needs me, Harry! He won't make it outside, he's just a baby!" pleaded Hagrid.
 
-Malfoy, on the other hand, reacted in a much more measured way that was possibly even scarier than the giant's wailing. She brought the hand she held his arm with to his hand, the one that Hedwig bit earlier, and slammed it on the wound. He cried out in pain at her touch. For a second, he thought of Dudley. Then he remembered that Dudley never raised a hand on him on behalf of someone else, and surely not with such a hurt look in his eyes.
+Malfoy, on the other hand, reacted in a much more measured way that was possibly even scarier than the giant's wailing. She brought the hand she held his arm with to his hand, the one that Hedwig bit earlier, and slammed it on the wound. He cried out in pain at her touch. For a second, he thought of Dudley. Then he remembered that Dudley never raised a hand to him on behalf of someone else, and surely not with such a hurt look in his eyes.
 
-"Surely I misheard you, Potter," she said, her voice gelid, "I thought you Gryffindors were all about bravery, not abandoning defenseless creatures to their fate."
+"Surely I misheard you, Potter," she said, her voice gelid, "I thought you Gryffindors were all about bravery, not abandoning defenceless creatures to their fate."
 
 "Hey!" shouted Hermione, rushing to Harry's side and batting away Malfoy's hand, which earned a very scornful look from her.
 
-"Of course you'd rush to defend him, Granger," snarled Malfoy, standing up, "what's a dragon to you? Something else 'fascinating', I bet. You'll throw him to the wolves now that he can be a trophy in your memory, right?"
+"Of course you'd rush to defend him, Granger," snarled Malfoy, standing up, "what's a dragon to you? Something else 'fascinating', I bet. You'll throw him to the wolves now you've had your look at him, right?"
 
-"Malfoy, Hagrid can't keep Norbert around," Harry tried to explain, holding Hermione back "you said it yourself, he'll grow quickly and soon enough he will be too dangerous to keep close to the castle."
+"Malfoy, Hagrid can't keep Norbert around," Harry tried to explain, holding Hermione back. "You said it yourself, he'll grow quickly and soon enough he will be too dangerous to keep close to the castle."
 
-"So that means he should just die?! He did nothing to merit an execution!", her face contorted in a mask of rage as she punctuated her words with stabs to Harry's chest with a finger.
+"So that means he should just die?! He did nothing to merit an execution!" Her face contorted into a mask of rage as she punctuated her words with stabs to Harry's chest with a finger.
 
-Harry wondered why she was so upset over a dragon all of a sudden. Sure, he didn't like the idea of just abandoning him either, but what was the alternative? He would soon outgrow the hut, and the Forbidden Forest was hardly the place to house a creature that could breathe fire. And since when did Malfoy care about what happened to anyone - or anything - else, anyway? Finally Hagrid intervented, trying to settle everyone down.
+Harry wondered why she was so upset over a dragon all of a sudden. Sure, he didn't like the idea of just abandoning him either, but what was the alternative? He would soon outgrow the hut, and the Forbidden Forest was hardly the place to house a creature that could breathe fire. And since when did Malfoy care about what happened to anyone — or anything — else, anyway? Finally Hagrid intervened, trying to settle everyone down.
 
-"Guys, I can handle him, I've dealt with worse. I'm sure it won't be that bad-"
+"I can handle him, I've dealt with worse. I'm sure it won't be that bad—"
 
-"Hagrid, my brother Charlie still has burn marks from years ago from a Horntail," said Ron, worried "and he's a dragon tamer! You are not!"
+"Hagrid, my brother Charlie still has burn marks from years ago from a Horntail," said Ron, worried, "and he's a dragon tamer! You are not!"
 
-Malfoy looked ready to burst as she snapped toward Ron, but before she could say anything Harry heard Hermione let out a gasp, slamming her fist on her palm, as if she just had a fantastic idea.
+Malfoy looked ready to burst as she snapped towards Ron, but before she could say anything Harry heard Hermione let out a gasp, as if she had just had a fantastic idea.
 
 "Charlie! Of course! Why didn't I think of that?!"
 
 Everyone turned to look at her, and she wasted no time in explaining what her sudden revelation was.
 
-"Your brother works with dragons! We could write to him, ask him if he can take it off our hands!" then she turned toward Malfoy, trying her best to adopt a conciliatory tone, "Ron's brother is in Romania, working with dragons. I'm sure Norbert will be right at home."
+"Your brother works with dragons! We could write to him, ask him if he can take it off our hands!" Then she turned towards Malfoy, trying her best to adopt a conciliatory tone, "Ron's brother is in Romania, working with dragons. I'm sure Norbert will be right at home."
 
-Harry saw a lot of emotions dance across Malfoy's face in the span of a few moments. He saw her open her mouth, about to say something, and watched her reconsider. She looked down at her balled up fists, and then relax her hands as she seemed to have regained control of herself. She smoothed her robes down before answering.
+Harry saw a lot of emotions dance across Malfoy's face in the span of a few moments. He saw her open her mouth, about to say something, and watched her reconsider. She looked down at her balled-up fists, then relaxed her hands as she seemed to have regained control of herself. She smoothed her robes down before answering.
 
 "I suppose that would be... acceptable..." she conceded with a sniffle.
 
@@ -163,7 +163,7 @@ Harry breathed a sigh of relief. Now it was only a matter of persuading Hagrid t
 
 Intermission where Ron gets bitten and he also tells Harry and Hermione that Dracaena plays the lyre for Norbert (it's important Harry never witnesses her before the Astronomy Tower)
 
-She uses it to send him innocent letters (she thinks they're quillpals now), Harry gets the non-performative handrwiting (slanted, extremely dense cursive with tall strokes)
+She uses it to send him innocent letters (she thinks they're quillpals now), Harry gets the non-performative handwriting (slanted, extremely dense cursive with tall strokes)
 When he gets Charlie's letter back they convene a moot at Hagrid where they hatch the plan
 Then we flash forward to the final stretch
 
@@ -171,15 +171,15 @@ __________________________________
 
 "Do we really have to pick her up, Harry? We're going to be late."
 
-The boy sighed at his friend's whine, while she held his arm with both hands under the cover of his Cloak. Despite leaving the Gryffindor Common Room well in advance of the agreed upon hour, they were having quite a lot of trouble locating the secret entrance to the Slytherin one, despite Dracaena's overly detailed instructions. She made it sound so easy, rattling off directions so quickly that Hermione struggled to write them down, even though she was used to recording all lessons almost word for word. Harry glanced up from the makeshift map they managed to draw, feeling hopelessly lost. Whoever built the dungeons definitely did not intend to make them easily navigable.
+The boy sighed at his friend's whine, while she held his arm with both hands under the cover of his Cloak. Although they had left the Gryffindor Common Room well in advance of the agreed-upon hour, they were having quite a lot of trouble locating the secret entrance to the Slytherin one, despite Dracaena's overly detailed instructions. She made it sound so easy, rattling off directions so quickly that Hermione struggled to write them down, even though she was used to recording all lessons almost word for word. Harry glanced up from the makeshift map they managed to draw, feeling hopelessly lost. Whoever built the dungeons definitely did not intend to make them easily navigable.
 
 "Do you really think we can carry Norbert all the way up to the Astronomy Tower while he's thrashing around? We need her, whether we like it or not."
 
-Hermione snorted, conceding his point. The dragon had grown at an astonishing pace in the last weeks, and only Hagrid could control it thanks to his immense size. Well, he and Dracaena. The Slytherin had been extremely eager to rub her strangely great ability to handle the dangerous creature, who was more than happy to let her touch him while trying to viciously bite off anyone else's fingers. Meanwhile, Dracaena could simply stroke its scales with a smug smile and no fear of reprisal.
+Hermione snorted, conceding his point. The dragon had grown at an astonishing pace in the last weeks, and only Hagrid could control it thanks to his immense size. Well, he and Dracaena. The Slytherin had been extremely eager to rub their noses in her strangely great ability to handle the dangerous creature, who was more than happy to let her touch him while trying to viciously bite off anyone else's fingers. Meanwhile, Dracaena could simply stroke its scales with a smug smile and no fear of reprisal.
 
-After a few more minutes of what felt like fruitless wandering, Harry pointed at the floor, where a barely discernible snake had been inscribed. It was the exact landmark Dracaena said indicated the secret entrance to the Slytherin Common Room was nearby. Harry moved closer to the wall, then tentatively knocked on it. Three times, pause, four times, longer pause, then one final knock, as Dracaena instructed to announce their presence. For two, longest seconds nothing happened; then the wall slid open, and a small cloaked figure emerged. Curious, the two Gryffindors tried to catch a glimpse of the Common Room, but it was too dark to make anything out before the wall once again hid the entrance.
+After a few more minutes of what felt like fruitless wandering, Harry pointed at the floor, where a barely discernible snake had been inscribed. It was the exact landmark Dracaena said indicated the secret entrance to the Slytherin Common Room was nearby. Harry moved closer to the wall, then tentatively knocked on it. Three times, pause, four times, longer pause, then one final knock, as Dracaena instructed to announce their presence. For two long seconds nothing happened; then the wall slid open, and a small cloaked figure emerged. Curious, the two Gryffindors tried to catch a glimpse of the Common Room, but it was too dark to make anything out before the wall once again hid the entrance.
 
-"Potter! Took you long enough!", whispered Dracaena Malfoy, "where are you?"
+"Potter! Took you long enough!" whispered Dracaena Malfoy, "where are you?"
 
 She was looking a bit too much to the right of where Harry and Hermione were standing. The boy motioned Hermione to follow him, a mischievous grin on his face, and started circling the girl, putting away the map he had been holding. Malfoy was looking around, annoyed, her voice betraying her nervousness at being visibly alone in the dark corridor.
 
@@ -189,29 +189,29 @@ She was looking a bit too much to the right of where Harry and Hermione were sta
 
 The girl startled, but to her credit she did not scream, preferring to throw a light punch where she imagined Harry's ribs to be with a scornful look. Chuckling lightly while massaging his side, Harry lifted the Cloak, to allow Malfoy to slip under it.
 
-"Good evening, Malfoy," said Hermione, chuckling lightly while Dracaena slipped under the cloak.
+"Good evening, Malfoy," said Hermione, chuckling lightly while Dracaena slipped under the Cloak.
 
 "It would be even better if I didn't have to see your stupid shrub," retorted Malfoy. Hermione scoffed at her but kept quiet, which made Harry breathe a sigh of relief, and he gave her a thankful smile. It was bad enough that they had Malfoy tagging along - goodness knew the girl just never shut up - without making any unnecessary noise by bickering with each other.
 
-As Malfoy hid under the Cloak and she spotted the hand on Harry's arm, her expression darkened. She scuttled closer to him and gripped his free one with both hands, looking pleased with herself.
+As Malfoy hid under the Cloak and spotted the hand on Harry's arm, her expression darkened. She scuttled closer to him and gripped his free one with both hands, looking pleased with herself.
 
 "I'll lead you out, I know the dungeons like the back of my hand by now," she declared proudly, and started dragging Harry along, who brought Hermione in tow, struggling to remain under the cover of the enchanted cloth.
 
-She didn't speak much however, except to point out a non obvious drection, and despite their reservations Malfoy's boast proved true: soon enough they were under the night sky with nary an encounter with the castle's many nighttime denizens. Hagrid's hut came into view, and they could spot the gigantic gamekeeper's shape against it, fiddling with the large crate at his side, his huge frame heaving as he struggled to contain his sobs. Harry shook the arm Hermione was holding on to, and she removed the Cloak hiding all three of them as they reached their destination, causing Hagrid to startle and let out a small yelp of surprise.
+She didn't speak much however, except to point out a non-obvious direction, and despite their reservations Malfoy's boast proved true: soon enough they were under the night sky with nary an encounter with the castle's many nighttime denizens. Hagrid's hut came into view, and they could spot the gigantic gamekeeper's shape against it, fiddling with the large crate at his side, his huge frame heaving as he struggled to contain his sobs. Harry shook the arm Hermione was holding on to, and she removed the Cloak hiding all three of them as they reached their destination, causing Hagrid to startle and let out a small yelp of surprise.
 
-"Hi Hagrid," greeted him Harry, followed by Hermione's own "hello". Dracaena was the only one who declined to greet him, opting instead for a curt nod.
+"Hi, Hagrid," Harry greeted him, followed by Hermione's own "hello". Dracaena was the only one who declined to greet him, opting instead for a curt nod.
 
-A small smile crept on Hagrid's otherwies sad face as he regarded his small friend with the two girls clutching both his arms.
+A small smile crept onto Hagrid's otherwise sad face as he regarded his small friend with the two girls clutching both his arms.
 
-"Oh, it's you three. Thanks for coming. I have everything ready..." he sniffed, gesturing at the wooden box that was thrashing wildly, "packed him a snack for the trip and his favorite teddy bear, too."
+"Oh, it's you three. Thanks for coming. I have everything ready..." he sniffed, gesturing at the wooden box that was thrashing wildly, "packed him a snack for the trip and his favourite teddy bear, too."
 
-Dracaena made a beeline for the container and crouched in front of it, while Hermione shuffled awakwardly before voicing the obvious objection.
+Dracaena made a beeline for the container and crouched in front of it, while Hermione shuffled awkwardly before voicing the obvious objection.
 
 "Hagrid, this... trunk... is made of *wood*. And it's supposed to hold something that breathes *fire*," she said, while handing him the Cloak.
 
 The big man took the relic and let out a hearty laugh, patting Hermione on her shoulder with his gigantic hand.
 
-"Don't you worry about that, Hermione. I painted the inside with a Salamander-based fire repellant, as the book said. Norbert won't be able to burn it. Not yet, anyway."
+"Don't you worry about that, Hermione. I painted the inside with a Salamander-based fire repellent, as the book said. Norbert won't be able to burn it. Not yet, anyway."
 
 Hermione didn't seem particularly reassured by the explanation, but before she could voice further objections, Dracaena started *singing*. It was a low, hushed tune, a bit melancholic Harry thought, but all three stood in silence as the girl sang her lullaby to the dragon in the crate, which slowly stopped wobbling and finally settled. Satisfied, Malfoy slid open a small hatch and put her hand inside.
 
@@ -219,13 +219,13 @@ Hermione didn't seem particularly reassured by the explanation, but before she c
 
 "I am kind of jealous of that," conceded Hagrid, looking at his own bandaged hands.
 
-"Me too. I always wondered what being sung a lullaby to felt like" Harry mused, still looking at the crouched form of Malfoy with a tiny smile. Lost in thought, he did not quite realize he said that out loud.
+"Me too. I always wondered what being sung a lullaby to felt like," Harry mused, still looking at the crouched form of Malfoy with a tiny smile. Lost in thought, he did not quite realise he had said that out loud.
 
 "Harry, what did you mean by that?" asked Hermione with a strained look on her face.
 
 "Mean by what?" he questioned, cocking an eyebrow.
 
-"You just-"
+"You just—"
 
 "He's calmed down enough. I'll take the first cast. Hagrid, cover us with the Cloak."
 
@@ -237,11 +237,11 @@ Then, hearing Dracaena's impatient scoffs, he spread out the Cloak over his acco
 
 "*Wingardium Leviosa*," muttered Dracaena, and Harry could see the visible strain on her as the crate started levitating, "now let's go."
 
-Harry was incredibly grateful he was friends with Hermione Granger. Levitating the crate with one person while the other two steered it along the path had been her idea, and he dreaded to think that without her, he would have hauled the box and its denizen up all those flights of stairs. Not that this plan was a walk in the park either, judging from how Malfoy was doing. Levitating a dragon was a lot harder than moving a feather about. The journey itself proved rather uneventful, proof that Dracaena was not kidding when she said she planned the whole trek in advance. After a few minutes however, Dracaena motioned them to stop, exhausted. They gently lowered the crate as her spell faded away, behind the cover of a bulky suit of armor, and Harry took point. Before casting his own charm, he heard Dracaena whisper a few words to Norbert, who responded with a small puff. Then, a Wingardium Leviosa later, they were back on track.
+Harry was incredibly grateful he was friends with Hermione Granger. Levitating the crate with one person while the other two steered it along the path had been her idea, and he dreaded to think that without her, he would have hauled the box and its denizen up all those flights of stairs. Not that this plan was a walk in the park either, judging from how Malfoy was doing. Levitating a dragon was a lot harder than moving a feather about. The journey itself proved rather uneventful, proof that Dracaena was not kidding when she said she planned the whole trek in advance. After a few minutes however, Dracaena motioned them to stop, exhausted. They gently lowered the crate as her spell faded away, behind the cover of a bulky suit of armour, and Harry took point. Before casting his own charm, he heard Dracaena whisper a few words to Norbert, who responded with a small puff. Then, a *Wingardium Leviosa* later, they were back on track.
 
-Midnight drew closer as they alternated charm duty between them, but they eventually reached the last, winding staircase that led to the Astronomy Tower, and they drew a collective sigh of relief. They were all tired from the costant casting and the effort required to keep the crate stable, especially Hermione, but thankfully Dracaena did not take the occasion to sling insults at her. Once atop the Tower, there were a mere five minutes left on the clock, and they all collapsed to the ground after clearing the center of the floor and settling the dragon box down. None of them spoke, too tired from the trip, and they waited in silence until finally Charlie's associates arrived.
+Midnight drew closer as they alternated charm duty between them, but they eventually reached the last, winding staircase that led to the Astronomy Tower, and they drew a collective sigh of relief. They were all tired from the constant casting and the effort required to keep the crate stable, especially Hermione, but thankfully Dracaena did not take the occasion to sling insults at her. Once atop the Tower, there were a mere five minutes left on the clock, and they all collapsed to the ground after clearing the centre of the floor and settling the dragon box down. None of them spoke, too tired from the trip, and they waited in silence until finally Charlie's associates arrived.
 
-"Hello," greeted them a tall, dark haired wizard with a thick accent, "I'm Cosmin. We're ready to take the Ridgeback."
+"Hello," a tall, dark-haired wizard with a thick accent greeted them. "I'm Cosmin. We're ready to take the Ridgeback."
 
 Cosmin and his friends had prepared a harness that would allow the four of them to secure the box carrying the dragon under their four brooms. Norbert, however, seemed to have sensed the presence of strangers, and started thrashing even harder inside his wooden prison, much to the three children's uneasiness. Cosmin simply laughed though, took out his wand and with a simple movement caused the straps to spring to life and bind the container, which finally stopped tossing and turning. It was still wobbling a bit, but the enchanted ropes held fast and only a faint rumbling could be heard. The foreigners then jumped back on their brooms, ready to depart, but before they could take off Dracaena stepped up to Cosmin.
 
@@ -251,15 +251,15 @@ Cosmin and his friends had prepared a harness that would allow the four of them 
 
 "Norbert. He likes my songs."
 
-The bearded wizard broke into an apologetic smile and shook his head, looking down at her. Harry could see Dracaena's small hands clench, trembling. She brought her left hand to the instrument-shaped hairpin in her hair and took it off. She held it out, and it quickly grew to a full size lyre, which she held close to her chest, and after a few tentative plucks she started playing. It was the same melody she already sung to Norbert earlier to help him settle down, and this time the music made it even more haunting, but the dragon seemed to like it, judging from how his container suddenly went very quiet.
+The bearded wizard broke into an apologetic smile and shook his head, looking down at her. Harry could see Dracaena's small hands clench, trembling. She brought her left hand to the instrument-shaped hairpin in her hair and took it off. She held it out, and it quickly grew to a full size lyre, which she held close to her chest, and after a few tentative plucks she started playing. It was the same melody she had sung to Norbert earlier to help him settle down, and this time the music made it even more haunting, but the dragon seemed to like it, judging from how his container suddenly went very quiet.
 
 "He's a very lucky dragon," declared Cosmin with a nod at Dracaena, and gave the signal for takeoff.
 
-Then Malfoy closed her eyes and started singing. Harry and Hermione couldn't make out the foreign words, but they didn't need to; they understood perfectly well it was a goodbye. Dracaena's voice kept going up and up as Norbert and his new handlers went further and further toward the horizon. Dracaena was still singing well after the group disappeared in the distance, with only Harry and Hermione as her spectators.
+Then Malfoy closed her eyes and started singing. Harry and Hermione couldn't make out the foreign words, but they didn't need to; they understood perfectly well it was a goodbye. Dracaena's voice kept going up and up as Norbert and his new handlers went further and further towards the horizon. Dracaena was still singing well after the group disappeared in the distance, with only Harry and Hermione as her spectators.
 
-"We should go, Harry. Leave her to her own business," whispered Hermione tugging at Harry's sleeve, but he stood firm, listening to the girl's farewell. "If someone hears her we're done for."
+"We should go, Harry. Leave her to her own business," whispered Hermione, tugging at Harry's sleeve, but he stood firm, listening to the girl's farewell. "If someone hears her we're done for."
 
-Then, much to Hermione's displeasure, he walked up to Dracaena and sat down cross legged in front of her. Malfoy opened her eyes and they went wide as she realized she now had Harry's complete attention. Her voice faltered for a second, but Harry could see that her fingers bore no signs of hesitation as they kept plucking on, working the lyre. Harry did not comment, and simply listened. He had a feeling he had to. A few more minutes passed, with Hermione looking around nervously, and finally Malfoy stopped playing, and let the hand holding the lyre slowly fall.
+Then, much to Hermione's displeasure, he walked up to Dracaena and sat down cross-legged in front of her. Malfoy opened her eyes and they went wide as she realised she now had Harry's complete attention. Her voice faltered for a second, but Harry could see that her fingers bore no signs of hesitation as they kept plucking on, working the lyre. Harry did not comment, and simply listened. He had a feeling he had to. A few more minutes passed, with Hermione looking around nervously, and finally Malfoy stopped playing, and let the hand holding the lyre slowly fall.
 
 "Thank you. For staying," she finally whispered, looking down at her audience of one.
 
@@ -267,24 +267,24 @@ Harry slowly stood up while she touched the tip of one of the lyre's crossbars t
 
 "You play very well," he said, smiling.
 
-"It's only natural," she scoffed, "I've been practicing for years."
+"It's only natural," she scoffed, "I've been practising for years."
 
-Harry could swear her eyes were a bit watery, but he couldn't be sure in the dark. He leaned toward her to have a better look, but the sound of the Tower's trapdoor opening made him freeze. Three pair of eyes snapped towards it, only to see the familiar figure of Argus Filch come into view, holding a lantern.
+Harry could swear her eyes were a bit watery, but he couldn't be sure in the dark. He leaned towards her to have a better look, but the sound of the Tower's trapdoor opening made him freeze. Three pairs of eyes snapped towards it, only to see the familiar figure of Argus Filch come into view, holding a lantern.
 
 "You were right, my dear. Three students out of bed at night, having a grand old concert," he gloated.
 
-Harry looked down at caretaker's feet and found Mrs Norris staring back at him with her yellow eyes. Hermione turned to Malfoy with fury.
+Harry looked down at the caretaker's feet and found Mrs Norris staring back at him with her yellow eyes. Hermione turned to Malfoy with fury.
 
 "You! You did it on purpose!" she screamed, pointing her finger at the Slytherin.
 
 Harry felt his heart sink. Of course it was all a trick, how could he ever think otherwise? Dracaena however recoiled, taken aback.
 
-"W-what?! No! I just wanted... to..." she stammered, then she turned toward Harry, "Potter, I did not mean for this to happen, you have to-"
+"W-what?! No! I just wanted... to..." she stammered, then she turned towards Harry. "Potter, I did not mean for this to happen, you have to—"
 
 But the words died in her mouth, as she saw Harry's tired and hurt stare.
 
-"Silence! You three brats are in a world of hurt now! Let's get you to McGonagall, get you your just punishment," shouted Filch, and waved them to follow him, before muttering, "knew it was a good idea, keeping those chains oiled all this time..."
+"Silence! You three brats are in a world of hurt now! Let's get you to McGonagall, get you your just punishment," shouted Filch, and waved them to follow him, before muttering, "Knew it was a good idea, keeping those chains oiled all this time..."
 
 They followed the caretaker walking in silence, and Harry never once looked at Malfoy. He was too angry at her, and at himself, for thinking she didn't have any nefarious motive. She must have been scheming since she knew of Hagrid's egg. And it must have been thanks to Norbert's viciousness that Ron was not up there with them, due to the injury the dragon gave him. Otherwise she would have nabbed three Gryffindors instead of two.
 
-He didn't even realize he'd left the Cloak at the Tower.
+He didn't even realise he'd left the Cloak at the Tower.
