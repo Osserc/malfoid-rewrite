@@ -69,11 +69,11 @@ Malfoy's eyes narrowed at the name, and she descended towards them.
 
 Hermione forgot for an instant who she was talking to, and started rattling off everything she had learned while reading about the French wizard-artists.
 
-"The Dessendres are an ancient line of wizards from France. Their ancestral magic made them able to craft entire worlds out of paint and populate it with beings that could act on their own, just like normal human beings. They produced countless Painted Worlds that unfortunately were lost when a fire ravaged their manor. Hogwarts has the only known Dessendre work left. The entire family perished in the accident, and so their magic was lost. Which is a real pity, I would have loved to talk with them, they sound so interesting..."
+"The Dessendres are an ancient line of wizards from France. Their ancestral magic made them able to craft entire worlds out of paint and populate it with beings that could act on their own, just like normal human beings. They produced countless Painted Worlds that unfortunately were lost when a fire ravaged their manor. Hogwarts has the only known Dessendre work left. The entire family perished in the accident, and so their magic was lost. Which is a real pity, I would have loved to talk with them, they sound so fascinating..."
 
 It was the wrong thing to say. Malfoy clutched her robes with barely contained fury, and was visibly struggling to avoid screaming at Hermione. After a few instants she seemed to calm down, enough to turn towards Harry and address him with her usual mocking tone, her mouth curved in an evil smile.
 
-"'Interesting', she says. See Potter, this is why I told you to choose your friends more carefully. These *Mudbloods* have no respect for our traditions and our accomplishments, for them they are nothing but curios, to be poked and prodded for their entertainment, and then forgotten."
+"'Fascinating', she says. See Potter, this is why I told you to choose your friends more carefully. These *Mudbloods* have no respect for our traditions and our accomplishments, for them they are nothing but curios, to be poked and prodded for their entertainment, and then forgotten."
 
 Hermione went still at the word Mudblood, and Harry felt her nails dig into his flesh. He gave her a quick, worried look before turning his attention back to Dracaena, annoyed at her usual arrogance.
 

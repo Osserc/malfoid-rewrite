@@ -682,6 +682,7 @@ Everything the handover is required to do is now on the page:
 - **Charlie's burns come from a Horntail.** That is the First Task's dragon, planted by name in B1 inside a worried aside (Q-077). It costs nothing. Never point at it.
 - **The Dudley beat.** Harry reaches for the only reference he has for being hurt, and drops it for two reasons that are exactly right: she is doing it on someone else's behalf, and **she is the one who is hurt.** **It is the most accurate thing he thinks about her all year**, and by the tower he has lost it. Never point at it.
 - ***Of course you'd rush to defend him, Granger.*** Ron at breakfast (*the girlfriend's side*) and Dracaena in the hut: **two readings of Harry and Hermione in one chapter, one of them jealous.** DIV-118 running from both sides. Never point at it.
+- ***Something else 'fascinating', I bet*** calls back to the Dessendre corridor, where *fascinating* is now Hermione's word (DIV-074). The same charge both times: a living thing treated as a curio. Never point at it.
 - **Hermione offers the way out to the girl who has just gone for her**, conciliatory and to her face. **That is why Dracaena's face has so much to do before she can accept it:** the rescue comes from the worst possible person. Keep *a lot of emotions*, and never name them.
 
 ---

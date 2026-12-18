@@ -23,7 +23,7 @@ Chapter-length, not scene-length. The aftermath of the slur is a separate scene 
 2. **Ron opts out.** He is playing chess and isn't interested. His absence matters later, because he is the one who knows what Mudblood means. **It is also the only establishing the chess club gets** (DIV-121) — the indifference is the point and must not become a rendezvous.
 3. **The dead end.** An hour of asking portraits gets nothing. They are oblivious or they refuse, and the refusal isn't explained yet.
 4. **She finds them.** Dracaena, on a staircase, takes the linked arms for a date and is wrong about it. She hears the name Dessendre and her manner changes.
-5. **The slur.** Hermione recites the thin public version and calls them interesting. DIV-074. Hermione goes still, Harry feels her nails and doesn't understand what he's looking at.
+5. **The slur.** Hermione recites the thin public version and calls them *fascinating*. DIV-074. Hermione goes still, Harry feels her nails and doesn't understand what he's looking at.
 6. **Sir Nicholas.** Dracaena explains that the portraits despise painted life because it reminds them what they are, then charms the Gryffindor ghost — a curtsy, a tailored compliment, the Baron held in reserve — and has the location in a minute. *Magic is not the only weapon in the arsenal of a witch.*
 7. **The corridor.** Fifth floor, on the way to the prefects' bathroom. The landscape, the sleeping creatures, the half-built castle in the sky, the clay man grinding boulders in his chest.
 8. **The true story.** Verso's death; Aline painting her family back and moving in; Renoir going in after her; Alicia following her father in and never getting out; the wasting; the fire. Harry asks whether Painted Verso was really him, and gets *yes and no*.

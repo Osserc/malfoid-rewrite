@@ -113,7 +113,7 @@ The three Gryffindors exchanged a look. "Majestic" was not the word they had in 
 
 "Norbert..." Harry heard Malfoy whisper, "it's a strong, noble name..."
 
-"Hagrid, how quickly does a Norwegian Ridgeback grow?", asked Hermione with plenty of worry in her voice.
+"Hagrid, how quickly does a Norwegian Ridgeback grow?" asked Hermione with plenty of worry in her voice.
 
 "It will be as big as Hagrid's dog in about a month, I'd wager," piped up Dracaena, looking at Hermione, before once more resting her glittering eyes on the beast. "By then they can also spit flame already."
 
