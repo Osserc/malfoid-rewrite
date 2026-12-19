@@ -11,16 +11,67 @@ Harry is distracted by what Malfoy told him after the match
 "That match was dreadful, they were flying like drunk pixies, no wonder you wiped the floor with them."
 "I suppose that was adequate flying. I'll show you real broomriding next year. With an actual broom, not those school *twigs*"
 
-Hagrid's book
-That's dragon breeding for fun and profit
-You're taking the pss, that's not a real title
-Of course it is, I know all the books about dragons in the library
-He insists they go to madam pince to check, she asks for that book and Pince tells her it's out
-They ask who took it abut Pince wants to know why
-Harry invents a bet between him and Ron about which breed of dragon was more widespread in Britain in the time when the book was written, and they want to try asking the borrower if they can settle the bet, they don't want to wait
-Pince agrees and gives them the list, they see Hagrid's name last, and Dracaena's a couple of times earlier
-You weren't kidding. Why did you borrow it though? Twice even
-Does she explain?
+<Missing>
+
+"I'm going to look for what Hagrid was after," Harry said as he suddenly stood up, followed eagerly by Ron, who was waiting for nothing but an excuse to stop studying.
+
+Hermione scoffed, making sure they knew she disapproved, but they rapidly disappeared among the shelves of the library, making their ways to the place they first spotted Hagrid. As soon as they turned the corner they were greeted by the figure of none other than Dracaena Malfoy, holding up a book and reading it intently. The title read *From Egg to Inferno*.
+
+"Since when do you read dragon books?" asked Harry, curious.
+
+Dracaena startled and let out a squeak that made Ron bend over laughing, while Harry managed to limit himself to a grin. Neither of them imagined Malfoy of all people would be capable of a similar sound. The girl shot them an angry look as her cheeks went read, but regained enough of her composure to come up with a more or less dignified response.
+
+"I must have missed the part where I am required to answer to you about what I do in my own time, Potter," she said, scornfully.
+
+The boy shrugged, and started perusing the shelves with Ron, while Malfoy watched them like a hawk. As they surveyed the titles, they realized they were all about dragons.
+
+"Harry, this is the dragon section. What was Hagrid doing here?"
+
+"He must have come to borrow a book, I guess. I wonder which one he took. I can see an empty spot but there's no card..."
+
+"That's *Dragon Breeding for Fun and Profit*," quipped Dracaena from beind her own book.
+
+"You're taking the piss," said Harry turning around to face her, "that's not a real title."
+
+"How vulgar, Potter. Weasley must be rubbing off on you, ugh," complained the girl with a grimace. "And of course it's real, I know all the books about dragons in this library."
+
+Harry crossed his arm while Ron glared at Malfoy, miffed by her insinuation.
+
+"I am not asking Madam Pince what happened to *Dragon Breeding for Fun and Profit*, just so you can watch me make a fool of myself."
+
+"I am *not* a liar! Come on, let's go, I'll prove it!" she snarled, grabbing his arm and dragging him toward the librarian's desk.
+
+Hermione looked up from her own tome as the three of them walked past her and mouthed a *told you so* to Harry as she watched Malfoy manhandle him.
+
+"Good afternoon, Madam Pince. Potter here was wondering who happened to have borrowed our copy of *Dragon Breeding for Fun and Profit*, but he's too much of a *child* to ask himself."
+
+The librarian eyed them suspiciously before asking "and why would you want to know, boy?"
+
+"Well it's obviously because he wants to- ow!", started Ron, before Harry stomped on his foot.
+
+"Ron and I made a bet about which dragon won that one clandestine contest for best domestic dragon around 1948, and we wondered if you could tell us who took the book out," he said, "so we could go ask him. We didn't want to wait until the book came back to confirm that it was Ancalagon, I want my galleon."
+
+Ron stared agape at his friend's brazen lie, before breaking into a huge grin, while Malfoy was looking at Harry with sparkling eyes.
+
+"Keep dreaming Harry, everyone knows it's Kharzin the Red. That galleon is as good as mine."
+
+Pince, clearly not amused by their antics waved them off with one hand, before standing up with a sigh and rifling through her drawers and producing a sheet of paper, which she handed to Harry. Ron and Malfoy peeked at it from above his shoulders, and Dracaena chortled triumphantly, pointing at the last name at the bottom of the list. *Rubeus Hagrid*. Another name caught Harry's eyes however. *Dracaena Malfoy* appeared twice in the same list.
+
+"Told you I was right!" she whispered, jabbing his side with a finger.
+
+"Thank you Madam Pince, we'll go see him right away," he thanked the librarian with a smile, handing her back the sheet.
+
+Once out of earshot of the librarian, Dracaena broke the silence.
+
+"I must confess that I did not expect such readiness of wit from you, Potter. You might have made a good Slytherin, after all," she stated, and gave him one last prod before walking away.
+
+"Thanks, I guess," he mumbled.
+
+"What do you think Hagrid needed that book for? He can't have gotten a real egg, can he?" asked Ron with a whisper.
+
+"It wouldn't surprise, Hagrid had always wanted a dragon. He told me when we went to Diagon Alley together."
+
+He did not notice Malfoy going stiff, as he mentioned the dragon.
 
 __________________________________
 
