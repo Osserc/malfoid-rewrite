@@ -11,6 +11,17 @@ Harry is distracted by what Malfoy told him after the match
 "That match was dreadful, they were flying like drunk pixies, no wonder you wiped the floor with them."
 "I suppose that was adequate flying. I'll show you real broomriding next year. With an actual broom, not those school *twigs*"
 
+Hagrid's book
+That's dragon breeding for fun and profit
+You're taking the pss, that's not a real title
+Of course it is, I know all the books about dragons in the library
+He insists they go to madam pince to check, she asks for that book and Pince tells her it's out
+They ask who took it abut Pince wants to know why
+Harry invents a bet between him and Ron about which breed of dragon was more widespread in Britain in the time when the book was written, and they want to try asking the borrower if they can settle the bet, they don't want to wait
+Pince agrees and gives them the list, they see Hagrid's name last, and Dracaena's a couple of times earlier
+You weren't kidding. Why did you borrow it though? Twice even
+Does she explain?
+
 __________________________________
 
 A few days later, at breakfast, Harry's attention was focused entirely on Dracaena Malfoy. She had received post from a brown, shaggy owl that Harry was sure belonged to the school, which was unusual. He knew she had an eagle owl, so who could have possibly written to her? He watched the girl tear open the envelope and reveal a dark green sheet of parchment, which Dracaena clutched to her chest in excitement before getting up and running out of the Great Hall in a hurry, a big smile on her face. No one at her table bothered to chase after her: Crabbe and Goyle were too busy stuffing their faces, and Parkinson only followed her friend's departure with a bewildered expression. Harry was so astonished by the scene that he did not notice his own Hedwig swoop down from the high windows, not until she started pecking his ears impatiently, annoyed at being ignored. Ron and Hermione sniggered in the background, clearly amused by the spectacle.
@@ -200,6 +211,46 @@ Harry examined his options, but it was clear that Malfoy had all the cards, and 
 __________________________________
 
 Dracaena Malfoy was in an excellent mood, despite the fact that she was sitting in a servant's hut, plucking away at her lyre. In any other circumstance, she'd have sneered and complained constantly, but she was having too much fun singing a lullaby to the now rather large dragon sitting obediently on a savaged pillow. Norbert had taken to her surprisingly well, to the point that he even let her pet him, much to Hagrid's alarm, who had not forgotten what had happened to Ron Weasley. Yet, in a short amount of time, Dracaena had even managed to get Norbert to gently snatch a small chunk of meat from her hand without so much as grazing her. Meanwhile, everyone but her had to contend with the dragon's very foul — and rapidly worsening — temper every time they tried to feed him something, or to keep him away from anything particularly flammable.
+
+After a few more strums of her lyre the song came to a close, and Norbert puffed a small cloud of smoke, content, before curling up and laying on his pillow. Dracaena put away her lyre with a giggle, and wrapped her arms around the dragon, dragging the cushions along the table and bringing it close to her chest. Norbert grumbled but did not get up, and even allowed the girl to lay her head on his side, careful not to touch the spines growing out of his back.
+
+"You a very well mannered gentleman, aren't you Norbert?" she sighed dreamily, "not at all like that foul Cerberus all the way in the castle."
+
+"Heh, Fluffy's a sweetheart compared to Norbert. Just play him a tune and he melts into a puddle and falls asleep. I reckon your tune would have had him snoring right away."
+
+Dracaena raised her head and snapped towards the huge gamekeeper, eliciting a grumble of protest from Norbert, who had come to rest his head on Dracaena's wrists.
+
+"Fluffy?! That dog's yours?!"
+
+"Sure is! Dumbledore asked me personally to give him something to help protect the-" Hagrid caught himself midsentence, and blanched. "Oh. I shouldn't have said that."
+
+"Good heavens, my father was right, this school really is going to the dogs thanks to Dumbledore..."
+
+At the slight toward the headmaster Hagrid's paleness gave way to a much redder tone, and he was about to say something but he was interrupted by the sound of someone knocking at his door. He scrambled to look for something to cover Norbert with, but the voice coming from beyond the door spared him the trouble.
+
+"Hagrid! It's me, Hermione!"
+
+Dracaena looked at him with suspicion as he threw his cloak back on his own chair and he went to open the door to let the Gryffindor in, and she groaned at the sight of a puffy mane of hair, while Norbert perked up, sniffing the air.
+
+"It's all right Norbert, there are no weasels here, you can go back to sleep. It's just *Granger*," she cooed at the dragon before addressing the new arrival, "speaking of, why isn't Potter here? It's his turn, not yours."
+
+Granger eyed her with barely concealed hatred in her eyes, but gave Hagrid a big smile as she accepted a cup of tea from the giant. The girl sat down opposite Dracaena, giving Norbert a look of distrust mixed with fear, as the dragon kept staring at her with its jaws slightly agape, as if savoring the bite. Dracaena noticed the dragon getting antsy and hummed a few lines from one of her songs to him, and he settled back down with a satisfied growl.
+
+"I know, and that's precisely why I'm here," she said matter of factly, before turning toward Hagrid, "Charlie answered back. His friends are coming to get Norbert on Saturday, top of the Astronomy Tower. I'm here to tell you the plan."
+
+Saturday? Dracaena looked down at the creature in her arms, and tigthened her embrace. Was their time together really coming to an end that soon? It has barely been two weeks since they witnessed the hatching, and now they already had to say goodbye.
+
+"Why wasn't I informed?" she spat out, "Why even bother having the whole mail exchange if I am not told anything?"
+
+"We have it because you enjoy tormenting Harry, and it's also why I'm here instead of him. I'm not wasting any time with owls, this is what we're doing and it's final," declared Granger, taking out a large piece of parchment from her robes and spreading it neatly over the table.
+
+Then, without giving Dracaena any more room to complain, Granger started going over the plan in meticulous details, while Hagrid nodded along and raised a few questions of his own. Once she had finished her lecture, Dracaena had to admit that she had been rather thorough, and bedgrudgingly murmured her assent to the plan, but not without one final stab at the Muggleborn witch.
+
+"I suppose that Muggle brain is useful for something other than memorizing lines, then. But I still expect Potter's letters until Saturday."
+
+Granger slammed her fists on the table, startling both Norbert and Dracaena.
+
+"Don't make me regret this, Malfoy," she said in a low, threatening voice, before gathering her papers and saying goodbye to Hagrid, leaving Dracaena in the company of a dragon and a giant.
 
 __________________________________
 
