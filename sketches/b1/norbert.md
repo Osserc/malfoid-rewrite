@@ -15,51 +15,51 @@ Harry is distracted by what Malfoy told him after the match
 
 "I'm going to look for what Hagrid was after," Harry said as he suddenly stood up, followed eagerly by Ron, who was waiting for nothing but an excuse to stop studying.
 
-Hermione scoffed, making sure they knew she disapproved, but they rapidly disappeared among the shelves of the library, making their ways to the place they first spotted Hagrid. As soon as they turned the corner they were greeted by the figure of none other than Dracaena Malfoy, holding up a book and reading it intently. The title read *From Egg to Inferno*.
+Hermione scoffed, making sure they knew she disapproved, but they rapidly disappeared among the shelves of the library, making their way to the place they first spotted Hagrid. As soon as they turned the corner they were greeted by the figure of none other than Dracaena Malfoy, holding up a book and reading it intently. The title read *From Egg to Inferno*.
 
 "Since when do you read dragon books?" asked Harry, curious.
 
-Dracaena startled and let out a squeak that made Ron bend over laughing, while Harry managed to limit himself to a grin. Neither of them imagined Malfoy of all people would be capable of a similar sound. The girl shot them an angry look as her cheeks went read, but regained enough of her composure to come up with a more or less dignified response.
+Dracaena startled and let out a squeak that made Ron bend over laughing, while Harry managed to limit himself to a grin. Neither of them imagined Malfoy of all people would be capable of a similar sound. The girl shot them an angry look as her cheeks went red, but regained enough of her composure to come up with a more or less dignified response.
 
 "I must have missed the part where I am required to answer to you about what I do in my own time, Potter," she said, scornfully.
 
-The boy shrugged, and started perusing the shelves with Ron, while Malfoy watched them like a hawk. As they surveyed the titles, they realized they were all about dragons.
+The boy shrugged, and started perusing the shelves with Ron, while Malfoy watched them like a hawk. As they surveyed the titles, they realised they were all about dragons.
 
 "Harry, this is the dragon section. What was Hagrid doing here?"
 
 "He must have come to borrow a book, I guess. I wonder which one he took. I can see an empty spot but there's no card..."
 
-"That's *Dragon Breeding for Fun and Profit*," quipped Dracaena from beind her own book.
+"That's *Dragon Breeding for Pleasure and Profit*," quipped Dracaena from behind her own book.
 
-"You're taking the piss," said Harry turning around to face her, "that's not a real title."
+"You're taking the piss," said Harry, turning around to face her, "that's not a real title."
 
 "How vulgar, Potter. Weasley must be rubbing off on you, ugh," complained the girl with a grimace. "And of course it's real, I know all the books about dragons in this library."
 
-Harry crossed his arm while Ron glared at Malfoy, miffed by her insinuation.
+Harry crossed his arms while Ron glared at Malfoy, miffed by her insinuation.
 
-"I am not asking Madam Pince what happened to *Dragon Breeding for Fun and Profit*, just so you can watch me make a fool of myself."
+"I am not asking Madam Pince what happened to *Dragon Breeding for Pleasure and Profit*, just so you can watch me make a fool of myself."
 
-"I am *not* a liar! Come on, let's go, I'll prove it!" she snarled, grabbing his arm and dragging him toward the librarian's desk.
+"I am *not* a liar! Come on, let's go, I'll prove it!" she snarled, grabbing his arm and dragging him towards the librarian's desk.
 
 Hermione looked up from her own tome as the three of them walked past her and mouthed a *told you so* to Harry as she watched Malfoy manhandle him.
 
-"Good afternoon, Madam Pince. Potter here was wondering who happened to have borrowed our copy of *Dragon Breeding for Fun and Profit*, but he's too much of a *child* to ask himself."
+"Good afternoon, Madam Pince. Potter here was wondering who happened to have borrowed our copy of *Dragon Breeding for Pleasure and Profit*, but he's too much of a *child* to ask himself."
 
-The librarian eyed them suspiciously before asking "and why would you want to know, boy?"
+The librarian eyed them suspiciously before asking, "And why would you want to know, boy?"
 
-"Well it's obviously because he wants to- ow!", started Ron, before Harry stomped on his foot.
+"Well, it's obviously because he wants to—ow!" started Ron, before Harry stomped on his foot.
 
-"Ron and I made a bet about which dragon won that one clandestine contest for best domestic dragon around 1948, and we wondered if you could tell us who took the book out," he said, "so we could go ask him. We didn't want to wait until the book came back to confirm that it was Ancalagon, I want my galleon."
+"Ron and I made a bet about which dragon won that one clandestine contest for best domestic dragon around 1948, and we wondered if you could tell us who took the book out," he said, "so we could go ask him. We didn't want to wait until the book came back to confirm that it was Ancalagon. I want my galleon."
 
-Ron stared agape at his friend's brazen lie, before breaking into a huge grin, while Malfoy was looking at Harry with sparkling eyes.
+Malfoy was looking at Harry with sparkling eyes, while Ron stared agape at his friend's brazen lie, before breaking into a huge grin.
 
-"Keep dreaming Harry, everyone knows it's Kharzin the Red. That galleon is as good as mine."
+"Keep dreaming, Harry, everyone knows it's Kharzin the Red. That galleon is as good as mine."
 
-Pince, clearly not amused by their antics waved them off with one hand, before standing up with a sigh and rifling through her drawers and producing a sheet of paper, which she handed to Harry. Ron and Malfoy peeked at it from above his shoulders, and Dracaena chortled triumphantly, pointing at the last name at the bottom of the list. *Rubeus Hagrid*. Another name caught Harry's eyes however. *Dracaena Malfoy* appeared twice in the same list.
+Pince, clearly not amused by their antics, waved them off with one hand, before standing up with a sigh and rifling through her drawers and producing a sheet of paper, which she handed to Harry. Ron and Malfoy peeked at it over his shoulders, and Dracaena chortled triumphantly, pointing at the last name at the bottom of the list. *Rubeus Hagrid*. Another name caught Harry's eye, however. *Dracaena Malfoy* appeared twice in the same list.
 
 "Told you I was right!" she whispered, jabbing his side with a finger.
 
-"Thank you Madam Pince, we'll go see him right away," he thanked the librarian with a smile, handing her back the sheet.
+"Thank you, Madam Pince, we'll go see him right away," he thanked the librarian with a smile, handing her back the sheet.
 
 Once out of earshot of the librarian, Dracaena broke the silence.
 
@@ -69,7 +69,7 @@ Once out of earshot of the librarian, Dracaena broke the silence.
 
 "What do you think Hagrid needed that book for? He can't have gotten a real egg, can he?" asked Ron with a whisper.
 
-"It wouldn't surprise, Hagrid had always wanted a dragon. He told me when we went to Diagon Alley together."
+"It wouldn't surprise me. Hagrid had always wanted a dragon. He told me when we went to Diagon Alley together."
 
 He did not notice Malfoy going stiff, as he mentioned the dragon.
 
@@ -147,7 +147,7 @@ He looked at her, and could not suppress a smile at the memory of the girl sprin
 
 "Hop on here, Potter, there's plenty of room. And maybe you'll learn something too, for a change."
 
-Not wanting to ruin a rare occasion where Dracaena did not try to get under his skin, he made his way to the big chair and sat down, which earned him looks of disapproval from Ron and Hermione. Dracaena however inched closer, and casually grabbed his arm with one hand, and then started pointing excitedly at the egg with her free one. Could she really be turning over a new leaf? His mind went back to the library, where she had half-complimented his flying, which was strange of her. But he did like it.
+Not wanting to ruin a rare occasion where Dracaena did not try to get under his skin, he made his way to the big chair and sat down, which earned him looks of disapproval from Ron and Hermione. Dracaena however inched closer, and casually grabbed his arm with one hand, and then started pointing excitedly at the egg with her free one. Could she really be turning over a new leaf? His mind went back to the library, where she had half-complimented his quick thinking, which was strange of her. But he did like it.
 
 "See these ridges here? This is how you tell a Ridgeback from a Hebridean. The colour is very similar, but those are a giveaway. And then—"
 
@@ -221,7 +221,7 @@ Harry breathed a sigh of relief. Now it was only a matter of persuading Hagrid t
 
 But before the giant had time to speak, Norbert sneezed a few sparks out of his snout, before starting to explore the table, emboldened. The dragon's sudden interest in the rest of the hut immediately set off Ron, who started gesticulating wildly, pointing at the creature.
 
-"Look! If he can already produce sparks it's only a matter of time before he accidentally sets something on- OW!"
+"Look! If he can already produce sparks it's only a matter of time before he accidentally sets something on—OW!"
 
 With an extremely sharp movement, Norbert snatched one of Ron's fingers which strayed too close to him, and gave it a nasty bite. The boy retracted his hand with a hiss, holding his finger tight. Hagrid rushed to him with a "Ron!", and went pale as soon as he saw the deep gash that Norbert's fangs left. He wasted no time going through his cupboard to fetch what appeared to be a bottle of brandy.
 
@@ -263,9 +263,9 @@ __________________________________
 
 Dracaena Malfoy was in an excellent mood, despite the fact that she was sitting in a servant's hut, plucking away at her lyre. In any other circumstance, she'd have sneered and complained constantly, but she was having too much fun singing a lullaby to the now rather large dragon sitting obediently on a savaged pillow. Norbert had taken to her surprisingly well, to the point that he even let her pet him, much to Hagrid's alarm, who had not forgotten what had happened to Ron Weasley. Yet, in a short amount of time, Dracaena had even managed to get Norbert to gently snatch a small chunk of meat from her hand without so much as grazing her. Meanwhile, everyone but her had to contend with the dragon's very foul — and rapidly worsening — temper every time they tried to feed him something, or to keep him away from anything particularly flammable.
 
-After a few more strums of her lyre the song came to a close, and Norbert puffed a small cloud of smoke, content, before curling up and laying on his pillow. Dracaena put away her lyre with a giggle, and wrapped her arms around the dragon, dragging the cushions along the table and bringing it close to her chest. Norbert grumbled but did not get up, and even allowed the girl to lay her head on his side, careful not to touch the spines growing out of his back.
+After a few more strums of her lyre the song came to a close, and Norbert puffed a small cloud of smoke, content, before curling up and lying down on his pillow. Dracaena put away her lyre with a giggle, and wrapped her arms around the dragon, dragging the cushion along the table and bringing it close to her chest. Norbert grumbled but did not get up, and even allowed the girl to lay her head on his side, careful not to touch the spines growing out of his back.
 
-"You a very well mannered gentleman, aren't you Norbert?" she sighed dreamily, "not at all like that foul Cerberus all the way in the castle."
+"You're a very well-mannered gentleman, aren't you, Norbert?" she sighed dreamily, "not at all like that foul Cerberus all the way in the castle."
 
 "Heh, Fluffy's a sweetheart compared to Norbert. Just play him a tune and he melts into a puddle and falls asleep. I reckon your tune would have had him snoring right away."
 
@@ -273,31 +273,31 @@ Dracaena raised her head and snapped towards the huge gamekeeper, eliciting a gr
 
 "Fluffy?! That dog's yours?!"
 
-"Sure is! Dumbledore asked me personally to give him something to help protect the-" Hagrid caught himself midsentence, and blanched. "Oh. I shouldn't have said that."
+"Sure is! Dumbledore asked me personally to give him something to help protect the—" Hagrid caught himself mid-sentence, and blanched. "Oh. I shouldn't have said that."
 
 "Good heavens, my father was right, this school really is going to the dogs thanks to Dumbledore..."
 
-At the slight toward the headmaster Hagrid's paleness gave way to a much redder tone, and he was about to say something but he was interrupted by the sound of someone knocking at his door. He scrambled to look for something to cover Norbert with, but the voice coming from beyond the door spared him the trouble.
+At the slight towards the headmaster Hagrid's paleness gave way to a much redder tone, and he was about to say something but he was interrupted by the sound of someone knocking at his door. He scrambled to look for something to cover Norbert with, but the voice coming from beyond the door spared him the trouble.
 
 "Hagrid! It's me, Hermione!"
 
-Dracaena looked at him with suspicion as he threw his cloak back on his own chair and he went to open the door to let the Gryffindor in, and she groaned at the sight of a puffy mane of hair, while Norbert perked up, sniffing the air.
+Dracaena looked at him with suspicion as he threw his cloak back on his own chair and went to open the door to let the Gryffindor in, and she groaned at the sight of a puffy mane of hair, while Norbert perked up, sniffing the air.
 
-"It's all right Norbert, there are no weasels here, you can go back to sleep. It's just *Granger*," she cooed at the dragon before addressing the new arrival, "speaking of, why isn't Potter here? It's his turn, not yours."
+"It's all right, Norbert, there are no weasels here, you can go back to sleep. It's just *Granger*," she cooed at the dragon before addressing the new arrival, "speaking of, why isn't Potter here? It's his turn, not yours."
 
-Granger eyed her with barely concealed hatred in her eyes, but gave Hagrid a big smile as she accepted a cup of tea from the giant. The girl sat down opposite Dracaena, giving Norbert a look of distrust mixed with fear, as the dragon kept staring at her with its jaws slightly agape, as if savoring the bite. Dracaena noticed the dragon getting antsy and hummed a few lines from one of her songs to him, and he settled back down with a satisfied growl.
+Granger eyed her with barely concealed hatred in her eyes, but gave Hagrid a big smile as she accepted a cup of tea from the giant. The girl sat down opposite Dracaena, giving Norbert a look of distrust mixed with fear, as the dragon kept staring at her with its jaws slightly agape, as if savouring the bite. Dracaena noticed the dragon getting antsy and hummed a few lines from one of her songs to him, and he settled back down with a satisfied growl.
 
-"I know, and that's precisely why I'm here," she said matter of factly, before turning toward Hagrid, "Charlie answered back. His friends are coming to get Norbert on Saturday, top of the Astronomy Tower. I'm here to tell you the plan."
+"I know, and that's precisely why I'm here," she said matter-of-factly, before turning towards Hagrid, "Charlie's written back. His friends are coming to get Norbert on Saturday, top of the Astronomy Tower. I'm here to tell you the plan."
 
-Saturday? Dracaena looked down at the creature in her arms, and tigthened her embrace. Was their time together really coming to an end that soon? It has barely been two weeks since they witnessed the hatching, and now they already had to say goodbye.
+Saturday? Dracaena looked down at the creature in her arms, and tightened her embrace. Was their time together really coming to an end that soon? It had barely been two weeks since they witnessed the hatching, and now they already had to say goodbye.
 
 "Why wasn't I informed?" she spat out, "Why even bother having the whole mail exchange if I am not told anything?"
 
 "We have it because you enjoy tormenting Harry, and it's also why I'm here instead of him. I'm not wasting any time with owls, this is what we're doing and it's final," declared Granger, taking out a large piece of parchment from her robes and spreading it neatly over the table.
 
-Then, without giving Dracaena any more room to complain, Granger started going over the plan in meticulous details, while Hagrid nodded along and raised a few questions of his own. Once she had finished her lecture, Dracaena had to admit that she had been rather thorough, and bedgrudgingly murmured her assent to the plan, but not without one final stab at the Muggleborn witch.
+Then, without giving Dracaena any more room to complain, Granger started going over the plan in meticulous detail, while Hagrid nodded along and raised a few questions of his own. Once she had finished her lecture, Dracaena had to admit that she had been rather thorough, and begrudgingly murmured her assent to the plan, but not without one final stab at the Muggle-born witch.
 
-"I suppose that Muggle brain is useful for something other than memorizing lines, then. But I still expect Potter's letters until Saturday."
+"I suppose that Muggle brain is useful for something other than memorising lines, then. But I still expect Potter's letters until Saturday."
 
 Granger slammed her fists on the table, startling both Norbert and Dracaena.
 
@@ -307,19 +307,19 @@ __________________________________
 
 Harry raised the letter in front of him, trying to better examine the absurdly compact penmanship on display under a better light.
 
-"How do you even read that stuff? I swear she does that on purpose", mused Ron from a nearby chair.
+"How do you even read that stuff? I swear she does that on purpose," mused Ron from a nearby chair.
 
-"It's not that bad once you get used it, honestly. It's just that sometimes I see something that takes me a while to figure out, like this, look," he said, leaning toward him to show him an excerpt.
+"It's not that bad once you get used to it, honestly. It's just that sometimes I see something that takes me a while to figure out, like this, look," he said, leaning towards him to show him an excerpt.
 
 "No thanks, mate, I don't care to become an expert in Malfoy's handwriting," Ron quickly shot him down, returning to his copy of *Magical Theory*.
 
-Harry shrugged, and went back to his deciphering work. The first time he received the promised letter from Malfoy he was sure it had been a joke. It was a whole page written in an extremely dense cursive, with each letter almost glued to the previous one, yet without any sign of overlap. It was as if someone took a normal line and simply compressed every character against the other. It also didn't help that it was heavily slanted leftward, with long strokes for the tall letters that looked like they wanted to stab someone. He nearly gave up reading multiple times, but the thought of Malfoy taunting him with his inability to get through "a simple piece of writing" drove him to continue, and eventually he got the hang of it. In a way, he even came to respect the level of craft that must have went into it.
+Harry shrugged, and went back to his deciphering work. The first time he had received the promised letter from Malfoy he was sure it had been a joke. It was a whole page written in an extremely dense cursive, with each letter almost glued to the previous one, yet without any sign of overlap. It was as if someone had taken a normal line and simply compressed every character against the other. It also didn't help that it was heavily slanted leftward, with long strokes for the tall letters that looked like they wanted to stab someone. He nearly gave up reading multiple times, but the thought of Malfoy taunting him with his inability to get through "a simple piece of writing" drove him to continue, and eventually he got the hang of it. In a way, he even came to respect the level of craft that must have gone into it.
 
 "Why do you even bother? Just write some random things back, I doubt she's reading them."
 
-"You'd be wrong, she seems awfully interested. Why, last time- ha-ha! I got it! Look, it means-" but his words were cut short by the angry stomping sound of a furious Hermione, who just got in via the portrait hole.
+"You'd be wrong, she seems awfully interested. Why, last time—ha-ha! I got it! Look, it means—" but his words were cut short by the angry stomping sound of a furious Hermione, who had just got in via the portrait hole.
 
-"I. Hate. Malfoy!" she shouted, plopping in another armchair next to hair, massaging her temples, "why can't she just stop being awful for *one* second!"
+"I. Hate. Malfoy!" she shouted, plopping into another armchair next to Harry, massaging her temples, "why can't she just stop being awful for *one* second!"
 
 "Heh, might as well ask Norbert to stop being a horrible piece of work," sniggered Ron.
 
@@ -327,27 +327,27 @@ Harry shrugged, and went back to his deciphering work. The first time he receive
 
 "No, that went surprisingly well. Hagrid agreed too," she grumbled, "but then she had to go on and insult me just as I finished! Something about my 'Muggle brain' or something."
 
-"Well, I for one am glad for that brain of yours. It means you can-" he started saying, passing her the book he was reading.
+"Well, I for one am glad for that brain of yours. It means you can—" Ron started saying, passing her the book he was reading.
 
-But Hermione ignored him and batted away the book, going off about Malfoy and how terrible she and the dragon were, "Can you believe she was *hugging* that foul beast, when I got into Hagrid's house? And she even sings to it, as if it were a baby. Hagrid might be a bit mad, but that girl is not right in the head either."
+But Hermione ignored him and batted away the book, going off about Malfoy and how terrible she and the dragon were. "Can you believe she was *hugging* that foul beast, when I got into Hagrid's house? And she even sings to it, as if it were a baby. Hagrid might be a bit mad, but that girl is not right in the head either."
 
-"I bet that's why they get along, her and Nobert. Like recognizes like," said Ron, trying to imitate Dumbledore's voice to make himself sound wise. "She even laughed at me when I got bitten."
+"I bet that's why they get along, her and Norbert. Like recognises like," said Ron, trying to imitate Dumbledore's voice to make himself sound wise. "She even laughed at me when I got bitten."
 
 Harry stifled a laugh at the mention of the bite and glanced at Ron's book, wondering how long it would take him to find his make-up gift.
 
-"Well good for you that you have an excuse to not go near either, then! Norbert still looks at me like I am a snack whenever he catches even a little bit of your scent," lamented Hermione.
+"Well, good for you that you have an excuse to not go near either, then! Norbert still looks at me like I am a snack whenever he catches even a little bit of your scent," lamented Hermione.
 
-"Yeah, that sucks. Say, can you help me with this passage here? I'm not sure I get it and your notes say it's likely to show up in the exams" said Ron, passing her his book. He knew she would not stop complainig any time soon if someone didn't distract her, and they had indulged her enough.
+"Yeah, rotten luck. Say, can you help me with this passage here? I'm not sure I get it and your notes say it's likely to show up in the exams," said Ron, passing her his book. He knew she would not stop complaining any time soon if someone didn't distract her, and they had indulged her enough.
 
 "Huh? Oh, yeah, sure, what is it?"
 
-*Perfect*, thought Harry, as his two friends scooted closer. He was so looking forward to his gift being discovere that he set aside Malfoy's letter and simply looked at Ron and Hermione page through the book, the girl patiently tracking down the page that explained the concept Ron was struggling to grasp. Then he grinned as Hermione angrily flipped the pages back and a small object fell out of the book.
+*Perfect*, thought Harry, as his two friends scooted closer. He was so looking forward to his gift being discovered that he set aside Malfoy's letter and simply watched Ron and Hermione page through the book, the girl patiently tracking down the page that explained the concept Ron was struggling to grasp. Then he grinned as Hermione angrily flipped the pages back and a small object fell out of the book.
 
 "Wait, what's this? I don't use bookmarks," wondered Ron, bending down to pick up the thing.
 
-"Well you really should Ron, it would help-" but Hermione's scolding was interrupted by a roar of triumph from the Weasley boy.
+"Well, you really should, Ron, it would help—" but Hermione's scolding was interrupted by a roar of triumph from the Weasley boy.
 
-"It's Agrippa! I was only missing him! How did it-" then he noticed the ridiculously wide grin on Harry's face, "Harry! Did you put it in there?!"
+"It's Agrippa! I was only missing him! How did it—" then he noticed the ridiculously wide grin on Harry's face, "Harry! Did you put it in there?!"
 
 "Consider it repayment for the bite," chuckled Harry, "I was shaken down by a Ravenclaw for it. Four cards and my autograph, he said something about it being valuable in the future or something."
 
