@@ -254,6 +254,62 @@ Granger slammed her fists on the table, startling both Norbert and Dracaena.
 
 __________________________________
 
+Harry raised the letter in front of him, trying to better examine the absurdly compact penmanship on display under a better light.
+
+"How do you even read that stuff? I swear she does that on purpose", mused Ron from a nearby chair.
+
+"It's not that bad once you get used it, honestly. It's just that sometimes I see something that takes me a while to figure out, like this, look," he said, leaning toward him to show him an excerpt.
+
+"No thanks, mate, I don't care to become an expert in Malfoy's handwriting," Ron quickly shot him down, returning to his copy of *Magical Theory*.
+
+Harry shrugged, and went back to his deciphering work. The first time he received the promised letter from Malfoy he was sure it had been a joke. It was a whole page written in an extremely dense cursive, with each letter almost glued to the previous one, yet without any sign of overlap. It was as if someone took a normal line and simply compressed every character against the other. It also didn't help that it was heavily slanted leftward, with long strokes for the tall letters that looked like they wanted to stab someone. He nearly gave up reading multiple times, but the thought of Malfoy taunting him with his inability to get through "a simple piece of writing" drove him to continue, and eventually he got the hang of it. In a way, he even came to respect the level of craft that must have went into it.
+
+"Why do you even bother? Just write some random things back, I doubt she's reading them."
+
+"You'd be wrong, she seems awfully interested. Why, last time- ha-ha! I got it! Look, it means-" but his words were cut short by the angry stomping sound of a furious Hermione, who just got in via the portrait hole.
+
+"I. Hate. Malfoy!" she shouted, plopping in another armchair next to hair, massaging her temples, "why can't she just stop being awful for *one* second!"
+
+"Heh, might as well ask Norbert to stop being a horrible piece of work," sniggered Ron.
+
+"What happened? Did she reject the plan?" asked Harry with a hint of apprehension.
+
+"No, that went surprisingly well. Hagrid agreed too," she grumbled, "but then she had to go on and insult me just as I finished! Something about my 'Muggle brain' or something."
+
+"Well, I for one am glad for that brain of yours. It means you can-" he started saying, passing her the book he was reading.
+
+But Hermione ignored him and batted away the book, going off about Malfoy and how terrible she and the dragon were, "Can you believe she was *hugging* that foul beast, when I got into Hagrid's house? And she even sings to it, as if it were a baby. Hagrid might be a bit mad, but that girl is not right in the head either."
+
+"I bet that's why they get along, her and Nobert. Like recognizes like," said Ron, trying to imitate Dumbledore's voice to make himself sound wise. "She even laughed at me when I got bitten."
+
+Harry stifled a laugh at the mention of the bite and glanced at Ron's book, wondering how long it would take him to find his make-up gift.
+
+"Well good for you that you have an excuse to not go near either, then! Norbert still looks at me like I am a snack whenever he catches even a little bit of your scent," lamented Hermione.
+
+"Yeah, that sucks. Say, can you help me with this passage here? I'm not sure I get it and your notes say it's likely to show up in the exams" said Ron, passing her his book. He knew she would not stop complainig any time soon if someone didn't distract her, and they had indulged her enough.
+
+"Huh? Oh, yeah, sure, what is it?"
+
+*Perfect*, thought Harry, as his two friends scooted closer. He was so looking forward to his gift being discovere that he set aside Malfoy's letter and simply looked at Ron and Hermione page through the book, the girl patiently tracking down the page that explained the concept Ron was struggling to grasp. Then he grinned as Hermione angrily flipped the pages back and a small object fell out of the book.
+
+"Wait, what's this? I don't use bookmarks," wondered Ron, bending down to pick up the thing.
+
+"Well you really should Ron, it would help-" but Hermione's scolding was interrupted by a roar of triumph from the Weasley boy.
+
+"It's Agrippa! I was only missing him! How did it-" then he noticed the ridiculously wide grin on Harry's face, "Harry! Did you put it in there?!"
+
+"Consider it repayment for the bite," chuckled Harry, "I was shaken down by a Ravenclaw for it. Four cards and my autograph, he said something about it being valuable in the future or something."
+
+"Harry, you didn't have to!" beamed Ron, and gave him a light punch on the shoulder. "I can't believe I have a full collection now! Wait until I tell Ginny!"
+
+But Hermione stopped him before he could get up, firmly.
+
+"Homework first. The card will still be there after we're done."
+
+Ron groaned and sat back down, but he could not avoid smiling all the while.
+
+__________________________________
+
 "Do we really have to pick her up, Harry? We're going to be late."
 
 The boy sighed at his friend's whine, while she held his arm with both hands under the cover of his Cloak. Although they had left the Gryffindor Common Room well in advance of the agreed-upon hour, they were having quite a lot of trouble locating the secret entrance to the Slytherin one, despite Dracaena's overly detailed instructions. She made it sound so easy, rattling off directions so quickly that Hermione struggled to write them down, even though she was used to recording all lessons almost word for word. Harry glanced up from the makeshift map they managed to draw, feeling hopelessly lost. Whoever built the dungeons definitely did not intend to make them easily navigable.
