@@ -41,7 +41,9 @@ She can work any room she chooses. It was trained into her from the cradle and i
 
 **She writes to each parent separately and tells them different stories,** and she enjoys the discrepancy more than she enjoys either version.
 
-- **Her father gets the performance** — Potter humiliated, a Malfoy proving herself in front of her year — in the drilled, flowery cursive a tutor put into her. **Her mother gets the heartfelt one:** warmer, rose-tinted, with things in it she would never say out loud or to anybody else, in her own hand (Q-167). Neither is a lie and neither is the whole of it.
+- **Her father gets the performance** — Potter humiliated, a Malfoy proving herself in front of her year — in the drilled, flowery cursive a tutor put into her. **Her mother gets the heartfelt one:** warmer, rose-tinted, with things in it she would never say out loud or to anybody else, in her own hand: an extremely dense cursive, every letter almost touching the next and none overlapping, slanted to the left, with long, stabbing strokes on the tall letters. Neither is a lie and neither is the whole of it.
+- **Harry gets the same hand, from B1.** Her side of the daily letters she extorts from him over Norbert is written in it (DIV-165), so the hand otherwise kept for her mother is his from first year — **and nobody knows what has happened, her included.** He has nothing to compare it to; she never thinks of it as a choice. Because B1 settles which hand is his, any later letter can be read by its handwriting alone, one in the wrong hand included.
+- **Nobody ever remarks on what the hand means** — whose it is, or that it is unlike anything else she writes. Said aloud, it becomes a declaration. **How hard it is to read is fair game, and is its best cover:** Ron says she must do it on purpose, Harry admires the craft, and both take the one hand nobody is shown for a performance.
 - **And she writes both knowing both will read both.** Narcissa shows Lucius her letters as a matter of course and Dracaena counts on it, which makes the warm version **how she tells her father the things she cannot tell him directly.** It is the same engine as the compliment and the scarf: she wants to say the thing, so she finds terms on which she is allowed to say it (*The tsundere engine*).
 - **What her father lacks is not information.** He reads both letters and has accurate reports from her circle besides, and still gets it wrong; her mother reads the same words and sees what they are. **The informants change nothing either,** and she knows about them and does not care ([lucius-malfoy](lucius-malfoy.md)).
 - **First on the page in B2,** where the glue demonstration is told four times in one evening and no two versions match.
@@ -476,4 +478,4 @@ Tracked in [continuity/reveals.md](../continuity/reveals.md).
 
 ## Open questions
 
-Q-001, Q-003, Q-007, Q-008, Q-009, Q-013, Q-018–Q-023, Q-025, Q-028, Q-030–Q-032, Q-035–Q-038, Q-041–Q-044, Q-050–Q-052, Q-067–Q-069, Q-072, Q-073, Q-075, Q-081–Q-086, Q-096, Q-098, Q-101, Q-144, Q-164, Q-165, Q-167, Q-168, Q-179, Q-180, Q-181, Q-182, Q-183
+Q-001, Q-003, Q-007, Q-008, Q-009, Q-013, Q-018–Q-023, Q-025, Q-028, Q-030–Q-032, Q-035–Q-038, Q-041–Q-044, Q-050–Q-052, Q-067–Q-069, Q-072, Q-073, Q-075, Q-081–Q-086, Q-096, Q-098, Q-101, Q-144, Q-164, Q-165, Q-168, Q-179, Q-180, Q-181, Q-182, Q-183

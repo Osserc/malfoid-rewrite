@@ -42,5 +42,5 @@ Then it turns, and shows the marriage underneath — which is the model everythi
 
 ## Open
 
-- Q-167 — the two hands. Whether the difference is visible on the page here, or saved.
+- The two hands. **What her own hand looks like is settled** (Q-167, answered; DIV-130), and Harry has had it since B1. Open here: whether the difference shows on the page in this scene, or is saved.
 - Q-039 — whether anything else of hers shows in B3.

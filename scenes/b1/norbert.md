@@ -28,14 +28,16 @@ It also plants both of the things the finale runs on: **the harp in use** (DIV-1
 1. **She follows them to the hut and is caught at the window.** She comes in; **she is not let in.**
 2. **The blackmail.** Access is bought with a threat: let her come, or she tells. **She would not. They have no way of knowing that.** It is the only currency a scorned Malfoy has, because the alternative is asking (DIV-131).
 3. **She tells Hagrid off about the dragon**, in her father's register and **entirely correctly**: an illegal beast, in a wooden house, with children in it.
-4. **The Cerberus, off-handedly** — *it's that Cerberus all over again* — **and Hagrid freezes.** It tells her nothing. It tells the reader everything.
-5. **The slip.** Later, Hagrid lets out that **music puts Fluffy down.** She has it months before the trio, who get it in June from the same mouth. **Ron gets the sting:** *he even told Malfoy.*
+4. **The Cerberus.** Playing to the dragon with no Gryffindor in the room, she compares him favourably with **that foul Cerberus** up at the castle. **She does not know the dog is Hagrid's.**
+5. **The slip.** Hagrid defends his dog by comparison — **Fluffy drops off at the first bit of music, unlike this one** — then admits the dog is his and that **Dumbledore asked him for it, to protect something**, and blanches. **He blanches at the wrong sentence**: he never notices he has just told a Malfoy how to get past the dog. **She files it all under her father's opinion of the headmaster** (the school is going to the dogs): a verdict, not a lead. It tells the reader everything. She has the music fact months before the trio, who get it in June from the same mouth. **Ron gets the sting:** *he even told Malfoy.* **She cannot pass any of it on, her father included, without giving away the hut.**
 
 ### The visits
 
 6. **She comes constantly, and they find her playing.** The hairpin grown to a full harp in a one-room cabin, and **she sings to it** (DIV-167).
 7. **The snobbery and the love run at the same time.** Appalled by the hut, the smell and the man; besotted with the beast. **Neither gives way.**
 8. **Nearly tolerable.** They stop minding her. **Not nice** — she goes on jeering and sneering throughout — but the room gets used to her, **which is the most she has had since the shop**, and nobody says so.
+
+**And the letters** *(added 2026-12-19, DIV-130)*. Her terms for keeping quiet include **a letter from Harry every day**, ostensibly news of the dragon, and **her side of it is in her own hand**, the one otherwise kept for her mother. He describes it idly, as a boy who has nothing to compare it to; **nobody ever remarks on what it means.**
 
 ### The handover
 

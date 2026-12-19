@@ -10,6 +10,7 @@ status: open   # open until the file is deleted
 - **The end state:** every item closed or struck, the content folded into its correct home through *Recording a decision*, and **this file deleted.**
 - Started 2026-12-13, from a read of the sketch against DIV-165, DIV-166, DIV-167, DIV-164, DIV-131, DIV-094, DIV-070, DIV-066, [norbert](../../scenes/b1/norbert.md), [the-trapdoor](../../scenes/b1/the-trapdoor.md), [madam-malkins](../../scenes/b1/madam-malkins.md), [the-duelling-lesson](../../scenes/b1/the-duelling-lesson.md), [b1/outline](../../books/b1/outline.md), [b1/canon-delta](../../books/b1/canon-delta.md), [sleeping-beauty](../../threads/sleeping-beauty.md), [quidditch](../../threads/quidditch.md), [house-unity](../../threads/house-unity.md), [dracaena-malfoy](../../characters/dracaena-malfoy.md), [lucius-malfoy](../../characters/lucius-malfoy.md), [timeline](../../continuity/timeline.md), [reveals](../../continuity/reveals.md).
 - **Items that touch a 🔒 or *(settled)* entry are marked.**
+- **Round four** *(2026-12-19)* was also read against DIV-095, DIV-130, DIV-164, Q-167, Q-195, [reveals](../../continuity/reveals.md) rows 21–23, [b1/canon-delta](../../books/b1/canon-delta.md) beats 12 and 23–31, and [style](../../core/style.md).
 
 ## The author's stated intent, recorded before it is lost
 
@@ -35,6 +36,15 @@ status: open   # open until the file is deleted
 14. **The blackmail line already exists** (*"I want updates. Daily. If this is a trick, I'll report Hagrid immediately."*). **What it needs is the Hagrid part in front of it.**
 15. **No flashes** on the Hagrid part. The author is stuck on it.
 
+## The author's stated intent, round four — the library, her POV and the common room *(2026-12-19)*
+
+16. **Her POV is finished, and the common-room scene is new.**
+17. **Ron's gift is dealt with:** the vow Harry makes at the hatching is paid off in the common room.
+18. **The library scene is new:** how the group, **Dracaena included**, works out that Hagrid has a dragon. **Ancalagon is a deliberate Tolkien reference: Harry has read the books.**
+19. **What is left to write:** Hagrid inviting the trio to the hut, and that scene.
+20. **The `<Missing>` tag is either the tail end of the first scene or a scene of its own.** Undecided.
+21. **The typo and register sweep can run now** (N-38).
+
 ---
 
 ## Status board
@@ -58,7 +68,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-13 | "I'll show you real broomriding next year" | asset | open |
 | N-14 | The goodbye is sung at the tower | verified | **closed** |
 | N-15 | Match arithmetic, Cloak party, one catch, Cerberus silence | verified | **closed** |
-| N-16 | The two missing scenes, and where the chapter breaks | scene-level | open |
+| N-16 | The two missing scenes, and where the chapter breaks | scene-level | open · **proposed: superseded by N-42** |
 | N-17 | Chores, and the N-04 amendment | chore | open |
 | N-18 | B4: Norberta, and Miruna sings to her | opportunity | **closed — in the inbox** |
 | N-19 | B4: Harry gives her the miniature Horntail | opportunity | **closed — in the inbox** |
@@ -76,10 +86,19 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | N-31 | ~~Her House sees her skip a whole day of lessons~~ | opportunity | **struck — it is one morning** |
 | N-32 | The fixes pass on the middle stretch | chore | **closed — applied to the sketch 2026-12-18** |
 | N-33 | Assets in the middle stretch | asset | open |
-| N-34 | Harry gets the hand her mother gets — and it answers Q-167 | 🟠 opportunity | open |
-| N-35 | Hagrid's yes, and where the blackmail comes from — the stuck beat | design | **written — the hatching ends on the ultimatum; proposed for closing** |
+| N-34 | Harry gets the hand her mother gets — and it answers Q-167 | 🟠 opportunity | **closed — amended; folded 2026-12-19** |
+| N-35 | Hagrid's yes, and where the blackmail comes from — the stuck beat | design | **written — the hatching ends on the ultimatum; proposed for closing** · knock-ons cleared 2026-12-19 |
 | N-36 | Charlie has not been burnt "years ago" | 🟡 | **closed — the line is about his colleagues now** |
-| N-37 | Her POV scene: the Cerberus, the slip, and Hermione at the door | design | open |
+| N-37 | Her POV scene: the Cerberus, the slip, and Hermione at the door | design | **written — proposed for closing** (N-40 decided; *lulled* answered) |
+| N-38 | The fixes pass on the new stretches | chore | **fixes applied 2026-12-19; register table open** (*rotten luck* taken) |
+| N-39 | ~~*Keep dreaming, Harry*: her first *Harry* belongs to the Ball~~ | 🔒 | **struck — misread: the line is Ron's** |
+| N-40 | The Cerberus slip now tells her something | 🟠 🔒 | **closed — amended; folded 2026-12-19** |
+| N-41 | Line 150 remembers the wrong compliment | 🟡 | **closed — *his quick thinking*** |
+| N-42 | What is left to write, and where it goes | scene-level | open |
+| N-43 | Who passes Hermione the book | 🟡 | **closed — Ron** |
+| N-44 | The rota is on the page: Harry has been in the hut with her | 🟡 · N-30 | **proposed for closing — a constraint, no page change** |
+| N-45 | Assets in the new stretches | asset | open |
+| N-46 | Round four checks | verified | **closed** |
 
 ---
 
@@ -251,6 +270,45 @@ Both belong in the hut, and both are load-bearing: the Cerberus is the reader's 
 - (iii) Harry's narration says Ron told them. **Against it:** it points at the one thing that should arrive unannounced on the tower.
 
 **What must not happen:** the lyre must not be *mentioned* before the tower by anyone. **Ron saw a girl singing to a dragon.** Whether there was an instrument in her arms is Harry's to discover at midnight.
+
+### N-39 · ~~*Keep dreaming, Harry* — her first *Harry* belongs to the Ball~~ — **struck** *(author, 2026-12-19)*
+
+**A misreading, and the item had no ground.** *Harry and Ron* made the bet, so ***Keep dreaming, Harry* is Ron**, claiming the other side of it. **Dracaena only looks.** The untagged line came straight after her *sparkling eyes*, which is what misled the read; **the author has reordered the beat** so her look comes first and Ron's grin sits right before his line. **DIV-095's first *Harry* at the Ball is untouched.** Kept below for the reasoning only, until the file is deleted.
+
+#### ~~N-39, as originally written~~
+
+**What the bible says.** DIV-095, *The Ball pays it off*: on the balcony at Christmas 1994 she asks whether she is allowed to dream and **calls him Harry for the first time** ([yule-ball](../../scenes/b4/yule-ball.md)). DIV-003's rescue keeps the same rule from the other side: under the Dementors *she never says his name*.
+
+**What the sketch does.** In front of Madam Pince, playing along with his bet, she says *Keep dreaming, Harry*. **It is a cover name inside a lie**, and the narration does not remark on it.
+
+**Why it matters.** It comes three books early, and the Ball's line is one the series spends exactly once. Both lines are about dreaming, which is an accident, and it means a reader who gets to the Ball will hear the echo.
+
+**Options.**
+
+- **(i) *Keep dreaming, Potter.*** British schoolchildren call each other by surname, so the cover loses nothing, Pince does not blink, and the Ball keeps its first. **Recommendation.**
+- (ii) Keep *Harry*, and amend DIV-095 to *the first time she means it*. A first *Harry* that is a lie told to a librarian has charm. But it turns the Ball's line into a technicality, and Harry, who has been watching her the whole chapter, would notice.
+- (iii) No name: *Keep dreaming.*
+
+### N-40 · The Cerberus slip now tells her something 🟠 🔒 DIV-165 *(settled)*
+
+**What the bible says.** DIV-165: *the Cerberus, off-handedly, and Hagrid freezes. **It tells her nothing.** It tells the reader everything.* N-37 built on that: *she doesn't know the dog is Hagrid's.* [reveals](../../continuity/reveals.md) row 21 has her filing Fluffy in October as *a fact about the castle*, and row 23 has it resolving into *Fluffy is the guardian* only in the Forest.
+
+**What the sketch does.** Her jibe at *that foul Cerberus* gets Hagrid defending his dog. **The music fact comes first, and nobody notices it.** Then *Fluffy?! That dog's yours?!*, then ***Dumbledore asked me personally … to help protect the—***, and he blanches. So she learns **whose dog it is, that Dumbledore asked for it, and that it is guarding something.** She files all of it under her father's opinion of the headmaster.
+
+**Why it is good.** **Hagrid blanches at the wrong sentence.** He catches himself on the Dumbledore clause and never notices that he has just handed a Malfoy the key to the dog. That is canon's Hagrid exactly, and it is what June collects on: *he even told Malfoy*. And *going to the dogs* turns the information into a verdict before it can become a lead, so the *no theory* rule is visible on the page.
+
+**What it costs.**
+
+- **One settled clause.** *It tells her nothing* is no longer true.
+- **Reveals.** Rows 21 and 23 move: **by April** she knows the dog is a guard Dumbledore asked for, so the Forest only tells her **what** it guards. That **strengthens** Q-195's settled leg (*it makes her certain Harry will go*) and breaks none of its constraints, because she collected nothing: it was handed to her.
+- **One lock to write down**, so that no later session has her write home about it: **she cannot pass it on, to her father least of all, without saying where she heard it**, and that means the hut. **The same lock that keeps the hut secret keeps this** (DIV-165, *the secrecy is self-enforcing*), and DIV-166's *what Lucius gets* is untouched.
+
+**Options.**
+
+- **(i) Keep it as written, and amend.** DIV-165's clause becomes something like *it tells her whose dog it is and that Dumbledore wanted it there, and she files both under her father's opinion of the headmaster*. Also amended: [norbert](../../scenes/b1/norbert.md) beat 4, [b1/canon-delta](../../books/b1/canon-delta.md) 30a and reveals rows 21 and 23, and N-37's *she doesn't know the dog is Hagrid's* is struck. **Recommendation:** the pages beat the outline, and every ripple runs the right way.
+- (ii) **Hagrid stops at *Sure is!*** She learns only whose dog it is, which is no use to her, and *tells her nothing* survives nearly whole. **Against it:** Hagrid then has nothing to blanch at, because she has known the dog exists since October. The freeze needs the Dumbledore clause.
+
+**Closed** *(author, 2026-12-19)*: **(i), we amend the entry.** Folded the same day: DIV-165 (the Cerberus and the slip are one exchange now, plus the lock, and Q-195 added to its ripples) · [norbert](../../scenes/b1/norbert.md) beats 4–5 · [b1/canon-delta](../../books/b1/canon-delta.md) 30a, 31 and 33a · [reveals](../../continuity/reveals.md) rows 21 and 23 · [timeline](../../continuity/timeline.md) · [b1/outline](../../books/b1/outline.md) · [the-forbidden-forest](../../scenes/b1/the-forbidden-forest.md) beat 5 · [harry-dracaena](../../threads/harry-dracaena.md) B1 Forest row · Q-195's settled leg. **Everywhere the Forest used to *resolve into Fluffy is the guardian*, it now tells her *what Fluffy is guarding*.** The telling-off clauses in 30a, the timeline and the outline were left alone: their strike is N-35's, still to fold.
 
 ---
 
@@ -498,7 +556,22 @@ She runs out of breakfast and is in the hut **all morning and all afternoon** �
 
 **One caution on the prose.** Harry has no way to know the hand is unusual, so **the description has to be his, idle and uninterpreted** — a boy noticing that her writing is nothing like the loops on the envelope, and thinking no more about it. **If the narration explains it, the whole thing is spent in a sentence.**
 
-**Closed:**
+### N-34 continued · the common room puts the hand on the page *(2026-12-19)*
+
+**It is on the page, and it is Harry's, idle and uninterpreted**, as this item asked: dense and compressed, every letter almost touching the next and none overlapping, **slanted to the left**, with tall strokes *that looked like they wanted to stab someone*. The leftward slant is new, and it belongs in Q-167's answer.
+
+**The prohibition above is too wide, and the sketch shows why.** It says *nobody ever remarks on the handwriting*, and Ron does at once: *I swear she does that on purpose.* **That is the best thing that could happen to it.** Ron says the wrong reading out loud, and Harry agrees with it in his own terms (*the level of craft that must have gone into it*), so **both boys take the one hand nobody is shown for a performance.** A wrong reading said aloud is the safest cover the right one can have.
+
+**Proposed amendment: nobody ever remarks on what the hand *means*** — whose hand it is, or that it is unlike anything else she writes. How hard it is to read is fair game.
+
+**Two more that should not be lost:**
+
+- **Ron offers Harry the compliance-only route** (*just write some random things back*), **and Harry turns it down without noticing he has** (*you'd be wrong, she seems awfully interested*). That is N-27's *it turns into something else without either of them marking the day*, visible and unmarked. **Never point at it.**
+- **He cracks a word mid-conversation and laughs** (*ha-ha! I got it!*). A fortnight of letters has become a puzzle he enjoys. Nobody says so.
+
+**Proposed for closing** with the narrowed prohibition: Q-167 answered on both legs, DIV-130's amendment and the reveals row, as listed above.
+
+**Closed** *(author, 2026-12-19)*: **agreed, we amend the entry**, with the narrowed prohibition. Folded the same day: DIV-130 (the hand described, *Harry gets the same hand* and *nobody remarks on what it means*) · [dracaena-malfoy](../../characters/dracaena-malfoy.md) *The letters home*, and Q-167 off its open list · Q-167 to Answered · a new [reveals](../../continuity/reveals.md) row · [letters-home](../../scenes/b2/letters-home.md)'s open note · B4's paper snake linked as a free payoff. **One piece of N-27 had to come forward with it:** DIV-130 now says Harry gets the hand in the Norbert letters, so **DIV-165 and [norbert](../../scenes/b1/norbert.md) gained one short paragraph each saying the daily letters exist.** The rest of N-27 (*nearly accepted* struck, *the visits*) is still to fold.
 
 ### N-35 · Hagrid's yes, and where the blackmail comes from — the stuck beat · design · *the author's question (intents 13–15)*
 
@@ -661,6 +734,12 @@ She runs out of breakfast and is in the hut **all morning and all afternoon** �
 
 **Closed:**
 
+### N-35 continued · knock-ons cleared *(2026-12-19)*
+
+- **Ron's exit is on the page:** Hermione's *good for you that you have an excuse*, and Norbert's nose in her POV (N-37). ✅
+- **The trim is withdrawn.** This item said the handover's *rub their noses in* summary would repeat the letter's gloat once the letter showed it. **The letter doesn't show it** (Harry never gets to read the line out), **so the summary is the only place it lives, and it stays.**
+- **Harry's vow is paid:** Agrippa (N-45, N-46).
+
 ### N-37 · Her POV scene: the Cerberus, the slip, and Hermione at the door · design · *the author's question (2026-12-18)*
 
 **The author's plan.** She plays, and Norbert is receptive but not lulled. *It's like that Cerberus all over again* is what unlocks Hagrid's secret. **Then** Hermione arrives, to find Hagrid blanched and Dracaena almost hugging a half-asleep dragon. He perks up at the smell of Ron on her (the two are often together), and Dracaena settles him again with a couple of sung lines. Hermione's errand: Charlie's letter has come, and she is there to share the plan. **The open question is how to plant the Cerberus line.**
@@ -691,6 +770,27 @@ She runs out of breakfast and is in the hut **all morning and all afternoon** �
 - **New: the lyre never grows or shrinks on the page, and is never connected to the pin.** Her POV takes her own instrument for granted, so the scene can open with it out and have it *put away* without a word about where. **The tower then keeps the first growing for the reader as well as for Harry**: the reader knows she has a lyre, and learns on the tower that it has been in her hair since Madam Malkin's (N-02).
 
 **Closed:**
+
+### N-37 continued · the scene as written *(2026-12-19)*
+
+**It does what this item planned, nearly beat for beat.**
+
+- **The slip is prompted and joined as designed** ✅: her jibe, and Hagrid defending Fluffy by comparison (*your tune would have had him snoring right away*). **What comes after is the departure: she learns the dog is his, and Dumbledore's.** See N-40.
+- **The smell beat is hers, as a gloat** ✅: *there are no weasels here*.
+- **The lyre is put away before Hermione comes in**, so Hermione hears humming and never sees it ✅ (N-30). *Put away*, with no word about where ✅.
+- **The role snaps back on *It's just Granger*** ✅ (DIV-131). She settles Norbert in front of Hermione for the dragon's sake, and nothing suggests otherwise ✅.
+- **The news, not the method** ✅: Charlie, Saturday, the tower, and then the plan in one summarising sentence.
+- **N-25's limits hold** ✅: no thought about the bluff, nothing warm about Harry (*Potter's letters* is a demand), no theory about the dog.
+
+*(N-40 is decided: she does find out the dog is Hagrid's, and Dumbledore's. This item's earlier* she doesn't know the dog is Hagrid's *holds only until he tells her.)*
+
+**One thing to watch: *receptive, not lulled* is slipping.** Norbert *curls up* after the song, and she later tells him he *can go back to sleep*. **Hagrid's *would have had him snoring* only works as a comparison if Norbert is visibly awake when he says it.** Otherwise it is a description, and the dragon is doing what Fluffy does, which is what this item verified against and what DIV-167's *what it is not* protects. **One touch fixes it:** Norbert curls up with an eye still on her, and *go back to sleep* becomes *settle down*, or similar. Optional, recommended.
+
+**Answered** *(author, 2026-12-19)*: **not a problem, because of the order.** Norbert is **standing and listening** all through the song — *he was enjoying the concert* — and only settles once she has finished. So he is not lulled by the music: the music ends and then he lies down. **No change.**
+
+**One addition, offered.** The handover says she rattled off the directions to her common room *so quickly that Hermione struggled to write them down*. **This scene is the only time the two of them meet before the handover, so that happened here**, inside the summarised planning. Half a clause there gives her parting insult (*something other than memorising lines*, or its N-38 replacement) a target: she has just watched Granger fail to keep up.
+
+**Proposed for closing** — N-40 is decided.
 
 ---
 
@@ -797,6 +897,19 @@ Everything the handover is required to do is now on the page:
 - ***Something else 'fascinating', I bet*** calls back to the Dessendre corridor, where *fascinating* is now Hermione's word (DIV-074). The same charge both times: a living thing treated as a curio. Never point at it.
 - **Hermione offers the way out to the girl who has just gone for her**, conciliatory and to her face. **That is why Dracaena's face has so much to do before she can accept it:** the rescue comes from the worst possible person. Keep *a lot of emotions*, and never name them.
 
+### N-45 · Assets in the new stretches · asset
+
+- **She watches his lie with sparkling eyes**, the same look the hatching gives the dragon, and says nothing in front of Pince. **The compliment comes outside, once nobody can hear**: *readiness of wit*. **Never point at it.** *(Corrected 2026-12-19: an earlier version of this list had her joining the lie. She doesn't; that is Ron. See N-39.)*
+- **Ron rescues his own blunder.** Half a sentence from giving the game away, stamped on, and a line later he is inside the lie, claiming the galleon. Ron at his quickest, before the bite takes him off the board.
+- ***You might have made a good Slytherin, after all.*** — ***Thanks, I guess.*** The Hat's offer (canon, untouched, delta beat 12) handed back to him as a compliment, by the Slytherin he would least want to hear it from. He could not say why it lands. **Never explain it.**
+- **Her name twice on the borrowing list.** Harry learns from a document that she has loved dragons for longer than this week, before Hagrid's *I reckon she likes dragons, too*.
+- **The squeak.** The one sound in the chapter she cannot launder. Ron laughs, Harry grins, and she recovers with a full sentence of hauteur: DIV-009 in miniature.
+- **Hagrid blanches at the wrong sentence** (N-40). Canon's Hagrid exactly.
+- **The savaged pillow.** The green silk cushion from the hatching, a fortnight on. **Never explain it.**
+- ***Going to the dogs.*** Her father's opinion, with a Cerberus in it, said to the man who owns the dog.
+- **Harry spends his autograph.** The one time in B1 he trades on his fame, and it is for Ron. **Never point at it.**
+- **Agrippa.** Canon's missing card, found because Hermione is impatient with Ron's homework, and *homework first* ends the scene with everyone in character.
+
 ---
 
 ## Scene-level work
@@ -812,6 +925,28 @@ The sketch is the third movement. Missing, and both load-bearing:
 [norbert](../../scenes/b1/norbert.md) already lists *where the chapter breaks* as open. **The sketch suggests its own answer:** the handover opens with the three of them lost in the dungeons, which is a cold open with its own momentum and reads like a chapter start. Worth deciding once the other two exist, not now.
 
 *(2026-12-18, intent 12: the hatching is outgrowing its place and looks like a full chapter on its own. If it is, N-27's seam becomes a chapter break and **the hatching chapter ends on her blackmail line**; see N-35.)*
+
+*(2026-12-19: the library is written and the hut is the hatching, so the list above is out of date. **Proposed: superseded by N-42**, which carries what is left. The chapter-break question goes with it.)*
+
+### N-42 · What is left to write, and where it goes · scene-level
+
+**The library answers N-16's question: it is how she gets onto the trail.** Every clue she lists at the hatching is now on the page: the borrowing list, the book, and **Harry's slip, with her going stiff and nobody noticing** (N-24). No third scene is owed to *caught at the window*.
+
+**Two pieces are left, and what is already written fixes their order.**
+
+1. **Hagrid in the library, and his invitation.** This is the `<Missing>` slot. *(Canon puts both in the library; whether ours does is the author's call.)*
+2. **The trio's first visit to the hut. It has no slot marked yet, and there is only one place it can go:** **after the library**, because Ron is still asking whether Hagrid can really have an egg, and **before her own visit**, because the trio are surprised to find her at the hatching and the egg is on her cushion by then. **The same day as the library is simplest**, as in canon, since the breakfast is only *a few days later* and her visit has to fit in between.
+
+**On intent 20, offered:** as one scene, the library opens with Harry distracted by her, sends him after Hagrid's secret, and **he finds her standing in it**. It begins and ends on her, which argues for *tail end*. The author's call.
+
+**What the hut visit can carry, for the author to choose from:**
+
+- **The egg, in the fire.** Then at the hatching, on green silk, it is visibly someone else's arrangement (N-33). Never explained.
+- **How Hagrid came by it** (canon beat 28, *keep*; the stranger stays oblique).
+- **Canon's moment where Hagrid tells them which teachers set the Stone's defences. Keep or cut is open.** Nothing in our finale needs it (DIV-166 has Hermione's *slow the thief down* theory instead), but the trio already suspect Snape (beat 27), and it is the natural thing for them to ask.
+- **No Dracaena in it, and Hagrid cannot mention her:** she has not been yet.
+
+**Chore, once it is written:** [b1/canon-delta](../../books/b1/canon-delta.md) has **no row for canon's library beat or for the trio's first visit**; it goes straight from beat 28 (the egg won) to 29 (the hatching). Both want rows: the library *altered* (she is in the dragon section, and there is the borrowing list), and the visit as decided.
 
 ### N-05 · Ron is not accounted for 🟡
 
@@ -868,6 +1003,43 @@ She gives them the landmark, the knock and the rhythm — **the way into the Sly
 
 **Closed** *(author, 2026-12-18)*: Ron's line now speaks of **Charlie's colleagues** getting burnt, with photographs as his evidence, so Charlie's own dates never come into it. The Horntail plant goes with it, and nothing depended on it.
 
+### N-38 · The fixes pass on the new stretches · chore
+
+**Applied in place, 2026-12-19:** typos, tense, agreement, the missing *me*, punctuation around dialogue, interruptions as em dashes, British spellings (*realised*, *savouring*, *memorising*, *recognises*), *towards* for *toward* as in the earlier passes, *Muggle-born* as the bible spells it, and one hyphen left over in the bite (*sets something on—OW!*). Three changed a word: Hermione plops into an armchair **next to Harry** (the sketch had *next to hair*), Harry **watched** Ron and Hermione page through the book (*looked at … page through* does not parse), and *cushion* is singular now, to match *a savaged pillow*.
+
+**Left alone on purpose:** the opening four lines and the `<Missing>` slot, which are notes rather than prose for now; *broomriding*, which is her word; and *a bit mad* in Hermione's mouth, which means exactly what she means.
+
+### N-41 · Line 150 remembers the wrong compliment 🟡
+
+**At the hatching** (line 150), Harry thinks back to *the library, where she had half-complimented his flying … But he did like it.* That line was written before the library existed. **As written, the library compliments his wits** (*you might have made a good Slytherin, after all*), and the flying compliment is the opening's, said *after the match*.
+
+**And *But he did like it* belongs to the flying one.** The Slytherin one is the compliment he is not sure he likes: *Thanks, I guess* (N-45).
+
+**Options.** (i) ***His mind went back to the match**, where she had half-complimented his flying.* **Recommendation**, and it holds whatever the `<Missing>` slot becomes. (ii) Keep *the library*, and have her say the opening's lines there (the *tail end* option in intent 20). (iii) *where she had half-complimented him*, which is true of both and loses *flying*.
+
+**Closed** *(author, 2026-12-19)*: **fixed in the sketch** — *where she had half-complimented his **quick thinking***. It keeps *the library*, and *But he did like it* now belongs to the wit compliment.
+
+### N-43 · Who passes Hermione the book? 🟡
+
+Line 330: *"Well, I for one am glad for that brain of yours. It means you can—" he started saying, passing her the book he was reading.* **The last speaker was Harry, so *he* reads as Harry, but Harry is reading a letter, not a book.** The book is Ron's *Magical Theory*, the one with the card in it.
+
+Both readings are good; the author has to pick one.
+
+- **Ron**, after homework help, batted away, then trying again ten lines later and succeeding. The repeat is the joke.
+- **Harry**, too eager for the card to be found, passing her **Ron's** book to get it started, and batted away, so the card has to wait for Ron. **Recommendation.** It turns *wondering how long it would take him* into an action, and it explains why he is watching so closely.
+
+Either way, the tag wants the name.
+
+**Closed** *(author, 2026-12-19)*: **Ron**, and the name is in the tag. The repeat ten lines later is the joke.
+
+### N-44 · The rota is on the page, and Harry has been in the hut with her 🟡 · N-30
+
+*Why isn't Potter here? It's his turn, not yours.* **There is a feeding rota, and she is there on Harry's turns.** The handover already assumes it (*eager to rub their noses in her … ability*, and Harry's nose is one of them). Nothing here is wrong: N-27's *no visits* meant none dramatised, not none at all.
+
+**What it adds to N-30, written down so it is not lost:** Harry has spent a fortnight of turns in a hut with her and **has never seen the lyre**, so **she does not play while he is in the room.** The POV scene supplies the reason without stating it: **she plays with the role off** (alone with a dragon and a servant), **and in front of him the role is never off until the tower** (DIV-131). **Never stated.** Singing is the softer half: Hermione has to *tell* him she sings to it, which means he has not heard it either, and that is what lets the crate's *started singing* land as a first.
+
+**No page change. Proposed for closing as a recorded constraint.**
+
 ---
 
 ## Verified, logged so nobody re-checks
@@ -882,3 +1054,15 @@ She gives them the landmark, the knock and the rhythm — **the way into the Sly
 - **Three children and a crate under one Cloak** is tight but canon-sized: canon covers Harry, Hermione and the crate. ✅
 - **Romania.** Charlie's posting; Cosmin's accent and the handover party are canon-shaped. ✅
 - **The hairpin was planted at Madam Malkin's** and has been in the description since, so its first growing here is paid for. ✅
+
+### N-46 · Round four checks — **closed on arrival** ✅
+
+- ***From Egg to Inferno*** is canon's title, exact. ✅ (*Dragon Breeding* is not; see N-38.)
+- **Hagrid told Harry he wanted a dragon on the Diagon Alley trip**: canon, at Gringotts. ✅
+- **Ancalagon is named once in *The Fellowship of the Ring***, so a boy who has read the books has met it. Nothing in the bible says what Harry has read, so nothing contradicts it. **The narration should never explain where he got it.** ✅
+- **Agrippa is one of the two cards canon's Ron is missing**, and he can have found the other since September. ✅
+- **Every clue in her deduction is on the page now** (the borrowing list, the book, the chimney, Harry's slip), and she is still in earshot of the slip, *walking away*. ✅ (N-24)
+- **The calendar.** A hatching at the end of April 1992 (the 30th was a Thursday) and a Saturday handover *barely two weeks* later put the tower in mid-May, ahead of June's exams and the trapdoor. ✅
+- **Hermione never warms** (N-27): she hates Malfoy out loud in the common room and is never impressed on the page, so *you did it on purpose* stays an opinion confirmed, not a friendship betrayed. ✅
+- **Ron's *like recognises like* is ours**, not canon's (rule 6). ✅
+- **The music fact is said before Hermione knocks**, so Dracaena has it alone, months before the trio (DIV-165). ✅

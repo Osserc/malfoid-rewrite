@@ -1070,13 +1070,6 @@ Constraints it inherits: she cannot narrate her own year in the Chamber, because
 - ~~What Harry does with having heard the breeding remark.~~ **Answered 2026-12-08: he keeps it**, and the choice is made in B2, in the debrief where he hands Dumbledore everything else about the Chamber — **it is her humiliation and not his to hand over** (DIV-148). **B6 adds the cost:** the one near-miss in six years is a sentence he cannot finish ([horcruxes](../scenes/b6/horcruxes.md)). Full answer at Q-183.
 - **What the castle is told about the night, and how wrecked the room is.**
 
-### Q-167 · Dracaena's second hand (DIV-130)
-
-She writes to her father in a drilled, flowery cursive a tutor put into her, and to her mother in her own. **What her own hand looks like is open** — the childish version was proposed and rejected by the author, and only the broad idea stands: two hands, one of them a costume.
-
-- **The useful property, whatever it is:** the hand is itself a reveal. A letter arriving in the wrong one would say something before it was read.
-- **And the live question underneath it:** does Harry ever see either hand, and which. If they ever correspond, which hand she uses is a decision about him and not about penmanship.
-
 ### Q-168 · What B6 does to the touch (DIV-131)
 
 *Partly answered — the hollow weeks already are the answer, and they are written* (DIV-015, [the-breakup](../scenes/b6/the-breakup.md), [sleeping-beauty](../threads/sleeping-beauty.md)).
@@ -1292,7 +1285,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 
 **The hole:** it is June 1992, after the Dessendre corridor. Harry has turned on her over *Mudblood* (DIV-074, Q-092) and Hermione's dislike is nine months old (DIV-011). **She cannot be invited, and she cannot be a tag-along who is tolerated** — that is canon's Draco, and it undoes what DIV-164 buys.
 
-**One leg is no longer open.** *Why she is there* is settled: Firenze gives her *the Stone is at Hogwarts* in the Forest (DIV-165), she has known since October what stands on the third-floor trapdoor (DIV-164), and the two resolve into **Fluffy is the guardian** — which does not send her after the Stone. **It makes her certain Harry will go.** What stays open is **how she gets in, and what she does at the door.**
+**One leg is no longer open.** *Why she is there* is settled: Firenze gives her *the Stone is at Hogwarts* in the Forest (DIV-165), she has known since October what stands on the third-floor trapdoor (DIV-164) and since the spring that Dumbledore asked Hagrid for it, to protect something (DIV-165), and together they tell her **what Fluffy is guarding** — which does not send her after the Stone. **It makes her certain Harry will go.** What stays open is **how she gets in, and what she does at the door.**
 
 **What any route has to satisfy:**
 - **Proximity-driven, not evidence-driven.** No thesis, no case, nothing collected — B2's investigation has to start from nothing (DIV-146).
@@ -1321,6 +1314,15 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 **Nothing is blocked by it.** B1's beats stand either way; what changes is how much of the year they are already sitting next to each other.
 
 ## Answered
+
+### Q-167 · Dracaena's second hand (DIV-130) — **answered**
+
+**Settled 2026-12-19**, from the Norbert sketch. DIV-130, [dracaena-malfoy](../characters/dracaena-malfoy.md), [norbert](../scenes/b1/norbert.md).
+
+- **What her own hand looks like:** an extremely dense cursive, every letter almost touching the next and none overlapping, slanted to the left, with long, stabbing strokes on the tall letters. Fast, private and crowded — the opposite of the rejected childish version, and of the tutor's flowery cursive.
+- **Does Harry see either, and which:** **her own, from B1.** Her side of the daily letters she extorts from him over Norbert is written in it (DIV-165), so the hand otherwise kept for her mother is his from first year, and **nobody knows what has happened, her included.** The question's own point stands: which hand she uses was a decision about him, and she never knows she made it.
+- **The useful property is kept:** B1 settles which hand is his, so a later letter can be read by its handwriting alone, one in the wrong hand included.
+- **The rule that travels with it:** nobody ever remarks on what the hand *means*. How hard it is to read is fair game, and is its best cover: in B1 both boys take it for a performance.
 
 ### Q-080 · Getting the rules on the page (DIV-066) — **answered**
 
