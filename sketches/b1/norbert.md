@@ -7,10 +7,6 @@ used_in:
 
 # Norbert
 
-Harry is distracted by what Malfoy told him after the match
-"That match was dreadful, they were flying like drunk pixies, no wonder you wiped the floor with them."
-"I suppose that was adequate flying. I'll show you real broomriding next year. With an actual broom, not those school *twigs*"
-
 <Missing>
 
 "I'm going to look for what Hagrid was after," Harry said as he suddenly stood up, followed eagerly by Ron, who was waiting for nothing but an excuse to stop studying.

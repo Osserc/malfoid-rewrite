@@ -591,6 +591,8 @@ Vague by choice. The outward facts are fixed: Aline went in, Renoir went in afte
 
 The slur lands in B1 and passes in front of him because he hasn't got the word yet. He finds out afterwards and turns on her for it — which from her side is Potter rounding on her the day after the one afternoon she thought went well, for calling a spade a spade. Open: who tells him (Ron is canon's teacher for the word and conveniently wasn't in the corridor, which would make his opting out load-bearing and give Harry a borrowed, second-hand anger); how much later; whether it is its own scene or folded into an existing one; and whether Hermione is in the room for it, given that she deliberately said nothing.
 
+- **Ruled out** *(author, 2026-12-19)*: **a freeze-out.** Whoever tells him, he is angry at her **to her face**, not silent towards her. *Being shouted at is contact; being unpersoned is the train again* — and a boy who has stopped speaking to her cannot be half-complimented in a library in the spring, which [norbert](../scenes/b1/norbert.md) runs on.
+
 ### Q-089 · The B5 payoff at the veil (DIV-072)
 
 B5 is where this plant should pay: Harry wanting Sirius back is the same want that ruined the Dessendres, and he is the one person at the Ministry who has seen where it goes. Open: whether it surfaces as thought, as something he says, or only as the reason he doesn't do what canon's grief would have him do. Related: the B7 Resurrection Stone, where he lets them go, and the demotion of the Hallows (Q-011).

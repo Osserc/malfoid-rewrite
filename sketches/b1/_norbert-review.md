@@ -21,7 +21,7 @@ The author's premises that still bear on open work, in the author's terms. Earli
 4. **The chapter is outgrowing itself**: a full chapter, possibly more.
 5. **Ancalagon is a deliberate Tolkien reference: Harry has read the books.**
 6. **Left to write:** Hagrid inviting the trio to the hut, and that scene (N-42).
-7. **The `<Missing>` slot** is either the tail end of the first scene or a scene of its own. Undecided.
+7. **The opening lines are cut** *(2026-12-19)*: flying never comes up in the library, and the post-match exchange will come up naturally in an earlier scene. **The sketch now starts at the `<Missing>` slot**, which marks where work starts.
 
 ---
 
@@ -36,14 +36,15 @@ The author's premises that still bear on open work, in the author's terms. Earli
 | N-03 | Harry crosses the tower floor and sits | design | **closed · to fold** |
 | N-04 | ~~The half-known tune~~ | 🔒 | **struck · its amendment to fold** |
 | N-05 | Ron's absence, read as a gap in her plan | 🟡 | **closed · to fold** |
-| N-06 | The opening lines: which match | 🟡 | open |
-| N-07 | The bluff under the tower's warmth | 🟠 🔒 | open · **proposed: strike** |
+| N-06 | ~~The opening lines: which match~~ | 🟡 | **struck** — the opening is cut from the sketch |
+| N-07 | ~~The bluff under the tower's warmth~~ | 🟠 🔒 | **struck** — no group warmth (N-27), and the threat sits on Hagrid (N-24) |
 | N-08 | The knock is a code; no Pansy on this page | opportunity | **closed · to fold** |
 | N-09 | Her House writes the lure story for her | 🟠 🔒 | **closed · to fold** |
-| N-10, N-11, N-12, N-13 | Last-stretch assets | asset | kept under *Assets* |
+| N-10, N-11, N-12 | Last-stretch assets | asset | kept under *Assets* |
+| N-13 | ~~*Real broomriding next year*~~ | asset | **gone with the opening** · the lines are in the inbox |
 | N-14 | The goodbye is sung at the tower | verified | **closed · to fold** |
 | N-15 | Handover checks | verified | closed |
-| N-16 | The missing scenes | scene-level | **proposed: superseded by N-42** |
+| N-16 | ~~The missing scenes~~ | scene-level | **struck** — superseded by N-42 |
 | N-17 | Chores | chore | merged into the *Fold list* |
 | N-18, N-19 | B4: Norberta and Miruna · the miniature Horntail | opportunity | **closed · in the inbox** |
 | N-20 | Midnight, not one in the morning | 🟠 🔒 | **closed · to fold** |
@@ -52,18 +53,18 @@ The author's premises that still bear on open work, in the author's terms. Earli
 | N-23 | The handover against the bible | verified | closed |
 | N-24 | The deduction route; the hostage is Hagrid | 🟠 🔒 | **closed · to fold** |
 | N-25 | The slip earns a scene, in her POV | 🔴 🔒 | **closed · to fold** |
-| N-26 | Who says Charlie, and what she accepts | design | **proposed for closing** |
+| N-26 | Who says Charlie, and what she accepts | design | **closed · to fold** |
 | N-27 | No moot, no visits, no group warming; daily letters | design 🔒 | **closed · to fold** (the letters themselves are in) |
-| N-28 | Her clinging; the vanilla; *entranced* | design | **proposed for closing** |
-| N-29 | ~~The *Mudblood* reaction~~ | 🟠 | **struck** · one proposal left for Q-092 |
+| N-28 | Her clinging; the vanilla; *entranced* | design | closed (sketch) |
+| N-29 | ~~The *Mudblood* reaction~~ | 🟠 | **struck** · its Q-092 line **in the bible** 2026-12-19 |
 | N-30 | Harry never sees the lyre before the tower | 🟠 🔒 | **closed · to fold** |
 | N-31 | ~~Her House sees her skip a day~~ | opportunity | **struck** — it is one morning |
 | N-32 | Fixes pass, middle stretch | chore | closed |
 | N-33 | Middle-stretch assets | asset | kept under *Assets* |
 | N-34 | Harry gets her own hand (Q-167) | 🟠 🔒 | **closed · in the bible** 2026-12-19 |
-| N-35 | Hagrid's yes, the bite, the ultimatum | design | **proposed for closing** (parts closed) |
+| N-35 | Hagrid's yes, the bite, the ultimatum | design | **closed · to fold** |
 | N-36 | Charlie's colleagues, not Charlie, get burnt | 🟡 | closed (sketch) |
-| N-37 | Her POV scene | design | **proposed for closing** |
+| N-37 | Her POV scene | design | **closed · to fold** |
 | N-38 | Fixes and register pass, new stretches | chore | closed |
 | N-39 | ~~*Keep dreaming, Harry*~~ | 🔒 | **struck** — misread: the line is Ron's |
 | N-40 | The Cerberus slip tells her something | 🟠 🔒 | **closed · in the bible** 2026-12-19 |
@@ -78,60 +79,12 @@ The author's premises that still bear on open work, in the author's terms. Earli
 
 ## Open
 
-### N-06 · The opening lines: which match 🟡
-
-*Harry is distracted by what Malfoy told him after the match.* **She is not on a team in B1** ([quidditch](../../threads/quidditch.md)), so she watched from the stands, and a match just before Norbert is the spring fixture. Which one it is needs the author. *(The *chasing her* half of this item went with the rewrite of the opening.)*
-
-### N-07 · The bluff under the tower's warmth 🟠 🔒 DIV-165 — **proposed: strike**
-
-It was opened to keep the coercion visible underneath the group's warmth at the handover. **There is no group warmth now** (N-27), **and the threat sits on Hagrid** (N-24), so Hermione is civil on the tower for Hagrid's sake and nothing needs cancelling.
-
-### N-16 · The missing scenes — **proposed: superseded by N-42**
-
-### N-26 · Who says Charlie, and what she accepts — **proposed for closing**
-
-- **Who says it** (the sketch does it): **Ron brings up his brother without meaning to**, worried and arguing with Hagrid; **Hermione hears what it is for.** Neither is being clever at Dracaena, which would restart the row.
-- **What she accepts** (the author's reframe): **she had not thought that far ahead**; she only knows she does not want the dragon dead. Romania is **an out handed to an eleven-year-old who has painted herself into a corner**, and her acceptance is **relief dressed as a concession**. The interrogation of the plan is withdrawn.
-- ***Will you sing to him, in Romania?* stays unasked until the tower.** Asking it in the hut spends it.
-- **The hand:** Hermione knocks it away, which turns the row onto her.
-- **Proposed: strike Harry's *annex*.** He does not need rescuing: he reasons with her, and Hermione's out rescues the whole room.
-
-### N-28 · Her clinging, the vanilla, *entranced* — **proposed for closing**
-
-- **The clinging stays, escalation and all**: invitation, the arm, the vice grip, then the hand on the wound, which is not affection at all. The stretch turns possession into violence by itself.
-- **The vanilla once, unattributed** (author): the hut smells of it and Harry never works out why. The other two mentions are cut.
-- **Line 13 cut** (author; see N-29). Harry's baseline in April is the standing verdict the autumn built, not a fresh wound.
-- **Hermione's line is softened** to *too busy spying on Malfoy* in the sketch. *Entranced* would have had a character name the book in the first book, against DIV-118's triangle.
-- **Keep:** Ron's *the girlfriend's side*. **Never cut the doze:** he falls asleep to her **talking about dragons**, not singing, so the lullaby he says on the tower he never had stays something he never had. Harry's comparison with Hermione stays one of **manner, never of worth**.
-
-### N-29 · Struck — one proposal left for Q-092
-
-Line 13 is cut, so the item has nothing left in the sketch. **Proposed, for the author's word:** add one line to Q-092 that **a freeze-out is ruled out**: Harry is angry at her, to her face. *Being shouted at is contact; being unpersoned is the train again*, and a boy who has stopped speaking to her cannot be half-complimented in a library in the spring.
-
-### N-35 · Hagrid's yes, the bite and the ultimatum — **proposed for closing**
-
-**Written:** sparks → Ron argues with his hands → he is bitten → **she gloats, with the venom as a boast** → Hagrid agrees to ***ask*** Charlie (*he's a good bloke*) → Hermione takes Ron out → **the ultimatum to Harry alone at the door.**
-
-- **The bite comes after her acceptance and is for Hagrid's benefit only** (author): it would knock Hermione off her connection, and Dracaena would not care that Ron got hurt. She would praise Norbert for it.
-- **Ron is off the tower by his own choice** (author): Norbert has tasted him and knows his smell, and Ron excuses himself once he sees he is a treat. **She does not bench him.** Ron on the tower is rejected: the Cloak cannot take four and a crate.
-- **Struck** (author): **the telling-off** (*it serves no real purpose*) and **the owl pretext** (*a Malfoy does not explain herself, she demands and that's it*).
-- **Hagrid's bitten finger did not matter: size.** Pomfrey gets canon's dog-bite story, off the page.
-
-### N-37 · Her POV scene — **proposed for closing**
-
-Written as planned: her jibe and Hagrid's slip by comparison (now in the bible under N-40) · the smell beat as her gloat (*no weasels here*) · **the lyre put away before Hermione comes in, so Hermione hears only humming** · the role snaps back on *It's just Granger* · Hermione brings **the news, not the method** · N-25's limits hold.
-
-- **Receptive, not lulled** (author): Norbert **stands and listens all through the song** and lies down only once it is over. No change.
-- **Offered, optional:** the handover says Hermione struggled to write down Dracaena's directions to her common room. **This is the only time the two meet before the handover, so the dictation happened here.** Half a clause in the summarised planning would give *memorising books whole* its target.
-
 ### N-42 · What is left to write, and where it goes · scene-level
 
 **The library is how she gets onto the trail.** Every clue she lists at the hatching is on the page, so no scene is owed to *caught at the window*. Two pieces are left:
 
-1. **Hagrid in the library, and his invitation**: the `<Missing>` slot. Canon puts both in the library.
+1. **Hagrid in the library, and his invitation**: the `<Missing>` slot, which now opens the scene. Canon puts both in the library.
 2. **The trio's first visit to the hut.** No slot is marked, and only one place fits: **after the library** (Ron is still asking whether Hagrid can really have an egg) and **before her own visit** (the trio are surprised to find her at the hatching, and by then the egg is on her cushion). **The same day as the library is simplest**, as in canon.
-
-**On intent 7, offered:** as one scene, the library opens with Harry distracted by her, sends him after Hagrid's secret, and he finds her standing in it. That argues for *tail end*.
 
 **What the visit can carry, for the author to choose:** the egg **in the fire**, so that at the hatching, on green silk, it is visibly someone else's arrangement (never explained) · how Hagrid came by it (delta beat 28, *keep*) · **open:** canon's moment where Hagrid names the teachers who set the Stone's defences — nothing in our finale needs it, but the trio already suspect Snape (beat 27) and it is the natural thing to ask · **no Dracaena, and no mention of her**: she has not been yet.
 
@@ -145,11 +98,18 @@ In story order. Each entry is the author's decision with the reasoning a later s
 
 - **N-24 · The deduction, and the hostage is Hagrid** *(2026-12-16)*. Not caught at the window: **she works it out** (the borrowing list, the chimney at the end of April, Harry's slip), goes to Hagrid alone days before the hatching and threatens **him**. **It binds the trio anyway, because in canon they are already trafficking the dragon to keep Hagrid out of trouble:** *keep me in touch, or I grass, and Hagrid is gone.* It works on their loyalty, not their fear. **She would not grass, because grassing loses her Norbert**: self-interested, in character, never said. *They have no way of knowing*, *the text never confirms the bluff* and *it stands, and they live under it* are untouched. Harry handed her the last clue, so *I should have kept my mouth shut* is the first layer of his self-blame.
 
+### The hatching
+
+- **N-26 · Who says Charlie** *(2026-12-19)*. **Ron brings up his brother without meaning to**, worried and arguing with Hagrid, and **Hermione hears what it is for.** Harry does not bring it up, and he does not need rescuing: he reasons with her, and Hermione's out rescues the whole room. Neither of them is being clever at Dracaena, which would restart the row. **What she accepts** (author): **she had not thought that far ahead**, and only knows she does not want the dragon dead, so Romania is **an out handed to an eleven-year-old who has painted herself into a corner**, and her acceptance is **relief dressed as a concession.** ***Will you sing to him, in Romania?* stays unasked until the tower**; asking it in the hut spends it. Hermione knocks the hand away, which turns the row onto her.
+- **N-35 · Hagrid's yes, the bite and the ultimatum** *(2026-12-18/19)*. Sparks → Ron argues with his hands → he is bitten → **she gloats, with the venom as a boast** → Hagrid agrees to ***ask*** Charlie → Hermione takes Ron out → **the ultimatum to Harry alone at the door.** **The bite comes after her acceptance and is for Hagrid's benefit only** (author): on Ron's line it would knock Hermione off her connection, and Dracaena would not care that Ron got hurt; she would praise Norbert for it. **Ron is off the tower by his own choice** (author): Norbert has tasted him and knows his smell, and Ron excuses himself once he sees he is a treat. **She does not bench him.** Ron on the tower is rejected: the Cloak cannot take four and a crate. **Struck** (author): **the telling-off** (*it serves no real purpose*) and **the owl pretext** (*a Malfoy does not explain herself, she demands and that's it*). Hagrid's bitten finger did not matter: size. Pomfrey gets canon's dog-bite story, off the page.
+- **N-28 · Closed in the sketch** *(2026-12-19)*: the vanilla once and unattributed, line 13 cut, Hermione's line softened to *spying on Malfoy*. What must survive it is under *Assets*.
+
 ### The fortnight
 
 - **N-27 · No moot, no dramatised visits, no group warming** *(2026-12-16)*. **The warming is Harry's alone**, and the hatching already did it (*maybe she wasn't so bad, after all*). **The fortnight is carried by daily letters**: daily is absurd, and the absurdity is the tell. It is an appointment dressed as a hostage, because the alternative is asking (DIV-131). ***Nearly accepted* is struck, not narrowed.** The author's reasoning: the pages beat the outline, and the beat has no purpose when Harry's friends still mistrust her in B4. Checked: nothing outside B1 pays it off; [the-kitchens](../../scenes/b4/the-kitchens.md) (*in a room with Ron and Hermione, not fighting, very likely for the first time*) contradicts it; and group acceptance belongs to B5's DA, where it pays. **What replaces *the most she has had since the shop*: a fortnight of letters from Harry Potter, which she had to extort.** Shape: **he starts by complying**, it turns into something else without either of them marking the day, and **the tower is still the first time he chooses her in person.** Ron and Hermione never warm, so *you did it on purpose* is an opinion confirmed, not a friendship betrayed.
 - **N-44 · Struck** *(author, 2026-12-19)*. *It's his turn* does not put Harry in the hut with her: it is under two weeks, and **she got Harry to tell her when he would be there, arranged to meet once, and it failed** (Hermione came). No constraint needed.
 - **N-25 · The slip earns a scene, in her POV** *(2026-12-16)*. Not at night, a visit of hers. Hagrid's slip comes **before any Gryffindor arrives**, so the music fact stays hers (DIV-165); Hermione arrives after (N-37). **Limits:** she never asks herself whether she would really tell · she does not think warmly about Harry, letters included · no theory about the dog. **The role is off only alone with the dragon and Hagrid, and snaps back the moment a Gryffindor walks in** (DIV-131). It is the one place in B1 where the reader is on her side of the glass. **The lyre never grows or shrinks on the page and is never connected to the pin**, so the tower keeps the first growing for the reader as well as for Harry.
+- **N-37 · The POV scene as written** *(2026-12-19)*: her jibe and Hagrid's slip by comparison (in the bible under N-40) · the smell beat as her gloat (*no weasels here*) · **the lyre is put away before Hermione comes in, so Hermione hears only humming** · the role snaps back on *It's just Granger* · Hermione brings **the news, not the method**: the plan is one summarising sentence, and **its details, the directions to her common room included, emerge in the handover as they are used** (author). **Receptive, not lulled:** Norbert stands and listens all through the song and lies down only once it is over (author).
 
 ### The instrument
 
@@ -182,7 +142,7 @@ What each bible file takes when the items above are folded. **N-34 and N-40 are 
 - **[divergences](../../continuity/divergences.md), DIV-165:** headline loses *is very nearly accepted* (N-27) · *caught at the window* → the deduction route, and **the blackmail becomes the hostage is Hagrid, held over the trio** (N-24) · the telling-off bullet struck (N-35) · *the visits, and the harp* → the lyre, never seen by Harry before the tower, Hermione hears only humming (N-01, N-30, N-37) · **Nearly tolerable** struck (N-27) · the bite at the hatching, and Ron off the tower by his own choice (N-35) · *one in the morning* → midnight (N-20) · Harry sits, and Hermione's warning (N-03, N-22) · her House's lure story (N-09) · must-survive loses *nearly accepted* and *the gift of song* (N-27, N-04).
 - **DIV-167:** harp → lyre, and the pin with silver strings (N-01, N-02) · *first used at Hagrid's* → first seen by Harry on the tower (N-30).
 - **DIV-166 and [the-trapdoor](../../scenes/b1/the-trapdoor.md) beat 1:** her remark becomes **a machine that cannot stop a string** (N-01); Lucius's *she played her harp* → lyre.
-- **[norbert](../../scenes/b1/norbert.md):** Purpose · beats 1–3 (window, blackmail, telling-off) · 6–8 (visits, harp, nearly tolerable) · 9 (midnight) · *Must keep* (nearly accepted, gift of song, the Malkin's jeer) · *Open* (the goodbye is at the tower; the chapter break) · the new material: library, hatching, POV scene, common room, the handover's beats · front matter `sketch:` links this sketch.
+- **[norbert](../../scenes/b1/norbert.md)** (with N-25, N-26, N-35, N-37 for the new beats)**:** Purpose · beats 1–3 (window, blackmail, telling-off) · 6–8 (visits, harp, nearly tolerable) · 9 (midnight) · *Must keep* (nearly accepted, gift of song, the Malkin's jeer) · *Open* (the goodbye is at the tower; the chapter break) · the new material: library, hatching, POV scene, common room, the handover's beats · front matter `sketch:` links this sketch.
 - **[b1/canon-delta](../../books/b1/canon-delta.md):** 29 (the bite at the hatching) · 30 (the deduction) · 30a's first sentence struck · 30b (visits, nearly tolerable) · 32 (midnight; the tower) · new rows for canon's library beat and the trio's first visit (N-42).
 - **[b1/outline](../../books/b1/outline.md) · [timeline](../../continuity/timeline.md):** follows him to the hut, tells Hagrid off, harp, nearly accepted, one in the morning.
 - **[harry-dracaena](../../threads/harry-dracaena.md) B1 Norbert row:** nearly accepted → the letters; *tells Hagrid the truth* struck; **he sits on the tower, the first time he chooses her company** (N-27, N-35, N-03).
@@ -207,7 +167,7 @@ What each bible file takes when the items above are folded. **N-34 and N-40 are 
 Instruction for all of them unless stated: **never point at it, never explain it.**
 
 **The library**
-- She watches his lie **with sparkling eyes**, the look the hatching gives the dragon, and saves the compliment for outside: *readiness of wit*.
+- She watches his lie **with sparkling eyes**, the look the hatching gives the dragon, and saves the compliment for later: *readiness of wit*.
 - Ron rescues his own blunder: stamped on mid-sentence, and a line later he is inside the lie claiming the galleon.
 - *You might have made a good Slytherin, after all* → *Thanks, I guess.* The Hat's offer handed back to him as a compliment by the Slytherin he would least want to hear it from.
 - Her name twice on the borrowing list: Harry learns from a document that she loved dragons before this week.
@@ -218,7 +178,8 @@ Instruction for all of them unless stated: **never point at it, never explain it
 - *"Potter!" she beamed*, and the scowl two words later (DIV-009's engine in one line) · *I reckon she likes dragons, too*, and she shifts · *Norbert… a strong, noble name* · she answers Hermione's question and goes straight back to the beast, **not scoring a point**.
 - **Hedwig's peck at breakfast is the wound she presses a hundred lines later.**
 - The one-word letter. Nobody at her table follows her out. Ron is funny before the chapter takes him off the board.
-- **He falls asleep to her talking about dragons; *And then the fangs—* is the warning he slept through.** Never cut the doze for pace.
+- **He falls asleep to her talking about dragons; *And then the fangs—* is the warning he slept through.** Never cut the doze for pace: the lullaby he says on the tower he never had stays something he never had.
+- *Unlike Hermione, who sounded like a talking encyclopedia*: the first time he prefers something of Dracaena's to the same thing of Hermione's. It stays a comparison of **manner, never of worth.** Ron's *the girlfriend's side* stays exactly as it is.
 - *He did nothing to merit an execution!*: 🔒 DIV-003, eighteen months early.
 - **The Dudley beat**: the most accurate thing Harry thinks about her all year, and he has lost it by the tower.
 - *Of course you'd rush to defend him, Granger* beside Ron's *girlfriend's side*: DIV-118 from both sides. *Something else 'fascinating'*: the Dessendre corridor's charge again.
@@ -233,11 +194,10 @@ Instruction for all of them unless stated: **never point at it, never explain it
 - **Both boys read her real hand as a performance**, Ron out loud. Harry turns down Ron's *write some random things back* without noticing he has; *ha-ha, I got it!*
 - Harry spends his autograph, the one time in B1 he trades on his fame, on Ron. Agrippa, found because Hermione goes briskly through Ron's homework, and *homework first*.
 
-**The handover** (N-10, N-11, N-12, N-13, N-23)
+**The handover** (N-10, N-11, N-12, N-23)
 - **Cosmin**: the head-shake is not taking a child seriously, never cruelty. *He's a very lucky dragon* stays. He is the only adult who treats her well, three minutes before Filch.
 - **Harry's lullaby slip and Hermione's interrupted catch**: never return to it, and Hermione never finishes the sentence.
 - **The levitation relay**: Hermione's plan, the charm shown as labour (DIV-007 without theory). Dracaena takes the first and hardest leg. **Keep the exhaustion visible.**
-- *I'll show you real broomriding next year*: four lines in, she promises him a next year.
 - **Both arms taken**, and Hagrid sees it. The crate's small puff. Hermione tugging his sleeve, ignored.
 - ***Her audience of one.*** **The armour goes back on and he leans in anyway**: vulnerable → *thank you* → *it's only natural* → the lean. **The tower's trapdoor**, the word June uses again: make nothing of it.
 
@@ -246,9 +206,8 @@ Instruction for all of them unless stated: **never point at it, never explain it
 ## Verified, logged so nobody re-checks
 
 - **The handover** (N-15, N-23): one catch, not two (delta 32) · the Cloak left behind, unremarked · three children and a crate under the Cloak is canon-sized · the song is what brings the cat (*up and up*) · her sincerity wrecks it and the text never confirms the bluff · the Cerberus is not mentioned on the tower · Romania and Cosmin are canon-shaped · the hairpin was planted at Madam Malkin's.
-- **A lopsided match can end quickly** under DIV-066 (combined score arms the Snitch), so *you wiped the floor with them* is sound.
 - **The hatching is one morning**: Herbology and the bell put it in the late morning, finished by lunch (N-31).
 - **Ridgeback venom is canon**, and so is the dog-bite cover story.
 - **Receptive, not lulled protects DIV-167**: Fluffy sleeps for music because Fluffy is built that way; the dragon only settles.
 - **Round four** (N-46): *From Egg to Inferno* and *Dragon Breeding for Pleasure and Profit* are canon's titles · Hagrid told Harry about wanting a dragon on the Diagon Alley trip · Ancalagon is named in *The Fellowship of the Ring*, and the narration should never say where Harry got it · Agrippa is one of canon Ron's two missing cards · every clue in her deduction is on the page, and she is in earshot of Harry's slip · 30 April 1992 was a Thursday, so a Saturday handover *barely two weeks* later is mid-May, ahead of June · Ron's *like recognises like* is ours (rule 6) · the music fact is said before Hermione knocks.
-- **Fixes passes** (N-32, N-38): both applied. The author's own choices in N-38: line 72 *having a dragon has always been a dream of his*, which also keeps it clear of canon's sentence · line 300 *memorising books whole* (the other options read as compliments) · line 344 *via the index*, which explains why Hermione goes faster afterwards.
+- **Fixes passes** (N-32, N-38): both applied. The author's own choices in N-38: Harry's *having a dragon has always been a dream of his*, which also keeps it clear of canon's sentence · her parting *memorising books whole* (the other options read as compliments) · *via the index* in the common room, which explains why Hermione goes faster afterwards.
