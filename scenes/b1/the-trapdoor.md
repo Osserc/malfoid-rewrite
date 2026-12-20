@@ -23,7 +23,7 @@ It also completes a pattern the book runs three times — the broom, the duellin
 
 ## Beats
 
-1. **Fluffy is hers.** **Quirrell's enchanted harp is still playing when they arrive, and stops.** Harry is a disaster with the flute. **She remarks that the enchanted harp was playing badly** — not like a musician, well enough for a dog — and ***this is how it is done***, and puts the dog down herself (DIV-167). **A clean, undisputed win**, and the room is surprised she can **also** do this. Canon's flute contrivance is gone.
+1. **Fluffy is hers.** **Quirrell's enchanted harp is still playing when they arrive, and stops** (canon's device, and it stays a harp). Harry is a disaster with the flute. **She remarks that the enchanted harp was playing badly: a machine cannot stop a string**, so it was a smear of sound, well enough for a dog. ***This is how it is done***, and she grows her lyre and puts the dog down herself, playing it clean (DIV-167). **A clean, undisputed win.** Canon's flute contrivance is gone. *(Amended 2026-12-20: the room's surprise is struck. Harry and Hermione heard her play on the tower, and will have told Ron.)*
 2. **The Devil's Snare is Hermione's**, unchanged.
 3. **The keys are Harry and Dracaena, flying together** — a year before the rivalry reaches the pitch.
 4. **The chess is Ron's.** B1 has already planted it twice: he opts out of the Dessendre corridor because he is playing (DIV-121).

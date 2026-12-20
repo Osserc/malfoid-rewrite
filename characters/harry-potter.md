@@ -110,7 +110,9 @@ What B4 leaves him with, and the shape his guilt takes from then on. Every other
 
 **The same thing with no charm in it: when he's absorbed enough, the thought comes out of his mouth and he is certain he only thought it.** It is almost always about Dracaena, somebody always hears, and challenged on it he asks what they are talking about and means it.
 
-- **The first is the World Cup**, across the stands, before he has even met Narcissa: *no wonder Dracaena is that pretty, then* (DIV-116).
+- **It is a fixture, and what changes is what it gives away** *(author, 2026-12-20)*. The device is the same every time; **what it reveals about Harry escalates book by book**, so the series can run it as a ladder without ever pointing at the rungs.
+- **The first is in B1, at Norbert's crate**, while she sings the dragon quiet: *I always wondered what being sung a lullaby was like.* Hermione asks what he meant, he asks *mean by what?*, and she never finishes the question (DIV-165, [norbert](../scenes/b1/norbert.md)). **No romance in it**: what escapes is him admiring her caring side, and what it gives away is the boy who was never sung to. *(Amended 2026-12-20; the World Cup was the first.)*
+- **The World Cup is the most egregious**, across the stands, before he has even met Narcissa: *no wonder Dracaena is that pretty, then* (DIV-116). It is the first one about her rather than about something she does, and the first his friends cannot let pass.
 - **It is the only reliable leak in the series.** He cannot say what he wants on purpose and does not know he wants it, so the only evidence that ever escapes him escapes by accident — which makes the gag the instrument by which his friends work him out long before he does.
 - **Ration it:** once a book at most, never in a scene carrying weight. Where it lands after B4: Q-152.
 

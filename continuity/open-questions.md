@@ -591,6 +591,8 @@ Vague by choice. The outward facts are fixed: Aline went in, Renoir went in afte
 
 The slur lands in B1 and passes in front of him because he hasn't got the word yet. He finds out afterwards and turns on her for it — which from her side is Potter rounding on her the day after the one afternoon she thought went well, for calling a spade a spade. Open: who tells him (Ron is canon's teacher for the word and conveniently wasn't in the corridor, which would make his opting out load-bearing and give Harry a borrowed, second-hand anger); how much later; whether it is its own scene or folded into an existing one; and whether Hermione is in the room for it, given that she deliberately said nothing.
 
+- **Ruled out** *(author, 2026-12-19)*: **a freeze-out.** Whoever tells him, he is angry at her **to her face**, not silent towards her. *Being shouted at is contact; being unpersoned is the train again* — and a boy who has stopped speaking to her cannot be half-complimented in a library in the spring, which [norbert](../scenes/b1/norbert.md) runs on.
+
 ### Q-089 · The B5 payoff at the veil (DIV-072)
 
 B5 is where this plant should pay: Harry wanting Sirius back is the same want that ruined the Dessendres, and he is the one person at the Ministry who has seen where it goes. Open: whether it surfaces as thought, as something he says, or only as the reason he doesn't do what canon's grief would have him do. Related: the B7 Resurrection Stone, where he lets them go, and the demotion of the Hallows (Q-011).
@@ -1003,7 +1005,7 @@ Also open: what a man with one leg does about his own mobility, which the class 
 
 ### Q-152 · Where else does Harry say it out loud? (DIV-117)
 
-The gag is established at the World Cup. Once a book at most, never in a scene that is carrying weight, and never twice on the same note. Candidates are wide open; the useful ones are the moments where the leak costs him something, or where the person who hears it is the wrong person.
+The gag starts in B1, at Norbert's crate, with no romance in it, and its most egregious instance is the World Cup *(amended 2026-12-20, DIV-165)*. It is a fixture, and **what it reveals about Harry escalates**, which is the test for any candidate. Once a book at most, never in a scene that is carrying weight, and never twice on the same note. Candidates are wide open; the useful ones are the moments where the leak costs him something, or where the person who hears it is the wrong person.
 
 **B3's charge is unspent and deliberately so.** The Monster Book callback was considered for it and settled as a private memory instead (Q-155), so the book still has its one leak to place somewhere worth it.
 
@@ -1069,13 +1071,6 @@ Constraints it inherits: she cannot narrate her own year in the Chamber, because
 - **Where she learns the diary was his.** The author's lean is B7, at Shell Cottage, when she is told what Horcruxes are and the question of which ones have already died resurfaces by itself — **possibly with Lucius in the room**, if the trio need him for the Manor. How anybody reacts is deliberately not drafted.
 - ~~What Harry does with having heard the breeding remark.~~ **Answered 2026-12-08: he keeps it**, and the choice is made in B2, in the debrief where he hands Dumbledore everything else about the Chamber — **it is her humiliation and not his to hand over** (DIV-148). **B6 adds the cost:** the one near-miss in six years is a sentence he cannot finish ([horcruxes](../scenes/b6/horcruxes.md)). Full answer at Q-183.
 - **What the castle is told about the night, and how wrecked the room is.**
-
-### Q-167 · Dracaena's second hand (DIV-130)
-
-She writes to her father in a drilled, flowery cursive a tutor put into her, and to her mother in her own. **What her own hand looks like is open** — the childish version was proposed and rejected by the author, and only the broad idea stands: two hands, one of them a costume.
-
-- **The useful property, whatever it is:** the hand is itself a reveal. A letter arriving in the wrong one would say something before it was read.
-- **And the live question underneath it:** does Harry ever see either hand, and which. If they ever correspond, which hand she uses is a decision about him and not about penmanship.
 
 ### Q-168 · What B6 does to the touch (DIV-131)
 
@@ -1292,7 +1287,11 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 
 **The hole:** it is June 1992, after the Dessendre corridor. Harry has turned on her over *Mudblood* (DIV-074, Q-092) and Hermione's dislike is nine months old (DIV-011). **She cannot be invited, and she cannot be a tag-along who is tolerated** — that is canon's Draco, and it undoes what DIV-164 buys.
 
-**One leg is no longer open.** *Why she is there* is settled: Firenze gives her *the Stone is at Hogwarts* in the Forest (DIV-165), she has known since October what stands on the third-floor trapdoor (DIV-164), and the two resolve into **Fluffy is the guardian** — which does not send her after the Stone. **It makes her certain Harry will go.** What stays open is **how she gets in, and what she does at the door.**
+**One leg is no longer open.** *Why she is there* is settled: Firenze gives her *the Stone is at Hogwarts* in the Forest (DIV-165), she has known since October what stands on the third-floor trapdoor (DIV-164) and since the spring that Dumbledore asked Hagrid for it, to protect something (DIV-165), and together they tell her **what Fluffy is guarding** — which does not send her after the Stone. **It makes her certain Harry will go.** What stays open is **how she gets in, and what she does at the door.**
+
+**Two facts from Norbert** *(added 2026-12-20)*:
+- **She knows Harry has an Invisibility Cloak**, because she was under it at the handover (intended). *She has no Cloak* still stands, but knowing he has one strengthens *certain Harry will go*, and it suits the author's proposal below: she cannot follow an invisible boy, so she waits at the door.
+- **Harry believes she lured them to Filch on the tower** (Q-197). Any route has to get her into the party past that, and it raises the price of the hospital wing: what he takes back in June is an accusation, not a coolness (DIV-166).
 
 **What any route has to satisfy:**
 - **Proximity-driven, not evidence-driven.** No thesis, no case, nothing collected — B2's investigation has to start from nothing (DIV-146).
@@ -1320,7 +1319,31 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 
 **Nothing is blocked by it.** B1's beats stand either way; what changes is how much of the year they are already sitting next to each other.
 
+### Q-197 · How long Harry believes she lured them (DIV-165)
+
+**Opened 2026-12-20, from the Norbert sketch.** After the handover, **Slytherin decides she lured the Gryffindors out of bed to lose them points**, and she cannot correct it without giving away the hut. Hermione's *you did it on purpose* was a guess, and **the House's story reaches Harry as confirmation**, so his anger becomes something he knows ([norbert](../scenes/b1/norbert.md)).
+
+- **It has to survive the Forest** (he serves the detention believing it) **and still get him to the trapdoor with her in the party** (Q-195).
+- **It raises the price of the hospital wing.** What he takes back in June is an accusation, not a coolness, and *it is right between them for a few days* has to be earned against it (DIV-166).
+- **Does he ever learn the truth, and from whom?** Hermione holds the same belief, and she made the accusation. **Her House never learns otherwise** (DIV-094), and the bluff is never confirmed by anyone (DIV-165).
+
+### Q-198 · Where Hermione's food notebook first appears (DIV-118)
+
+**Opened 2026-12-20, from the Norbert sketch.** At Norbert's breakfast Hermione writes down what Harry has eaten, and **the notebook is no secret**: it has to be on the page before this chapter ([hermione-granger](../characters/hermione-granger.md)).
+
+- **It needs the friendship**, so it comes after Hallowe'en (delta 19). It is unplaced.
+- **Canon already has the trait on the page**: the breakfast before the first match, when she coaxes him to eat. *(Claude's lean:)* that is the obvious slot.
+
 ## Answered
+
+### Q-167 · Dracaena's second hand (DIV-130) — **answered**
+
+**Settled 2026-12-19**, from the Norbert sketch. DIV-130, [dracaena-malfoy](../characters/dracaena-malfoy.md), [norbert](../scenes/b1/norbert.md).
+
+- **What her own hand looks like:** an extremely dense cursive, every letter almost touching the next and none overlapping, slanted to the left, with long, stabbing strokes on the tall letters. Fast, private and crowded — the opposite of the rejected childish version, and of the tutor's flowery cursive.
+- **Does Harry see either, and which:** **both, from B1, and he never connects them** *(amended 2026-12-20)*. The tutor's cursive is on the library's borrowing list; her own is her side of the daily letters she extorts from him over Norbert days later (DIV-165), so the hand otherwise kept for her mother is his from first year, **nobody knows what has happened, her included**, and the comparison is left to the reader. The question's own point stands: which hand she uses was a decision about him, and she never knows she made it.
+- **The useful property is kept:** B1 settles which hand is his, so a later letter can be read by its handwriting alone, one in the wrong hand included.
+- **The rule that travels with it:** nobody ever remarks on what the hand *means*. How hard it is to read is fair game, and is its best cover: in B1 both boys take it for a performance.
 
 ### Q-080 · Getting the rules on the page (DIV-066) — **answered**
 

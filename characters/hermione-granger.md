@@ -25,7 +25,7 @@ status: draft
 
 No divergence is needed for any of this — it is a reading of canon Hermione, and canon beats run on it. The Firebolt in B3 is this engine at full throttle: she would rather be right about his safety than liked, and it costs her the friendship for weeks.
 
-**How it shows in B1** *(settled)*. After he lets slip about the Mirror and the nightmares she attaches herself to him entirely — she will not let him copy her work, she makes him do it beside her so she can catch his mistakes, and she feeds him. He finds it unbearable because it makes him feel weak. When Dracaena calls her a Mudblood in front of him she says nothing about it afterwards, because the sister does not bring her own injuries to the boy she is looking after (DIV-074).
+**How it shows in B1** *(settled; amended 2026-12-20)*. **She is overprotective of him from the start**, homework beside her included, **and the Mirror escalates it rather than beginning it.** After he lets slip about the Mirror and the nightmares she sticks to him like glue — she will not let him copy her work, she makes him do it beside her so she can catch his mistakes, and she feeds him — and to her the nightmares are proof she was right. **She keeps a notebook of what he eats.** It is no secret, it is on the page before Norbert (Q-198), and now that he plays Quidditch she uses it as ammunition. *(Draft)* She has asked her parents, who are dentists, for advice, and they might know a nutritionist. **She is the big sister, overbearing and nothing like a girlfriend.** He finds it unbearable because it makes him feel weak, and **he is not grateful**: he does as he is told because he picks his battles. When Dracaena calls her a Mudblood in front of him she says nothing about it afterwards, because the sister does not bring her own injuries to the boy she is looking after (DIV-074).
 
 ## Krum, and the one correct reading *(draft)* · DIV-124
 
@@ -99,7 +99,7 @@ Hers is the win. The noble houses buried their own shame so completely that nobo
 
 | Book | Start | Turn | End |
 |---|---|---|---|
-| B1 | Outdone by Dracaena in the first Potions lesson (DIV-011) | The troll (canon). After the Mirror she appoints herself Harry's keeper; her research turns up the Dessendres, and in the corridor she is called a Mudblood for the first time and says nothing (DIV-073, DIV-074) | |
+| B1 | Outdone by Dracaena in the first Potions lesson (DIV-011) | The troll (canon). Overprotective of Harry from the start, and after the Mirror she appoints herself his keeper, notebook and all; her research turns up the Dessendres, and in the corridor she is called a Mudblood for the first time and says nothing (DIV-073, DIV-074) | |
 | B2 | Flourish & Blotts: she checks Harry over in public, is called his Mudblood girlfriend for it, and charges Dracaena Malfoy (DIV-120, DIV-118) | | |
 | B3 | Takes Muggle Studies | Drops it (DIV-012). Slaps Dracaena over the jeer at Hagrid, and is right to: she sees the jeer and nothing else (DIV-069) | The lake: her idea to have Dracaena fly Buckbeak to Sirius (DIV-018) |
 | B4 | Provokes Dracaena into drawing on her in the first week, and watches Harry carry her attacker to the hospital wing (DIV-095). Founds S.P.E.W. (canon) | Learns early, from Harry and from Dobby, what freeing an elf does. Winky dies in front of her, with Dracaena there, and her dislike of Crouch settles into hatred (DIV-077) | The second rift: she backs Ron's confrontation on the train, then concedes they were too overprotective — and notices Dracaena didn't acknowledge them at all (DIV-063) |
