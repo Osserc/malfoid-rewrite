@@ -1334,17 +1334,17 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **It needs the friendship**, so it comes after Hallowe'en (delta 19). It is unplaced.
 - **Canon already has the trait on the page**: the breakfast before the first match, when she coaxes him to eat. *(Claude's lean:)* that is the obvious slot.
 
-### Q-199 · Legilimency without a wand, and what Lockhart could see (DIV-168, DIV-020)
-
-**Opened 2026-12-20, with DIV-168.** DIV-020 and [magic](../setting/magic.md) name only Voldemort as reading people without a wand. **The author's correction:** canon has Snape do it to Harry after Sectumsempra, so it is not rare — **Legilimency can be done without a wand, at reduced potency.** DIV-020 and the setting file need amending to match.
-
-- **The ripple for Lockhart.** If a master Legilimens can read people without casting, *he almost never casts* no longer explains why he spends a year teaching a possessed first-year and sees nothing — and B2 needs the adults to fail (DIV-142).
-- **Candidates** *(author)*:
-  - **He reads with a wand, covertly.** He is good enough at memory work to point it under the table at someone who has lowered their guard. That is how he takes a mark, and he never does it to a pupil.
-  - **Say nothing.** Nobody is likely to inquire.
-- *(Claude's lean:)* both — the first is the rule the bible keeps, the second is what the page does.
-
 ## Answered
+
+### Q-199 · Legilimency without a wand, and what Lockhart could see (DIV-168, DIV-020) — **answered**
+
+**Settled 2026-12-21.** DIV-020, DIV-126 and DIV-168 amended; [magic](../setting/magic.md), [gilderoy-lockhart](../characters/gilderoy-lockhart.md).
+
+- **Any Legilimens can read without a wand**, at reduced potency and with varying competence, **and it takes conscious effort.** Canon has Snape do it to Harry after Sectumsempra. What DIV-020 called Voldemort's passive Legilimency is simply this, done to everyone in front of him out of habit.
+- **It does not break the wandless rule, because reading is not doing** (DIV-126). The rule governs acting on the world, where the cost runs through the body; Legilimency is perception, as a seer's attunement is (DIV-157).
+- **Why Lockhart never reads Ginny:** he has no reason to, and it takes effort. The possession stays unseen (DIV-142).
+- **The wand under the table is dropped.** He reads a mark while they talk, so there is no draw to see; the wand comes out only for the Obliviation, in private.
+- **And it gives Snape his grievance:** he felt Lockhart prying (DIV-168).
 
 ### Q-167 · Dracaena's second hand (DIV-130) — **answered**
 

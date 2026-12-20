@@ -157,7 +157,7 @@ How the end of the year reaches him — the office, the ruined book, the Weasley
 
 ## Occlumency
 
-A skilled Occlumens, out of the discipline the Malfoys instil (DIV-020). He can't lie to Voldemort's face as Snape does, but in their regular B5 meetings he tweaks what Voldemort perceives through passive Legilimency. Rules: [setting/magic.md](../setting/magic.md).
+A skilled Occlumens, out of the discipline the Malfoys instil (DIV-020). He can't lie to Voldemort's face as Snape does, but in their regular B5 meetings he tweaks what Voldemort perceives through wandless Legilimency. Rules: [setting/magic.md](../setting/magic.md).
 
 ## Finding out *(settled)* · DIV-040
 

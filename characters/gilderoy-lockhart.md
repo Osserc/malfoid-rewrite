@@ -15,25 +15,26 @@ status: draft
 ### How the books are made
 
 - **He travels the world looking for unsung heroes**: specialists who did something remarkable that nobody wrote down.
-- **He coaxes their story out of them.** He never fights them; he is the admirer at their table. **Someone telling their best story has the memory at the front of their mind**, which is the easiest moment to read it with Legilimency and take it — and that is how a man who is no duellist gets the better of people who are.
-- **Then he Obliviates them, perfectly**, and writes the experience up as his own.
+- **He coaxes their story out of them.** He never fights them; he is the admirer at their table. **Someone telling their best story has the memory at the front of their mind**, which is the easiest moment to read it — and that is how a man who is no duellist gets the better of people who are. **He reads them without a wand, while they talk** (DIV-020, Q-199), so there is nothing to see.
+- **Then he Obliviates them, perfectly**, and writes the experience up as his own. **The wand comes out only for this, and only in private.**
 - **So the books are true.** They are accounts of real specialists in the field. Only the name on them is stolen.
 
 ### What he can do
 
 - **Legilimency**, to read the memory and take it. **Editing**, without a seam. **Obliviation**, perfect. **Occlumency**, good enough that nobody has ever been sure of him.
-- **How he reads a mark without being seen to cast**, and whether he could do it without a wand at all: Q-199.
+- **Reading takes conscious effort**, for him as for anyone (DIV-020), so he reads the people he has a reason to. **Ginny Weasley is not one**: he spends a year teaching a possessed first-year and never looks, which is how the possession stays unseen (DIV-142).
 - **What it means for the world:** a memory edited by a master cannot be told from a real one, so **a memory is evidence, not proof** ([magic](../setting/magic.md)).
 
 ### How he teaches
 
 - **He re-creates the scenes for the class, Pensieve-style**, from the memories he took. **The face in them is his own**: he edited himself over the real hero's.
 - **The lessons are good, because the content is real** — real specialists, real creatures, and the draws of people who had mastered them. A year of his Defence is a year of real teaching.
+- **It is hard work.** Making a memory do what a lesson needs takes his evenings, which is why he really is too busy to run a club.
 - **Which is what justifies Hermione's devotion.** She is wrong about the man and right about the books: the Divination verdict the other way round (DIV-157).
 
 ### He almost never casts
 
-- **It is operational security, not modesty.** A wand makes you legible ([magic](../setting/magic.md), DIV-126): if he drew a spell in front of a class that is learning the forms, his draw would not match the hero's in his memories. **Staying wandless in public is the only way the con survives** in our world.
+- **It is operational security, not modesty.** A wand makes you legible ([magic](../setting/magic.md), DIV-126): if he drew a spell in front of a class that is learning the forms, his draw would not match the hero's in his memories. **Staying wandless in public is the only way the con survives** in our world — and since he reads people without a wand, his real work never breaks the rule.
 - **Asked for pointers, he summons a memory instead.**
 - **When he does cast, something is up.**
 
@@ -46,8 +47,17 @@ status: draft
 - **He warms to Harry at once**, as in canon but without the pomposity. He sees a boy stuck in the limelight and wants to give him some pointers — and it is Harry Potter, which is excellent publicity. **Fame is the one subject he really is an expert in, so it is the one lesson he gives that isn't stolen.**
 - **The pixies are on purpose.** He shows a vague memory of a disinfestation, tells the class to handle them, a prize to whoever catches most, and walks out and locks the door. **The panic proves his point** about never underestimating pixies, and it sits under good cover: he lets his students work things out. **Hermione's Freezing Charm wins it**, the first time his teaching visibly pays off.
 - **The bones, November: the flaw's first showing.** The rogue Bludger breaks Harry's arm. He rushes over — *"Don't worry, Harry, we don't need Madam Pomfrey for first aid!"* — tries the mending charm, and vanishes the bones instead. He freezes for a split second, then: *"There, now Madam Pomfrey can start from a clean slate, no messy fractures to deal with!"* **It is the one time anyone sees his real draw, and Dracaena is the one who reads it** (*Who sees through him*, below).
-- **The duelling demonstration, December: the second showing. A one-off, not a club.** He enlists Snape and makes himself the practice dummy, to show how heroic he is, taking spells on the chin for his pupils. **He grips his wand for the pose, so Snape's Disarming throws him across the room** (DIV-127), and he recovers by making it the lesson: *that* is what happens when you grip too tight. It is correct, so the spin doubles as teaching. Then the pupils pair off, which is where Millicent's headlock and Dracaena's snake happen (DIV-132, DIV-146). **He never meant to run a second session and declines one, being busy**, so the students petition for a club with a proper instructor and Flitwick takes it (DIV-028).
-- **Dumbledore suspects, and is never sure.** Being sure would mean forcing his way into a colleague's mind, which he will not do; Lockhart is good at the job; and the jinx on the post will see him out by summer anyway. **So he is fine for a year.**
+- **The duelling demonstration, December: the second showing. A one-off, not a club.** He enlists Snape and makes himself the practice dummy, to show how heroic he is, taking spells on the chin for his pupils. **Snape is an adept enough caster to send him flying, as in canon** — with feeling (*The staff*, below) — **and he takes it in stride.** Then the pupils pair off, which is where Millicent's headlock and Dracaena's snake happen (DIV-132, DIV-146). **He never meant to run a second session and declines one, because he really is busy planning his lessons** (*How he teaches*), so the students petition for a club with a proper instructor and Flitwick takes it (DIV-028).
+- **Dumbledore suspects, and is never sure.** The suspicion starts with Snape's report (*The staff*, below), which shows a Legilimens and not a thief. Being sure would mean forcing his way into a colleague's mind, which he will not do; Lockhart is good at the job; and the jinx on the post will see him out by summer anyway. **So he is fine for a year.**
+
+### The staff
+
+**He is not a buffoon, so the staff respect him** — all but one.
+
+- **Asking colleagues to show off is how he works.** Canon has him come out of the greenhouses claiming he has just shown Sprout how to treat the Whomping Willow; **ours asked her to show him**, and comes out delighted with her. He is gathering material even at Hogwarts, reading his colleagues while they talk.
+- **He never wipes one.** A wipe in Dumbledore's castle is the one risk he will not take.
+- **Snape felt him prying.** Lockhart is discreet enough to slip past any ordinary professor, but Snape is probably the greatest Occlumens alive, and notices. **His head holds the most dangerous story in the castle**, so any probe threatens his life: **it is hatred, not contempt**, and it is why he sends Lockhart flying with such feeling at the demonstration. **He reports it to Dumbledore.**
+- **The cause stays offstage.** The reader sees only Snape's contempt, as in canon.
 
 ### Who sees through him
 
@@ -59,6 +69,7 @@ Some pupils work out that something is off: **he never casts anything**, and ask
 
 ### The confession and the Chamber
 
+- **When Ginny is taken, the staff turn to him in earnest**, as the castle's celebrated expert, **and that sincerity is the trap he runs from.** Only Snape is sarcastic. He goes to pack.
 - **The office confession stays, and gets a reason.** Caught packing, he tells Harry and Ron everything, **because a man who never leaves witnesses can afford to.** Then Harry disarms him (canon).
 - **Outed, he has lost his bravado** by the time four go down. The comedy changes from a buffoon to a deflated smooth talker at wandpoint, with Dracaena being rude to him.
 - **The backfire is the wand law and nothing else.** A master Obliviator does not miss; a broken wand is worse than useless (DIV-126), and it puts him on the far side of the cave-in with Ron (DIV-129).
@@ -73,7 +84,8 @@ A showman's patter, warm rather than pompous. **Never flustered for more than a 
 - [Hermione Granger](hermione-granger.md): her devotion is earned by the content and betrayed by the man.
 - [Dracaena Malfoy](dracaena-malfoy.md): has his number from his draw.
 - [Albus Dumbledore](albus-dumbledore.md): suspects him, and keeps him.
-- [Severus Snape](severus-snape.md): enlisted for the demonstration, as in canon.
+- [Severus Snape](severus-snape.md): felt him prying, and hates him for it. Enlisted for the demonstration, as in canon.
+- Pomona Sprout: asked to show off her expertise, and read while she does.
 
 ## Arc by book
 
@@ -88,4 +100,4 @@ Tracked in [continuity/reveals.md](../continuity/reveals.md).
 
 ## Open questions
 
-Q-199 (Legilimency without a wand, and what he could see)
+None open. Q-199 (Legilimency without a wand) is answered.

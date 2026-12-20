@@ -34,4 +34,4 @@ A fraud who is good at his job: DIV-168. The character is written out in [charac
 
 ## Ripples
 
-Q-199 · DIV-020 (wandless Legilimency, pending) · DIV-028 (amended: a demonstration, not a club) · the *Pensieve memories* candidate in [_index](_index.md), which a master forger partly answers.
+Q-199 (answered) · DIV-020 and DIV-126 (amended: any Legilimens can read without a wand, because reading is not doing) · DIV-028 (amended: a demonstration, not a club) · the *Pensieve memories* candidate in [_index](_index.md), which a master forger partly answers.
