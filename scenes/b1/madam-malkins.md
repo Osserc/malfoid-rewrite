@@ -20,7 +20,7 @@ Their first meeting, and the origin of the Sleeping Beauty motif. It's the only 
 ## Beats
 
 1. The shop. Madam Malkin is already fitting a girl in a white dress by the window; Lindsay, her American clerk, calls off the mannequins and takes Harry in hand. She clocks the scar and says nothing about it — unlike everyone at the Leaky Cauldron, who were kind *because* of it. **The fringe stays down**, which is why the girl by the window never works out who she is talking to (DIV-115).
-2. **The hairpin is in her hair, and nothing is made of it** (DIV-167). It is a harp in miniature, and it is only ever a detail of how she looks — **never explained, never the point of a sentence, and nobody asks.** It is in the description from here on, so that when it is grown to full size at Hagrid's and again under the trapdoor, **it was always there** and nothing has to be arranged.
+2. **The hairpin is in her hair, and nothing is made of it** (DIV-167). It is a lyre in miniature, its strings real silver, and it is only ever a detail of how she looks — **never explained, never the point of a sentence, and nobody asks.** It is in the description from here on, so that when it is grown to full size on the Astronomy Tower and again under the trapdoor, **it was always there** and nothing has to be arranged.
 3. Sunlight on the girl's hair reminds Harry of *Sleeping Beauty*. He watched the film in secret from the living-room doorway, the one time Aunt Petunia forgot to lock the cupboard.
 4. That same day magic turned out to be real, so his only question is whether she's the real princess.
 5. She opens an eye and asks whether he's for Hogwarts too. He blurts out whether she's Sleeping Beauty.
@@ -37,7 +37,7 @@ Their first meeting, and the origin of the Sleeping Beauty motif. It's the only 
 
 The blurted question, the purple eyes line, the blood test and the warm recovery after it, the Hagrid jeer as something incidental she never notices landing, no names exchanged, and both codas.
 
-**The hairpin is a description, not a beat.** Nobody remarks on it here or anywhere else; it earns its place nine months later by having been there all along (DIV-167). **The Hagrid jeer gets its answer in his own house**, with her telling him off about a dragon and being right (DIV-165).
+**The hairpin is a description, not a beat.** Nobody remarks on it here or anywhere else; it earns its place nine months later by having been there all along (DIV-167). **The Hagrid jeer gets no answer** *(2026-12-20)*: the telling-off at the hut is struck (DIV-165), so the jeer stays incidental, and she never notices it landing.
 
 ## Open
 

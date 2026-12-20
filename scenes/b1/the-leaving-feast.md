@@ -41,7 +41,7 @@ The hospital wing and the feast. **One unit**, because the second is what the fi
 
 ### What leaves the castle
 
-12. **What Lucius gets is what Dumbledore credits her with: she played her harp and she fetched the headmaster.** There is no trapdoor-and-a-dark-thing version for him to hear, **because that is not the version the school tells.** It gives his removal of Dumbledore real material — *my daughter was under this school last June* — **without making him sincerely afraid of B2's attacks** (DIV-143, DIV-144).
+12. **What Lucius gets is what Dumbledore credits her with: she played her lyre and she fetched the headmaster.** There is no trapdoor-and-a-dark-thing version for him to hear, **because that is not the version the school tells.** It gives his removal of Dumbledore real material — *my daughter was under this school last June* — **without making him sincerely afraid of B2's attacks** (DIV-143, DIV-144).
 
 ## Must keep
 
@@ -52,4 +52,6 @@ The hospital wing and the feast. **One unit**, because the second is what the fi
 ## Open
 
 - **The Cup arithmetic.** Her fifty has to leave Slytherin unassailable and Gryffindor's four awards still have to clear it. The Norbert points — canon takes 150 from Gryffindor and 20 from Draco — are part of the same sum ([norbert](norbert.md)).
+  - **The Norbert points have one constraint already** *(2026-12-20)*: her House decides she lured the Gryffindors out to lose them points ([norbert](norbert.md), DIV-165), so **whatever the numbers are, the trade has to stay one a Slytherin would boast about**, or the House's story stops explaining. Nothing is formalised yet *(author)*.
+  - **A check, not a beat:** the House that credits her with a lure in May watches her hand Potter the Cup in June. Beat 7's grievance should read May and June together as *she was ours in May*, so that the two nights stay short of a tell (DIV-094).
 - **B2's feast is the matched pair**, and Slytherin take that Cup (DIV-149). Where the Dobby discovery lands relative to it is Q-098 and Q-101.

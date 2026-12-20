@@ -1289,6 +1289,10 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 
 **One leg is no longer open.** *Why she is there* is settled: Firenze gives her *the Stone is at Hogwarts* in the Forest (DIV-165), she has known since October what stands on the third-floor trapdoor (DIV-164) and since the spring that Dumbledore asked Hagrid for it, to protect something (DIV-165), and together they tell her **what Fluffy is guarding** — which does not send her after the Stone. **It makes her certain Harry will go.** What stays open is **how she gets in, and what she does at the door.**
 
+**Two facts from Norbert** *(added 2026-12-20)*:
+- **She knows Harry has an Invisibility Cloak**, because she was under it at the handover (intended). *She has no Cloak* still stands, but knowing he has one strengthens *certain Harry will go*, and it suits the author's proposal below: she cannot follow an invisible boy, so she waits at the door.
+- **Harry believes she lured them to Filch on the tower** (Q-197). Any route has to get her into the party past that, and it raises the price of the hospital wing: what he takes back in June is an accusation, not a coolness (DIV-166).
+
 **What any route has to satisfy:**
 - **Proximity-driven, not evidence-driven.** No thesis, no case, nothing collected — B2's investigation has to start from nothing (DIV-146).
 - **It cannot spend B2's vanity engine.** *Tells nobody because she wants it to be a surprise when she cracks it* belongs to DIV-130 and DIV-146 and must stay unspent.
@@ -1314,6 +1318,21 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **The expensive one:** it starts here, and B1 has to pay for the time they spend together some other way.
 
 **Nothing is blocked by it.** B1's beats stand either way; what changes is how much of the year they are already sitting next to each other.
+
+### Q-197 · How long Harry believes she lured them (DIV-165)
+
+**Opened 2026-12-20, from the Norbert sketch.** After the handover, **Slytherin decides she lured the Gryffindors out of bed to lose them points**, and she cannot correct it without giving away the hut. Hermione's *you did it on purpose* was a guess, and **the House's story reaches Harry as confirmation**, so his anger becomes something he knows ([norbert](../scenes/b1/norbert.md)).
+
+- **It has to survive the Forest** (he serves the detention believing it) **and still get him to the trapdoor with her in the party** (Q-195).
+- **It raises the price of the hospital wing.** What he takes back in June is an accusation, not a coolness, and *it is right between them for a few days* has to be earned against it (DIV-166).
+- **Does he ever learn the truth, and from whom?** Hermione holds the same belief, and she made the accusation. **Her House never learns otherwise** (DIV-094), and the bluff is never confirmed by anyone (DIV-165).
+
+### Q-198 · Where Hermione's food notebook first appears (DIV-118)
+
+**Opened 2026-12-20, from the Norbert sketch.** At Norbert's breakfast Hermione writes down what Harry has eaten, and **the notebook is no secret**: it has to be on the page before this chapter ([hermione-granger](../characters/hermione-granger.md)).
+
+- **It needs the friendship**, so it comes after Hallowe'en (delta 19). It is unplaced.
+- **Canon already has the trait on the page**: the breakfast before the first match, when she coaxes him to eat. *(Claude's lean:)* that is the obvious slot.
 
 ## Answered
 

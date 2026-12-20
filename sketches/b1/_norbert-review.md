@@ -10,7 +10,8 @@ status: open   # open until the file is deleted
 - **The end state:** every item closed or struck, the content folded into its correct home through *Recording a decision*, and **this file deleted.**
 - Started 2026-12-13, read against DIV-164–167, DIV-131, DIV-130, DIV-118, DIV-095, DIV-094, DIV-070, DIV-066, DIV-041, Q-167, Q-195, the B1 scene files, outline and delta, the sleeping-beauty, quidditch, house-unity and harry-dracaena threads, the Dracaena, Lucius and Hermione files, painted-life, timeline, reveals and style. Compacted 2026-12-19 and 2026-12-20; the full history is in git.
 - **2026-12-20: every item is closed or struck. What is left is a final check and the fold.**
-- **2026-12-20, final check:** sketch, this file and every fold target read against each other. **It opened N-54–N-61** (*Final check*, below). None touches a 🔒 item. The author closed N-55–N-61 the same day; **N-54 waits on a yes, then the fold.**
+- **2026-12-20, final check:** sketch, this file and every fold target read against each other. **It opened N-54–N-61** (*Final check*, below). None touches a 🔒 item. The author closed N-54–N-61 the same day.
+- **2026-12-20: FOLDED.** Every closed item is in the bible, the assets are in the scene file's *Must keep*, Q-197 and Q-198 are open, and the sketch is `mined`. **Only N-62 is open, a conflict found during the fold. Delete this file once it closes.**
 
 ## Handover: the fold
 
@@ -39,8 +40,8 @@ Every item, grouped by where it ended up. Kinds are kept on the items below wher
 
 | State | Items |
 |---|---|
-| **Open · final check** (*Final check*, below) | N-54 |
-| **Closed · final check** (*Final check*, below) | N-55, N-56, N-57, N-58, N-59 (to fold) · N-60 (in the sketch) · N-61 (struck) |
+| **Open** (*Final check*, below) | **N-62** |
+| **Closed · final check** (*Final check*, below) | N-54, N-55, N-56, N-58, N-59 (folded) · N-57 (inbox) · N-60 (in the sketch) · N-61 (struck) |
 | **Closed · to fold** (*Decided*, below) | N-01, N-02, N-03, N-04 (struck, but its amendment folds), N-05, N-08, N-09, N-14, N-20, N-21, N-22, N-24, N-25, N-26, N-27, N-30, N-35, N-37, N-42, N-48 |
 | **Closed · in the bible** | N-29 (its Q-092 line) and N-34, 2026-12-19 · N-40, 2026-12-19 · N-47, 2026-12-20: Harry sees both hands and never connects them |
 | **Closed in the sketch** | N-28 (the vanilla once, line 13 cut, *spying on Malfoy*) · N-36 (Charlie's colleagues get burnt) · N-41 (*quick thinking*) · N-43 (Ron passes the book) · N-49 (the bacon's animosity cut) · N-50 (both canon-shaped lines reworded) |
@@ -63,6 +64,7 @@ What the read turned up. **Claude's recommendation is marked; the author closes.
 - **N-58 · Pansy's question · closed** *(author, 2026-12-20)*: add it, as an unplaced row in [ron-pansy](../../threads/ron-pansy.md)'s B1 beats, after *Pansy waits up*.
 - **N-59 · the points · closed** *(author, 2026-12-20)*: **option (a)**, nothing formalised yet. The lure story is written as *a trade that House admires*, with no numbers, and the constraint goes into the-leaving-feast's *Open*. *(Claude:)* the May-and-June check goes in the same *Open*, as a check rather than a beat.
 - **N-60 · two fixes · closed, applied in the sketch** *(author, 2026-12-20)*: *one of the lyre's arms*; *a full-size lyre*.
+- **N-62 · 🟠 the crate slip is a leak, and DIV-117 says the first leak is the World Cup** · touches DIV-117 *(draft)* and [harry-dracaena](../../threads/harry-dracaena.md), *The leak* *(draft)*. **Found during the fold.** At the crate Harry says *I always wondered what being sung a lullaby was like* without knowing he spoke, Hermione asks what he meant, and he answers *mean by what?* That is DIV-117's device exactly, and standing intent 2 calls it *an early leak of Harry: no romance, him admiring her caring side*. But DIV-117 says **the first one is the World Cup**, and the thread says **it starts at the World Cup**. **What does not conflict:** *once a book at most* (it is B1's only one), and *how his friends work him out* (Hermione never finishes the sentence, so she works out nothing yet). **Recommendation:** amend both lines to say that **the first is in B1, at Norbert's crate, with no romance in it**, and that **the World Cup is the first one about her that anybody can't dismiss.** The B1 one is a slip about what she does, and the B4 one is about her. The other way is to let the World Cup keep *first* and treat the crate line as an ordinary slip, not the device, but the sketch writes it as the device.
 - **N-61 · the Ancalagon instruction · struck** *(author, 2026-12-20)*: *not that big of a deal*. Nothing goes anywhere; standing intent 5 and the *Verified* line die with this file.
 ---
 

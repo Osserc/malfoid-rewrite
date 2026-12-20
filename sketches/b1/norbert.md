@@ -1,6 +1,6 @@
 ---
-status: raw
-scene:
+status: mined
+scene: ../../scenes/b1/norbert.md
 written: 2026-12-11
 used_in:
 ---
