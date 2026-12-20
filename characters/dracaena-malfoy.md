@@ -95,6 +95,10 @@ She can work any room she chooses. It was trained into her from the cradle and i
 - **What he gets instead is a year of Potter-shaped triumphs,** which he reads as a feud — DIV-130's thesis exactly. **Both Malfoys spend B2 keeping the same boy out of a letter**, and his failure to do it is the hinge of the year (DIV-143).
 - **The informants are no hole in it.** Her obsession is indistinguishable from her baseline, so *she will not stop going on about Potter* is the same sentence Nott and Parkinson have sent every month since 1991. **And she says it herself, to their faces: it is all opponent research** — true, and the laundering engine running in plain sight (DIV-009).
 
+### She has Lockhart's number *(settled)* · DIV-168
+
+**She reads draws, so what bothers her about Lockhart is what is missing**: a man who supposedly fought vampires never draws a spell in front of anyone. **At the bones she sees his real draw** — she is on the pitch, watching Harry — and it is a beginner's. She keeps it to herself, and **it comes out after the Chamber**, comparing notes with Harry over Lockhart's bed. Full entry: [gilderoy-lockhart](gilderoy-lockhart.md).
+
 ### The descent
 
 She finds him in the out-of-order lavatory as he speaks Parseltongue at the basin, the wall gives, and she steps out triumphant. ***I knew it.*** He explains what is actually going on; **she refuses to be sent away and insists on going down.** No power on earth will make her pass up Salazar Slytherin's own lair.

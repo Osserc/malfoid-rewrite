@@ -303,12 +303,12 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 
 ### DIV-028 · Flitwick's Duelling Club
 
-- **Status:** settled
+- **Status:** settled. **Amended 2026-12-20 by DIV-168: Lockhart's session is a one-off demonstration, not the first meeting of a club.**
 - **Canon:** In B2 Lockhart starts a Duelling Club, with Snape as his assistant. Its one session ends in chaos with Draco's conjured snake and Harry speaking Parseltongue, and the club is never heard of again.
-- **Ours:** After Lockhart's disastrous first session, the students petition the teachers to keep the club going with a proper instructor, and Flitwick steps in. Harry and Dracaena become regular, evenly matched opponents: she's the better technician, he's instinctive and thrives in chaos. Over the years they learn to read each other, and come to enjoy the fights. In B4 it stays open, and the visiting students join. Early in B5 Umbridge shuts the club down, one of her first acts. In B6, with Umbridge gone, Flitwick reopens it. Harry offers it to Dracaena as a date, and her refusal leads to the breakup (DIV-015). She never comes back.
+- **Ours:** After Lockhart's disastrous duelling demonstration — a one-off: he never meant to run a second session, and declines one on the grounds that he is busy (DIV-168) — the students petition the teachers for a club with a proper instructor, and Flitwick steps in. Harry and Dracaena become regular, evenly matched opponents: she's the better technician, he's instinctive and thrives in chaos. Over the years they learn to read each other, and come to enjoy the fights. In B4 it stays open, and the visiting students join. Early in B5 Umbridge shuts the club down, one of her first acts. In B6, with Umbridge gone, Flitwick reopens it. Harry offers it to Dracaena as a date, and her refusal leads to the breakup (DIV-015). She never comes back.
 - **Why:** it's where they come to know each other. It gives the years of duelling behind resonance a concrete home (DIV-021), and shows her sincerity in a way that sets up the B3 lake (Q-035).
 - **Home:** [threads/duelling-club.md](../threads/duelling-club.md)
-- **Ripples:** Q-028, Q-035 · DIV-015, DIV-021, DIV-029, DIV-043 · [threads/harry-dracaena.md](../threads/harry-dracaena.md) · [scenes/b3/lap-pillow.md](../scenes/b3/lap-pillow.md)
+- **Ripples:** Q-028, Q-035 · DIV-015, DIV-021, DIV-029, DIV-043, DIV-168 · [threads/harry-dracaena.md](../threads/harry-dracaena.md) · [scenes/b3/lap-pillow.md](../scenes/b3/lap-pillow.md)
 
 ### DIV-029 · B4: the Durmstrang challenger
 
@@ -1844,7 +1844,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **Elf magic sits off this axis** and is no argument about any of it; the wand ban is a wizarding category error (DIV-075).
 - **Why:** the magic system kept stalling because it was being designed from the inside out. Starting from what a wand is *for* produces the skill-versus-power axis the bible already runs on (Hermione, Pansy, Ron, interposition), gives resonance a reason to need a wand, gives DIV-008 its strongest argument, and explains Ron's wand without a word of new plot.
 - **Home:** [setting/magic.md](../setting/magic.md)
-- **Ripples:** Q-027 (wand half answered, narrowed to the Dark Arts), Q-015 (wandless answered), Q-016, Q-011 · DIV-007, DIV-008, DIV-020, DIV-021, DIV-024, DIV-054, DIV-068, DIV-075, DIV-107, DIV-127 · [setting/society.md](../setting/society.md) · [setting/house-elves.md](../setting/house-elves.md)
+- **Ripples:** Q-027 (wand half answered, narrowed to the Dark Arts), Q-015 (wandless answered), Q-016, Q-011 · DIV-007, DIV-008, DIV-020, DIV-021, DIV-024, DIV-054, DIV-068, DIV-075, DIV-107, DIV-127, DIV-168 · [setting/society.md](../setting/society.md) · [setting/house-elves.md](../setting/house-elves.md)
 
 ### DIV-127 · Expelliarmus takes the weapon
 
@@ -1936,7 +1936,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **She is objectively behind Dracaena and Daphne** at magic, manners and looks, knows it, and has never once minded. Her Expelliarmus makes a suit of armour's spear rattle and she has the time of her life about it.
   - **Which makes her the answer to Pansy's whole problem, sitting three feet away and invisible to her** (DIV-122). Pansy envies her the peace and does not draw the obvious conclusion for five years.
   - **She is not clever and is not written as stupid.** She is the one who tells a story with her whole body, has to be stopped before she wrecks the common room with it, and laughs out loud when Dracaena takes a paper ball to the forehead — the only person in that House who would dare.
-  - **Canon's headlock on Hermione stays.** It belongs to Lockhart's disastrous first session, not to Flitwick's club, and it is funnier than anything we would replace it with (DIV-028).
+  - **Canon's headlock on Hermione stays.** It belongs to Lockhart's one-off demonstration, not to Flitwick's club, and it is funnier than anything we would replace it with (DIV-028).
 - **Why:** the circle needed somebody in it who is not running an angle, or Dracaena's House is four schemers and a pair of trolls. She also costs nothing: one warm, graceless girl makes Pansy's complex legible by contrast and makes Daphne's coldness land without anyone having to say it.
 - **Home:** [characters/_roster.md](../characters/_roster.md)
 - **Ripples:** DIV-028, DIV-121, DIV-122 · [threads/duelling-club.md](../threads/duelling-club.md) · [characters/pansy-parkinson.md](../characters/pansy-parkinson.md)
@@ -2563,3 +2563,19 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 - **Why:** B1 needed a third channel for *gifted* next to potions and flying, **and the only one with no competition attached.** It also makes **the Sleeping Beauty motif into an object, the right way round: she is the one who casts the sleep**, three years before she is the one asleep at the bottom of the lake (🔒 DIV-005, [sleeping-beauty](../threads/sleeping-beauty.md)). **Never stated.**
 - **Home:** [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md), *The lyre*. The family fact is summarised in [characters/lucius-malfoy.md](../characters/lucius-malfoy.md); the motif in [threads/sleeping-beauty.md](../threads/sleeping-beauty.md).
 - **Ripples:** 🔒 DIV-005, DIV-064, DIV-165, DIV-166 · [scenes/b1/madam-malkins.md](../scenes/b1/madam-malkins.md) · [scenes/b1/norbert.md](../scenes/b1/norbert.md) · [scenes/b1/the-trapdoor.md](../scenes/b1/the-trapdoor.md) · [threads/sleeping-beauty.md](../threads/sleeping-beauty.md) · [setting/magic.md](../setting/magic.md) *(only if it is ever asked to do magic, which it is not)*
+
+### DIV-168 · Lockhart is a fraud who is good at his job
+
+- **Status:** settled
+- **Canon:** Lockhart is a celebrity author whose heroics belong to other people: he took their stories and wiped their memories, the one kind of magic he is any good at. Dumbledore hires him for Defence and he wastes the year — a quiz about himself, pixies he cannot handle, a duelling club where he is knocked flat, Harry's arm left without bones. He is exposed when the staff push him at the Chamber, confesses to Harry and Ron while trying to wipe them, and his own charm backfires through Ron's broken wand.
+- **Ours:** **canon's fraud and canon's one talent both stand, and he has mastered the talent.** He is a master of memory magic, well short of Voldemort's or Dumbledore's level, and a showman who keeps the facade up perfectly. **He does not steal the show.**
+  - **The method.** He finds unsung heroes around the world and coaxes their stories out of them; the telling brings the memory to the front of the mind, where Legilimency takes it. Then he Obliviates them perfectly and writes them up as his own. **The books are true; only the name is stolen.**
+  - **The teaching.** He re-creates the scenes for the class from those memories, **edited with his own face over the hero's.** The content is real, so the lessons are good and Hermione's devotion is earned.
+  - **He almost never casts**, because a wand makes you legible (DIV-126): his draw would not match the hero's. Asked for pointers, he summons a memory instead. **When he casts, something is up.**
+  - **The flaw:** he sometimes believes his own hype, makes a mess, and talks his way out of it. **The bones** in November, and **the duelling demonstration** in December, which is a one-off and not a club (DIV-028, amended). **The pixies are on purpose.**
+  - **Dumbledore suspects and is never sure**, and keeps him: the lessons are good, and the jinx will see him out by summer.
+  - **Harry and Dracaena both see through him, separately** — she from his draw at the bones, he from his bones — and compare notes over his bed after the Chamber.
+  - **The confession and the backfire stand, with better reasons.** A man who never leaves witnesses can afford to confess; a master Obliviator who misses is the broken wand and nothing else (DIV-126, DIV-129).
+- **Why:** canon's Lockhart is unjustifiable in the world. Dumbledore would not hand a whole school's Defence for a year, O.W.L. and N.E.W.T. years included, to a man who cannot teach — and canon's B5 shows what a lost year of practicals costs. Mastering the one talent canon gives him fixes the hire, the year and Hermione at once, and keeps him down to earth: a con man, not a hidden hero. The analysis is in [problems/lockhart.md](../problems/lockhart.md).
+- **Home:** [characters/gilderoy-lockhart.md](../characters/gilderoy-lockhart.md)
+- **Ripples:** Q-199 opened · DIV-020, DIV-028 (amended), DIV-126, DIV-127, DIV-129, DIV-132, DIV-146, DIV-152, DIV-157 · [books/b2/canon-delta.md](../books/b2/canon-delta.md) · [books/b2/outline.md](../books/b2/outline.md) · [scenes/b2/the-chamber.md](../scenes/b2/the-chamber.md) · [threads/duelling-club.md](../threads/duelling-club.md) · [setting/magic.md](../setting/magic.md) · [continuity/reveals.md](reveals.md) · [problems/_index.md](../problems/_index.md)

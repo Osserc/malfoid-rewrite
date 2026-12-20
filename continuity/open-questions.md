@@ -1334,6 +1334,16 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **It needs the friendship**, so it comes after Hallowe'en (delta 19). It is unplaced.
 - **Canon already has the trait on the page**: the breakfast before the first match, when she coaxes him to eat. *(Claude's lean:)* that is the obvious slot.
 
+### Q-199 · Legilimency without a wand, and what Lockhart could see (DIV-168, DIV-020)
+
+**Opened 2026-12-20, with DIV-168.** DIV-020 and [magic](../setting/magic.md) name only Voldemort as reading people without a wand. **The author's correction:** canon has Snape do it to Harry after Sectumsempra, so it is not rare — **Legilimency can be done without a wand, at reduced potency.** DIV-020 and the setting file need amending to match.
+
+- **The ripple for Lockhart.** If a master Legilimens can read people without casting, *he almost never casts* no longer explains why he spends a year teaching a possessed first-year and sees nothing — and B2 needs the adults to fail (DIV-142).
+- **Candidates** *(author)*:
+  - **He reads with a wand, covertly.** He is good enough at memory work to point it under the table at someone who has lowered their guard. That is how he takes a mark, and he never does it to a pupil.
+  - **Say nothing.** Nobody is likely to inquire.
+- *(Claude's lean:)* both — the first is the rule the bible keeps, the second is what the page does.
+
 ## Answered
 
 ### Q-167 · Dracaena's second hand (DIV-130) — **answered**
