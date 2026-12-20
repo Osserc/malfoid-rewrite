@@ -10,6 +10,7 @@ status: open   # open until the file is deleted
 - **The end state:** every item closed or struck, the content folded into its correct home through *Recording a decision*, and **this file deleted.**
 - Started 2026-12-13. Read against DIV-164–167, DIV-131, DIV-130, DIV-095, DIV-094, DIV-070, DIV-066, Q-167, Q-195, the B1 scene files, outline and delta, the sleeping-beauty, quidditch, house-unity and harry-dracaena threads, the Dracaena and Lucius files, timeline, reveals and style.
 - **Compacted 2026-12-19, at the author's request.** Superseded analysis, rejected options, struck bodies and round-by-round history are gone; **closed decisions that are not yet in the bible keep their reasoning here until they are folded.** The full history is in git.
+- **Round five, 2026-12-20: the sketch is complete.** Read against DIV-130, Q-167, DIV-118, DIV-041, the Hermione file, delta beats 14, 20, 23, 26b, 27, 28 and 35–40, painted-life, horcruxes (B6), letters-home (B2) and reveals.
 
 ## Standing intent
 
@@ -20,8 +21,15 @@ The author's premises that still bear on open work, in the author's terms. Earli
 3. **Her clinging is there to show her softer side, so Harry lowers his guard.**
 4. **The chapter is outgrowing itself**: a full chapter, possibly more.
 5. **Ancalagon is a deliberate Tolkien reference: Harry has read the books.**
-6. **Left to write:** Hagrid inviting the trio to the hut, and that scene (N-42).
-7. **The opening lines are cut** *(2026-12-19)*: flying never comes up in the library, and the post-match exchange will come up naturally in an earlier scene. **The sketch now starts at the `<Missing>` slot**, which marks where work starts.
+6. **Written** *(2026-12-20)*: Hagrid in the library, his invitation, and the trio's first visit to the hut (N-42).
+7. **The opening lines are cut** *(2026-12-19)*: flying never comes up in the library, and the post-match exchange will come up naturally in an earlier scene. The `<Missing>` slot is now the library opening.
+
+**Round five** *(2026-12-20)*, the author's notes on the completed sketch:
+
+8. **The trio still ask about the Stone, but through Snape**: it seemed more natural.
+9. **The borrowing list shows Hagrid's hand and Dracaena's**: a natural place to show how she writes *in public*.
+10. **Hermione watches what Harry eats, and her notebook is his food diary.** The diary is not on the page yet; the trait already exists (she makes sure he eats enough), and this is one occasion where it is seen organically.
+11. **It is Ron's scent that sets Norbert off**, now said outright.
 
 ---
 
@@ -69,11 +77,18 @@ The author's premises that still bear on open work, in the author's terms. Earli
 | N-39 | ~~*Keep dreaming, Harry*~~ | 🔒 | **struck** — misread: the line is Ron's |
 | N-40 | The Cerberus slip tells her something | 🟠 🔒 | **closed · in the bible** 2026-12-19 |
 | N-41 | Line 150's compliment | 🟡 | closed (sketch) |
-| N-42 | What is left to write, and where it goes | scene-level | open |
+| N-42 | What is left to write, and where it goes | scene-level | **written · proposed for closing** |
 | N-43 | Who passes Hermione the book | 🟡 | closed (sketch) — Ron |
 | N-44 | ~~The rota puts Harry in the hut with her~~ | 🟡 | **struck** (author) |
 | N-45 | New-stretch assets | asset | kept under *Assets* |
 | N-46 | Round four checks | verified | closed |
+| N-47 | The library shows Harry her public hand | 🟠 🔒 | open |
+| N-48 | Hermione's notebook | design 🔒 | open |
+| N-49 | The bacon's *animosity* reads as jealousy | 🟠 | open |
+| N-50 | Two lines follow canon's sentences | chore | open |
+| N-51 | Fixes and register, round five | chore | closed |
+| N-52 | Round-five assets | asset | kept under *Assets* |
+| N-53 | Round five checks | verified | closed |
 
 ---
 
@@ -87,6 +102,52 @@ The author's premises that still bear on open work, in the author's terms. Earli
 2. **The trio's first visit to the hut.** No slot is marked, and only one place fits: **after the library** (Ron is still asking whether Hagrid can really have an egg) and **before her own visit** (the trio are surprised to find her at the hatching, and by then the egg is on her cushion). **The same day as the library is simplest**, as in canon.
 
 **What the visit can carry, for the author to choose:** the egg **in the fire**, so that at the hatching, on green silk, it is visibly someone else's arrangement (never explained) · how Hagrid came by it (delta beat 28, *keep*) · **open:** canon's moment where Hagrid names the teachers who set the Stone's defences — nothing in our finale needs it, but the trio already suspect Snape (beat 27) and it is the natural thing to ask · **no Dracaena, and no mention of her**: she has not been yet.
+
+**Round five** *(2026-12-20)*: **written, and every piece is placed.** The same day as the library, an hour later · the egg **in the fire**, so the green silk at the hatching is someone else's arrangement · how he came by it, *yesterday, at Hogsmeade*, with the stranger as oblique as delta 28 asks · the teachers, **reached through Snape** (intent 8): the trio's suspicion is the natural way in, Hagrid's grin at *Snape himself* is the payoff, and Harry leaves still suspicious, which beat 20 needs · **no Dracaena in the hut, and Hagrid never names her**; Harry thinks of her twice and keeps her part to himself (N-52). **Proposed for closing.** What it leaves to fold: the delta's two new rows and the scene file's new beats (*Fold list*).
+
+### N-47 · The library shows Harry her public hand · 🟠 🔒 DIV-130, Q-167
+
+**What the sketch does** (intent 9): on the borrowing list Harry sees her name twice in *a very flowy, elaborate cursive* with towering initials, *like a haughty princess*. **That is DIV-130's tutor hand**, the one her father's letters get, not a third one. So in B1 Harry and the reader see both her hands: **the public one in the library, her own in the common room a fortnight later.**
+
+**What it collides with**, all settled or answered: DIV-130 (*he has nothing to compare it to*) · Q-167 (*does Harry see either: her own, from B1*) · the [reveals](../../continuity/reveals.md) row (*the second hand to compare it with arrives in B2 at the earliest*; Harry: *he has nothing to compare it to*) · the scene file's letters note (*as a boy who has nothing to compare it to*).
+
+**The read: keep it. It makes DIV-130 stronger.**
+
+- **Nobody's knowledge changes.** Harry still cannot know he has been given the private hand. What he has now is a comparison, and he reads it wrongly: he has seen her write like a princess, so the cramped page must be put on for him. *Sure it had been a joke* and Ron's *she does that on purpose* now have evidence behind them, so **the cover (how hard the hand is to read) gets stronger.**
+- **It makes Harry Lucius's mirror.** DIV-130's mechanism is a man holding both letters and misreading them. Harry now holds both hands and makes the opposite mistake: Lucius takes the heartfelt letter for a girl pleased with her own cleverness; Harry takes the private hand for a performance aimed at him. **Neither is under-informed. Both misread.**
+- **It pays B2 in advance.** [letters-home](../../scenes/b2/letters-home.md) leaves open *whether the difference shows on the page*. With both hands already in the reader's possession, it can show at the cost of a line: Lucius's letter in the library hand, Narcissa's in Harry's, and the reader does the matching. Nobody in the scene remarks on it.
+- **It extends DIV-130 in one place:** the tutor hand is not only for her father, it is **her public hand**, the one a register or anybody else gets. That fits *the one hand nobody is shown*.
+
+**One constraint: the letters passage never mentions the list.** No comparison in Harry's head, no *unlike the library*. The reader makes the connection or doesn't. As written it doesn't, so **no page change.**
+
+**If closed, what changes:** DIV-130's Harry bullet (*nothing to compare it to* → he has seen her public hand once, on a library list, and takes the difference for a joke at his expense), plus a clause making the tutor hand her public one · Q-167's answer, the same line · the reveals row (Reader: both hands in B1; that her own hand is her mother's reaches the reader with letters-home at the earliest. Harry: both, the difference read as a joke) · the scene file's letters note · letters-home's open point gains a lean: show it.
+
+**Recommendation: close as above.** The entries are settled, so this is the author's call.
+
+### N-48 · Hermione's notebook · design 🔒 hermione-granger, *How it shows in B1*
+
+**A new fact** (intent 10): **Hermione keeps a food diary of Harry in a notebook.** The bible has the minding (*she feeds him*, settled, and DIV-118's evidence list) but not the notebook. **No `DIV` needed**: like the rest of that paragraph, it is a reading of canon Hermione.
+
+**On the page it reads as a log because it comes straight after *And finish your breakfast, Harry*.** Keep the two together. Without the order, a girl smiling into a notebook while watching a boy reads as a crush diary, which would put DIV-118's misreading in the reader's head instead of the characters'.
+
+**Two calls for the author:**
+
+1. **Is it ever opened?** (i) **Never explained**: the reader sees her write, and that is all. (ii) **Explained in B1** by a line from Ron, which spends it on a laugh. (iii) **Opened later**, by somebody who should not read it. **Recommendation: (i).** If a later payoff appeals, it goes to the inbox, not the bible.
+2. **Harry complies *obediently*, but the settled paragraph says he finds her minding unbearable because it makes him feel weak.** That is not a contradiction, but this chapter shows him grateful (*thanked their lucky stars*) and resigned, never chafing. (i) **Give the paragraph a trajectory**: unbearable when it starts after the Mirror, and by the spring he has stopped fighting it. (ii) **Give the page a flicker** of the old resentment at breakfast. **Recommendation: (i).** The pages beat the outline (intent 1), and *makes him feel weak* keeps its winter.
+
+**Home, if closed:** [hermione-granger](../../characters/hermione-granger.md), *How it shows in B1*: one clause for the notebook, and whichever answer the second call gets.
+
+### N-49 · The bacon's *animosity* reads as jealousy · 🟠 DIV-118
+
+Line 180: Hermione puts his bacon back *one by one, by stabbing them with her own fork with a little too much animosity*, straight after *too busy spying on Malfoy*. **Putting it back is perfect**: her own hands, DIV-118's evidence, intent 10 in action. **The animosity is the problem.** It has no named target and it follows a line about him watching another girl. Twenty lines later Ron says *the girlfriend's side*, so the reader is handed jealousy and then a character confirming it. DIV-118 depends on the opposite: **no ambiguous behaviour is ever involved**, and the misreading belongs to the characters, never to the reader. **This is N-28's *entranced* by another road**, and *entranced* was softened for exactly that reason.
+
+**Options.** (i) **Cut *with a little too much animosity***, leaving *patiently putting Harry's bacon slices back on his plate, one by one, stabbing them with her own fork*. The comedy is in the patience. **Recommendation.** (ii) Keep some force but aim it at the owl that scattered them, so it stays funny and stops being about Malfoy. (iii) Keep as is.
+
+### N-50 · Two lines follow canon's sentences · chore, rule 6
+
+- **Hagrid's invitation** (line 30): *I'm not promising to tell you anything* is canon's clause with the dialect taken out. **Recommendation: reword**, any way the author likes. For example: *No promises, mind, but at least nobody'll hear us there.*
+- **The old book** (line 160): *this book might be old, but it has everything you need* follows canon's sentence shape for shape (out of date, but it's all in here). **Borderline.** A different angle clears it, such as Hagrid treating the book's age as a virtue. **Recommendation: reword**, at lower priority.
+- **Checked and fine:** *just browsing*, *only Dumbledore and I know*, the window, and the egg won at cards from a fellow glad to part with it are canon's beats in the author's own words.
 
 ---
 
@@ -142,8 +203,8 @@ What each bible file takes when the items above are folded. **N-34 and N-40 are 
 - **[divergences](../../continuity/divergences.md), DIV-165:** headline loses *is very nearly accepted* (N-27) · *caught at the window* → the deduction route, and **the blackmail becomes the hostage is Hagrid, held over the trio** (N-24) · the telling-off bullet struck (N-35) · *the visits, and the harp* → the lyre, never seen by Harry before the tower, Hermione hears only humming (N-01, N-30, N-37) · **Nearly tolerable** struck (N-27) · the bite at the hatching, and Ron off the tower by his own choice (N-35) · *one in the morning* → midnight (N-20) · Harry sits, and Hermione's warning (N-03, N-22) · her House's lure story (N-09) · must-survive loses *nearly accepted* and *the gift of song* (N-27, N-04).
 - **DIV-167:** harp → lyre, and the pin with silver strings (N-01, N-02) · *first used at Hagrid's* → first seen by Harry on the tower (N-30).
 - **DIV-166 and [the-trapdoor](../../scenes/b1/the-trapdoor.md) beat 1:** her remark becomes **a machine that cannot stop a string** (N-01); Lucius's *she played her harp* → lyre.
-- **[norbert](../../scenes/b1/norbert.md)** (with N-25, N-26, N-35, N-37 for the new beats)**:** Purpose · beats 1–3 (window, blackmail, telling-off) · 6–8 (visits, harp, nearly tolerable) · 9 (midnight) · *Must keep* (nearly accepted, gift of song, the Malkin's jeer) · *Open* (the goodbye is at the tower; the chapter break) · the new material: library, hatching, POV scene, common room, the handover's beats · front matter `sketch:` links this sketch.
-- **[b1/canon-delta](../../books/b1/canon-delta.md):** 29 (the bite at the hatching) · 30 (the deduction) · 30a's first sentence struck · 30b (visits, nearly tolerable) · 32 (midnight; the tower) · new rows for canon's library beat and the trio's first visit (N-42).
+- **[norbert](../../scenes/b1/norbert.md)** (with N-25, N-26, N-35, N-37 for the new beats)**:** Purpose · beats 1–3 (window, blackmail, telling-off) · 6–8 (visits, harp, nearly tolerable) · 9 (midnight) · *Must keep* (nearly accepted, gift of song, the Malkin's jeer) · *Open* (the goodbye is at the tower; the chapter break) · the new material: library, first visit, hatching, POV scene, common room, the handover's beats · front matter `sketch:` links this sketch.
+- **[b1/canon-delta](../../books/b1/canon-delta.md):** 29 (the bite at the hatching) · 30 (the deduction) · 30a's first sentence struck · 30b (visits, nearly tolerable) · 32 (midnight; the tower) · **new rows 28a** (the library: Hagrid, the invitation, the borrowing list with both hands on it) **and 28b** (the first visit: the teachers, reached through Snape; the egg in the fire) (N-42).
 - **[b1/outline](../../books/b1/outline.md) · [timeline](../../continuity/timeline.md):** follows him to the hut, tells Hagrid off, harp, nearly accepted, one in the morning.
 - **[harry-dracaena](../../threads/harry-dracaena.md) B1 Norbert row:** nearly accepted → the letters; *tells Hagrid the truth* struck; **he sits on the tower, the first time he chooses her company** (N-27, N-35, N-03).
 - **[dracaena-malfoy](../../characters/dracaena-malfoy.md):** the unit paragraph and the B1 row (*nearly accepted*) · *The harp* → the lyre (N-27, N-01).
@@ -151,6 +212,8 @@ What each bible file takes when the items above are folded. **N-34 and N-40 are 
 - **[madam-malkins](../../scenes/b1/madam-malkins.md):** beat 2 and the closing note, harp → lyre; strike *the Hagrid jeer gets its answer in his own house* (N-01, N-35).
 - **[sleeping-beauty](../../threads/sleeping-beauty.md):** B1 row, harp → lyre · the second B1 row's last sentence struck · **keep *The versions*: she owns a picture book, not the film**. It is the reason the tune went (N-04).
 - **[house-unity](../../threads/house-unity.md) · [reveals](../../continuity/reveals.md) · [the-forbidden-forest](../../scenes/b1/the-forbidden-forest.md):** the lure story: her House's account, a false belief held by her House and by Harry, and he serves the detention believing it (N-09).
+- **DIV-130 · Q-167 · [reveals](../../continuity/reveals.md) row · the scene file's letters note · [letters-home](../../scenes/b2/letters-home.md) *Open*:** the public hand seen in the library, and the difference read as a joke (N-47, if closed).
+- **[hermione-granger](../../characters/hermione-granger.md):** *How it shows in B1*, the notebook and the second call's answer (N-48).
 - **This sketch's front matter:** `scene: norbert`. Status stays `raw` until this file closes.
 
 ## Ripples to trace when folding
@@ -165,6 +228,19 @@ What each bible file takes when the items above are folded. **N-34 and N-40 are 
 ## Assets to protect
 
 Instruction for all of them unless stated: **never point at it, never explain it.**
+
+**The library opening and the first visit** (N-52, round five)
+- **The princess in the dragon aisle.** Harry's B1 word for her is still the shop's (*sure the princess is cruel*), and he thinks it standing among her dragon books. *Princess or dragon* is her own question ([patronus](../../threads/patronus.md)), and a finger in his ribs ends the image.
+- **The public hand sets up the private one** (N-47). He learns how she writes when she knows she is being seen a fortnight before he gets the other hand, so *sure it had been a joke* has a reason. **The letters passage never mentions the list.**
+- ***Only Dumbledore and I know!*** is already untrue when Hagrid says it (the stranger, the night before), and is untrue again within a fortnight. Harry pictures somebody *more skilled and determined* getting it out of him and thinks of Dracaena with Sir Nicholas, **and she gets it without asking a single question.** Never let Harry suspect her of wanting the Stone: beat 20 needs his suspicion on Snape alone.
+- **The Nick shudder is the middle rung of a ladder.** In B1 he shudders at the technique; in B6 he uses it on the Baron and smiles ([horcruxes](../../scenes/b6/horcruxes.md)). Neither book points at the other.
+- **The brandy**: the dragon's dinner in a jug by the fire, then the bottle on Ron's finger.
+- **He hides her part from Hagrid**, and a week later she is sitting in Hagrid's chair and what he has to own up to is worse: *I should have kept my mouth shut.*
+- **Harry's *Yes***: he promises to stop snooping, instantly, to hear the list. June breaks it. Make nothing of it.
+- ***Tell that to Hermione***, Ron's answer to *too early for exams*.
+
+**The breakfast** (round five)
+- **She rebuilds his breakfast after the owl wrecks it**, a slice at a time, then makes him finish it and writes it down: DIV-118's evidence in her own hands, and intent 10 seen rather than told (N-48, N-49).
 
 **The library**
 - She watches his lie **with sparkling eyes**, the look the hatching gives the dragon, and saves the compliment for later: *readiness of wit*.
@@ -210,4 +286,13 @@ Instruction for all of them unless stated: **never point at it, never explain it
 - **Ridgeback venom is canon**, and so is the dog-bite cover story.
 - **Receptive, not lulled protects DIV-167**: Fluffy sleeps for music because Fluffy is built that way; the dragon only settles.
 - **Round four** (N-46): *From Egg to Inferno* and *Dragon Breeding for Pleasure and Profit* are canon's titles · Hagrid told Harry about wanting a dragon on the Diagon Alley trip · Ancalagon is named in *The Fellowship of the Ring*, and the narration should never say where Harry got it · Agrippa is one of canon Ron's two missing cards · every clue in her deduction is on the page, and she is in earshot of Harry's slip · 30 April 1992 was a Thursday, so a Saturday handover *barely two weeks* later is mid-May, ahead of June · Ron's *like recognises like* is ours (rule 6) · the music fact is said before Hermione knocks.
-- **Fixes passes** (N-32, N-38): both applied. The author's own choices in N-38: Harry's *having a dragon has always been a dream of his*, which also keeps it clear of canon's sentence · her parting *memorising books whole* (the other options read as compliments) · *via the index* in the common room, which explains why Hermione goes faster afterwards.
+- **Round five** (N-53):
+  - **What the library and the hut lean on is all in the delta.** Hagrid's first slip (23: Fluffy is his, and Flamel) is why he asks about Flamel and why the trio can say *Fluffy*. Beat 27 (Snape referees, the Forest) is Hermione's account and Harry's *after the last match*. The Gringotts break-in (14) is Hermione's *almost got stolen*.
+  - **Beat 28's stranger stays oblique**: *a nice fellow*, cards, nothing more.
+  - **Hagrid's list is the finale's gauntlet** (delta 35–40) minus the Mirror, which he has no reason to name. Harry leaves still suspecting Snape, as beat 20 needs.
+  - **The Nick memory is real**: the Dessendre corridor (26b), where she charms the location out of Sir Nicholas. *Shuddered* fits a Harry who has had the slur.
+  - **She hears none of the Stone talk.** It happens at the trio's table while she is in the dragon aisle, and the only line in her earshot is still Harry's dragon slip (round four).
+  - **The hand on the list is DIV-130's tutor hand**, flowery and drilled, not a third one, and the letters' hand matches Q-167 word for word.
+  - **Ron's scent** squares with the POV scene (*no weasels here*), with N-35's reason he is off the tower, and with the crate thrashing while his two closest friends carry it. Nobody asks about Harry sharing his dormitory, and nobody needs to.
+  - **The dates.** Easter Sunday 1992 was 19 April, so a library scene a few days before an end-of-April hatching falls at the tail of the holidays or just after, like canon's. The egg was won *yesterday*, like canon's *last night*.
+- **Fixes passes** (N-32, N-38, N-51): all applied. The author's own choices in N-38: Harry's *having a dragon has always been a dream of his*, which also keeps it clear of canon's sentence · her parting *memorising books whole* (the other options read as compliments) · *via the index* in the common room, which explains why Hermione goes faster afterwards.

@@ -7,35 +7,35 @@ used_in:
 
 # Norbert
 
-Not even the fate of the Stone had been enough to deter Hermione from getting her friends started on studying for their end of the year's exam: any sense of urgency they might have had quickly subsided as Quirrell appeared to have held his ground. And since Snape was still at the castle, they concluded he did not manage the heist yet, which further solidified Hermione's argument about using their free time to start tackling their schoolwork. And so they started spending most of their free time with Hermione in the library, mostly to make Hermione stop nagging them to.
+Not even the fate of the Stone had been enough to deter Hermione from getting her friends started on studying for their end-of-year exams: any sense of urgency they might have had quickly subsided as Quirrell appeared to have held his ground. And since Snape was still at the castle, they concluded he had not managed the heist yet, which further solidified Hermione's argument about using their free time to start tackling their schoolwork. And so they started spending most afternoons with Hermione in the library, mostly to make her stop nagging them to.
 
-That decision paid off rather soon as their teachers started heaping more and more homework on them, with the express purpose of getting them in the right shape for the exams, and the boys once again thanked their lucky stars that they had Hermione Granger looking out for their academic life, or they would have been caught off guard by sudden the influx of work. Although Harry thought Hermione was driving them too hard, as he watched Ron playing idly with his quill, staring outside the window.
+That decision paid off rather soon as their teachers started heaping more and more homework on them, with the express purpose of getting them in the right shape for the exams, and the boys once again thanked their lucky stars that they had Hermione Granger looking out for their academic life, or they would have been caught off guard by the sudden influx of work. Still, Harry thought Hermione was driving them too hard, as he watched Ron playing idly with his quill, staring out of the window.
 
 Similarly, Harry's gaze was drifting through the library. They had been in there for at least two hours and he was in no mood to further tackle his Potions essay. While surveying the shelves, he chanced upon a huge, familiar figure, skulking about the aisles.
 
-"Hagrid!" he said, loudly, earning a glare from Madam Pince, who made a nearby book smack him on top of his head with her wand.
+"Hagrid!" he said, loudly, earning a glare from Madam Pince, who flicked her wand and made a nearby book smack him on the top of his head.
 
-The giant startled and looked around frantically, before noticing Harry rubbing his sore head, and joining his three small friends, who were now looking at him with a smile on his face.
+The giant startled and looked around frantically, before noticing Harry rubbing his sore head, and joining his three small friends, who were now looking at him with smiles on their faces.
 
-"What are doing here, Hagrid?" asked Ron.
+"What are you doing here, Hagrid?" asked Ron.
 
-"Just browsing..." said Hagrid with an evasive tone while he put something insied his moleskin coat, but then his eyes darkened, "And what are you three doing here? It's a bit too early for exams, isn't it? Are you still trying to find out who Flamel is?"
+"Just browsing..." said Hagrid in an evasive tone while he put something inside his moleskin coat, but then his eyes darkened. "And what are you three doing here? It's a bit too early for exams, isn't it? Are you still trying to find out who Flamel is?"
 
-"Tell that to Hermione," grumbled Ron, earning a glare from Hermione, "but we're over Flamel anyway, we already know who he is, and that he sent his Stone to Hog-"
+"Tell that to Hermione," grumbled Ron, earning a glare from Hermione, "but Flamel's old news anyway, we already know who he is, and that he sent his Stone to Hog—"
 
 "Be quiet! No one's supposed to know that!" interrupted Hagrid. "I don't want anyone thinking you found out because of me, I could lose my job!"
 
-"And it's not like we're going to go after it", continued Harry, "especially if Snape himself is stuck on whatever is protecting it."
+"And it's not like we're going to go after it," continued Harry, "especially if Snape himself is stuck on whatever is protecting it."
 
-"Snape? What's Snape to do with it? You're still not on about him wanting to-" Hagrid stopped himself, and he lowered his voice even more, "listen, we can't talk about it here, all right? Come to my house, I'm not promising to tell you anything but at least I won't risk getting fired."
+"Snape? What's Snape to do with it? You're not still on about him wanting to—" Hagrid stopped himself, and he lowered his voice even more. "Listen, we can't talk about it here, all right? We'll talk at my house, at least I won't risk getting fired."
 
 And with that, the giant lumbered away to Madam Pince's desk, and left them to their studying. Not that Harry and Ron were going to get much done, as they simply stared at Hermione with a smile.
 
-"What is it, you two?" finally exhaled Hermione, visibly sick of the attention.
+"What is it, you two?" finally sighed Hermione, visibly sick of the attention.
 
-"We're going to Hagrid's, right?" asked Ron, with a twink in his eyes, while Harry nodded along.
+"We're going to Hagrid's, right?" asked Ron, with a twinkle in his eyes, while Harry nodded along.
 
-"Fine," she finally relented, "but let me first finish organizing my notes. Then we'll go."
+"Fine," she finally relented, "but let me first finish organising my notes. Then we'll go."
 
 The boys exchanged a look of triumph before thanking their friend, who scoffed but couldn't hide a small smile of pleasure at being asked. There was still something else on Harry's mind though...
 
@@ -81,9 +81,9 @@ Malfoy was looking at Harry with sparkling eyes, while Ron stared agape at his f
 
 "Keep dreaming, Harry, everyone knows it's Kharzin the Red. That galleon is as good as mine."
 
-Pince, clearly not amused by their antics, waved them quiet with one hand, before standing up with a sigh and rifling through her drawers and producing a sheet of paper, which she handed to Harry. Ron and Malfoy peeked at it over his shoulders, and Dracaena chortled triumphantly, pointing at the last name at the bottom of the list. *Rubeus Hagrid*, in very big and scrawled letter. It must have been difficult for him to wrap his fingers around a tiny quill. Another name caught Harry's eye, however. *Dracaena Malfoy* appeared twice in the same list, and the contrast with Hagrid's hand could not have been greater. It was a very flowy, elaborate cursive, with her initials drawn with particularly great care so that they towered over the rest of the letters. It was exactly how he thought she'd write, like a haughty princess.
+Pince, clearly not amused by their antics, waved them quiet with one hand, before standing up with a sigh and rifling through her drawers and producing a sheet of paper, which she handed to Harry. Ron and Malfoy peeked at it over his shoulders, and Dracaena chortled triumphantly, pointing at the last name at the bottom of the list. *Rubeus Hagrid*, in very big and scrawled letters. It must have been difficult for him to wrap his fingers around a tiny quill. Another name caught Harry's eye, however. *Dracaena Malfoy* appeared twice in the same list, and the contrast with Hagrid's hand could not have been greater. It was a very flowing, elaborate cursive, with her initials drawn with particularly great care so that they towered over the rest of the letters. It was exactly how he thought she'd write, like a haughty princess.
 
-"Told you I was right!" she whispered, jabbing his side with a finger, immediately dispelling the Malfoy-princess image he conjured up.
+"Told you I was right!" she whispered, jabbing his side with a finger, immediately dispelling the Malfoy-princess image he had conjured up.
 
 "Thank you, Madam Pince, we'll go and see him right away," he told the librarian with a smile, handing her back the sheet.
 
@@ -107,63 +107,63 @@ It took Hermione about an hour to finish her task, and then they were at Hagrid'
 
 Hagrid mumbled something that Harry couldn't quite catch, before he settled down in his personal armchair.
 
-"So, you little scoundrels," he started, "why are you still suspecting Professor Snape?"
+"So, you little scoundrels," he started, "why do you still suspect Professor Snape?"
 
-"Harry overheard Snape threatening Quirrel in the Forbidden Forest. He wanted to know how to get past Fluffy, as well as Quirrel's own enchantments," explained Hermione, while Harry nodded in support.
+"Harry overheard Snape threatening Quirrell in the Forbidden Forest. He wanted to know how to get past Fluffy, as well as Quirrell's own enchantments," explained Hermione, while Harry nodded in support.
 
-"The Forbidden Forest! How did you even get there?", asked Hagrid, bemused.
+"The Forbidden Forest! How did you even get there?" asked Hagrid, bemused.
 
-"It was after the last Quidditch match, I saw Snape sneaking there and I followed him on my broom," explained Harry, "I perched on some trees and caught parts of the conversation."
+"It was after the last Quidditch match, I saw Snape sneaking there and I followed him on my broom," explained Harry, "I perched in a tree and caught parts of the conversation."
 
-"That was incredibly irresponsible Harry," Hagrid scolded him, "Dumbledore told you all to stay away from it for good reasons."
+"You could've broken your neck, Harry." Hagrid scolded him, "Dumbledore told you all to stay away from it for good reasons."
 
-"Sure, sure, we get it," Ron cut in impatiently, "but what was Snape talking about? It sounded like the Stone has more defenses than just Fluffy."
+"Yeah, yeah, we know," Ron cut in impatiently, "but what was Snape talking about? It sounded like the Stone has more defences than just Fluffy."
 
-"It makes sense though, it almost got stolen from Gringotts, right?" Hermione chimed in. "So I guess every Professor at Hogwarts chipped in? They are some of the foremost experts in their field in the whole country."
+"It makes sense though, it almost got stolen from Gringotts, right?" Hermione chimed in. "So I suppose every professor at Hogwarts chipped in? They are some of the foremost experts in their field in the whole country."
 
-"No point in hiding anything from you, is there?" grumbled the gamekeeper, "fine, will you promise me you'll stop snooping around if I tell you who helped protect the Stone?"
+"No point in hiding anything from you, is there?" grumbled the gamekeeper. "Fine, will you promise me you'll stop snooping around if I tell you who helped protect the Stone?"
 
-"Yes," blurted out Harry immediately. This was the best chance to learn more about the Stone's defences, and how close Snape had gotten to overcoming them.
+"Yes," blurted out Harry immediately. This was the best chance to learn more about the Stone's defences, and how close Snape had got to overcoming them.
 
-Hagrid let out a sigh before holding out a hand, "so let's see, there's Fluffy from me, then I'm sure Professors Sprout, Flitwick and McGonagall did their thing," he listed, lifting a finger for each name, "then Quirrel and, get this, Professor Snape himself."
+Hagrid let out a sigh before holding out a hand. "So let's see, there's Fluffy from me, then I'm sure Professors Sprout, Flitwick and McGonagall did their bit," he listed, lifting a finger for each name, "then Quirrell and, get this, Professor Snape himself."
 
-Hagrid must have been anticipating the shock on the three friends faces as he revealed his big secret, and was sporting a huge grin as the Gryffindors stared at him with their mouths open.
+Hagrid must have been anticipating the shock on the three friends' faces as he revealed his big secret, and was sporting a huge grin as the Gryffindors stared at him with their mouths open.
 
-"Snape?! But he's- he's trying to-" Harry stammered.
+"Snape?! But he's—he's trying to—" Harry stammered.
 
-"Don't be ridiculous, of course he's not. He had a hand in setting up the Stone's defenses," he reiterated patiently, before setting down some heavy cups of tea, "now drink up, I added some herbs from the forest, I promise you'll like it."
+"Don't be ridiculous, of course he's not. He had a hand in setting up the Stone's defences," he reiterated patiently, before setting down some heavy cups of tea, "now drink up, I added some herbs from the forest, I promise you'll like it."
 
-Ron didn't seem particularly fond of the idea of drinking freshly brewed tea while in a scalding hot room.
+Ron didn't seem particularly fond of the idea of drinking freshly brewed tea while in a stifling hot room.
 
 "Can we at least open the windows, Hagrid? This place is a furnace," he complained.
 
-"Oh it's not that bad" he said, but his eyes flicked to his fireplace.
+"Oh, it's not that bad," he said, but his eyes flicked to his fireplace.
 
-Harry was too caught up in what Hagrid had just told them to pay it any mind. He was still thinking about Snape's threats to Quirrel.
+Harry was too caught up in what Hagrid had just told them to take any notice of it. He was still thinking about Snape's threats to Quirrell.
 
-"Hagrid, you would never tell Snape how to overcome Fluffy, right?" he asked, incapable of hiding his nervousness.
+"Hagrid, you would never tell Snape how to overcome Fluffy, right?" he asked, unable to hide his nervousness.
 
 "Of course not, Harry! Only Dumbledore and I know!"
 
-The boy couldn't help but think that Hagrid had already accidentally told them about Flamel, and it didn't even take much effort from them to get that information. Could he really keep his mouth shut if someone more skilled and determined than them started questioning him? His mind went to how Dracaena Malfoy got the directions she wanted from Nearly Headless Nick, and shuddered. Hagrid had his heart in the right place, but he wasn't the most hardened of secret keepers. Deep in thought, he grabbed his tea cup and went for a sip, but startled when Hermione's icy voice came up from behind.
+The boy couldn't help but think that Hagrid had already accidentally told them about Flamel, and it hadn't even taken much effort from them to get that information. Could he really keep his mouth shut if someone more skilled and determined than them started questioning him? His mind went to how Dracaena Malfoy had got the directions she wanted from Nearly Headless Nick, and he shuddered. Hagrid had his heart in the right place, but he wasn't the most hardened of secret keepers. Deep in thought, he grabbed his teacup and went for a sip, but startled when Hermione's icy voice came from behind him.
 
 "Hagrid. Why is there an *illegal* dragon egg in your fireplace?"
 
-"Blimey, it is!" shouted Ron, "so that's why you borrowed that dragon breeding book!"
+"Blimey, it is!" shouted Ron. "So that's why you borrowed that dragon breeding book!"
 
-"I, erm, won it. Yesterday, at Hogsmeade. Met a nice fellow, played cards with him. Didn't seem to mind to part with it," he mumbled, before realizing what Ron had said. "Wait, how do you know about the book?!"
+"I, erm, won it. Yesterday, at Hogsmeade. Met a nice fellow, played cards with him. Didn't seem to mind parting with it," he mumbled, before realising what Ron had said. "Wait, how do you know about the book?!"
 
 "We saw you come out from the dragon aisle, and then we asked Madam Pince," said Harry, taking care to hide the fact that it was Malfoy who pointed them in the right direction. He never would have admitted it was thanks to her that they figured out Hagrid's little scaly secret.
 
-"I don't think a book makes you a dragon breeder-" Ron started, but he was cut off by Hagrid.
+"I don't think a book makes you a dragon breeder—" Ron started, but he was cut off by Hagrid.
 
-"Nonsense, Ron, this book might be old," he granted, reaching for his copy of *Dragon Breeding for Pleasure and Profit*, sitting on the counter, "but it has everything you need. I even prepared the feed, it's just chicken blood mixed wth brandy."
+"Nonsense, Ron, this book might be old," he granted, reaching for his copy of *Dragon Breeding for Pleasure and Profit*, sitting on the counter, "but that's how you know it's good. Nothing beats the old wisdom. I even prepared the feed, it's just chicken blood mixed with brandy."
 
 While he said that, he reached for the jug sitting near the fireplace, and proudly showed it off.
 
 "Trust me, I know what I'm doing. Tell you what, I'll send word when it starts hatching. Deal?"
 
-They could do nothing but vow to themselves to keep an eye on him, as the gamekeeper looked at them with a huge, innocent smile. They had their work cut out for them if they were to keep Hagid from getting fired, or worse, haueld to prison.
+They could do nothing but vow to themselves to keep an eye on him, as the gamekeeper looked at them with a huge, innocent smile. They had their work cut out for them if they were to keep Hagrid from getting fired, or worse, hauled to prison.
 
 __________________________________
 
@@ -177,7 +177,7 @@ Hedwig looked at it with suspicion before gobbling it up with a snap, making a p
 
 "And miss this spectacle? No way, mate," said Ron with a laugh. "Besides, I like my fingers intact, thank you."
 
-"And you were too busy spying on Malfoy to pay any attention to us," scoffed Hermione, having noticed him looking at the Slytherin table, while patiently putting Harry's bacon slices back on his plate, one by one, by stabbing them with her own fork with a little too much animosity.
+"And you were too busy spying on Malfoy to pay any attention to us," scoffed Hermione, having noticed him looking at the Slytherin table, while patiently putting Harry's bacon slices back on his plate, one by one, by stabbing them with her own fork.
 
 Harry shrugged. "Well, I was curious. She got post from a school owl, and the letter was written on green paper. Who could—"
 
@@ -199,7 +199,7 @@ He'd rather witness the birth of a dragon than fight Sprout's horrific plants, b
 
 "Of course you'd take the girlfriend's side..." grumbled Ron, looking away to avoid Hermione hearing. Harry cuffed him playfully while Hermione smiled smugly, happy Harry had seen reason for once.
 
-"And finish your breakfast, Harry," admonished Hermione, taking out her notebook and scribbling in it with a satisfied smile, as she watched Harry comply obediently.
+"And finish your breakfast, Harry," admonished Hermione, taking out her notebook and scribbling in it with a satisfied smile, as she watched Harry do as he was told.
 
 __________________________________
 
@@ -477,7 +477,7 @@ The girl startled, but to her credit she did not scream, preferring to throw a l
 
 "Good evening, Malfoy," said Hermione, chuckling lightly while Dracaena slipped under the Cloak.
 
-"It would be even better if I didn't have to see your stupid shrub," retorted Malfoy. Hermione scoffed at her but kept quiet, which made Harry breathe a sigh of relief, and he gave her a thankful smile. It was bad enough that they had Malfoy tagging along - goodness knew the girl just never shut up - without making any unnecessary noise by bickering with each other.
+"It would be even better if I didn't have to see your stupid shrub," retorted Malfoy. Hermione scoffed at her but kept quiet, which made Harry breathe a sigh of relief, and he gave her a thankful smile. It was bad enough that they had Malfoy tagging along — goodness knew the girl just never shut up — without making any unnecessary noise by bickering with each other.
 
 As Malfoy hid under the Cloak and spotted the hand on Harry's arm, her expression darkened. She scuttled closer to him and gripped his free one with both hands, looking pleased with herself.
 
