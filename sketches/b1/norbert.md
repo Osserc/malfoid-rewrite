@@ -537,7 +537,7 @@ Cosmin and his friends had prepared a harness that would allow the four of them 
 
 "Norbert. He likes my songs."
 
-The bearded wizard broke into an apologetic smile and shook his head, looking down at her. Harry could see Dracaena's small hands clench, trembling. She brought her left hand to the instrument-shaped hairpin in her hair and took it off. She held it out, and it quickly grew to a full size lyre, which she held close to her chest, and after a few tentative plucks she started playing. It was the same melody she had sung to Norbert earlier to help him settle down, and this time the music made it even more haunting, but the dragon seemed to like it, judging from how his container suddenly went very quiet.
+The bearded wizard broke into an apologetic smile and shook his head, looking down at her. Harry could see Dracaena's small hands clench, trembling. She brought her left hand to the instrument-shaped hairpin in her hair and took it off. She held it out, and it quickly grew to a full-size lyre, which she held close to her chest, and after a few tentative plucks she started playing. It was the same melody she had sung to Norbert earlier to help him settle down, and this time the music made it even more haunting, but the dragon seemed to like it, judging from how his container suddenly went very quiet.
 
 "He's a very lucky dragon," declared Cosmin with a nod at Dracaena, and gave the signal for takeoff.
 
@@ -549,7 +549,7 @@ Then, much to Hermione's displeasure, he walked up to Dracaena and sat down cros
 
 "Thank you. For staying," she finally whispered, looking down at her audience of one.
 
-Harry slowly stood up while she touched the tip of one of the lyre's crossbars to shrink it back to its usual hairpin size, and she put it back in her hair.
+Harry slowly stood up while she touched the tip of one of the lyre's arms to shrink it back to its usual hairpin size, and she put it back in her hair.
 
 "You play very well," he said, smiling.
 
