@@ -42,5 +42,5 @@ Then it turns, and shows the marriage underneath — which is the model everythi
 
 ## Open
 
-- The two hands. **What her own hand looks like is settled** (Q-167, answered; DIV-130), and Harry has had it since B1. Open here: whether the difference shows on the page in this scene, or is saved.
+- The two hands. **What her own hand looks like is settled** (Q-167, answered; DIV-130), and Harry has had it since B1. Open here: whether the difference shows on the page in this scene, or is saved. **Lean: show it** *(2026-12-20)*. The reader has held both hands since B1, the tutor's from the library's borrowing list and her own from Harry's letters, so one line describing each letter's hand lets the reader do the matching. Nobody in the scene remarks on it (DIV-130).
 - Q-039 — whether anything else of hers shows in B3.

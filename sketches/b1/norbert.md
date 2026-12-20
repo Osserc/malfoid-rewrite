@@ -111,7 +111,7 @@ Hagrid mumbled something that Harry couldn't quite catch, before he settled down
 
 "Harry overheard Snape threatening Quirrell in the Forbidden Forest. He wanted to know how to get past Fluffy, as well as Quirrell's own enchantments," explained Hermione, while Harry nodded in support.
 
-"The Forbidden Forest! How did you even get there?" asked Hagrid, bemused.
+"The Forbidden Forest! How did you even get there?" asked Hagrid, aghast.
 
 "It was after the last Quidditch match, I saw Snape sneaking there and I followed him on my broom," explained Harry, "I perched in a tree and caught parts of the conversation."
 

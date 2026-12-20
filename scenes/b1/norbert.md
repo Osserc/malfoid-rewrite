@@ -37,7 +37,7 @@ It also plants both of the things the finale runs on: **the harp in use** (DIV-1
 7. **The snobbery and the love run at the same time.** Appalled by the hut, the smell and the man; besotted with the beast. **Neither gives way.**
 8. **Nearly tolerable.** They stop minding her. **Not nice** — she goes on jeering and sneering throughout — but the room gets used to her, **which is the most she has had since the shop**, and nobody says so.
 
-**And the letters** *(added 2026-12-19, DIV-130)*. Her terms for keeping quiet include **a letter from Harry every day**, ostensibly news of the dragon, and **her side of it is in her own hand**, the one otherwise kept for her mother. He describes it idly, as a boy who has nothing to compare it to; **nobody ever remarks on what it means.**
+**And the letters** *(added 2026-12-19, DIV-130)*. Her terms for keeping quiet include **a letter from Harry every day**, ostensibly news of the dragon, and **her side of it is in her own hand**, the one otherwise kept for her mother. He describes it idly. He has seen her public hand on the library's borrowing list days before, and **never connects the two** *(amended 2026-12-20)*; **nobody ever remarks on what it means.**
 
 ### The handover
 
