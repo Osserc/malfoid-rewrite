@@ -27,7 +27,7 @@ The giant startled and looked around frantically, before noticing Harry rubbing 
 
 "And it's not like we're going to go after it," continued Harry, "especially if Snape himself is stuck on whatever is protecting it."
 
-"Snape? What's Snape to do with it? You're not still on about him wanting to—" Hagrid stopped himself, and he lowered his voice even more. "Listen, we can't talk about it here, all right? We'll talk at my house, at least I won't risk getting fired."
+"Snape? What's Snape to do with it? You're not still on about him wanting to—" Hagrid stopped himself, and he lowered his voice even more. "Listen, we can't talk about it here, all right? We'll talk at my house, at least I won't risk getting the sack."
 
 And with that, the giant lumbered away to Madam Pince's desk, and left them to their studying. Not that Harry and Ron were going to get much done, as they simply stared at Hermione with a smile.
 
@@ -125,7 +125,7 @@ Hagrid mumbled something that Harry couldn't quite catch, before he settled down
 
 "Yes," blurted out Harry immediately. This was the best chance to learn more about the Stone's defences, and how close Snape had got to overcoming them.
 
-Hagrid let out a sigh before holding out a hand. "So let's see, there's Fluffy from me, then I'm sure Professors Sprout, Flitwick and McGonagall did their bit," he listed, lifting a finger for each name, "then Quirrell and, get this, Professor Snape himself."
+Hagrid let out a sigh before holding out a hand. "So let's see, there's Fluffy from me, then I'm sure Professors Sprout, Flitwick and McGonagall did their bit," he listed, lifting a finger for each name, "then Quirrell and, you'll like this, Professor Snape himself."
 
 Hagrid must have been anticipating the shock on the three friends' faces as he revealed his big secret, and was sporting a huge grin as the Gryffindors stared at him with their mouths open.
 
@@ -163,7 +163,7 @@ While he said that, he reached for the jug sitting near the fireplace, and proud
 
 "Trust me, I know what I'm doing. Tell you what, I'll send word when it starts hatching. Deal?"
 
-They could do nothing but vow to themselves to keep an eye on him, as the gamekeeper looked at them with a huge, innocent smile. They had their work cut out for them if they were to keep Hagrid from getting fired, or worse, hauled to prison.
+They could do nothing but vow to themselves to keep an eye on him, as the gamekeeper looked at them with a huge, innocent smile. They had their work cut out for them if they were to keep Hagrid from getting sacked, or worse, hauled to prison.
 
 __________________________________
 
