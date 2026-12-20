@@ -1005,7 +1005,7 @@ Also open: what a man with one leg does about his own mobility, which the class 
 
 ### Q-152 · Where else does Harry say it out loud? (DIV-117)
 
-The gag is established at the World Cup. Once a book at most, never in a scene that is carrying weight, and never twice on the same note. Candidates are wide open; the useful ones are the moments where the leak costs him something, or where the person who hears it is the wrong person.
+The gag starts in B1, at Norbert's crate, with no romance in it, and its most egregious instance is the World Cup *(amended 2026-12-20, DIV-165)*. It is a fixture, and **what it reveals about Harry escalates**, which is the test for any candidate. Once a book at most, never in a scene that is carrying weight, and never twice on the same note. Candidates are wide open; the useful ones are the moments where the leak costs him something, or where the person who hears it is the wrong person.
 
 **B3's charge is unspent and deliberately so.** The Monster Book callback was considered for it and settled as a private memory instead (Q-155), so the book still has its one leak to place somewhere worth it.
 

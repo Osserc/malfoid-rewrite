@@ -1633,7 +1633,9 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 - **Status:** draft
 - **Canon:** nothing like it.
 - **Ours:** **a running gag.** When Harry is absorbed enough — and it is almost always about Dracaena — the thought comes out of his mouth, and he is certain he only thought it. Somebody else always hears.
-  - **The first one is the World Cup:** *no wonder Dracaena is that pretty, then*, from the stands, before he has met her mother (DIV-116).
+  - **It is a fixture, and what changes is what it gives away** *(author, 2026-12-20)*. The device stays the same; **what it reveals about Harry escalates over the series.**
+  - **The first is in B1, at Norbert's crate** *(amended 2026-12-20; the World Cup was the first)*: *I always wondered what being sung a lullaby was like*, while she sings the dragon quiet. Hermione's *what did you mean by that* gets *mean by what?* and is never finished (DIV-165). **No romance in it**: him admiring her caring side.
+  - **The most egregious is the World Cup:** *no wonder Dracaena is that pretty, then*, from the stands, before he has met her mother (DIV-116). It is the first about her rather than about something she does.
   - **The leak is not the blurt, and the two must never be run together.** The leak escapes him and he does not know he spoke. **The blurt he says, knowingly, to the person's face, with no embarrassment** — because he has no self-consciousness, not because he is unaware: *are you Sleeping Beauty* (DIV-009), *she'll be a queen like you* (DIV-116). Same root, opposite mechanism, and the Top Box uses one of each, twenty minutes apart. **Neither is ever delivered as a scramble or a correction.**
   - **He never believes he said it.** Challenged, he asks what they are talking about, and means it. There is no embarrassment, because there is no awareness, which is what makes it funny and what makes it evidence.
   - **It is the same root as the charm** — no self-consciousness at all when he isn't thinking about himself ([harry-potter](../characters/harry-potter.md)). The charm is what it does to her; this is what it does to everyone standing nearby.
@@ -1641,7 +1643,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **Ration it.** Once a book at most, and never where a scene is carrying weight. Where it lands after B4: Q-152.
 - **Why:** the romance needs his side to be visible to the reader while staying invisible to him, and a gag does that in one line where interiority would need a paragraph.
 - **Home:** [characters/harry-potter.md](../characters/harry-potter.md)
-- **Ripples:** Q-152 · DIV-009, DIV-116 · [threads/harry-dracaena.md](../threads/harry-dracaena.md) · [continuity/reveals.md](reveals.md)
+- **Ripples:** Q-152 · DIV-009, DIV-116, DIV-165 · [threads/harry-dracaena.md](../threads/harry-dracaena.md) · [continuity/reveals.md](reveals.md) · [scenes/b1/norbert.md](../scenes/b1/norbert.md)
 
 ### DIV-118 · The fake love triangle
 

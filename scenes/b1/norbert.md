@@ -5,7 +5,7 @@ placement: Spring 1992, the tail end of the book — after *Mudblood*, before th
 pov: harry-potter, with one scene in hers
 characters: [harry-potter, dracaena-malfoy, ron-weasley, hermione-granger, rubeus-hagrid, madam-pince, pansy-parkinson, argus-filch, cosmin]
 threads: [harry-dracaena, sleeping-beauty, house-unity]
-divergences: [DIV-165, DIV-167, DIV-130, DIV-131, DIV-094, DIV-118, DIV-074, DIV-070, DIV-009, DIV-011]
+divergences: [DIV-165, DIV-167, DIV-130, DIV-131, DIV-117, DIV-094, DIV-118, DIV-074, DIV-070, DIV-009, DIV-011]
 sketch: ../../sketches/b1/norbert.md
 ---
 
@@ -91,7 +91,7 @@ It plants both of the things the finale runs on: **the lyre in use** (DIV-167) a
 ### The handover
 
 36. **Picking her up.** Harry and Hermione under the Cloak, lost in the dungeons with a map drawn from her directions; *we need her*, because only she and Hagrid can handle the dragon now. **The knock is a code**, her rhythm agreed beforehand, and she opens the wall from inside. *Boo*, the punch, *your stupid shrub*. **She slips under the Cloak, so from tonight she knows he has one** (intended). **She sees Hermione's hand on his arm and takes the other**, and leads them out; Hagrid sees both arms taken.
-37. **The crate.** She crouches at it and sings, and it settles: **the one time Harry hears her sing before the tower**. **His slip:** he always wondered what being sung a lullaby was like, said aloud without knowing it. Hermione's *what did you mean by that* is cut off by Dracaena and never finished.
+37. **The crate.** She crouches at it and sings, and it settles: **the one time Harry hears her sing before the tower**. **His slip, and the series' first leak** (DIV-117): he always wondered what being sung a lullaby was like, said aloud without knowing it. No romance in it: him admiring her caring side. Hermione's *what did you mean by that* is cut off by Dracaena and never finished.
 38. **The levitation relay**: Hermione's plan, one casting while two steer, under the Cloak Hagrid spreads over them. **Dracaena takes the first and hardest leg**, and the exhaustion is visible. They reach the top with minutes to spare before midnight.
 39. **Cosmin**, on time: the harness, the enchanted straps. ***Will you sing to him, in Romania?*** He shakes his head. Her hands tremble; **she takes the pin from her hair and grows it into a lyre**, and Harry sees the instrument for the first time. *He's a very lucky dragon.*
 40. **The goodbye is sung at the tower**: Mrs Norris on a staircase is free, and Filch outdoors is not. Her voice goes *up and up*, and she keeps singing after they are out of sight.
