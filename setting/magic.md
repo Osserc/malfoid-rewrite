@@ -399,6 +399,15 @@ A craft, with sales patter over it. A wandmaker reads an eleven-year-old and pic
 - **The gain from swapping is small unless you are used to the wand,** and the accumulation runs both ways — the caster's fluency and the wand's wear. A wand you have drilled ten thousand radicals on answers before you finish asking; one you have owned a week is a stranger, and one broken in by its last owner argues with you. Where swapping is real, it is in slow work — enchanting, warding, specialist drill — never in a fight.
 - **So spares are nearly useless,** and we need spend almost nothing on the question. **Being Disarmed hurts** (DIV-127): anyone hit hard enough for it to matter is in no state to draw a second wand. The people who carry one are carrying it for the walk home.
 
+### Broken wands *(settled)* · DIV-126
+
+**A snapped wand is worse than useless.** It does not go dead. It still carries the power and no longer carries the form, so what comes out is a spell, sent somewhere other than where it was drawn, and often back at the caster.
+
+- **Why** *(draft)*. The wood can be closed over the break; the core cannot be rejoined. The conduit still runs, and it no longer follows the draw.
+- **And nothing anyone knows can mend one.** Reparo closes the wood over a severed core: the wand looks whole and is still broken. Canon shows exactly that on Harry's wand in B7, and Ollivander says as much. Whether the Elder Wand is the exception, as canon's last chapter has it, belongs to its own lore (Q-011, Q-029).
+- **B2 fires it twice.** Ron's broken wand keeps him out of the Duelling Club ([duelling-club](../threads/duelling-club.md)), and Lockhart's Memory Charm comes back at him through it and brings the ceiling down (DIV-129, DIV-168).
+- **So Hagrid's umbrella cannot be what it looks like** (*The licence, and the trade under it*, below; DIV-169).
+
 ### Expelliarmus takes the weapon *(settled)* · DIV-127
 
 **The Disarming Charm acts on the weapon, not on the person holding it.** It takes hold of the thing and hauls it clear, and whatever is attached to the thing comes with it.
@@ -443,11 +452,28 @@ A wand is not the only focus ever made, and staves and other instruments carry w
 
 ### What standardisation did to the world *(settled)*
 
-**Anything teachable can be regulated.** Wands turned magic into a curriculum, and a curriculum acquires a building, an examiner and a registry. Wizarding Britain's whole apparatus of control is downstream of the focus: one school, one wandmaker, a wand registry, the Trace on children, Apparition licences, and chimneys joined to the Floo Network at the Ministry's discretion — and severable at its discretion too.
+**Anything teachable can be regulated.** Wands turned magic into a curriculum, and a curriculum acquires a building, an examiner and a registry. Wizarding Britain's whole apparatus of control is downstream of the focus: one school, one licensed wandmaker (DIV-169), a wand registry, the Trace on children, Apparition licences, and chimneys joined to the Floo Network at the Ministry's discretion — and severable at its discretion too.
 
 - **Nobody set out to build a surveillance state. They built a standard, and the state followed.** Every instrument of control in the books is a convenience first.
 - **This is the purebloods' real grievance, and it is a good one** (DIV-008, Q-016). The complaint is not truly that Muggle-borns are weak. It is that the measure of a witch stopped being what she *is* and became what she was **issued** — and whoever issues it owns the lot of them. Snapping a wand is a sentence almost no other civilisation could pass on a person.
 - **Their answer is poison, which is the point.** The old families' response to a nationalised craft is to keep knowledge in the family, unwritten and untaught — which is precisely the condition under which the commanding use of Arceo has no name and keeps being rediscovered by the next brute who wants it (DIV-084, DIV-085). They are right about the disease and their cure is how the atrocities happen.
 - **And they are not unanimous about the focus itself.** Wands are also what made the tradition cumulative, and what an old family is proudest of is centuries of accumulated technique — which is a wand inheritance. The camp has no settled line on wands. It has a settled line on who should be allowed to hold one.
+
+### The licence, and the trade under it *(settled)* · DIV-169
+
+**Ollivander is the only licensed wandmaker in Britain, not the only one.** The Ministry's monopoly is on legitimacy, not on the craft: a licensed wand goes on the registry the day it is sold, and an unlicensed one goes nowhere.
+
+- **So there is a trade under the licence.** It is small, off the books and nowhere near Ollivander's standard, and Knockturn Alley is where it lives. It serves whoever the Ministry has barred from a wand, and whoever wants one the Ministry cannot trace.
+- **The licence is a British arrangement.** Abroad there are makers of standing, and Krum's wand is a Gregorovitch (B4).
+- **It squares two canon lines that contradict each other.** In B1 Hagrid speaks as if Ollivander's were the only wandmaker there is; in B6 Lupin expects people to turn to other makers once Ollivander has vanished. In ours both hold: the first is the only legitimate shop, and the second is the trade under it surfacing when the licensed maker disappears (Q-201).
+
+**Hagrid's umbrella holds an unlicensed wand.** His own was snapped when he was expelled in 1943 (DIV-139), and a snapped wand is worse than useless (*Broken wands*, above), so the umbrella that gives Dudley a tail is not working off the pieces.
+
+- **It is illegal twice over:** he is barred from magic, and the wand is on no registry. When and where he got it is open and nothing needs it yet (Q-200); Knockturn Alley fits a man who buys dragon eggs from strangers in pubs.
+- **The disguise works because it is pitiable.** Everyone who knows the story assumes the pieces are in there, and a sentimental man carrying his broken wand about is sad rather than criminal. He lets them assume it.
+- **Dumbledore knows.** Canon's line, on the way to London, about being allowed a bit of magic to fetch Harry is kept and means exactly that in ours: the headmaster's leave, for a wand the headmaster knows exists. He has never asked where it came from.
+- **Fit.** Nobody read Hagrid for this wand, so it began as a stranger's; decades of wear have made it his, and wear is the larger of the two (*What "the wand chooses the wizard" means*, above). His magic is crude because he had two years of schooling, not because of the wand.
+- **B1 seeds it twice, on purpose** *(author)*. Leaving for Ollivander's, his line becomes an innocent one: Ollivander's is the only maker he would trust with Harry's wand, the best there is, and Harry should not settle for less — **true, and exactly what a man with an unlicensed wand would say**, and he shifts as he says it. In the shop canon's tell stands: asked about his old wand, he denies using the pieces too quickly and grips the umbrella. **Neither tell is ever pointed at.**
+- **B2 sharpens it.** The year Ron's broken wand is worse than useless is the year anyone who sees the umbrella work has grounds to wonder. Whether and when the reader is told is Q-200.
 
 **Still open:** what the Dark Arts do to a caster, which is the other half of the old Q-027 and stays there.

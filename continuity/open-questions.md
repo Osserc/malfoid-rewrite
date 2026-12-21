@@ -114,6 +114,7 @@ Still open:
   - Retcon: Grindelwald kills Gregorovitch. Doesn't fix Dumbledore, and changes canon's B7 visions of Voldemort hunting Gregorovitch.
   - Claude's proposal: the wand serves at full strength only for someone who killed its previous owner, and in anyone else's hand it's just a very good wand. Grindelwald and Dumbledore held it asleep (Dumbledore by choice: he refused to kill Grindelwald). Snape's kill wakes it, and it underperforms for Voldemort, as in canon, until he kills Snape. No retcons needed. The author isn't convinced yet.
 - **Who masters it after the final duel.** Proposal: no one, since Voldemort dies by his own rebounded curse.
+- **Mending a snapped wand** *(added 2026-12-21)*. Nothing anyone knows can mend one (DIV-126), and canon's last chapter has the Elder Wand do it. Whether ours can is part of this lore. **Hagrid's umbrella no longer depends on the answer** (DIV-169).
 - **What's left of the Hallows plot.** *Author's direction:* the Hallows are a red herring, and their moral, accepting death, runs against ours: living for love (DIV-048). They're Dumbledore's story, not ours ([themes](../core/themes.md)).
 
 ### Q-013 · How does Dracaena end up at Harry's side? (DIV-006, DIV-015)
@@ -262,6 +263,8 @@ The hard part. Across B1–B6 we have to orchestrate moments where resonance hap
 ### Q-029 · Harry's wand (DIV-023)
 
 Harry is wandless when he rises. *(draft)* Voldemort has his wand picked up and broken, and shown alongside his body. The alternative is that it's simply left where he fell. In canon the holly wand breaks at Godric's Hollow and Harry fights with Draco's, so which wand he carries into the forest depends on the B7 redesign (Q-013). Also: does he get a wand of his own again afterwards? If Godric's Hollow goes (Q-065), so does the canon break. In canon Harry also takes Draco's wand at the Manor; ours keeps hers for the final duel (DIV-006, DIV-049).
+
+**A snapped wand cannot be mended by any means anyone knows** *(added 2026-12-21, DIV-126)*. If the holly wand is snapped, the only way back to it is canon's Elder Wand repair, and that hangs on Q-011.
 
 ### Q-030 · Her first meeting with Voldemort (DIV-015, DIV-020)
 
@@ -1333,6 +1336,29 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 
 - **It needs the friendship**, so it comes after Hallowe'en (delta 19). It is unplaced.
 - **Canon already has the trait on the page**: the breakfast before the first match, when she coaxes him to eat. *(Claude's lean:)* that is the obvious slot.
+
+### Q-200 · When the umbrella is found out (DIV-169)
+
+**Opened 2026-12-21.** B1 seeds Hagrid's unlicensed wand twice and never points at it, so the reader can suspect it from Ollivander's on ([magic](../setting/magic.md), *The licence, and the trade under it*).
+
+- **Whether the reader is ever told**, or left with the seeds and the broken-wand rule to work it out. Candidates: **B2**, where Ron's broken wand is worse than useless and anyone who sees the umbrella work has grounds to wonder, Ron above all; **B6**, when the trade under the licence surfaces with Ollivander gone; **B7** (Q-201).
+- **The B2 scene, if it is B2** *(author's candidate, not committed)*. **Hagrid tells Ron something cryptic, along the lines of getting himself a proper wand.** It reads first as advice about a broken one; on a reread it is a man who knows the difference between a wand and a proper one. **Not to be committed until the Trace work and another plotline the author has in mind are on paper**, because the reveal belongs to them (Q-201).
+- **His textbooks** *(author's candidate, not committed)*. **Hagrid has kept his old schoolbooks, and some newer editions bought cheap**: he has tried to keep up with the course on his own, and he has an autodidact's limits. The hut in the B2 scene above is where the trio could see them. What it carries:
+  - **The wand rule from the outside** (DIV-126). A spell can be written down, taught, drilled and corrected; Hagrid has the written part and nobody to watch or correct his form. **His crude magic is the rule, not a joke at his expense**, and the pig's tail becomes a self-taught Transfiguration.
+  - **The purebloods' grievance with a human face** (DIV-008). The state took a boy's wand and his teachers, and he spent half a century trying to sit the course alone. He would never make the argument, and he is the best evidence for it.
+  - **It makes the B3 hire legible.** It does not make a man with two years' schooling a good professor, but it makes Dumbledore's choice understandable, and his struggles in the classroom fit a man who taught himself.
+  - **Never pointed at.** The shelf is just there, like the B1 tells.
+- **Whether Harry or Dracaena ever learns.** *(Claude's candidate, not adopted:)* she is in and out of the hut for Norbert's fortnight at most, would know what a working umbrella means if she saw it, and would keep it, one more secret of the hut she cannot spend (DIV-165).
+- **Ollivander.** *(Claude's candidate, not adopted:)* he is the licensed man, notices the grip on the umbrella, and lets it go.
+- **When and where Hagrid got it.** Unimportant until a page needs it; Knockturn Alley fits.
+
+### Q-201 · The licence and the trade under it, in B6–B7 (DIV-169, DIV-126)
+
+**Opened 2026-12-21.** The author has plans for the Ministry's hold over wands, the Trace among them, not yet on paper. What DIV-169 hands them:
+
+- **B6.** Ollivander vanishes, and people who relied on the licensed maker have to go to the others. Canon's line about making do with other makers becomes the standard cracking.
+- **B7.** Canon's Muggle-born Registration Commission takes Muggle-borns' wands as stolen. In ours that is the registry turned into a weapon, and the unlicensed trade is where a disarmed witch goes.
+- **The Trace.** How it works, and whether it touches wands at all; canon puts it on the child.
 
 ## Answered
 

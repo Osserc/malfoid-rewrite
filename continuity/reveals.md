@@ -90,6 +90,7 @@ Cells give the book and the scene or chapter where each party learns the truth. 
 | Fudge ordered the Kiss on Crouch in custody | B4, the end | ? | ? | Dumbledore: yes, after the fact, and owns having let him be taken. The Ministry: buried | DIV-086 |
 | What magic actually is, and that a prophecy is a reading rather than a foretelling | **By demonstration only, and never stated** — the pattern holds across seven books and no one ever names it | — | — | **Nobody, anywhere, ever.** The best in the world is a competing theory in a researcher's drawer. Trelawney and the centaurs have the faculty and no account of it; the Ministry has an archive it cannot read and a weapon that measures it | DIV-156, DIV-157, DIV-158, Q-185 |
 | **Harry has her own hand** — the one otherwise only her mother gets | Both hands in B1: the tutor's on the library's borrowing list, her own in the common room, described by Harry. **That her own is her mother's** arrives in B2 at the earliest ([letters-home](../scenes/b2/letters-home.md)) | — : he has seen both and never connects them | — : she never thinks of it as a choice | Nobody, and **nobody ever remarks on what the hand means** | DIV-130, DIV-165, Q-167 |
+| Hagrid's umbrella holds a working, unlicensed wand | Suspected from B1, Ollivander's (two tells, never pointed at). Told: ? (Q-200) | ? (Q-200) | ? (Q-200) | Dumbledore: always. The Ministry: — | DIV-169, Q-200 |
 
 ## Feelings
 

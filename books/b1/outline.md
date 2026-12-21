@@ -24,6 +24,7 @@ _Open._ **Deferred on purpose** *(author, 2026-12-10)*, on B2's precedent — th
 🔒 locked, *(draft)* draft; everything else here is settled.
 
 - Harry and Dracaena meet at Madam Malkin's: "are you Sleeping Beauty?" It goes well until the tale turns out to be Muggle, and she checks his blood before she'll keep the compliment. The Hagrid jeer is incidental and she never notices she has lost him; she goes home announcing she has made a friend. DIV-009, [madam-malkins](../../scenes/b1/madam-malkins.md)
+- Hagrid's umbrella is seeded twice in Diagon Alley: Ollivander's is the only maker he would trust with Harry's wand, and he shifts as he says it; in the shop he denies using his old wand's pieces too quickly. Never pointed at. DIV-169
 - That evening she asks for the Muggle books in front of both parents. Narcissa sends Dobby; Lucius lets it go. DIV-010
 - Lucius hears about the boy the same day, and after the train hears who it was. DIV-009, [lucius-malfoy](../../characters/lucius-malfoy.md)
 - On the train Harry refuses her over Ron; her grudge begins. DIV-009, [hogwarts-express](../../scenes/b1/hogwarts-express.md)

@@ -69,6 +69,7 @@ _Open._ What the chapter gives: he teaches by question rather than statement —
 - [Harry Potter](harry-potter.md): the boy he is preparing, and the one he will not tell.
 - [Horace Slughorn](horace-slughorn.md): wrong about the memory, right about the man.
 - [Severus Snape](severus-snape.md): the other instance of the forgiveness.
+- Hagrid: knows the umbrella holds a working, unlicensed wand, and lets him carry it. Has never asked where it came from (DIV-169).
 - [Dracaena Malfoy](dracaena-malfoy.md): encourages the couple from B4 (DIV-046); knows about Sectumsempra through Snape (DIV-044); shelters her in the hospital wing (DIV-058).
 
 ## Arc by book
