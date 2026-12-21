@@ -1376,6 +1376,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
   - **Under canon's rule the gift does nothing where other wizards are about.** The Trace detects magic near a minor, not who cast it, and the Ministry leaves wizarding homes to the parents (canon B6). It matters where Harry is the only wizard, which is Privet Drive. *(Claude's observation:)* **a gift for the summers Sirius can't rescue him from.**
   - **The B5 hearing** exists because the Trace catches the Patronus at Little Whinging (canon). Ours keeps the Dementors there (DIV-084, DIV-085). A jailbroken wand in Harry's hand that night changes what the Ministry sees.
   - **B7.** Canon shapes the escape from Privet Drive around the Trace. The Seven Potters' fight is settled (DIV-103); its choreography is open.
+  - **The wild.** Under canon's rule, any magic near a minor away from a wizarding home registers. The summer's trip to take Buckbeak home (draft) is where the jailbreak is shown working, so it's where what it covers is tested.
   - **A constraint from summer 1994:** the craft does not stop Dumbledore finding Grimmauld that July. He works out where Harry must be and goes there. *(Claude's reading:)* what the craft beats is detection, not deduction.
 
 ### Q-203 · What B5 is about: the lure, the visions, the ending (DIV-099, DIV-147, DIV-161)
@@ -1406,8 +1407,9 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 **Opened 2026-12-21**, from the [Sirius research](../problems/_sirius-research.md). In the draft direction, Sirius takes Harry out of Privet Drive a week or two after term ends, and Harry stays at Grimmauld until the World Cup. The rescue, Dumbledore's visit, Dobby's, Lupin's arrival and the scar are drafted there. **What fills the rest of the summer is open**, and belongs to B4 planning.
 
 - **The rule** *(author)*: **a happy summer.** Sirius is no combat instructor and sets no homework; that is for school, and friends.
+- **The page budget** *(author)*: **a couple of full scenes; the rest is mentioned**, told in summary or recounted to Ron and Hermione.
 - **The guard:** B4 is the year Moody builds Harry (DIV-102). Sirius blesses rather than teaches, which is how the Conjunctivitis Curse already reaches Harry (B4 delta 21a). A summer of lessons would crowd Moody's year and blur DIV-101's contrast between the two men.
-- **What's to hand:** the house; Mrs Black's portrait, which Sirius can't get off the wall; Kreacher; Buckbeak, if he's there; the mirror; the tapestry, names only; Harry's fourteenth birthday, which falls there; a full moon, once Lupin has arrived. *(Claude's candidate, not adopted:)* no Wolfsbane without Snape, so Padfoot keeps the wolf company as at school, with Harry on the other side of the door.
+- **What's to hand:** the house; Mrs Black's portrait, which Sirius can't get off the wall; Kreacher; Buckbeak, until he's taken home to the Forest (draft: a camping trip, told in summary); the mirror; the tapestry, names only; Harry's fourteenth birthday, which falls there; a full moon, once Lupin has arrived. *(Claude's candidate, not adopted:)* no Wolfsbane without Snape, so Padfoot keeps the wolf company as at school, with Harry on the other side of the door.
 - *(Claude's framing, not adopted:)* **the summer is the best of him and the seed of his death.** He defies Dumbledore out of love, and the same trait kills him at the Ministry. He is the godfather who sees James (DIV-099), and the reader can just see that he isn't quite looking at the boy in front of him. **Once Lupin arrives, he is the one who notices.**
 
 ## Answered

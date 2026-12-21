@@ -83,13 +83,13 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 | P-09 | The scar at Grimmauld: Sirius writes to Dumbledore | 🔒 design | **closed** |
 | P-10 | Dobby to the Burrow; the toffee in Ron's letter | 🔒 design | **closed** |
 | P-11 | The two-way mirror | 🔒 design | **closed**; summer 1995 → Q-203 |
-| P-12 | Dracaena and Sirius: the cave; who knows he's innocent | 🔒 design | open: Hagrid |
+| P-12 | Dracaena and Sirius: the cave; who knows he's innocent; the World Cup afternoon | 🔒 design | **closed**; Hagrid → P-17 |
 | **C** | **The end of B4, and B5** | | |
 | P-13 | The heartbreak in Dumbledore's office | 🔒 design | open |
 | P-14 | Summer 1995 stays at Privet Drive | 🔒 constraint | open |
 | P-15 | The B5 trap: canon's vision scrapped | 🔒 🟠 (author-held) | **struck** → Q-203 |
 | P-16 | Kreacher meets Harry a year early | 🔒 | open |
-| P-17 | Buckbeak after the escape | design | open |
+| P-17 | Buckbeak: the camping trip home, the letter to Hagrid | design | open: awaiting the author's nod |
 | P-18 | The death | 🔒 | **struck** → Q-204 |
 | **D** | **Chores** | | |
 | P-19 | Create `characters/sirius-black.md` | chore | open |
@@ -249,7 +249,7 @@ Still to carry into the bible (P-20):
 - **DIV-019 *(settled)*.** "He hasn't seen her since their one encounter in B3 and goes entirely on that" stops being true once Harry has spent a summer talking to him. The spirit survives, because he still reads her through Harry. **DIV-101's line keeps; the Ball plant becomes a private mirror conversation.**
 - **DIV-037 *(settled)* and DIV-117, as a guard.** At the World Cup, right after this summer, Harry is in love without knowing it. **Sirius can tease, but Harry must not hear it**, until the Ball.
 
-### P-12 · Dracaena and Sirius — open 🔒 (Hagrid)
+### P-12 · Dracaena and Sirius — closed (Hagrid → P-17)
 
 **Framing 12.**
 
@@ -263,12 +263,15 @@ Notes:
 - **Canon's meeting above Hogsmeade comes after the Second Task**, so after the Ball. Bringing her along needs nothing moved, and keeps DIV-019's order of events.
 - **B4 delta 32 (the cave, *keep*) becomes *alter*.** He Apparates in instead of living on rats, and she comes. **The cave has been his since B3** (P-01), warded with Peter's craft.
 - **Lupin knows too**, in canon, from the Shack (parked with Q-003), and he is at Grimmauld in our summer.
-- **Where Harry thanks her.** **Not in the Top Box**: DIV-116 rules out anything knowing in front of Lucius and the Minister. Canon's one private moment between them at the World Cup is the wood on the night of the Mark.
+- **Where Harry thanks her** *(author, 2026-12-21)*: **before the final, in daylight, alone.** Canon has him run around the campsite with Ron and Hermione; ours gives the two of them time together. **He slips under the Cloak and surprises her** (a callback to the Norbert pickup, and perhaps to canon's B3 snowballs at the Shack), and they sneak off together. Sirius told him to keep the Cloak handy just in case, and she already knows he has it (B1, Norbert). **She would sneak off with her prince if he asked**, especially after B3: *oh, I have been kidnapped!*, so she can pretend she didn't *really* want to follow him. **How the encounter goes stays open; this is the setup.** Not the wood: the author has other plans for the post-Cup forest scene, and it's too tense for this. **She tells no one.**
+  - **The guard, DIV-041 *(settled)*:** that evening she sees the veela leave him cold and decides the girl is Hermione. So the afternoon must give her nothing that says it's her. It sharpens the irony rather than fighting it.
+  - **It also feeds two settled beats:** the veela don't touch him (DIV-037), and *no wonder Dracaena is that pretty* comes from the stands a few hours after (DIV-117). Neither is pointed at.
+  - *(Claude's note, an asset:)* **two kidnappings in one summer.** Sirius takes Harry (Molly's word for it, P-06), and Harry takes Dracaena (hers). Never pointed at.
 - **What she does with it** is hers. Her mother is his cousin and her father is Lucius, and *(Claude's note)* she keeps it, one more secret she cannot spend.
 - **A row for [reveals](../continuity/reveals.md)** (P-20): Sirius is innocent. Harry, Ron, Hermione, Dumbledore and Lupin in B3; Dracaena, an inkling in B3 and confirmed at the World Cup; Hagrid in B4; the Weasley parents in B5.
 - *(Claude's framing, not adopted:)* **Two Blacks at one table,** one who left and one still inside, sharing a world Harry isn't part of.
 
-**Hagrid: Claude's ideas, none adopted.**
+**Hagrid: now carried by P-17.** Claude's ideas, none adopted:
 - **Buckbeak is the trigger.** Hagrid would know him on sight, so the day he turns up in the herd (P-17) is the day Harry has to explain: where he's been, who saved him, and therefore Sirius. It ties Hagrid's moment to P-17's timing, and answers Q-007 for Hagrid.
 - **The knot is 1981.** At the Three Broomsticks in B3, Harry hears Hagrid say that Sirius begged him for the baby that night, *I'm his godfather*, and that he refused on Dumbledore's orders (canon). **Learning Sirius is innocent means learning that he took the boy from his godfather and carried him to the Dursleys, on Sirius's own bike.** That is the painful memory the bike holds (P-04), and Hagrid's reaction should be guilt, not just relief.
 - **The bike closes in one line.** He never noticed it was gone; told it went home, *so tha's where it got to.*
@@ -307,15 +310,25 @@ Notes:
 - DIV-078 *(draft)* has Dobby and Kreacher meet at Grimmauld earlier than canon. Unchanged.
 - *(Claude's candidate, not adopted:)* **Dobby's visit in July (P-06) moves the beat whole.** Dobby is a trespasser in 1994 exactly as in 1995, and Harry has only been in the house a week or two. Keep Kreacher offstage until then (muttering, a door shutting) and **his first appearance is still the scream of *TRESPASSER!* at Dobby**, a year early. The B5 beat keeps the portrait: Harry asks Dobby to get it off the wall after a summer of failing at it himself.
 
-### P-17 · Buckbeak after the escape — open
+### P-17 · Buckbeak after the escape — open (the author's plan, awaiting a nod)
 
 **Framing 15.** 🔒 DIV-003 is untouched: he still escapes with Sirius.
 
-- **The mechanics need no Apparition.** A hippogriff can fly home.
-- **What it buys:** Dracaena meeting him again, and part of an answer to Q-007 (whether Hagrid knows she saved him).
-- **The risk:** a condemned beast in Hagrid's herd in Rita Skeeter's year, with Macnair able to recognise him. It could be a feature: a secret Harry, Dracaena and Hagrid keep.
-- **Where he spends summer 1994.** Grimmauld, with Harry, is available.
-- Canon B6 returns him to Hagrid anyway, so this moves canon earlier rather than inventing.
+**Author, 2026-12-21:**
+- **He doesn't stay at Grimmauld.** Keeping him cooped up there is pointless, since we aren't using him to keep Sirius away from a fireplace. **He goes home, to the Forbidden Forest.** He can fly, but has to stay out of sight.
+- **A camping trip.** A fun and irresponsible adventure for Harry and Sirius, guiding a hippogriff home, **and the jailbroken wand shown working in the wild** (Q-202). They only need to get him somewhere near the grounds, and he does the rest. **Does Remus help?** Open.
+- **A letter tied to his leg for Hagrid**, along the lines of: *here's Beaky, please pretend he's a different hippogriff that's always been here.*
+- **Dracaena's part is revealed on one of the trio's visits to the hut.**
+- **Rita and Macnair are no issue.** Hagrid gets one secret he can keep, and Macnair never sets foot in Hogwarts again (until B7).
+- **The page budget.** Not a chapter: part of the shenanigans of the new Marauders, recounted to Ron and Hermione or told in summary. The summer gets a couple of full scenes, and the rest is mentioned (Q-205).
+
+Notes:
+- **Canon already does this, two books later.** In B6 Buckbeak comes home to Hagrid renamed Witherwings. The author's letter is canon's own disguise, moved to B4.
+- *(Claude's note:)* **the letter is what makes Hagrid ask.** If it's in Harry's hand, Hagrid knows who to corner, and the hut visit has its reason.
+- *(Claude's candidate, not adopted:)* **Remus isn't needed, and is better used after.** The trip is Harry and Sirius's alone; Remus hears about it when he arrives and is appalled, which is the partial Marauders in miniature.
+- *(Claude's candidate, not adopted:)* **the bike's outing.** Harry on Buckbeak, Sirius on the motorbike beside him, north by night. One line of summary would do.
+- **For Q-202's list, not a question now:** under canon's rule, any magic near a minor away from a wizarding home registers, so the trip is where what the jailbreak covers is tested.
+- **Still open from P-12:** whether Hagrid's reaction carries 1981 (he refused Sirius the baby and took Harry to the Dursleys on Sirius's bike).
 
 ### P-18 · The death — struck → Q-204
 
