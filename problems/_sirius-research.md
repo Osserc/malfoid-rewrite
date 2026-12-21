@@ -10,6 +10,7 @@ status: open
 - **The end state:** every item closed or struck, the content folded into its correct home through *Recording a decision* (the first new home being `characters/sirius-black.md`), and **this file deleted.**
 - Started 2026-12-21, from a read of the ledger, the open questions, the timeline, reveals, the B3–B5 outlines, the B4 delta, [buckbeak-rescue](../scenes/b3/buckbeak-rescue.md), the roster, the Harry, Dracaena and Narcissa files, `setting/magic.md` and `inbox.md`.
 - **Deferred items become `Q-###` entries at once** *(author, 2026-12-21)* and are struck here with a pointer, so the file shrinks as we go.
+- **State, 2026-12-21: every design item is closed or struck.** Only the chores (P-19, P-20) remain, and **nothing has been folded into the bible yet**: the author wants a fresh review of the whole file first, for anything overlooked. Deferred items already live in Q-003, Q-200 and Q-202 to Q-205.
 - **Items that touch a 🔒 or *(settled)* entry are marked**, so nothing gets changed by momentum. The author has said that settled material is not sacred (framing 17); the marks are there so that changing it is a choice.
 
 ---
@@ -85,11 +86,11 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 | P-11 | The two-way mirror | 🔒 design | **closed**; summer 1995 → Q-203 |
 | P-12 | Dracaena and Sirius: the cave; who knows he's innocent; the World Cup afternoon | 🔒 design | **closed**; Hagrid → P-17 |
 | **C** | **The end of B4, and B5** | | |
-| P-13 | The heartbreak in Dumbledore's office | 🔒 design | open |
-| P-14 | Summer 1995 stays at Privet Drive | 🔒 constraint | open |
+| P-13 | The heartbreak: in the office, right away, and the coded consolation | 🔒 design | **closed** |
+| P-14 | Summer 1995 stays at Privet Drive | 🔒 constraint | **closed** → Q-203 |
 | P-15 | The B5 trap: canon's vision scrapped | 🔒 🟠 (author-held) | **struck** → Q-203 |
-| P-16 | Kreacher meets Harry a year early | 🔒 | open |
-| P-17 | Buckbeak: the camping trip home, the letter to Hagrid | design | open: awaiting the author's nod |
+| P-16 | Kreacher meets Harry a year early; not Dobby | 🔒 | **closed** |
+| P-17 | Buckbeak: the camping trip home, the letter to Hagrid | design | **closed** |
 | P-18 | The death | 🔒 | **struck** → Q-204 |
 | **D** | **Chores** | | |
 | P-19 | Create `characters/sirius-black.md` | chore | open |
@@ -282,35 +283,44 @@ Notes:
 
 ## C · The end of B4, and B5
 
-### P-13 · The heartbreak in Dumbledore's office — open 🔒
+### P-13 · The heartbreak — closed
 
 **Framing 16.** Dumbledore tells Harry he goes back to the Dursleys, and Sirius reluctantly agrees, because he has to gather the old crowd and can't leave Harry unattended.
 
-- **Canon puts Sirius in the office while Harry gives his account**, so the beat has a room and a cast.
-- **No deal was struck at Grimmauld** *(author, P-07)*, so this is a reversal: a year after drawing on Dumbledore for Harry, Sirius gives him back of his own accord, because of the war.
-- **What else is in that office that night** *(settled)*: Moody throwing Crouch off happens there (DIV-086), and the order of the night is account in the office, then the hospital wing, then sleep, then the Fudge row (DIV-058). Open: whether the news comes the same night as the graveyard, or on a later visit before term ends.
+**Author, 2026-12-21:**
+- **Right away**, the same night, close to when Sirius agrees to go and gather the old guard. Not a later visit.
+- **Sirius consoles Harry with the jailbroken wand**, in a roundabout way that Dumbledore wouldn't recognise. **The craft may get a "real" name, the Marauders' own, seeded in the scene where it's done** and spent here (Q-202).
+
+Notes:
+- **No deal was struck at Grimmauld** (P-07), so this is a reversal: a year after drawing on Dumbledore for Harry, Sirius gives him back of his own accord, because of the war.
+- **It makes Claude's earlier observation the author's beat:** the jailbreak is a gift for the summers Sirius can't rescue him from, and this is where Sirius says so (Q-202).
+- **A Marauder phrase in front of an adult who can't read it is canon's own habit:** the Map's passwords and its insults to Snape (B3).
+- **Which room: the office** *(author, 2026-12-21, taking Claude's recommendation)*. It doesn't matter much either way and can change later. The reasoning, kept for whoever revisits it: framing 16 puts it in Dumbledore's office, where canon has Sirius during Harry's account. **But canon's "gather the old crowd" is in the hospital wing, after Fudge's row** (DIV-058 keeps that order), with Molly, Ron, Hermione, Bill and Dracaena in the room.
+  - **Why the office:** Dumbledore lays out the plan after the account; Sirius agrees there, in private, and the coded consolation has an audience of one. The hospital wing then carries out in public what was already agreed. It keeps Molly from watching Sirius grieve over a summer she knows nothing about until B5 (P-06), and keeps Dracaena out of it, which leaves Q-075 untouched.
+  - **The alternative, the hospital wing,** would put her in the room when he learns he's going back, which Q-075's session may yet want.
+- **What else is in the office that night** *(settled)*: Moody throwing Crouch off (DIV-086), then the account, then the hospital wing, sleep and the Fudge row (DIV-058).
 - **The B4 outline's other end-of-year Dumbledore talk** ("she's in a very tough spot", DIV-046, DIV-047) is separate and untouched.
 
-### P-14 · Summer 1995 stays at Privet Drive — open 🔒
+### P-14 · Summer 1995 stays at Privet Drive — closed → Q-203
 
-**Framing 16. The constraint is honoured, and listed here so it stays honoured.** It holds up DIV-065, Q-075 (which the author is saving for its own session), DIV-084 *(settled)*, DIV-085 and DIV-100 *(settled: "the night they bring him out of Privet Drive")*.
-
-- **What changes is the weight.** Harry had a home for one summer and lost it, so B5's isolation "stands and gets worse", as DIV-065 already asks. Sirius's confinement at Grimmauld has a new edge: he had the boy, and was talked into giving him back.
-- *(Claude's candidate, to check against canon before anyone relies on it:)* when Grimmauld goes under the Fidelius as headquarters, Harry may be unable to find the house he lived in the summer before.
+**Author, 2026-12-21: agreed.** The specifics go into the open questions as part of how B5 goes: Q-203 now records the summer at Privet Drive as fixed, what rests on it, and the weight it now carries.
 
 ### P-15 · The B5 trap — struck → Q-203
 
 **Deferred, author-held.** Written out in Q-203 with its touchpoints, the mirror included.
 
-### P-16 · Kreacher meets Harry a year early — open 🔒
+### P-16 · Kreacher meets Harry a year early — closed
 
-**Framing 14.** The B5 outline's settled beat says *Kreacher's first appearance is a scream of TRESPASSER!*, at Dobby. It's amended, not cut: the scream at Dobby stays, and it is no longer his first appearance.
+**Framing 14.** Harry meets Kreacher in summer 1994, and the B5 beat is amended rather than cut.
 
+**Author, 2026-12-21: Dobby and Kreacher don't meet in 1994.** Dobby isn't there long, just long enough to check Harry is fine and get his marching orders. **Kreacher shows up afterwards, wondering who arrived**, so the real first meeting stays intact in B5: the scream of *TRESPASSER!* at Dobby. Best of both worlds.
+
+- **The amendment, for P-20:** the B5 outline's "Kreacher's first appearance is a scream" becomes **his first meeting with Dobby**; the same line in [kreacher-and-the-manor](../scenes/b7/kreacher-and-the-manor.md) too.
+- *(Claude's note, an asset:)* **the scream is a year in the making.** In 1994 something came into his house and left before he found it; in 1995 he catches it. Never explained.
 - **An asset it buys:** a summer under Mrs Black's portrait that Sirius can't shift gives the B5 beat (Harry asks Dobby about the portrait) a year-old grudge behind it.
-- DIV-078 *(draft)* has Dobby and Kreacher meet at Grimmauld earlier than canon. Unchanged.
-- *(Claude's candidate, not adopted:)* **Dobby's visit in July (P-06) moves the beat whole.** Dobby is a trespasser in 1994 exactly as in 1995, and Harry has only been in the house a week or two. Keep Kreacher offstage until then (muttering, a door shutting) and **his first appearance is still the scream of *TRESPASSER!* at Dobby**, a year early. The B5 beat keeps the portrait: Harry asks Dobby to get it off the wall after a summer of failing at it himself.
+- DIV-078 *(draft)*, Dobby and Kreacher meeting at Grimmauld earlier than canon (canon's is B6), is unchanged.
 
-### P-17 · Buckbeak after the escape — open (the author's plan, awaiting a nod)
+### P-17 · Buckbeak after the escape — closed
 
 **Framing 15.** 🔒 DIV-003 is untouched: he still escapes with Sirius.
 
@@ -325,10 +335,10 @@ Notes:
 Notes:
 - **Canon already does this, two books later.** In B6 Buckbeak comes home to Hagrid renamed Witherwings. The author's letter is canon's own disguise, moved to B4.
 - *(Claude's note:)* **the letter is what makes Hagrid ask.** If it's in Harry's hand, Hagrid knows who to corner, and the hut visit has its reason.
-- *(Claude's candidate, not adopted:)* **Remus isn't needed, and is better used after.** The trip is Harry and Sirius's alone; Remus hears about it when he arrives and is appalled, which is the partial Marauders in miniature.
+- **Remus finds out after the fact** *(author, adopting Claude's candidate)*, and facepalms at his idiot friend's recklessness. The trip is Harry and Sirius's alone; Remus's despair is the partial Marauders in miniature.
 - *(Claude's candidate, not adopted:)* **the bike's outing.** Harry on Buckbeak, Sirius on the motorbike beside him, north by night. One line of summary would do.
 - **For Q-202's list, not a question now:** under canon's rule, any magic near a minor away from a wizarding home registers, so the trip is where what the jailbreak covers is tested.
-- **Still open from P-12:** whether Hagrid's reaction carries 1981 (he refused Sirius the baby and took Harry to the Dursleys on Sirius's bike).
+- **Hagrid's reaction carries 1981** *(author, adopting Claude's idea)*: he refused Sirius the baby and took Harry to the Dursleys on Sirius's own bike. **A couple of lines at most, and the scene must show it; it's free.**
 
 ### P-18 · The death — struck → Q-204
 
@@ -352,7 +362,7 @@ Create it from the template. It becomes the home for most of A and B. Q-003 alre
 - [harry-potter](../characters/harry-potter.md) relationships.
 - The [harry-dracaena](../threads/harry-dracaena.md) B4 rows.
 - DIV-019's wording.
-- The B5 Kreacher beat.
+- The B5 Kreacher beat, and the same line in kreacher-and-the-manor (P-16).
 - DIV-103: the bike comes from Grimmauld in B7, not from Hagrid's keeping (P-04).
 - Q-200: where Hagrid got the umbrella, if the seller's line goes in (P-02).
 - **Re-point Q-003, Q-200, Q-202, Q-203, Q-204 and Q-205**, which link here, to `characters/sirius-black.md` once it exists.
