@@ -80,10 +80,10 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 | P-06 | Exposure: the clean job, Dobby, and who knows what | 🟠 | **closed** |
 | P-07 | A happy summer: Dumbledore's visit, Lupin | design | **closed**; the rest of the summer → Q-205 |
 | P-08 | The jailbreak | design (author-held) | **struck** → Q-202 |
-| P-09 | The scar at Grimmauld | 🔒 design | open |
-| P-10 | Getting Harry to the Weasleys, and Dudley | 🔒 design | open: how he gets there; Dudley |
-| P-11 | The two-way mirror | 🔒 design | open |
-| P-12 | Dracaena and Sirius: the Hogsmeade visits | 🔒 design | open |
+| P-09 | The scar at Grimmauld: Sirius writes to Dumbledore | 🔒 design | **closed** |
+| P-10 | Dobby to the Burrow; the toffee in Ron's letter | 🔒 design | **closed** |
+| P-11 | The two-way mirror | 🔒 design | **closed**; summer 1995 → Q-203 |
+| P-12 | Dracaena and Sirius: the cave; who knows he's innocent | 🔒 design | open: Hagrid |
 | **C** | **The end of B4, and B5** | | |
 | P-13 | The heartbreak in Dumbledore's office | 🔒 design | open |
 | P-14 | Summer 1995 stays at Privet Drive | 🔒 constraint | open |
@@ -170,7 +170,7 @@ What this closes from the first pass: **the Dursleys can't tell anyone who took 
 **Author, closing it: agreed, his friends know.** And the Weasleys would ask, Molly above all, where he's been all summer; Harry won't say, because he wants Sirius's whereabouts as secret as possible. **Dumbledore tells them beforehand not to ask**, which fits.
 
 - *(Claude's observation:)* **it fits Dumbledore at Grimmauld.** Having let the arrangement stand, he covers it.
-- *(Claude's observation, not adopted:)* **B5 gives Molly the answer.** Harry walks into Grimmauld in 1995 knowing the house, and Kreacher knows him. Her friction with Sirius (DIV-098, DIV-099) gets a history: a whole summer she was told not to ask about.
+- **B5 gives Molly the answer** *(Claude's observation, adopted by the author)*. Harry walks into Grimmauld in 1995 knowing the house, and Kreacher knows him. **It enrages her: as far as she's concerned, Sirius kidnapped her adopted son.** Her friction with Sirius (DIV-098, DIV-099) gets a history: a whole summer she was told not to ask about.
 - **Ron and Hermione, as agreed: they know he's with Sirius, and not where.**
   - **Owls aren't the hole.** In canon an owl finds the person, not the address: Hedwig reaches Sirius in hiding in B4. Canon's caution with owls is about being seen or intercepted, not about arriving.
   - **If they were in the Shack, as in canon, they already hold the bigger secret** (Q-003). Who he's with adds little; the address is Sirius's to keep.
@@ -202,59 +202,78 @@ Notes:
 
 **Deferred, author-held.** Written out in full in Q-202, with everything it touches; nothing of it stays here.
 
-### P-09 · The scar at Grimmauld — open 🔒
+### P-09 · The scar at Grimmauld — closed
 
-**Framing 9.** Canon date kept: a few days before the World Cup, the night the caretaker is killed at the Riddle House. **B4 delta 2 (Harry writes to Sirius about the scar, *keep*) becomes *alter***: there is no letter, because Sirius is in the next room.
+**Framing 9.** Canon date kept: a few days before the World Cup, the night the caretaker is killed at the Riddle House. He doesn't wake alone: Sirius is in the next room.
 
-- **It's what makes Sirius keep him**, perhaps against Dumbledore's wishes.
-- **From P-07: Dumbledore's visit comes first**, in July, so by the scar Sirius has already defied him.
-- ~~*(Claude's candidate:)* the scar is why Padfoot goes to the World Cup.~~ **Rejected by the author** (P-10): Sirius lets him go.
-- *(Claude's observation:)* **so the scar doesn't change where Harry goes.** What changes from canon is that he doesn't wake alone: no letter, Sirius in the next room. What else the scar does is open.
-- *(Claude's candidate, not adopted:)* **Same event, opposite conclusions.** Dumbledore reads the scar as a reason to put Harry back behind the protection. Sirius reads it as a reason never to let him out of his sight. That's two adults with the same facts reaching opposite verdicts, the shape of DIV-099 and DIV-101, a year early.
+**Author, 2026-12-21: Sirius writes to Dumbledore about it**, while making it clear he isn't sending Harry anywhere. His knowledge has limits, and Dumbledore should know. It changes little in the grand scheme, since Dumbledore has long since told Harry that Voldemort has some kind of connection to him, **but it's an argument that strengthens the case for Occlumency the next year** (Q-203).
 
-### P-10 · Getting Harry to the Weasleys, and Dudley — open 🔒
+- **B4 delta 2 stays a letter, written by somebody else.** Canon's is Harry to Sirius about the scar; ours is Sirius to Dumbledore. *Keep* becomes *alter*.
+- *(Claude's note:)* **it's Sirius knowing where his competence ends**, the same summer he draws on Dumbledore. Not reckless about everything.
+- *(For the record:)* canon's first explicit word on the connection is B2's ending, where Dumbledore says Voldemort transferred some of his powers to Harry; B1 has only the scar hurting. The bible has nothing on it in B1. It doesn't change the point.
+- **Superseded:** the scar as what makes Sirius keep him (framing 9), since he has already defied Dumbledore in July (P-07); the scar as why Padfoot goes to the World Cup (rejected, P-10); and *(Claude's candidate)* Dumbledore reading the scar as a reason to take Harry back, which the author's "it changes little" rules out.
 
-**Framing 10. B4 delta 3 (the Floo pickup, *keep*) becomes *alter*.**
+### P-10 · Getting Harry to the Weasleys, and Dudley — closed
 
-How Harry gets there, and what each option costs:
-- **Sirius takes him to the Burrow.** Arthur and Molly learn about Sirius a year before canon. That changes the history of Molly's friction with Sirius at Grimmauld (DIV-098, DIV-099).
-- **Another meeting place.** This keeps the Weasley parents out of it, if they are to be kept out.
-- ~~**Padfoot at the World Cup.**~~ **Struck by the author** (below).
-- **Open: how Harry gets there**, given the Weasley parents aren't to know he's with Sirius. *(Claude's candidate, not adopted:)* **Dobby brings him.** Elves can Apparate with passengers (canon B7), he's the channel already running between the Burrow and Harry, and it exposes no address and no Sirius.
+**Framing 10. B4 delta 3 (the Floo pickup and Dudley's tongue, *keep*) becomes *alter*.**
 
-**The World Cup and after** *(author, 2026-12-21)*:
+**Author, 2026-12-21:**
+- **Dobby Apparates Harry straight into the Burrow**, which is a funny way of having him appear out of nowhere.
+- **The Portkey stays.** Since people will ask: Ron wonders why Dobby can't Apparate the whole family to the stadium, and Arthur remarks that Dobby has no idea where it is.
+- **The toffee is told, not shown.** Ron tells Harry in a letter, and **it gives Ron's letter free material: the whole chain.** His dad went to Harry's house, found the Dursleys Obliviated and Harry not there.
+- **Why the toffee was there:** a leftover the twins gave him the year before. Those things get everywhere, Harry brought some home, and he missed one when packing.
 - **Harry stays at the Burrow after the World Cup.** Sirius thinks it's better there: the Weasleys can take him to King's Cross, which Sirius can't easily do.
 - **Sirius doesn't follow him to the World Cup.** He isn't a helicopter parent, he can see Harry trusts the Weasleys, and he has the mirror. The Dark Mark is talked over on the mirror the next day (P-11).
-- *(Claude's note:)* **Padfoot at King's Cross stays B5's**, where canon has it.
 
-**Dudley.** The tongue can go, or the rework:
-- **Canon already supplies the setup.** In canon B4 Dudley is on a diet, and Harry hides the food his friends send under a loose floorboard. Dudley snooping for sweets in an empty room needs nothing invented, and a Weasley toffee in the stash does the rest.
-- **The toffee is a bewitched object in Muggle hands, which is Arthur's own department.** Open: how the Ministry learns of it, and where the scolding happens (the Burrow, with Harry present, reads most naturally). **Timing:** the toffee is in July (it starts P-06's chain) and Harry reaches the Burrow in late August, so the row has to still be going when he arrives. Canon already has Molly at war with the twins over their order forms when Harry gets there, and the toffee can be the reason.
-- **The Dursleys can't tell Arthur who took the boy:** they are Obliviated and believe he's at school (P-06). That lie is what alarms Arthur.
-- **From P-05: the rescue comes within a fortnight of term ending**, so the friends' parcels for the diet have barely started. Whatever Dudley finds was in the house by then. *(Claude's candidate, not adopted:)* the twins slip Harry prototypes on the train home "for your cousin", he hides them under the floorboard, and leaves them behind in the rush. Dudley is the agent of his own accident, and Harry never pranks him.
+Notes:
+- *(Claude's note:)* **Arthur's line is also why Dobby can reach Grimmauld without betraying it.** Dobby goes to his master, not to a place: he has no idea where Grimmauld is either, so nobody can get the address out of him.
+- **Padfoot at King's Cross stays B5's**, where canon has it.
 - **Dudley warming gradually is the author's intent.** Nothing in the bible on Dudley yet; canon's warming is B5 (the Dementors) and B7.
+- **Struck:** Sirius taking him to the Burrow, another meeting place, Padfoot at the World Cup, the scolding with Harry present, and the twins' prototypes on the train.
 
-### P-11 · The two-way mirror — open 🔒
+### P-11 · The two-way mirror — closed
 
-**Framing 11.** Given at Grimmauld in summer 1994, before the World Cup (Harry has it at the Burrow, P-10). Scenes instead of letters, and private talks about romance.
+**Framing 11. Author, 2026-12-21: given in the first days together, like the jailbroken wand** (Q-202). Scenes instead of letters, and private talks about romance.
 
-**Author, 2026-12-21: the Dark Mark, the day after.** They talk it over on the mirror. **Sirius doesn't lose his cool, because he's talking to Harry, so Harry is safe.** And he thinks Harry would have defended himself anyway: **the first plant of his reckless faith in him.**
+**The Dark Mark, the day after** *(author)*. They talk it over on the mirror. **Sirius doesn't lose his cool, because he's talking to Harry, so Harry is safe.** And he thinks Harry would have defended himself anyway: **the first plant of his reckless faith in him.**
 - *(Claude's note:)* that faith is DIV-099's seed (he sees James, and the bill comes due at the Ministry) and DIV-101's contrast: Moody would never assume it.
 
-- **DIV-019 *(settled)*.** "He hasn't seen her since their one encounter in B3 and goes entirely on that" stops being true once Harry has spent a summer venting to him. The spirit survives, because he still reads her through Harry. **DIV-101's line keeps; the Ball plant becomes a private mirror conversation.**
-- **DIV-037 *(settled)* and DIV-117.** At the World Cup, right after this summer, Harry is in love without knowing it. **Sirius can tease, but Harry must not hear it**, until the Ball.
-- **Repetition with Lindsay (DIV-119).** Harry venting to an adult who sees straight through him is already her beat. Sirius needs another register, and DIV-101 already gives it: he knows what Dracaena is made of because the Black women are his mother and his cousins.
-- **Summer 1995.** Sirius is on the side of telling Harry everything (DIV-099), and he holds a mirror. **Why the isolation holds is open.** Framing 16 covers why Harry stays at Privet Drive, not why Sirius stays silent.
-- **Where a Gryffindor talks to a mirror in private.** Minor, but it will come up.
+**Lindsay is no repetition** *(author)*. Different occasions, and by then Harry's outlook on Dracaena has changed: she saved Buckbeak and Sirius. **He is happy to see her and doesn't understand why**, so the whole mood of the conversation is different.
 
-### P-12 · Dracaena and Sirius — open 🔒
+**Where he uses it** *(author)*: under the Cloak at night, in unused rooms, **the trophy room above all, since it's always deserted**, or any empty room in the evening, or the common room after everyone is asleep. **Ron and Hermione sometimes see it in action there, at night.**
+- *(Claude's note, an asset:)* **the trophy room is where she turned up for the B1 duel** (B1 delta 17). Harry talking to Sirius about her in that room is never pointed at.
+
+**Summer 1995, and why Sirius stays silent** *(author)*: maybe he doesn't; maybe there's no need. **That makes it a question about what B5 is actually about**, which puts the corridor visions in question too, and the topic and the ending may change a lot. **The one constant is a big fight**, because resonance needs fights, and they're cool. **Deferred to Q-203.**
+
+Still to carry into the bible (P-20):
+- **DIV-019 *(settled)*.** "He hasn't seen her since their one encounter in B3 and goes entirely on that" stops being true once Harry has spent a summer talking to him. The spirit survives, because he still reads her through Harry. **DIV-101's line keeps; the Ball plant becomes a private mirror conversation.**
+- **DIV-037 *(settled)* and DIV-117, as a guard.** At the World Cup, right after this summer, Harry is in love without knowing it. **Sirius can tease, but Harry must not hear it**, until the Ball.
+
+### P-12 · Dracaena and Sirius — open 🔒 (Hagrid)
 
 **Framing 12.**
-- **Canon's first meeting above Hogsmeade comes after the Second Task**, so after the Ball. Bringing her along needs nothing moved, and keeps DIV-019's order of events.
-- **B4 delta 32 (the cave, *keep*) becomes *alter*.** He Apparates in instead of living on rats, and she comes. **The cave has been his since B3** (P-01), warded with Peter's techniques.
-- **The exposition.** Canon's cave carries Crouch's history and Bertha Jorkins, and Hermione drives it. With Ron and Hermione sidelined, someone else carries it. Dracaena can, from her father's side.
-- **Reveals.** Who knows Sirius is innocent, and when Dracaena learns it, have no row in [reveals](../continuity/reveals.md). Q-007 (who knows she saved Buckbeak) is adjacent.
+
+**Author, 2026-12-21:**
+- **The cave is shown**, and it can be a cosy little retreat, available later if we want it.
+- **What they talk about there is open**, and needn't follow canon's cave at all: unlike canon, we can talk to Sirius whenever we like, so the exposition has other outlets.
+- **Who knows Sirius is innocent.** **Dracaena has an inkling at the end of B3. Harry confirms it at the World Cup**, when he meets her and thanks her for saving him. No speech: he is so happy about what she did that she works out he was framed. **Nobody else beyond canon's circle: Ron, Hermione and Dumbledore.**
+- **Hagrid.** The author's direction: **during B4 Harry tells him where Buckbeak is, and Dracaena's part in the rescue, and that brings up Sirius.** Not at the end of B3. Claude's ideas asked for (below).
+
+Notes:
+- **Canon's meeting above Hogsmeade comes after the Second Task**, so after the Ball. Bringing her along needs nothing moved, and keeps DIV-019's order of events.
+- **B4 delta 32 (the cave, *keep*) becomes *alter*.** He Apparates in instead of living on rats, and she comes. **The cave has been his since B3** (P-01), warded with Peter's craft.
+- **Lupin knows too**, in canon, from the Shack (parked with Q-003), and he is at Grimmauld in our summer.
+- **Where Harry thanks her.** **Not in the Top Box**: DIV-116 rules out anything knowing in front of Lucius and the Minister. Canon's one private moment between them at the World Cup is the wood on the night of the Mark.
+- **What she does with it** is hers. Her mother is his cousin and her father is Lucius, and *(Claude's note)* she keeps it, one more secret she cannot spend.
+- **A row for [reveals](../continuity/reveals.md)** (P-20): Sirius is innocent. Harry, Ron, Hermione, Dumbledore and Lupin in B3; Dracaena, an inkling in B3 and confirmed at the World Cup; Hagrid in B4; the Weasley parents in B5.
 - *(Claude's framing, not adopted:)* **Two Blacks at one table,** one who left and one still inside, sharing a world Harry isn't part of.
+
+**Hagrid: Claude's ideas, none adopted.**
+- **Buckbeak is the trigger.** Hagrid would know him on sight, so the day he turns up in the herd (P-17) is the day Harry has to explain: where he's been, who saved him, and therefore Sirius. It ties Hagrid's moment to P-17's timing, and answers Q-007 for Hagrid.
+- **The knot is 1981.** At the Three Broomsticks in B3, Harry hears Hagrid say that Sirius begged him for the baby that night, *I'm his godfather*, and that he refused on Dumbledore's orders (canon). **Learning Sirius is innocent means learning that he took the boy from his godfather and carried him to the Dursleys, on Sirius's own bike.** That is the painful memory the bike holds (P-04), and Hagrid's reaction should be guilt, not just relief.
+- **The bike closes in one line.** He never noticed it was gone; told it went home, *so tha's where it got to.*
+- **Dracaena.** The girl whose complaint condemned Buckbeak is the one who saved him (🔒 DIV-003), and Hagrid has a history with her from Norbert's fortnight that nobody else has (DIV-165).
+- **The risk is Hagrid himself:** the least discreet man at Hogwarts, holding a condemned hippogriff and a fugitive's innocence in the year Rita is listening at windows and exposes his parentage (B4 delta 27). It could be the one secret he keeps because it's Harry's, or a near miss.
 
 ---
 
@@ -325,6 +344,8 @@ Create it from the template. It becomes the home for most of A and B. Q-003 alre
 - Q-200: where Hagrid got the umbrella, if the seller's line goes in (P-02).
 - **Re-point Q-003, Q-200, Q-202, Q-203, Q-204 and Q-205**, which link here, to `characters/sirius-black.md` once it exists.
 - [magic](../setting/magic.md): enchanted blades as a sidearm outside the Ministry's fold (P-01).
+- B4 delta 2 (the scar letter) and 3 (the pickup) to *alter* (P-09, P-10).
+- Q-007: Hagrid learns in B4 (P-12), once settled.
 
 ---
 

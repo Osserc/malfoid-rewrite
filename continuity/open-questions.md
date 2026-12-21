@@ -1369,7 +1369,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 **Opened 2026-12-21**, from the [Sirius research](../problems/_sirius-research.md) (draft, until it folds into `characters/sirius-black.md`). **The details are the author's, not yet pinned down, and not to be pressed.**
 
 - **The author's direction.** **Peter Pettigrew worked out how to trick the Trace**, and gave his friends free, undetected underage magic. **It is what the other Marauders saw in him:** the stealthy one did more than hide behind his famous friends.
-- **Sirius uses the craft as a grown man.** In B3 he wards his cave above Hogsmeade against inspection and detection with it. In summer 1994 he covers his tracks with it when he takes Harry out of Privet Drive. **And he "jailbreaks" Harry's wand with it, as a gift.**
+- **Sirius uses the craft as a grown man.** In B3 he wards his cave above Hogsmeade against inspection and detection with it. In summer 1994 he covers his tracks with it when he takes Harry out of Privet Drive. **And he "jailbreaks" Harry's wand with it, as a gift, in their first days together at Grimmauld, with the two-way mirror** *(author, 2026-12-21)*.
 - **What it touches, listed only:**
   - **Q-201: whether the Trace touches wands at all.** Jailbreaking the wand suggests it does, or that it can be fooled through the wand.
   - **Where the reader learns it was Peter's:** in the Shack (Q-003, parked) or from the gift itself. *(Claude's lean, not adopted:)* the gift. Then Sirius's present is the work of the man who sold Harry's parents, and Sirius says so or doesn't. **If he says it, he says it once, and the narration never explains it.**
@@ -1378,7 +1378,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
   - **B7.** Canon shapes the escape from Privet Drive around the Trace. The Seven Potters' fight is settled (DIV-103); its choreography is open.
   - **A constraint from summer 1994:** the craft does not stop Dumbledore finding Grimmauld that July. He works out where Harry must be and goes there. *(Claude's reading:)* what the craft beats is detection, not deduction.
 
-### Q-203 · The B5 lure, now that canon's vision is scrapped (DIV-099, DIV-147, DIV-161)
+### Q-203 · What B5 is about: the lure, the visions, the ending (DIV-099, DIV-147, DIV-161)
 
 **Opened 2026-12-21**, from the [Sirius research](../problems/_sirius-research.md). **The author has a replacement in mind, with no details yet, and it is not to be pressed.**
 
@@ -1386,7 +1386,12 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **What it touches, listed only:**
   - **The B5 outline keeps canon's year of the connection "entire"** (DIV-147, DIV-161). The corridor dreams build towards the vision, so they need a new payoff.
   - **The Department of Mysteries** is where DIV-099 *(settled)*, DIV-157 and DIV-159 put the climax. If the new lure keeps the place, only the lure changes.
-  - **The two-way mirror.** If Sirius gives it to Harry in summer 1994 (draft direction), a lure that depends on Sirius being out of reach needs a reason he is.
+  - **The two-way mirror.** Sirius gives it to Harry in summer 1994 (draft direction), so a lure that depends on Sirius being out of reach needs a reason he is.
+- **Widened by the author the same day: B5's topic and ending may change a lot.**
+  - **The summer of 1995.** In canon Harry is kept in the dark, and Sirius, who is for telling him everything (DIV-099), now holds a mirror. **Maybe Sirius does tell him; maybe there's no need.** DIV-065 *(draft)* rests on that summer's isolation, which "stands and gets worse".
+  - **The corridor visions are in question too**, with the B5 outline's "canon's year kept entire" (DIV-147, DIV-161).
+  - **The one constant is a big fight**, because resonance needs fights (DIV-021), and they're cool.
+  - **Occlumency.** Sirius writes to Dumbledore about the scar in summer 1994 (draft), which strengthens the case for the lessons in B5, whatever B5 becomes.
 
 ### Q-204 · Does Sirius die? (DIV-014, DIV-046, DIV-099)
 
