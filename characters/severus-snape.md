@@ -56,6 +56,7 @@ Canon default.
 - [Dracaena Malfoy](dracaena-malfoy.md): his pupil since she was five; she calls him "uncle Severus" (DIV-031).
 - [Lucius Malfoy](lucius-malfoy.md): his mentor at school, then his patron and client by owl. Among the few he can call a friend.
 - [Narcissa Malfoy](narcissa-malfoy.md): he brews the medicine that holds her curse back (DIV-030).
+- [Gilderoy Lockhart](gilderoy-lockhart.md): felt him prying, which nobody else on the staff would have; hatred rather than contempt (DIV-168).
 - Harry Potter: the son of his arch-enemy, and of Lily (canon). Now also the boy his favourite pupil falls for (Q-043).
 
 ## Arc by book
@@ -63,7 +64,7 @@ Canon default.
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B1 | Shows off his pupil at the first Potions lesson (DIV-011); seats Harry next to her to punish him (DIV-056) | | |
-| B2 | | | |
+| B2 | Feels Lockhart prying at his mind: hatred rather than contempt, reported to Dumbledore, and sends him flying at the demonstration (DIV-168) | | |
 | B3 | | | |
 | B4 | | | Teaches Dracaena Occlumency over the summer and sees her memories of Harry (DIV-020, Q-043) |
 | B5 | | | |

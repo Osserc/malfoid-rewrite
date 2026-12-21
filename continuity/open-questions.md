@@ -1336,6 +1336,16 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 
 ## Answered
 
+### Q-199 · Legilimency without a wand, and what Lockhart could see (DIV-168, DIV-020) — **answered**
+
+**Settled 2026-12-21.** DIV-020, DIV-126 and DIV-168 amended; [magic](../setting/magic.md), [gilderoy-lockhart](../characters/gilderoy-lockhart.md).
+
+- **Any Legilimens can read without a wand**, at reduced potency and with varying competence, **and it takes conscious effort.** Canon has Snape do it to Harry after Sectumsempra. What DIV-020 called Voldemort's passive Legilimency is simply this, done to everyone in front of him out of habit.
+- **It does not break the wandless rule, because reading is not doing** (DIV-126). The rule governs acting on the world, where the cost runs through the body; Legilimency is perception, as a seer's attunement is (DIV-157).
+- **Why Lockhart never reads Ginny:** he has no reason to, and it takes effort. The possession stays unseen (DIV-142).
+- **The wand under the table is dropped.** He reads a mark while they talk, so there is no draw to see; the wand comes out only for the Obliviation, in private.
+- **And it gives Snape his grievance:** he felt Lockhart prying (DIV-168).
+
 ### Q-167 · Dracaena's second hand (DIV-130) — **answered**
 
 **Settled 2026-12-19**, from the Norbert sketch. DIV-130, [dracaena-malfoy](../characters/dracaena-malfoy.md), [norbert](../scenes/b1/norbert.md).

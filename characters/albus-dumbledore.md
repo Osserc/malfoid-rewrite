@@ -75,6 +75,7 @@ _Open._ What the chapter gives: he teaches by question rather than statement —
 
 | Book | Start | Turn | End |
 |---|---|---|---|
+| B2 | Hires Lockhart. Snape reports him prying, so he suspects the books are not his, and is never sure. He keeps him: the lessons are good, being sure would mean forcing a colleague's mind, and the jinx will see him out by summer anyway (DIV-168) | | |
 | B6 | Brings Slughorn back to the castle; a hand already dead from the ring | The Horcruxes chapter: he hands Harry the war and primes him for the walk | The tower |
 
 ## Secrets

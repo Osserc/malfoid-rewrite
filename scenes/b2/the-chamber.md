@@ -3,9 +3,9 @@ status: draft
 book: 2
 placement:      # tentative: B2 climax, replacing canon's solo descent
 pov: Harry
-characters: [harry-potter, dracaena-malfoy, ron-weasley, ginny-weasley, tom-riddle]
+characters: [harry-potter, dracaena-malfoy, ron-weasley, ginny-weasley, tom-riddle, gilderoy-lockhart]
 threads: [harry-dracaena, duelling-club, house-unity, sleeping-beauty]
-divergences: [DIV-129, DIV-127, DIV-126, DIV-139, DIV-142, DIV-146, DIV-147, DIV-149, DIV-151, DIV-153]
+divergences: [DIV-129, DIV-127, DIV-126, DIV-139, DIV-142, DIV-146, DIV-147, DIV-149, DIV-151, DIV-153, DIV-168]
 sketch:
 ---
 
@@ -20,8 +20,8 @@ It is also where the villain's plan finishes failing in order (DIV-142), where D
 ## Beats
 
 1. **She catches him at the basin.** Not brought, not a captive: she has been hunting him since Halloween and the investigation pays off at the one moment it matters (DIV-146). The wall gives and she steps out triumphant. ***I knew it.*** He explains; she refuses to be sent away. ***"Sure, you can come if you shut up and hurry."*** **He concedes rather than consents**, and she sulks, because she had an argument prepared.
-2. **Four go down: Harry, Dracaena, Ron and Lockhart.** She does not register rooms that have Harry in them, so the extra two cost the scene nothing and supply a comic register it does not otherwise have (DIV-109).
-3. **The cave-in separates them.** Lockhart grabs Ron's broken wand, Obliviates himself and brings the ceiling down — **our wand law firing rather than a gag** (DIV-126). Ron and Lockhart on one side, Harry and Dracaena on the other.
+2. **Four go down: Harry, Dracaena, Ron and Lockhart.** She does not register rooms that have Harry in them, so the extra two cost the scene nothing and supply a comic register it does not otherwise have (DIV-109). **Lockhart is outed by then** — he confessed in his office and Harry disarmed him — **and has lost his bravado**, so the comedy is a deflated smooth talker at wandpoint, not a buffoon (DIV-168).
+3. **The cave-in separates them.** Lockhart grabs Ron's broken wand, Obliviates himself and brings the ceiling down — **our wand law firing rather than a gag** (DIV-126). He is a master Obliviator, so the backfire is the broken wand and nothing else (DIV-168). Ron and Lockhart on one side, Harry and Dracaena on the other.
 4. **The carrier is already down there**, and where she is through what follows is open (Q-164).
 5. **Riddle walks out of the book.** The plan, the offer, and the creed sneered at a mad old man's expense — **in front of the Malfoy heiress** (DIV-140, DIV-142). ***I'll take the Malfoy girl as my wife when we leave school***, said flatly, **and not to wound Harry.** It is breeding stock, and it is how she learns what Lord Voldemort is.
 6. **The fight, in three beats.** **She goes alone and it costs** — she is hurt or she gets Harry hurt. **He goes alone and it costs more.** **Then they work as a unit, and it works.** The failures are not character flaws: **nothing conventional works on a basilisk**, and her solo attempt is characteristic only in going for the clean elegant win.
@@ -35,7 +35,7 @@ It is also where the villain's plan finishes failing in order (DIV-142), where D
 14. **The hug, which is a tackle.** They have just done something great together, she is happy, **and she hugs him with no reserve at all** (DIV-131) — **taking him to the ground, onto the bad shoulder.** It hurts; neither of them minds. **No lasting damage** (DIV-129). It is the one contact in the whole pattern with no deliberation in it, and that is what makes it read. **Nobody remarks on it**, then or in B6, where he remembers it fondly with the pain in it.
 15. **Ron digs through** and arrives after everything is said and done: a dead basilisk, a ruined book, Potter mangled, Malfoy holding him up. **He takes Ginny**, because Dracaena cannot carry both — his sister instead of a trophy (DIV-149).
 16. **She gets him out.** Hauling, half-carrying, complaining the entire way — **the bite is back, because by then she has calmed down.**
-17. **The infirmary, again.** The hand on his arm is gentler — a silent apology she will not say out loud, delivered while she loudly maintains that *she* killed the basilisk, actually. They bicker and end up laughing. **It is the same room and the same arm as the glue demonstration**, three months on, and nobody says so. **And it is where he asks about the books** (DIV-152).
+17. **The infirmary, again.** The hand on his arm is gentler — a silent apology she will not say out loud, delivered while she loudly maintains that *she* killed the basilisk, actually. They bicker and end up laughing. **It is the same room and the same arm as the glue demonstration**, three months on, and nobody says so. **And it is where he asks about the books** (DIV-152). **Lockhart is in the next bed**, cheerful and remembering nothing, and they compare notes over him: they each saw through him, separately — hers from his draw at the bones, his from his bones (DIV-168). **It is what they laugh at;** the books are still DIV-152's.
 
 ## Must keep
 

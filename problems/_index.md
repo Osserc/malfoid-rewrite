@@ -13,6 +13,7 @@ Canon elements that break the plot or the ethics and have to be dealt with rathe
 | [The Chamber of Secrets](chamber-of-secrets.md) | Plot + Ethics | resolved | DIV-139 to DIV-155, plus amendments to DIV-021, DIV-120, DIV-126, DIV-129 and DIV-131 |
 | [Prophecy, destiny and Felix Felicis](divination.md) | Plot + Theme | resolved | DIV-156 to DIV-159 |
 | [The Imperius Curse](imperius.md) | Plot + Ethics | open | open |
+| [Gilderoy Lockhart](lockhart.md) | Plot | resolved | DIV-168 |
 
 ## Candidates
 
@@ -20,7 +21,7 @@ Suggested by Claude and not yet sorted. Promote a candidate to a file, or strike
 
 **Breaks the plot**
 - Polyjuice Potion: anyone can be anyone, so security means nothing. *(Defused in part: the series' flagship abuse, a year of impersonating Moody, is gone — DIV-086. The general problem stands.)*
-- Veritaserum and Pensieve memories: why is any trial ever in doubt?
+- Veritaserum and Pensieve memories: why is any trial ever in doubt? *(Touched by DIV-168: a master can edit a memory without a seam, so a memory is evidence rather than proof. Veritaserum stands.)*
 - Fidelius Charm: the Secret-Keeper rules aren't consistent.
 - Marauder's Map: its owners never notice Pettigrew on it.
 - Wizarding justice: Sirius was jailed without a trial; the Ministry has no checks on it.

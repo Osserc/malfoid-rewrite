@@ -356,10 +356,11 @@ The Lullasp is a snake said to straddle the waking and the dreaming realms. Its 
 ## Legilimency and Occlumency *(settled)* · DIV-020
 
 - **Not mind reading.** Legilimency perceives thoughts, feelings and memories (canon). What it perceives can be shaped.
-- **Passive Legilimency.** Voldemort can sense the people in front of him without casting with a wand. With his own followers he usually has no reason to do more.
-- **Tweaking.** A skilled Occlumens can tweak what passive Legilimency perceives. Lying outright to Voldemort's face takes far more: Snape can, Lucius can't. Voldemort's arrogance helps both of them.
+- **Without a wand** *(amended 2026-12-21)* · Q-199. **Any Legilimens can read without a wand**, at reduced potency and with varying competence, **and it takes conscious effort**: nobody reads a person they have no reason to. Canon has Snape do it to Harry after Sectumsempra. **Voldemort does it to everyone in front of him, out of habit**; with his own followers he usually has no reason to do more. It is perception, not action, so the wandless rule does not cover it (*Wandless magic*, below).
+- **Tweaking.** A skilled Occlumens can tweak what wandless Legilimency perceives. Lying outright to Voldemort's face takes far more: Snape can, Lucius can't. Voldemort's arrogance helps both of them.
 - **The Malfoys.** No one is born an Occlumens, but the discipline the Malfoys instil lends itself to learning it.
 - **Dracaena** learns it from Snape in summer 1995. Against Voldemort in summer 1996 her walls break with ease (DIV-015). In the final duel she doesn't wall him out: she wraps Harry's mind in hers (DIV-021).
+- **Memory work** *(settled)* · DIV-168. A master can read a memory out of someone who is telling it, take it, edit it without a seam and Obliviate the original. **So a memory is evidence, not proof.** Lockhart is the series' one: [gilderoy-lockhart](../characters/gilderoy-lockhart.md).
 
 ## Riding an Imperius *(settled)* · DIV-086
 
@@ -420,6 +421,7 @@ A craft, with sales patter over it. A wandmaker reads an eleven-year-old and pic
 Standardised form cuts both ways. A caster drawing radicals is **readable**: the draw is public, and anyone who knows the forms watches a spell being built before it exists.
 
 - **It is why duelling is a skill rather than a coin toss**, why Dracaena can read Harry after three years on Flitwick's piste (DIV-028), and why the Killing Curse's windup can be seen coming at all (DIV-107).
+- **It is why Lockhart never casts in public** (DIV-168): his draw would not match the hero's in the memories he shows.
 - **It is most of why Voldemort is unbeatable in a duel.** He reads the draw, and he reads the person underneath it without casting (DIV-020). Against him, being legible is simply a liability.
 - **And it is what makes resonance possible** (DIV-021). Two people can synchronise inside a shared form *because the form is shared*. There is nothing to sync on in wandless magic, which is private imagery and nobody else's. **The weakness is the mechanism:** the property Voldemort has spent a lifetime exploiting in other people is the same one that lets two people become a single caster, and it is what beats him.
 
@@ -433,6 +435,7 @@ Standardised form cuts both ways. A caster drawing radicals is **readable**: the
 - **What it cannot do is anything that took a thousand witches to work out.** Precision, layering and permanence belong to the focus. Versatility is the trade, not superiority.
 - **Accidental magic in children is the degenerate case** — pure image, no control, nobody counting the cost yet, and for almost everybody the only time they will ever do it.
 - **Apparition is the sole exception, and it proves the rule.** No wand, and taught by image: destination, determination, deliberation. It is the one freeform technique the tradition has ever managed to standardise, in a thousand years of trying — which is why it is the examination everyone dreads, why drilling barely helps, and why failing it costs you your **body**. Harry's dance is a feat in this register (DIV-054).
+- **Reading is not doing** *(amended 2026-12-21)* · Q-199. Everything above governs acting on the world, where the cost runs through the body. **Legilimency is perception**, as a seer's attunement is (DIV-157), so it was never under this rule: any Legilimens can read without a wand, weaker, and it costs effort rather than flesh (*Legilimency and Occlumency*, above).
 
 ### Other traditions *(settled)*
 
