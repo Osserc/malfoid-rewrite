@@ -34,7 +34,7 @@ The order and logistics are provisional: the night has to be rebuilt without Tim
 6. Hermione has the idea: Dracaena should fly Buckbeak to Sirius.
 7. She agrees: she owes Harry, and knows it. And her prince just drove off a horde of demons, for her.
 8. 🔒 She brings Buckbeak to Sirius, who escapes on him.
-9. Sirius recognises Narcissa's daughter, and they talk briefly: "maybe the Black family did make something good after all", if Narcissa gave birth to a girl this brave. He doesn't see her again before the Yule Ball (DIV-019).
+9. Sirius recognises Narcissa's daughter, and they talk briefly: "maybe the Black family did make something good after all", if Narcissa gave birth to a girl this brave. She leaves with an inkling that he was framed, which Harry confirms at the World Cup (DIV-175). He doesn't see her again until the cave, after the Yule Ball, and in between knows her only through Harry (DIV-019, DIV-174).
 
 ## Her worst memory is a fake *(settled)*
 

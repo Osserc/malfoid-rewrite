@@ -8,7 +8,10 @@ Cells give the book and the scene or chapter where each party learns the truth. 
 
 | Secret | Reader | Harry | Dracaena | Others | Refs |
 |---|---|---|---|---|---|
-| Dracaena saved Buckbeak and helped Sirius escape | ? | B3, the lake | B3 (she did it) | Hermione: B3, the lake. Sirius: B3, the escape. Others: ? | DIV-003, DIV-018, Q-007 |
+| Dracaena saved Buckbeak and helped Sirius escape | ? | B3, the lake | B3 (she did it) | Hermione: B3, the lake. Sirius: B3, the escape. Hagrid: B4, on one of the trio's visits to the hut (DIV-176). Others: ? | DIV-003, DIV-018, DIV-176, Q-007 |
+| Sirius is innocent | B3, the Shack (Q-003) | B3, the Shack (Q-003) | **An inkling: B3, the escape. Confirmed: B4, the World Cup afternoon**, from Harry's gratitude, not from anything he says. She tells no one (DIV-175) | Ron, Hermione, Dumbledore, Lupin: B3 (canon, Q-003). Hagrid: B4, the hut (DIV-176). **Molly and Bill: end of B4, the hospital wing**, when he changes back (canon, DIV-177). Arthur: soon after, through Bill. The Ministry: — | DIV-175, DIV-176, DIV-177, Q-003 |
+| Harry spent summer 1994 at Grimmauld with Sirius | B4 | B4 (he did it) | ? | Dumbledore: July 1994; he goes there. Ron and Hermione: that he's with Sirius, not where. The Weasley parents: only that he's safe; where, in B5, and Molly is enraged. Kreacher: always. The Dursleys: never; they think he stayed at school. The Ministry: — | DIV-172 |
+| Dracaena is Sirius's family: her mother is his cousin | B3, the escape | **Summer 1994, the tapestry at Grimmauld** | Always | Sirius: B3, he recognises her | DIV-018, DIV-172 |
 | Her fake lead brought the Dementors to the lake | ? | B3, her confession | B3 (she did it) | Hermione: B3, her confession. The Ministry: ? | DIV-018, Q-025 |
 | Dracaena warned the DA about Umbridge's raid, and why | B5, as it happens | B5, as it happens | B5 (she did it) | The DA: B5, and they decide it was for Potter rather than spite — which she will not concede. Umbridge: —. Lucius: ? | DIV-125, Q-158 |
 | The lap pillow was sincere | ? | B3, the lake | B3 | — | DIV-018, [lap-pillow](../scenes/b3/lap-pillow.md) |

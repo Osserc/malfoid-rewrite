@@ -249,7 +249,7 @@ Canon.
 - [Dracaena Malfoy](dracaena-malfoy.md): rival, then the reason he lives. [threads/harry-dracaena.md](../threads/harry-dracaena.md).
 - [Ron Weasley](ron-weasley.md): best friend; two breaks, the second over the nights away and the Map (DIV-063).
 - [Hermione Granger](hermione-granger.md): friend, and the one who concedes they were overprotective (DIV-063).
-- Sirius Black: plants the Yule Ball idea (DIV-019), takes her side over the summer letters (DIV-065).
+- [Sirius Black](sirius-black.md): godfather. Takes him out of Privet Drive for summer 1994, the first summer with family, and gives him back at the end of B4 (DIV-172, DIV-177). The mirror all year (DIV-174); plants the Yule Ball idea (DIV-019); takes her side over the summer letters (DIV-065).
 - Albus Dumbledore: blesses the romance and encourages it (DIV-046). Harry ends the series declining to be his instrument (DIV-048).
 - [Severus Snape](severus-snape.md): seats him next to Dracaena, and it backfires (DIV-056). Buries Sectumsempra and forbids him her door (DIV-043).
 

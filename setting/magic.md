@@ -450,6 +450,14 @@ Standardised form cuts both ways. A caster drawing radicals is **readable**: the
 
 A wand is not the only focus ever made, and staves and other instruments carry whole traditions elsewhere in the world. Some of them tap magic more directly and are stronger for it, at the price of more power and more of it running through the caster. **Wands won, mostly** — and they won the way any standard wins: portable, concealable, quick, and cheap to make in quantity. Nothing says they won because they were best.
 
+### Enchanted blades *(draft)* · DIV-171
+
+**Some combat wizards carry an enchanted blade beside the wand**, especially those outside the Ministry's fold: not Aurors and their like. It is an edge in a fight. **If you can close the distance and stop your opponent using a wand, you don't scuffle, you stab.**
+
+- **It is outside the standard**: no registry, no licence, nothing to issue (*What standardisation did to the world*, below). That is why the Ministry's own don't carry one, and why the people who do are the ones the Ministry doesn't own.
+- **Canon already arms them**: Wormtail's knife in the graveyard (B4), Bellatrix's silver knife (B7), and Sirius, who carries one through B3 (DIV-170) and gives Harry a knife that opens any lock in B5.
+- **Expelliarmus takes a blade as readily as a wand** (DIV-127), since it is a weapon rule. The blade is for arm's length, before a wand comes up.
+
 ### What standardisation did to the world *(settled)*
 
 **Anything teachable can be regulated.** Wands turned magic into a curriculum, and a curriculum acquires a building, an examiner and a registry. Wizarding Britain's whole apparatus of control is downstream of the focus: one school, one licensed wandmaker (DIV-169), a wand registry, the Trace on children, Apparition licences, and chimneys joined to the Floo Network at the Ministry's discretion — and severable at its discretion too.

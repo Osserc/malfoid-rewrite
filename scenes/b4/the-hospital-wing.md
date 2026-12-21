@@ -19,6 +19,8 @@ The first full statement of the hoard: she guards him, in public, in front of pe
 
 *(draft)* Sirius, for the whole scene. Harry is barely conscious, it keeps the head-hopping out, and it gives us her from outside, which [style](../../core/style.md) asks for.
 
+*(draft)* **It comes an hour after he agreed, in the office, to give Harry back for the summer** (DIV-177). The first thing he does in his own POV is shove her to the bedside: a man who has just given the boy up, handing him to somebody else. **Never point at it** ([sirius-black](../../characters/sirius-black.md)).
+
 ## Beats
 
 1. *(settled)* Sirius walks Harry down from Dumbledore's office in dog form, holding him up. Harry is spent and his leg is failing.

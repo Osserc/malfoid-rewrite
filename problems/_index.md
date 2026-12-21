@@ -30,7 +30,7 @@ Suggested by Claude and not yet sorted. Promote a candidate to a file, or strike
 - Slytherin as the evil house. Central for us: Dracaena is a Slytherin, and DIV-008 gives purebloods a point. *(Largely answered by the Chamber work: the founder was not a cartoon villain, the creed had content the modern camp forgot, and B2's Malfoy comes out of the Chamber with half of it — DIV-139, DIV-140, DIV-151. What is left is the House's present-day reputation, which [house-unity](../threads/house-unity.md) carries.)*
 - Goblins: the banking stereotype.
 - Love potions and consent: Merope, Romilda. *(Adjacent to [the Imperius](imperius.md), which asks the general question: what mind control costs the caster, and whether the damage is reversible.)*
-- The Dursleys: Dumbledore leaves a child with abusers.
+- The Dursleys: Dumbledore leaves a child with abusers. *(Answered in part, for one summer: Sirius takes Harry to Grimmauld in 1994 and Dumbledore lets it stand (DIV-172). The other summers still stand.)*
 - Snape bullying children as a teacher.
 - Werewolves and discrimination.
 - The heroes using Unforgivable Curses in B7.

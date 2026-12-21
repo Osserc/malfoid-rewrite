@@ -78,6 +78,8 @@ _Marauders era, the first war. Not yet worked out._
 ## B3 · 1993–94
 
 - **From about 1993**: The post-war cohorts reach Hogwarts, and each Sorting runs a little longer than the last. DIV-035
+- **Summer 1993, days after the escape** *(draft)*: Sirius Apparates to Grimmauld once to regroup — Kreacher knows, and keeps quiet on orders — buys a combat wand built to order in Knockturn Alley, and settles in the cave above Hogsmeade, warded with Peter's craft. DIV-170, Q-202
+- **1993–94, a lull in the hunt** *(draft)*: Sirius brings his motorbike home to Grimmauld from the Forbidden Forest, where Hagrid hid it in 1981. DIV-170
 - **1993-07-31**: Privet Drive. Hagrid's Monster Book arrives for Harry's birthday; he wrestles it shut and thinks of Dracaena, fondly and privately, two years to the day since Madam Malkin's. Q-155, DIV-120, DIV-009
 - **1993-08**: Diagon Alley, over Harry's fortnight there. He asks **Florean Fortescue** where to find books on what Riddle said about Slytherin; they are rare, and Fortescue orders them through his contacts. DIV-152
 - **1993-08, the day before term**: Diagon Alley. Harry forgot robes; Lindsay ribs him about Hermione, asks after the princess, and gets her answer. DIV-119, DIV-117, DIV-118
@@ -102,6 +104,16 @@ _Marauders era, the first war. Not yet worked out._
 
 ## B4 · 1994–95
 
+Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../characters/sirius-black.md)).
+
+- **1994-06/07, a week or two after term**: Sirius, having laid false trails, takes Harry out of Privet Drive on the motorbike. The Dursleys are Obliviated into believing he stayed at school. DIV-172
+- **1994-07, days later**: Dudley finds one of the twins' toffees in the empty room and the Ministry sends Arthur, who finds the Dursleys sure Harry is at Hogwarts in July. Mrs Figg reports the boy isn't there. The Weasleys ask Dobby, who comes to Grimmauld, goes back with *Harry Potter is safe!* and nothing more, and Arthur writes to Dumbledore. DIV-172, DIV-173
+- **1994-07**: Dumbledore at Grimmauld. Sirius won't send Harry back — *the quicker draw*, in Harry's hearing — and there is no deal. Dumbledore tells the Weasleys not to ask. The mirror and the jailbroken wand date from the first days. DIV-172, DIV-174, Q-202
+- **1994-07-31**: Harry turns fourteen at Grimmauld. DIV-172
+- **Summer 1994**: Lupin comes to Grimmauld. Harry and Sirius take Buckbeak home to the Forest on a camping trip; Remus finds out afterwards. DIV-172, DIV-176
+- **1994-08, days before the World Cup**: the scar at Grimmauld, on the night of the Riddle House murder, with Sirius in the next room. Sirius writes to Dumbledore. Then Dobby Apparates Harry into the Burrow, the second visit Kreacher misses. DIV-172, DIV-173
+- **1994-08, the World Cup, before the final**: Harry takes Dracaena off under the Cloak to thank her for saving Sirius, and she works out he was framed. DIV-175
+- **1994-08, the day after the Cup**: Harry and Sirius talk the Dark Mark over on the mirror. Harry stays at the Burrow until term. DIV-173, DIV-174
 - **1994-08**: Quidditch World Cup. The veela don't touch Harry: he's already in love without knowing it. Dracaena notices, and assumes it's Hermione, who is sitting with him. Arthur and Lucius are unmoved too. DIV-037, DIV-041, Q-050
 - **1994-08, the Top Box**: from the stands Harry says out loud that it's no wonder Dracaena is that pretty, and is sure he only thought it. Then Lucius presents his wife; Harry calls her a queen, Narcissa dissolves and holds out her hand for a proper greeting, and he kisses it without reading it. Dracaena sulks. DIV-116, DIV-117
 - **1994-08, late**: Alastor Moody is taken at his own house and put under the Imperius Curse. Barty Crouch Jr goes into the trunk under the Draught of Living Death and holds him there for ten months. Voldemort's one contribution is the refinement that lets Crouch wear him as well as steer him. DIV-086
@@ -112,7 +124,8 @@ _Marauders era, the first war. Not yet worked out._
 - **November 1994, the weighing of the wands**: Harry asks Krum why he ended a match Bulgaria was losing. "Captain told me to." A pause. "And I agreed." Their first conversation. DIV-066, DIV-090
 - **November 1994**: Dumbledore tells Harry exactly what the contract will do to him if he refuses, and what the prize actually is. He cannot spring the trap, because making the boy lose is the one thing the Goblet forbids. DIV-087
 - **1994-11-24, the evening of the First Task**: Moody debriefs Harry in his office like a new Auror, says the doctrine out loud, and pours him a measure of Firewhisky out of the flask. Harry drinks it, nothing happens to him, and then *CONSTANT VIGILANCE* and the lecture that plants the word *check*. Sincere and a test at once — and Harry comes away believing he is safe with Moody. DIV-097, DIV-096, DIV-086
-- **Before the Yule Ball**: Sirius plants the idea of asking her. DIV-019
+- **Autumn 1994 (tentative, draft)**: on one of the trio's visits to the hut, Hagrid learns where Buckbeak has been, Dracaena's part, and that Sirius is innocent. DIV-176
+- **Before the Yule Ball**: Sirius plants the idea of asking her, on the mirror. DIV-019, DIV-174
 - **Autumn 1994 (tentative)**: Hooch's flying lesson. Harry and Dracaena spend an hour among the first years bickering about technique; the school decides they are married. Then Krum's Feint: Cedric and Cho pull out earliest, then Dracaena, then Harry, then Krum. Fleur watches from the stands, miffed. DIV-091, Q-126
 - **1994–95, placement open (Q-128)**: Dracaena gives Harry permission to want to win the Tournament rather than survive it. A wake-up call, not an instruction. DIV-089, DIV-066
 - **December 1994, before the Ball**: Dracaena's owls home. Lucius suspects, and Narcissa confirms it and takes Harry's side. DIV-040
@@ -126,6 +139,7 @@ _Marauders era, the first war. Not yet worked out._
 - **1995-02-23**: the eve of the Second Task. Dumbledore has a word with Dracaena as he puts the hostages to sleep. DIV-046
 - **1995-02-24**: Second Task. Dracaena is Harry's hostage, and the dream begins. He goes down on her gillyweed extract; at the lake she claims him in front of the school. DIV-005, DIV-013, DIV-038, DIV-039
 - **The next three days**: Fleur's test, then her pantomime in the Great Hall. DIV-037, DIV-038
+- **After the Second Task (draft)**: Dracaena comes to Sirius's cave above Hogsmeade, the first time he has seen her since the escape. Who else comes: Q-206. DIV-175
 - **Early March 1995**: she raises Moody at last, quoting the flask, and asks Harry his own September question back. He answers with the corridor: he was furious when he picked her up, and did it anyway. Moody stays unresolved. DIV-104
 - **1995-02-24, coming up from the lake**: Moody throws Harry the flask. He checks it, drinks and throws it back — *only dead once this time, Potter.* A page, with Dracaena waiting. DIV-097, DIV-102
 - **Spring 1995**: Moody keeps Harry back after a lesson to warn his *junior Auror* about cavorting with the enemy — Malfoy's spawn will be the death of him or his greatest asset. Sirius said the same thing in his own register when he planted the Ball. DIV-101, DIV-019 (Should this go instead after the ball? Same place he'll ask about Dobby?)
@@ -135,7 +149,9 @@ _Marauders era, the first war. Not yet worked out._
 - **1995-06-24**: Third Task, relayed to the whole school. The maze is an elimination in the literal sense — beating a champion takes their charge (DIV-087). Cedric beats Fleur, Harry beats Krum with the wall and a Feint: he gives ground until he knows what the man looks like when he commits, walks a shield at him until being pinned is the worse option, and hits him inside the draw when he fires (DIV-136). Both boys reach the Cup restored, and Harry takes Cedric with placed Protegos (DIV-135) — and Harry beats Cedric in front of the Cup, wearing her ribbon — and somewhere in it he takes a spell he could have dodged, because dodging would have burnt the ribbon. Beaten, Cedric Summons the Cup; Harry takes it out of the air; Cedric catches his leg. Touch is not claim, so Cedric arrives as the spare over an inch. Crouch's only act all year is the Portkey, set before the maze was sealed. In the graveyard the charge lands in Harry as the victory resolves and is drawn out of him for the ritual, and the echo asks to be taken back to his father — and congratulates him. DIV-086, DIV-087, DIV-088, DIV-089
 - **1995-06-24**: Third Task. In the graveyard, unseen, Lucius Summons his daughter's ribbon off Harry's wrist and Stuns Avery to open him a way out. DIV-057
 - **1995-06-24, the same night**: in Dumbledore's office Crouch rides Moody too hot, and Moody throws him out. Crouch confesses under Veritaserum once Snape's antidote brings him round — the name in the Goblet, the voice kept down all year, and the arithmetic: a fourth champion was needed because three would not fill the cup, and the Goblet would only be Confounded once. DIV-086, DIV-087, DIV-092
+- **1995-06-24, the same night, after the account (draft)**: in the office, Harry is told he goes back to the Dursleys, and Sirius reluctantly agrees, then consoles him with the jailbroken wand. DIV-177, Q-202
 - **1995-06-24, the same night**: the hospital wing. Sirius shoves Dracaena to the bedside; Dumbledore shelters her; she guards Harry all night. Harry keeps Lucius's name from Fudge, with her there, and she defends him to the Minister's face. DIV-047, DIV-058
+- **After the Fudge row (draft)**: as in canon, Sirius changes back in front of the room, and Molly and Bill learn he is innocent; Dumbledore sends him to gather the old crowd. DIV-177
 - **1995-06-27 (tentative)**: after two nights of screaming in the dormitory, Harry goes down to the Malfoy room. Her potion has failed; she offers her lap instead, and changes the green light without a word. He finds her hoard. He sleeps in her room for the rest of term. DIV-059, DIV-060, DIV-061
 - **Late June 1995**: Fudge takes Crouch into Ministry custody and has him Kissed there, days after the confession, destroying the only witness who could corroborate Harry. B5's campaign starts here. DIV-086
 - **End of B4 (June 1995)**: Dumbledore, who noticed the missing name and welcomes it, tells Harry she's in a very tough spot. DIV-046, DIV-047
