@@ -56,6 +56,8 @@ These have to fit alongside her fake lead, Buckbeak's freeing, Harry's Patronus,
 
 *Now also (2026-12-21, draft):* **Sirius arrives armed.** In the [Sirius research](../problems/_sirius-research.md) he has a black-market wand from early in B3 and keeps an enchanted knife as a sidearm, so canon's standoff, where three thirteen-year-olds can disarm him, no longer holds as written. **Re-parked by the author the same day:** the research covers only Sirius once he is Harry's godfather again, and this night is too important to settle in passing. Peter's craft is the other new material for the Shack (Q-202).
 
+*Now also (2026-12-21, draft):* **where the revenge goes.** B3's Sirius is revenge and nothing else; by summer 1994 he is having a happy summer with Peter loose, and using Peter's craft (Q-202). **The author: not a big deal**, since canon's Sirius forgets Peter fairly quickly, **but worth using in the staging here if it can be worked in.** *(Claude's candidate, not adopted:)* the scar night in August, when Harry's dream puts Peter in a house with Voldemort and Sirius writes to Dumbledore instead of going, as the moment he chooses Harry over the hunt, never said aloud.
+
 *Partly answered:* the memory behind Harry's Patronus is the lap-pillow scene, and at the lake it all adds up and he re-evaluates her (DIV-018). Canon's Harry drives off the swarm sure he can, having seen himself do it. Ours has the first flicker of resonance instead (Q-028).
 
 ### Q-004 · The Time Room in B5 (DIV-002)
@@ -1369,7 +1371,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 **Opened 2026-12-21**, from the [Sirius research](../problems/_sirius-research.md) (draft, until it folds into `characters/sirius-black.md`). **The details are the author's, not yet pinned down, and not to be pressed.**
 
 - **The author's direction.** **Peter Pettigrew worked out how to trick the Trace**, and gave his friends free, undetected underage magic. **It is what the other Marauders saw in him:** the stealthy one did more than hide behind his famous friends.
-- **Sirius uses the craft as a grown man.** In B3 he wards his cave above Hogsmeade against inspection and detection with it. In summer 1994 he covers his tracks with it when he takes Harry out of Privet Drive. **And he "jailbreaks" Harry's wand with it, as a gift, in their first days together at Grimmauld, with the two-way mirror** *(author, 2026-12-21)*.
+- **Sirius uses the craft as a grown man.** In B3 he wards his cave above Hogsmeade against inspection and detection with it. In summer 1994 he covers his tracks with it when he takes Harry out of Privet Drive, and it bolsters the Black family's own wards on Grimmauld *(author, 2026-12-21)*. **And he "jailbreaks" Harry's wand with it, as a gift, in their first days together at Grimmauld, with the two-way mirror** *(author, 2026-12-21)*.
 - **What it touches, listed only:**
   - **Q-201: whether the Trace touches wands at all.** Jailbreaking the wand suggests it does, or that it can be fooled through the wand.
   - **Where the reader learns it was Peter's:** in the Shack (Q-003, parked) or from the gift itself. *(Claude's lean, not adopted:)* the gift. Then Sirius's present is the work of the man who sold Harry's parents, and Sirius says so or doesn't. **If he says it, he says it once, and the narration never explains it.**
@@ -1379,6 +1381,9 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
   - **B7.** Canon shapes the escape from Privet Drive around the Trace. The Seven Potters' fight is settled (DIV-103); its choreography is open.
   - **The wild.** Under canon's rule, any magic near a minor away from a wizarding home registers. The summer's trip to take Buckbeak home (draft) is where the jailbreak is shown working, so it's where what it covers is tested.
   - **A constraint from summer 1994:** the craft does not stop Dumbledore finding Grimmauld that July. He works out where Harry must be and goes there. *(Claude's reading:)* what the craft beats is detection, not deduction.
+  - **The Dark Mark.** Weeks after the jailbreak, somebody else casts with Harry's wand and Ministry wizards examine it with Prior Incantato (B4 delta 8). *(Author, 2026-12-21:)* dealt with in the mirror conversation the day after the Cup.
+  - **The weighing of the wands.** Ollivander, the licensed maker (DIV-169), handles the wand in November (B4 delta 19). *(Author's lean, 2026-12-21:)* he detects nothing, because the trick is that good. It pairs with the Map: the Marauders were superbly skilled.
+  - **The craft is Peter's, and Peter is with Voldemort from summer 1994.** *(Author, 2026-12-21:)* no real issue. Both are far away, and by the time Voldemort is back, Grimmauld is under the Fidelius.
 
 ### Q-203 · What B5 is about: the lure, the visions, the ending (DIV-099, DIV-147, DIV-161)
 
@@ -1415,6 +1420,14 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **The guard:** B4 is the year Moody builds Harry (DIV-102). Sirius blesses rather than teaches, which is how the Conjunctivitis Curse already reaches Harry (B4 delta 21a). A summer of lessons would crowd Moody's year and blur DIV-101's contrast between the two men.
 - **What's to hand:** the house; Mrs Black's portrait, which Sirius can't get off the wall; Kreacher; Buckbeak, until he's taken home to the Forest (draft: a camping trip, told in summary); the mirror; the tapestry, names only; Harry's fourteenth birthday, which falls there; a full moon, once Lupin has arrived. *(Claude's candidate, not adopted:)* no Wolfsbane without Snape, so Padfoot keeps the wolf company as at school, with Harry on the other side of the door.
 - *(Claude's framing, not adopted:)* **the summer is the best of him and the seed of his death.** He defies Dumbledore out of love, and the same trait kills him at the Ministry. He is the godfather who sees James (DIV-099), and the reader can just see that he isn't quite looking at the boy in front of him. **Once Lupin arrives, he is the one who notices.**
+
+### Q-206 · Who goes to the cave above Hogsmeade (DIV-019, DIV-165)
+
+**Opened 2026-12-21**, from the [Sirius research](../problems/_sirius-research.md). Canon's visit to the cave, after the Second Task, is the trio's (B4 delta 32). In the draft direction Dracaena comes too, and nothing says whether Ron and Hermione still do. **It doesn't need deciding yet** *(author)*.
+
+- **The author's lean:** Harry and Dracaena alone.
+- **For the lean:** Sirius becomes mostly Harry and Dracaena's (draft), and [the-kitchens](../scenes/b4/the-kitchens.md) stays *very likely* the first time Ron and Hermione are in a room with her without fighting (DIV-165). Both fall after the Second Task.
+- **If it's the two of them,** canon's exposition (Crouch, Bertha Jorkins) reaches Ron and Hermione another way, over the mirror, which the draft already allows.
 
 ## Answered
 
