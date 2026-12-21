@@ -1402,7 +1402,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 
 - **The rule** *(author)*: **a happy summer.** Sirius is no combat instructor and sets no homework; that is for school, and friends.
 - **The guard:** B4 is the year Moody builds Harry (DIV-102). Sirius blesses rather than teaches, which is how the Conjunctivitis Curse already reaches Harry (B4 delta 21a). A summer of lessons would crowd Moody's year and blur DIV-101's contrast between the two men.
-- **What's to hand:** the house; Mrs Black's portrait, which Sirius can't get off the wall; Kreacher; Buckbeak, if he's there; the mirror; sloughsilk, which Harry can ask about (DIV-064); the tapestry, names only; Harry's fourteenth birthday, which falls there; a full moon, once Lupin has arrived. *(Claude's candidate, not adopted:)* no Wolfsbane without Snape, so Padfoot keeps the wolf company as at school, with Harry on the other side of the door.
+- **What's to hand:** the house; Mrs Black's portrait, which Sirius can't get off the wall; Kreacher; Buckbeak, if he's there; the mirror; the tapestry, names only; Harry's fourteenth birthday, which falls there; a full moon, once Lupin has arrived. *(Claude's candidate, not adopted:)* no Wolfsbane without Snape, so Padfoot keeps the wolf company as at school, with Harry on the other side of the door.
 - *(Claude's framing, not adopted:)* **the summer is the best of him and the seed of his death.** He defies Dumbledore out of love, and the same trait kills him at the Ministry. He is the godfather who sees James (DIV-099), and the reader can just see that he isn't quite looking at the boy in front of him. **Once Lupin arrives, he is the one who notices.**
 
 ## Answered
