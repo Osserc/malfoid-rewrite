@@ -57,8 +57,8 @@ Harry asks Dobby whether anything can be done about Mrs Black's shrieking portra
 - **And he can, a little.** Not because of any claim: because he is a glitch. He is partially bound, anchored to a person and no demesne (DIV-075), so there is nothing about him for a house to recognise as foreign and nothing to push against. The curse never anticipated him, and Grimmauld's defences are written against elves that belong somewhere.
 - **He has to wade through Ur-Kreacher** to do it, which is deeply unpleasant: a century of Black cruelty as texture, pushing back at him the whole way. And Kreacher feels it from the inside — something is *in* him.
 - **It costs him a great deal,** and it takes him days to come right, and nobody connects that to anything.
-- **He gets the painting off the wall** before Ur-Kreacher, slow and rusty from a decade with nobody in the house, can throw him out.
-- **Kreacher's first appearance is a scream:** *TRESPASSER!* — which is exactly, correctly, what Dobby is.
+- **He gets the painting off the wall** before Ur-Kreacher, slow and rusty from a decade with hardly anybody in the house, can throw him out.
+- **Kreacher's first meeting with Dobby is a scream:** *TRESPASSER!* — which is exactly, correctly, what Dobby is. *(Amended 2026-12-21:)* Kreacher has known Harry since summer 1994, and Dobby came into the house twice that summer and was gone both times before Kreacher found him (DIV-172).
 - **And it makes Kreacher's hatred earned.** Dobby has destroyed a fixture of the house of Black, which is the same thing Harry did to the Malfoys, from the other side. Kreacher is not merely being a snob.
 - **Hermione is in the room.** An elf doing a thing no elf can do is her first hard datum, years before she knows what to do with it (Q-100).
 

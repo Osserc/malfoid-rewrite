@@ -19,8 +19,11 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 
 ## Decided beats
 
-🔒 locked; everything else here is settled.
+🔒 locked, *(draft)* draft; everything else here is settled.
 
+- *(draft)* **Summer 1994 at Grimmauld.** A week or two after term Sirius takes Harry out of Privet Drive, leaving the Dursleys sure he stayed at school. A toffee, Arthur, Mrs Figg and Dobby lead Dumbledore to the house; Sirius won't give Harry back — *the quicker draw*, in Harry's hearing — and there is no deal. A happy summer: the birthday, the mirror and the jailbroken wand, Kreacher a year early, the tapestry, Lupin, Buckbeak's camping trip. The scar comes at Grimmauld, and Sirius writes to Dumbledore. DIV-172, DIV-174, DIV-176, Q-202, Q-205, [sirius-black](../../characters/sirius-black.md)
+- *(draft)* Dobby Apparates Harry from Grimmauld into the Burrow; the toffee reaches him in Ron's letter. He stays at the Burrow after the Cup, and he and Sirius talk the Dark Mark over on the mirror the next day. DIV-173, DIV-174
+- *(draft)* **The World Cup afternoon:** before the final Harry takes Dracaena off under the Cloak to thank her for saving his godfather, and she works out Sirius was framed. It gives her nothing that says it is her he loves. DIV-175, DIV-041
 - At the World Cup the veela don't touch Harry: he's already in love without knowing it. DIV-037
 - In the same hour he says out loud, to Ron and Hermione, that it's no wonder Dracaena is pretty — and is certain he only thought it. DIV-117
 - Then he meets Narcissa, calls her a queen, and charms her flat by accident. She has a lark at her husband's and her daughter's expense, and her alliance with Harry starts there. DIV-116, [the-top-box](../../scenes/b4/the-top-box.md)
@@ -41,7 +44,8 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - Dracaena hauls Harry's travelling wall in front of Flitwick and the whole club to have it declared stupid, because she is frightened he will use it somewhere real and lose — under the cover of school honour, since she will not have *the* champion of Hogwarts humiliate himself. Hogwarts has two champions and nobody notices the article, herself least of all. Flitwick calls it a worse sealing charm that happens to travel, then teaches them both Protego variants — vocabulary, not form. Krum is in the room and agrees with her. She names it a Wronski Feint, as an insult. DIV-133, DIV-135, DIV-136, [a-worse-charm](../../scenes/b4/a-worse-charm.md)
 - The Goblet binds Harry, and the binding has teeth: refusing costs him his magic, which means Privet Drive for good and never seeing her again. Dumbledore tells him so plainly in November, along with what the prize really is, and cannot spring the trap because the one counter is what the Goblet forbids. DIV-087, [triwizard](../../setting/triwizard.md)
 - Why there is a fourth champion at all: the 1994 committee took the corpses out, lethal is the yield, and three champions in a de-lethalised Tournament will not make a pot worth burning. Voldemort needs a fourth contributor and the Goblet will only be Confounded once, so the slot is a requirement and Potter in it is the indulgence — which also makes Moody's teaching part of the base plan, since the pot now rests partly on a boy. DIV-087, DIV-086, DIV-105, [triwizard](../../setting/triwizard.md)
-- Sirius plants the idea of asking Dracaena to the Ball. DIV-019
+- *(draft)* Sirius plants the idea of asking Dracaena to the Ball, on the two-way mirror, which Harry has used all year to talk to him. DIV-019, DIV-174
+- *(draft)* On one of the trio's visits to the hut, Hagrid learns where Buckbeak has been, Dracaena's part in it, and so that Sirius is innocent; his reaction carries 1981. DIV-176
 - Before the Ball, Dracaena's owls home tip off Lucius, and Narcissa takes Harry's side. DIV-040, [the-green-dress](../../scenes/b4/the-green-dress.md)
 - 🔒 Harry asks Dracaena to the Yule Ball and she accepts: the turning point. DIV-004, DIV-013, [yule-ball](../../scenes/b4/yule-ball.md)
 - *(draft)* The row that ends the evening is Hermione at Ron, over Pansy — not jealousy, but because Pansy is Dracaena's friend and three years of quillpals have been grating on her. **Harry gets a version of it too**, since to her his girl is a danger to him and keeping him alive is her job (DIV-119). DIV-123
@@ -53,6 +57,7 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - On the eve of the Second Task, Dumbledore has a word with her. DIV-046
 - Harry goes down on a gillyweed extract Dracaena brewed. At the lake she claims him and kisses him in front of the school. DIV-038, DIV-039, [second-task](../../scenes/b4/second-task.md)
 - Fleur tests Harry's heart with her charm, then hands Dracaena a public win. DIV-037, DIV-038, [the-little-basilisk](../../scenes/b4/the-little-basilisk.md)
+- *(draft)* After the Second Task, Dracaena comes to Sirius's cave above Hogsmeade, his since B3. Whether Ron and Hermione come too: Q-206. DIV-175
 - Krum joins the Duelling Club because he is curious about Harry, and at the weighing of the wands tells him why he ended a match Bulgaria was losing: the captain called it, and he agreed. DIV-066, DIV-090
 - Hooch calls a special flying lesson for the first years, with a world-class player in the castle. An exhibition, not a contest; nobody duels. DIV-091, [the-flying-lesson](../../scenes/b4/the-flying-lesson.md)
 - The Third Task is a fight. Cedric beats Fleur, Harry beats Krum, and Harry beats Cedric in front of the Cup, wearing her ribbon, in front of the whole school. DIV-089, [the-third-task](../../scenes/b4/the-third-task.md)
@@ -65,6 +70,7 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - Moody throws Crouch out in Dumbledore's office when Crouch rides him too hot, and that is what saves Harry. Fudge takes Crouch into custody and has him Kissed days later, destroying the only witness who could corroborate Harry. DIV-086
 - The confession carries three lines that turn the year over: he put the name in the Goblet, he had to keep Moody's voice down all year, and the arithmetic — a fourth was needed because three would not fill the cup, and once was all the Goblet would wear. The arithmetic is for the reader; it changes nothing for Harry, whose guilt is about not having got out, and it is never offered to him as consolation. DIV-086, DIV-087, DIV-092
 - In the graveyard, unseen, Lucius takes his daughter's ribbon back off Harry's wrist and Stuns Avery to open him a way out. DIV-057
+- *(draft)* In Dumbledore's office, after the account, Harry is told he goes back to the Dursleys, and Sirius reluctantly agrees: he has to gather the old crowd. He consoles Harry with the jailbroken wand, in words Dumbledore won't recognise. After the Fudge row he changes back in front of the hospital wing, as in canon. DIV-177, Q-202
 - The hospital wing: Sirius shoves her to the bedside, Dumbledore shelters her, and she guards Harry all night. "Sleep well, my prince." DIV-058, [the-hospital-wing](../../scenes/b4/the-hospital-wing.md)
 - After the Third Task, in the hospital wing, Harry keeps Lucius's name from Fudge, with Dracaena there. She defends him to the Minister's face, and it reaches her father. DIV-047, DIV-058, [the-missing-name](../../scenes/b4/the-missing-name.md)
 - The last nights of term: Harry's night terrors, her failed potion, the Malfoy room and her lap. He finds her hoard. DIV-059, DIV-060, DIV-061, [the-malfoy-room](../../scenes/b4/the-malfoy-room.md)

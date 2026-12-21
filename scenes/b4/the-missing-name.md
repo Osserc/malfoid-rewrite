@@ -3,9 +3,9 @@ status: draft
 book: 4
 placement: The hospital wing, the night of the Third Task, after Harry wakes
 pov: harry-potter
-characters: [harry-potter, dracaena-malfoy, albus-dumbledore, cornelius-fudge, molly-weasley, bill-weasley, ron-weasley, hermione-granger]
+characters: [harry-potter, dracaena-malfoy, albus-dumbledore, cornelius-fudge, molly-weasley, bill-weasley, ron-weasley, hermione-granger, sirius-black, severus-snape]
 threads: [harry-dracaena]
-divergences: [DIV-047, DIV-058, DIV-008]
+divergences: [DIV-047, DIV-058, DIV-008, DIV-177]
 sketch: ../../sketches/b4/the-dragons-hoard.md
 ---
 
@@ -24,6 +24,7 @@ sketch: ../../sketches/b4/the-dragons-hoard.md
 5. *(settled)* **The names.** Harry's rage breaks through and he starts listing Death Eaters. Macnair — her head snaps round. Avery, Nott, and then he starts on "L—", catches her face, coughs, and finishes with Crabbe and Goyle. Those are her friends' fathers, and he names them anyway.
 6. *(settled)* Fudge dismisses every name as a cleared man. Harry's silence costs him nothing, which is the point.
 7. *(settled)* From there the scene runs as canon: Dumbledore sends out the Order. She gives Harry the last dose herself, and the whole room stays the night.
+   - *(draft)* **Sirius changes back in front of the room, as in canon.** Molly and Bill learn here that he is innocent; Dracaena already knows. He agreed in the office, hours earlier, that Harry goes back to Privet Drive, so this carries out in public what was settled in private (DIV-177).
 
 ## Must keep
 

@@ -70,6 +70,7 @@ _Open._ What the chapter gives: he teaches by question rather than statement —
 - [Horace Slughorn](horace-slughorn.md): wrong about the memory, right about the man.
 - [Severus Snape](severus-snape.md): the other instance of the forgiveness.
 - Hagrid: knows the umbrella holds a working, unlicensed wand, and lets him carry it. Has never asked where it came from (DIV-169).
+- [Sirius Black](sirius-black.md): *(draft)* finds him at Grimmauld with Harry in July 1994, hears *the quicker draw*, says nothing and lets it stand; tells the Weasleys not to ask. A year later Sirius agrees to give Harry back (DIV-172, DIV-177).
 - [Dracaena Malfoy](dracaena-malfoy.md): encourages the couple from B4 (DIV-046); knows about Sectumsempra through Snape (DIV-044); shelters her in the hospital wing (DIV-058).
 
 ## Arc by book
@@ -77,6 +78,7 @@ _Open._ What the chapter gives: he teaches by question rather than statement —
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B2 | Hires Lockhart. Snape reports him prying, so he suspects the books are not his, and is never sure. He keeps him: the lessons are good, being sure would mean forcing a colleague's mind, and the jinx will see him out by summer anyway (DIV-168) | | |
+| B4 | *(draft)* Works out from a toffee, a Squib and an elf that Harry is with Sirius, walks through the Black wards, and lets the summer stand (DIV-172) | | Sends Harry back to the Dursleys, and Sirius agrees (DIV-177) |
 | B6 | Brings Slughorn back to the castle; a hand already dead from the ring | The Horcruxes chapter: he hands Harry the war and primes him for the walk | The tower |
 
 ## Secrets

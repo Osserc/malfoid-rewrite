@@ -45,7 +45,7 @@ These have to fit alongside her fake lead, Buckbeak's freeing, Harry's Patronus,
 - **The quiet second line is available here and belongs only here:** ***“We were friends. Weren't we?”*** — at the volume drop, after the air goes out of him. **Weak as another shout, devastating as a man checking a fact against reality.** B6 quotes the first part only, because there it is Harry's recall and the exchange would dilute it.
 - **The Animagus years are the proof of what the Marauders saw in Pettigrew**, which canon never pays off: three teenagers spent three years on illegal human transfiguration for a friend's sake, **and Peter did it too.** He was capable and he did the work. **Sirius is not grieving an illusion.**
 - **And it is thematically adjacent to the night it shares.** B3 ends with Harry re-evaluating her at the lake (DIV-018): **loyalty he had misread, in his favour.** The Shack is the same night giving him the mirror — **loyalty misread in the other direction.** Two readings of the same quality, hours apart, in the book where he learns he is bad at this.
-- **`characters/sirius-black.md` does not exist.** Create it when B3 is taken up, not before.
+- **[characters/sirius-black.md](../characters/sirius-black.md) now exists** *(2026-12-21)*, from the Sirius research (DIV-170 to DIV-177). The Shack still waits on this question.
 
 *B6 quotes whatever this question lands on, and nothing is lost if B3 improves on it* ([horcruxes](../scenes/b6/horcruxes.md)).
 
@@ -53,6 +53,10 @@ These have to fit alongside her fake lead, Buckbeak's freeing, Harry's Patronus,
 - Recommendation on the table (Claude): they hear the siege perfectly well and do not come. Fudge will not recall the garrison he authorised and will not let Dumbledore leave while Black is unaccounted for, so Dumbledore is detained in his own office rather than absent. That makes McGonagall's sortie insubordination, which is what the hearing is actually about, and it means she takes Fudge by the collar because he was *there*.
 - Rejected (Claude): an enchantment that keeps them from hearing it. It reads as furniture, and it hands Dumbledore an alibi that dissolves the whole charge of his acquiescence.
 - **Parked by the author** until the shape of Sirius's freeing is settled; the pieces above are the current state.
+
+*Now also (2026-12-21, draft):* **Sirius arrives armed.** He has a black-market wand from early in B3 and keeps an enchanted knife as a sidearm (DIV-170, DIV-171), so canon's standoff, where three thirteen-year-olds can disarm him, no longer holds as written. **Re-parked by the author the same day:** the research behind [his file](../characters/sirius-black.md) covered only Sirius once he is Harry's godfather again, and this night is too important to settle in passing. Peter's craft is the other new material for the Shack (Q-202).
+
+*Now also (2026-12-21, draft):* **where the revenge goes.** B3's Sirius is revenge and nothing else; by summer 1994 he is having a happy summer with Peter loose, and using Peter's craft (Q-202). **The author: not a big deal**, since canon's Sirius forgets Peter fairly quickly, **but worth using in the staging here if it can be worked in.** *(Claude's candidate, not adopted:)* the scar night in August, when Harry's dream puts Peter in a house with Voldemort and Sirius writes to Dumbledore instead of going, as the moment he chooses Harry over the hunt, never said aloud.
 
 *Partly answered:* the memory behind Harry's Patronus is the lap-pillow scene, and at the lake it all adds up and he re-evaluates her (DIV-018). Canon's Harry drives off the swarm sure he can, having seen himself do it. Ours has the first flicker of resonance instead (Q-028).
 
@@ -63,6 +67,8 @@ The Department of Mysteries stores Time-Turners in canon. Cut the room, repurpos
 ### Q-007 · Who knows she did it? (DIV-003)
 
 *Partly answered:* Harry and Hermione learn at the lake, and Sirius recognises her during the escape (DIV-018).
+
+*Also answered (2026-12-21):* **Hagrid** learns in B4, on one of the trio's visits to the hut, once Buckbeak is home (DIV-176).
 
 Still open: Ron, Dumbledore, anyone else. Track in [reveals.md](reveals.md).
 
@@ -534,6 +540,7 @@ In her room Harry sleeps. At Privet Drive he's alone, cut off, and the one thing
 
 - **What happens over the summer,** and what she does about it. The author has this worked out and is holding it for its own session; nothing is written down yet.
 - **The Order.** When they discover the correspondence (DIV-065), and how badly they take it. Sirius takes her side.
+- **The mirror** *(2026-12-21)*: Harry has had the two-way mirror since summer 1994, so it is in his trunk at Privet Drive (DIV-174). What it changes about that summer is Q-203's; the summer itself stays the author's.
 - **Into B5.** Canon's opening rage keeps its cause and gains a target: the people protecting him tell him nothing, and the Death Eater's daughter writes every week.
 
 ### Q-077 · The First Task's dragons, and hers (DIV-027, DIV-001)
@@ -1351,6 +1358,8 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **Whether Harry or Dracaena ever learns.** *(Claude's candidate, not adopted:)* she is in and out of the hut for Norbert's fortnight at most, would know what a working umbrella means if she saw it, and would keep it, one more secret of the hut she cannot spend (DIV-165).
 - **Ollivander.** *(Claude's candidate, not adopted:)* he is the licensed man, notices the grip on the umbrella, and lets it go.
 - **When and where Hagrid got it.** Unimportant until a page needs it; Knockturn Alley fits.
+  - **A page may need it in B3** *(author's candidate, not committed, 2026-12-21)*. Sirius buys his combat wand in Knockturn Alley (DIV-170, draft), and if the seller is an old hand he says something like *you've come to the right place, I even served half-giants, a long time ago.*
+  - *(Claude's note:)* **it isn't heavy-handed in B3**, because the reader doesn't know Hagrid is half-giant until Rita prints it in B4 (B4 delta 27). **It is a timed seed instead:** a careful reader can put the umbrella together in B4. Whether that is the moment is this question's call, and it waits on the Trace work like the rest of it.
 
 ### Q-201 · The licence and the trade under it, in B6–B7 (DIV-169, DIV-126)
 
@@ -1359,6 +1368,70 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **B6.** Ollivander vanishes, and people who relied on the licensed maker have to go to the others. Canon's line about making do with other makers becomes the standard cracking.
 - **B7.** Canon's Muggle-born Registration Commission takes Muggle-borns' wands as stolen. In ours that is the registry turned into a weapon, and the unlicensed trade is where a disarmed witch goes.
 - **The Trace.** How it works, and whether it touches wands at all; canon puts it on the child.
+
+### Q-202 · Peter's craft: the jailbreak and the stealth (Q-201, Q-003)
+
+**Opened 2026-12-21**, from the Sirius research, now [characters/sirius-black.md](../characters/sirius-black.md) (draft). **The details are the author's, not yet pinned down, and not to be pressed.**
+
+- **The author's direction.** **Peter Pettigrew worked out how to trick the Trace**, and gave his friends free, undetected underage magic. **It is what the other Marauders saw in him:** the stealthy one did more than hide behind his famous friends.
+- **Sirius uses the craft as a grown man.** In B3 he wards his cave above Hogsmeade against inspection and detection with it. In summer 1994 he covers his tracks with it when he takes Harry out of Privet Drive, and it bolsters the Black family's own wards on Grimmauld *(author, 2026-12-21)*. **And he "jailbreaks" Harry's wand with it, as a gift, in their first days together at Grimmauld, with the two-way mirror** *(author, 2026-12-21)*. DIV-170, DIV-172, DIV-174.
+- **What it touches, listed only:**
+  - **Q-201: whether the Trace touches wands at all.** Jailbreaking the wand suggests it does, or that it can be fooled through the wand.
+  - **Where the reader learns it was Peter's:** in the Shack (Q-003, parked) or from the gift itself. *(Claude's lean, not adopted:)* the gift. Then Sirius's present is the work of the man who sold Harry's parents, and Sirius says so or doesn't. **If he says it, he says it once, and the narration never explains it.**
+  - **Under canon's rule the gift does nothing where other wizards are about.** The Trace detects magic near a minor, not who cast it, and the Ministry leaves wizarding homes to the parents (canon B6). It matters where Harry is the only wizard, which is Privet Drive. **It is a gift for the summers Sirius can't rescue him from**, and Sirius says as much at the end of B4 (below).
+- **A name** *(author, 2026-12-21)*. **The craft may get a "real" name, the one the Marauders gave it**, seeded in the scene where Sirius does the jailbreak. **It pays at the end of B4:** when Harry is told he goes back to the Dursleys, Sirius consoles him with the jailbroken wand in words Dumbledore won't recognise. The name itself is the author's.
+  - **The B5 hearing** exists because the Trace catches the Patronus at Little Whinging (canon). Ours keeps the Dementors there (DIV-084, DIV-085). A jailbroken wand in Harry's hand that night changes what the Ministry sees.
+  - **B7.** Canon shapes the escape from Privet Drive around the Trace. The Seven Potters' fight is settled (DIV-103); its choreography is open.
+  - **The wild.** Under canon's rule, any magic near a minor away from a wizarding home registers. The summer's trip to take Buckbeak home (DIV-176) is where the jailbreak is shown working, so it's where what it covers is tested.
+  - **A constraint from summer 1994:** the craft does not stop Dumbledore finding Grimmauld that July. He works out where Harry must be and goes there. *(Claude's reading:)* what the craft beats is detection, not deduction.
+  - **The Dark Mark.** Weeks after the jailbreak, somebody else casts with Harry's wand and Ministry wizards examine it with Prior Incantato (B4 delta 8). *(Author, 2026-12-21:)* dealt with in the mirror conversation the day after the Cup.
+  - **The weighing of the wands.** Ollivander, the licensed maker (DIV-169), handles the wand in November (B4 delta 19). *(Author's lean, 2026-12-21:)* he detects nothing, because the trick is that good. It pairs with the Map: the Marauders were superbly skilled.
+  - **The craft is Peter's, and Peter is with Voldemort from summer 1994.** *(Author, 2026-12-21:)* no real issue. Both are far away, and by the time Voldemort is back, Grimmauld is under the Fidelius.
+
+### Q-203 · What B5 is about: the lure, the visions, the ending (DIV-099, DIV-147, DIV-161)
+
+**Opened 2026-12-21**, from the Sirius research, now [characters/sirius-black.md](../characters/sirius-black.md). **The author has a replacement in mind, with no details yet, and it is not to be pressed.**
+
+- **Why canon's goes** *(author)*: it was always silly, and in ours it would be worse. **The Kreacher angle can't save it.** Canon's Kreacher runs to Narcissa, and ours wants Harry and Dracaena together (DIV-116), so the channel is dead.
+- **What it touches, listed only:**
+  - **The B5 outline keeps canon's year of the connection "entire"** (DIV-147, DIV-161). The corridor dreams build towards the vision, so they need a new payoff.
+  - **The Department of Mysteries** is where DIV-099 *(settled)*, DIV-157 and DIV-159 put the climax. If the new lure keeps the place, only the lure changes.
+  - **The two-way mirror.** Sirius gives it to Harry in summer 1994 (DIV-174), so a lure that depends on Sirius being out of reach needs a reason he is.
+- **Fixed whatever B5 becomes** *(author)*: **Harry spends summer 1995 at Privet Drive.** Sirius agrees to it at the end of B4, because he has to gather the old crowd and can't leave Harry unattended (DIV-177). DIV-065, Q-075, DIV-084 *(settled)*, DIV-085 and DIV-100 *(settled: "the night they bring him out of Privet Drive")* rest on it.
+  - **What it weighs now.** Harry had a home for one summer and lost it, so B5's isolation "stands and gets worse", as DIV-065 asks. Sirius's confinement at Grimmauld has a new edge: he had the boy, and gave him back.
+  - *(Claude's candidate, not adopted:)* **the house he lived in is gone.** Under the Fidelius it can't be found by anyone the secret hasn't been given to, which is why canon's Harry has to read Dumbledore's note before number twelve appears. Ours stands in a square he knows, in front of a door he has used, and it isn't there until he reads it.
+- **Widened by the author the same day: B5's topic and ending may change a lot.**
+  - **The summer of 1995.** In canon Harry is kept in the dark, and Sirius, who is for telling him everything (DIV-099), now holds a mirror. **Maybe Sirius does tell him; maybe there's no need.** DIV-065 *(draft)* rests on that summer's isolation, which "stands and gets worse".
+  - **The corridor visions are in question too**, with the B5 outline's "canon's year kept entire" (DIV-147, DIV-161).
+  - **The one constant is a big fight**, because resonance needs fights (DIV-021), and they're cool.
+  - **Occlumency.** Sirius writes to Dumbledore about the scar in summer 1994 (DIV-172), which strengthens the case for the lessons in B5, whatever B5 becomes.
+
+### Q-204 · Does Sirius die? (DIV-014, DIV-046, DIV-099)
+
+**Opened 2026-12-21**, from the Sirius research, now [characters/sirius-black.md](../characters/sirius-black.md). The point of Sirius's larger role from B3 on is that his death weighs more. **The author: most likely kept, but open to overturning it on merit.** Decided last, once the larger role exists.
+
+- **Load-bearing in:** DIV-014, DIV-046 and DIV-099 *(settled)*; DIV-078 *(draft)*, which passes Kreacher to Harry through the will; the tally in [horcruxes](../scenes/b6/horcruxes.md); Q-089, the plant that pays at the veil.
+- **The inbox** has Dracaena fighting at the Department of Mysteries, which would put her there when her aunt kills him.
+- **And now his motorbike** (DIV-170, draft), which reaches Harry for B7 through the will.
+
+### Q-205 · Summer 1994 at Grimmauld: what fills it (DIV-101, DIV-102)
+
+**Opened 2026-12-21**, from the Sirius research. In DIV-172 (draft), Sirius takes Harry out of Privet Drive a week or two after term ends, and Harry stays at Grimmauld until the World Cup. The rescue, Dumbledore's visit, Dobby's, Lupin's arrival and the scar are drafted in [characters/sirius-black.md](../characters/sirius-black.md). **What fills the rest of the summer is open**, and belongs to B4 planning.
+
+- **The rule** *(author)*: **a happy summer.** Sirius is no combat instructor and sets no homework; that is for school, and friends.
+- **The page budget** *(author)*: **a couple of full scenes; the rest is mentioned**, told in summary or recounted to Ron and Hermione.
+- **The guard:** B4 is the year Moody builds Harry (DIV-102). Sirius blesses rather than teaches, which is how the Conjunctivitis Curse already reaches Harry (B4 delta 21a). A summer of lessons would crowd Moody's year and blur DIV-101's contrast between the two men.
+- **What's to hand:** the house; Mrs Black's portrait, which Sirius can't get off the wall; Kreacher; Buckbeak, until he's taken home to the Forest (DIV-176: a camping trip, told in summary); the mirror; the tapestry, names only, where Harry learns Dracaena is Sirius's family (DIV-172); Harry's fourteenth birthday, which falls there; a full moon, once Lupin has arrived. *(Claude's candidate, not adopted:)* no Wolfsbane without Snape, so Padfoot keeps the wolf company as at school, with Harry on the other side of the door.
+- *(Claude's framing, not adopted:)* **the summer is the best of him and the seed of his death.** He defies Dumbledore out of love, and the same trait kills him at the Ministry. He is the godfather who sees James (DIV-099), and the reader can just see that he isn't quite looking at the boy in front of him. **Once Lupin arrives, he is the one who notices.**
+  - *(Author, 2026-12-21:)* the bigger role feeds *sees James* rather than curing it. The camping trip makes Harry a mini-James to him, and the mirror talks run James and Lily again; both stand alongside DIV-099.
+
+### Q-206 · Who goes to the cave above Hogsmeade (DIV-019, DIV-165)
+
+**Opened 2026-12-21**, from the Sirius research, now [characters/sirius-black.md](../characters/sirius-black.md). Canon's visit to the cave, after the Second Task, is the trio's (B4 delta 32). In DIV-175 (draft) Dracaena comes too, and nothing says whether Ron and Hermione still do. **It doesn't need deciding yet** *(author)*.
+
+- **The author's lean:** Harry and Dracaena alone.
+- **For the lean:** Sirius becomes mostly Harry and Dracaena's (DIV-175), and [the-kitchens](../scenes/b4/the-kitchens.md) stays *very likely* the first time Ron and Hermione are in a room with her without fighting (DIV-165). Both fall after the Second Task.
+- **If it's the two of them,** canon's exposition (Crouch, Bertha Jorkins) reaches Ron and Hermione another way, over the mirror, which the draft already allows.
 
 ## Answered
 
