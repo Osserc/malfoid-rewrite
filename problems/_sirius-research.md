@@ -10,7 +10,7 @@ status: open
 - **The end state:** every item closed or struck, the content folded into its correct home through *Recording a decision* (the first new home being `characters/sirius-black.md`), and **this file deleted.**
 - Started 2026-12-21, from a read of the ledger, the open questions, the timeline, reveals, the B3–B5 outlines, the B4 delta, [buckbeak-rescue](../scenes/b3/buckbeak-rescue.md), the roster, the Harry, Dracaena and Narcissa files, `setting/magic.md` and `inbox.md`.
 - **Deferred items become `Q-###` entries at once** *(author, 2026-12-21)* and are struck here with a pointer, so the file shrinks as we go.
-- **State, 2026-12-21: every design item is closed or struck.** Only the chores (P-19, P-20) remain, and **nothing has been folded into the bible yet**: the author wants a fresh review of the whole file first, for anything overlooked. Deferred items already live in Q-003, Q-200 and Q-202 to Q-205.
+- **State, 2026-12-21: the final pass (section E) opened P-21 to P-33.** Every earlier design item is closed or struck, and **nothing has been folded into the bible yet**. The fold waits on E; P-25 is its plan. Deferred items already live in Q-003, Q-200 and Q-202 to Q-205.
 - **Items that touch a 🔒 or *(settled)* entry are marked**, so nothing gets changed by momentum. The author has said that settled material is not sacred (framing 17); the marks are there so that changing it is a choice.
 
 ---
@@ -95,6 +95,20 @@ Every item, so nothing is left behind. Kinds: 🔴 hole/error · 🟠 contradict
 | **D** | **Chores** | | |
 | P-19 | Create `characters/sirius-black.md` | chore | open |
 | P-20 | Summaries to fix once the homes change | chore | open |
+| **E** | **Final pass** | | |
+| P-21 | Molly and Bill learn in B4, not B5 | 🔴 error | open |
+| P-22 | DIV-099: does "sees James" survive? | 🔒 design | open |
+| P-23 | DIV-096: what Harry takes from the summer | 🔒 design | open |
+| P-24 | Arthur's report, and how he knows | 🟠 mechanism | open |
+| P-25 | The ledger plan, and DIV-019 | 🔒 chore | open |
+| P-26 | Mrs Figg | 🟡 loose end | open |
+| P-27 | Why nobody else finds Grimmauld | 🟡 loose end | open |
+| P-28 | When Harry learns she's Sirius's family | 🟡 🔒 gap | open |
+| P-29 | Where the revenge goes | 🟡 gap | open |
+| P-30 | Who goes to the cave | 🟡 gap | open |
+| P-31 | Dobby's visits to Grimmauld | 🟡 loose end | open |
+| P-32 | Three touchpoints missing from Q-202 | 🟡 (author-held) | open |
+| P-33 | More summaries for P-20 | chore | open |
 
 ---
 
@@ -352,6 +366,8 @@ Notes:
 
 Create it from the template. It becomes the home for most of A and B. Q-003 already says to create it when B3 is taken up.
 
+- **A label to avoid:** P-06 calls him a special-operations wizard, which is McGonagall's label in the bible (DIV-079). Find another word for him, unless the echo is wanted.
+
 ### P-20 · Summaries to fix once the homes change — open
 
 - B3, B4 and B5 outlines.
@@ -372,12 +388,130 @@ Create it from the template. It becomes the home for most of A and B. Q-003 alre
 
 ---
 
+## E · Final pass, 2026-12-21
+
+A fresh read of the whole file against the ledger, the open questions, the B3–B5 outlines, the B4 delta, reveals, the timeline and the B4 scenes it touches. Each item is a finding with a recommendation; **nothing is decided until the author closes it.**
+
+### P-21 · Molly and Bill learn Sirius is innocent in B4, not B5 — open
+
+**🔴 error.** P-12's row for reveals says *the Weasley parents in B5*. But [the-missing-name](../scenes/b4/the-missing-name.md) runs canon's ending after the Fudge row (*Dumbledore sends out the Order*), and in canon's version Sirius changes back in front of Molly and Bill. In ours Dracaena is in that room too.
+
+- **The fix:** Molly and Bill learn it at the end of B4, in the hospital wing; Arthur that night or soon after, through Bill (canon). Dracaena already knows, so for her it's something she sees, not something she learns.
+- **What survives:** *Molly knows nothing about the summer until B5* (P-06, P-13). In June she learns who Sirius is; in B5 she learns what he did with the summer, and that is what enrages her.
+- **For P-20:** the-missing-name doesn't list Sirius among its characters, although it runs his dispatch.
+
+### P-22 · Does "Sirius sees James" survive the bigger role? — open
+
+**🔒 touches DIV-099 *(settled)*.** DIV-099 and [harry-potter](../characters/harry-potter.md) say that in B5 neither man is actually looking at Harry. A whole summer together and a year of private talks on the mirror make Sirius the adult who knows Harry best, which pulls the other way. Nothing in this file marks the conflict; Q-205 holds Claude's Lupin framing, not adopted.
+
+- *(Claude's recommendation:)* **reconcile, don't amend.** What Sirius coaches over the mirror is James's romance: a boy chasing a girl who can't stand him, the jackpot or an early grave (DIV-101). James and Lily, run again. Being the confidant is itself the failure of sight, and it costs nothing new. Lupin, who knew them both, is the one who notices (Q-205).
+- If adopted, it goes into *Assets*: never pointed at.
+
+### P-23 · What Harry takes from the summer — open
+
+**🔒 touches DIV-096 and DIV-102 *(settled)*.** DIV-096 makes Moody the first adult to tell Harry that going first is correct: *what he has never had*. P-06 has Sirius show him *how a wizard gets what he wants*, and Harry loves it; P-07 has *the quicker draw*, without saying whether Harry hears it. A summer of that, before Moody arrives, gets there first.
+
+- *(Claude's recommendation:)* **split the registers.** Sirius's summer is about rules: what a wizard may do to Muggles, to the Ministry, to Dumbledore. Moody's year is about fights. And what Harry takes from Grimmauld is not a method but **being wanted**: the birthday, a room of his own, somebody who won't send him back.
+- **The quicker draw stays between the two men.** Harry isn't in the room. That also keeps Claude's P-07 candidate open (Sirius thinks the threat won it), which only works if it's private. *(The alternative: he overhears from the stairs, and it lands as somebody who would fight to keep him. That's riskier against DIV-096.)*
+
+### P-24 · Arthur is at Privet Drive for the Ministry — open
+
+**🟠 mechanism.** Arthur goes to Privet Drive as an official, to deal with a magical incident at Harry Potter's house, and finds the boy gone and his family tampered with, in the year Black is believed to be after Harry. Nothing says what goes in his report, or why the Weasleys turn to Dobby and not the Aurors.
+
+- **And a small contradiction:** P-10 has Arthur *find the Dursleys Obliviated*; P-06 has every trace erased. The asset (*a perfect job undone by a toffee*) needs the second.
+- *(Claude's recommendation:)* **he works it out; he doesn't detect it.** The Dursleys say *still at that blasted school*, and any wizard knows Hogwarts is shut in July. **And he keeps it out of his report:** what went off in Dudley's mouth is his sons' unlicensed product, so he has his own reasons to file the whole thing small. Dobby's *safe!* then sends him to Dumbledore, not the Aurors. Ron's letter carries it as Arthur's inference.
+
+### P-25 · The ledger plan, and DIV-019 — open
+
+**🔒 chore.** *Recording a decision* starts with a `DIV` for anything that changes canon, and nearly everything closed here does. P-19 and P-20 list homes and summaries but no ledger entries. The next free number is DIV-170. *(Claude's proposed grouping; the granularity is the author's call:)*
+
+| | Entry | Items | Home |
+|---|---|---|---|
+| DIV-170 | B3: Sirius at large. Grimmauld once, the combat wand, the cave, the knife, the bike | P-01, P-02, P-04 | sirius-black |
+| DIV-171 | Enchanted blades outside the Ministry's fold | P-01 | magic |
+| DIV-172 | Summer 1994: Sirius takes Harry to Grimmauld. The rescue, the clean job and the chain, Dumbledore's visit, Lupin, the scar letter, Kreacher | P-05–P-07, P-09, P-16 | sirius-black |
+| DIV-173 | Dobby takes Harry to the Burrow, and the toffee | P-10 | sirius-black |
+| DIV-174 | The two-way mirror from summer 1994 | P-11 | sirius-black |
+| DIV-175 | Dracaena and Sirius: the World Cup afternoon, the cave | P-12 | harry-dracaena |
+| DIV-176 | Buckbeak goes home, and Hagrid learns | P-17 | sirius-black |
+| DIV-177 | End of B4: Sirius gives Harry back, in the office | P-13 | sirius-black |
+
+Amendments: DIV-103 (the bike comes from Grimmauld), DIV-065 optionally (the courier has a precedent), and **DIV-019**.
+
+- **DIV-019 is settled, and framing 18 sends everything else in as draft.** Under rule 7 a draft entry that contradicts a settled one loses, so P-11's change has to be made to DIV-019 on purpose: it stays settled, *amended 2026-12-21*. *(Claude's proposed wording:)* he hasn't seen her since B3 and knows her only through Harry, on the mirror, all autumn.
+
+### P-26 · Mrs Figg — open
+
+**🟡 loose end.** Dumbledore's watcher lives round the corner, and the bible never mentions her. Sirius's spells stop her seeing the job itself (P-06); nothing stops her noticing weeks without a sight of the boy.
+
+- *(Claude's recommendation:)* **make her a link, not a hole.** She reports *the boy isn't there*; only a wizard inside the house can tell the family was tampered with (Arthur, P-24); only Dobby can say he's safe. Dumbledore puts three pieces together, and the toffee is still the one that proves the job.
+
+### P-27 · Why nobody else finds Grimmauld in 1994 — open
+
+**🟡 loose end.** There's no Fidelius until B5. Dumbledore finds the house by deduction (P-07), and the same deduction is open to the Ministry (a Black on the run, the Black family house), to Narcissa (a Black, who knows the house, and whom Kreacher reveres) and to Peter, who is with Voldemort that summer. Harry spends six weeks there outside the blood protection.
+
+- *(Claude's recommendation:)* one line in the home. **The Ministry tried in 1993 and Orion's work turned it away;** only Dumbledore could crack it (P-07). **Kreacher's silence** (P-01) is an order, and it has to cover Harry's stay with no loophole: canon's leak to Narcissa came through a badly worded order. **Peter** is no threat in August, because Voldemort's plan needs Harry at the Cup. All of it belongs among Dumbledore's misgivings.
+
+### P-28 · When Harry learns Dracaena is Sirius's family — open
+
+**🟡 gap, touching DIV-116 *(settled)*.** P-20 lists *Dracaena on the tapestry* for reveals, but no item decides it. Canon's tapestry is a B5 beat; ours hangs in the house Harry lives in during summer 1994.
+
+- *(Claude's recommendation:)* **summer 1994, at the tapestry, from Sirius:** Narcissa, Bellatrix, Andromeda's burn. Names only (P-07).
+- **DIV-116 needs no change.** Ron names Narcissa anyway; what knowing adds is that Harry must give nothing away in front of Fudge. [the-top-box](../scenes/b4/the-top-box.md) should know it.
+- **Bellatrix:** Sirius says she's in Azkaban and nothing about the Longbottoms, so the Pensieve keeps them (B4 delta 35).
+- **And the Ball plant gets its referent:** Harry knows Narcissa is one of the cousins Sirius means (DIV-101).
+
+### P-29 · Where the revenge goes — open
+
+**🟡 gap.** Framing 4's Sirius is revenge and nothing else. By July he's having a happy summer with Peter loose, and on the scar night Harry's dream puts Peter in a house with Voldemort, and Sirius writes a letter (P-09). The turn from hunter to godfather is the spine of this whole file, and it isn't written down anywhere. He also uses Peter's work every day (Q-202).
+
+- *(Claude's recommendation:)* write it into sirius-black.md as his arc across B3–B4, with **the scar night as the moment he chooses Harry over Peter**, never said aloud. Q-003 gets a constraint: the Shack has to leave him able to put the hunt down by July.
+
+### P-30 · Who goes to the cave — open
+
+**🟡 gap.** Canon's visit above Hogsmeade is the trio's. P-12 brings Dracaena and doesn't say whether Ron and Hermione still come. Framing 12 says Sirius becomes mostly Harry and Dracaena's, and DIV-165 has [the-kitchens](../scenes/b4/the-kitchens.md) as *very likely* the first time Ron and Hermione are in a room with her without fighting. The cave and the kitchens both come after the Second Task.
+
+- *(Claude's recommendation:)* **just the two of them.** Framing 12 asks for it, and it leaves the kitchens as the first. Canon's exposition (Crouch, Bertha Jorkins) reaches all three over the mirror, which P-12 already allows.
+
+### P-31 · Dobby's visits to Grimmauld — open
+
+**🟡 loose end.** P-16 rests on one brief visit, but P-10 also has Dobby collect Harry from Grimmauld, and P-06 calls him Harry's courier that summer. Each visit is a chance for Kreacher to catch him.
+
+- *(Claude's recommendation:)* **two visits, both short:** the check-in, and the pickup, with Harry packed and waiting at the door. Ron's letter comes by owl. Two near-misses improve P-16's asset: something got into his house twice and was gone both times.
+
+### P-32 · Three touchpoints missing from Q-202 — open
+
+**🟡, listed only** (author-held, not to be pressed). All three fall in B4, weeks after the jailbreak:
+
+1. **The Dark Mark.** Somebody else casts with Harry's wand, and Ministry wizards examine it with Prior Incantato (B4 delta 8).
+2. **The weighing of the wands.** Ollivander, the licensed maker (DIV-169), handles it closely in November (B4 delta 19).
+3. **The craft is Peter's, and Peter is with Voldemort from that summer.** The other side has it, and the man who invented it may be able to read Sirius's wards.
+
+- *(Claude's recommendation:)* add them to Q-202's list as they stand. No design.
+
+### P-33 · More summaries for P-20 — open
+
+**Chore.** P-20 misses:
+
+- [yule-ball](../scenes/b4/yule-ball.md): **DIV-019's home**, which changes before the ledger line does (rule 3).
+- [buckbeak-rescue](../scenes/b3/buckbeak-rescue.md) beat 9, *he doesn't see her again before the Yule Ball*: still true, but it goes with DIV-019.
+- The setups table in [harry-dracaena](../threads/harry-dracaena.md): *Sirius's nudge, resting on their one encounter*.
+- [albus-dumbledore](../characters/albus-dumbledore.md): the July visit, the Weasleys told not to ask, the scar letter.
+- [problems/_index](_index.md): *Dumbledore leaves a child with abusers* is answered in part, for one summer (P-05). A note on that line, not a problem file.
+- [the-missing-name](../scenes/b4/the-missing-name.md): Sirius among the characters (P-21).
+- [the-top-box](../scenes/b4/the-top-box.md): Harry knows who Narcissa is (P-28, if adopted).
+- **Q-075:** the mirror is in Harry's trunk in summer 1995 (P-11). That summer is the author's, held for its own session; the question only needs to know the mirror is there.
+
+---
+
 ## Assets to protect
 
 - **The bike.** The bike that brought Harry to Privet Drive takes him away from it (B1 delta 1, canon). **Never point at it.**
 - **The summer is happy** (framing 7). Nothing in it is a lesson.
 - **Sirius blesses, Moody builds** (DIV-101, DIV-102). The bigger role must not turn Sirius's blessing into advice.
 - **The heartbreak in the office** is Sirius agreeing.
+- **The hospital wing is in Sirius's POV** ([the-hospital-wing](../scenes/b4/the-hospital-wing.md)), and with P-13 it comes an hour after he has agreed to give Harry back. The first thing he does in it is shove her to the bedside: a man who has just given the boy up, handing him to somebody else. Never point at it.
+- *(Claude's candidate, available, not adopted:)* **the plant comes due a year later.** The Dursleys think Harry spent last summer at school (P-06), so in June 1995 Vernon wants to know why the school won't keep him this time. Nobody ever explains it to them.
 
 ---
 
@@ -397,3 +531,7 @@ Create it from the template. It becomes the home for most of A and B. Q-003 alre
 - **Multiple POVs are settled** ([style](../core/style.md), Q-017).
 - **Canon's family tree** puts Sirius's birth in 1959 and Walburga's death in 1985.
 - **Summer 1995 at Privet Drive is kept** (framing 16), so DIV-065, Q-075, DIV-084, DIV-085 and DIV-100 are untouched.
+- *(Final pass:)* **The B5 outline already pays off the summer under the portrait:** Dobby gets Mrs Black off the wall (DIV-078), which is what P-16's asset leans on.
+- *(Final pass:)* **DIV-103's settled part is the fight, the promise and the eye.** The choreography is open, so P-04's B7 ripple lands in the open part.
+- *(Final pass:)* **Canon's Buckbeak shares the cave with Sirius in B4.** Ours is in the herd by then (P-17), and nothing in the bible uses him in the cave.
+- *(Final pass:)* **DIV-169 is the last ledger entry**, so new entries start at DIV-170 (P-25).
