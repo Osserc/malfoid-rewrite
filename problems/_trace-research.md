@@ -11,12 +11,13 @@ status: open
 - Started 2026-12-22, from a read of DIV-035, DIV-065, DIV-085, DIV-126, DIV-140, DIV-156, DIV-157, DIV-169, DIV-170 to DIV-177, Q-184, Q-200 to Q-206, [sirius-black](../characters/sirius-black.md) and `setting/magic.md`.
 - **Items that touch a 🔒 or *(settled)* entry are marked.**
 - **State, second round, 2026-12-22:** the Ministry artifact is scrapped for Rowling's Book and Quill, and the Trace hears only the wand's own casts. Struck items keep a line saying why.
+- **State, third round, same day:** **the Trace's groundwork (section B) is closed**, and so is T-17. T-05 can wait for B7. **The scenes (section C) are next**, starting with T-18.
 
 ---
 
 ## The author's framing, recorded before it is lost
 
-In the author's terms, numbered so items can cite them. These are the premises the work runs against, not findings. **16 to 18 are the second round, and overrule what came before.**
+In the author's terms, numbered so items can cite them. These are the premises the work runs against, not findings. **From 16 on, later rounds overrule earlier ones.**
 
 1. **The work starts from scenes.** What this is for right now: the camping trip (DIV-176), and Harry gloating at the Burrow and the World Cup that he can just cast magic.
 2. **Hagrid's line in B1**, that Harry's name has been down for Hogwarts since he was born, is either a euphemism for his parents enrolling him, or it means something registers every magical child automatically.
@@ -36,6 +37,15 @@ In the author's terms, numbered so items can cite them. These are the premises t
 16. **The rules have to be clear.** A Trace that hears magic *around* the wand re-invents an excuse to keep what the author already dislikes about canon, and it turns wands into some sort of antenna, which is doubly weird. **The Trace reports what the wand casts** (framing 9 stands).
 17. **The artifact at the Ministry is scrapped. The Book of Admittance and the Quill of Acceptance replace it**, from Rowling's later writing: they do what the author wanted better than the author's own version.
 18. **They are shown on the page.** Where is open; maybe they're in *Hogwarts: A History* and Hermione brings them up.
+19. **Hermione's line belongs in B1**, after the Dessendre corridor, when Ron or whoever explains to Harry what Mudblood means. With tears in her eyes she says she has every right to be there: the Book said so. **She is so upset because in our version she is indeed a weaker witch than a pureblood, and yet the Book said she may come.** To keep it in B2, the slur would need a reason to sting harder than in B1: perhaps the crowd, and a year of being shown she's smart but not powerful.
+20. **The Trace latches on to the owner so that it knows when to break.** That is all the latching was for. The author never said the owner gets the blame.
+21. **No wards.** Purebloods are incensed that their children can't enjoy their ancestral gift until an arbitrary age set by a bureaucrat, possibly even a Mudblood.
+22. **Hermione got away with it because she couldn't know. Hogwarts taking precedence is a concession by the Ministry to the magical citizenry**, who weren't happy with it deciding unilaterally about their children's magical education. **That is why in B5 the Ministry has to make a whole bunch of laws.**
+23. **Tracking after seventeen is retired or weakened.** The community would riot if it found out, and any wizard worth their salt could detect a persistent charm on themselves. The alternative is an open secret: adults who bother to look can dispel it, and the rest are watched for life. **The author leans towards removing it.** *(Overrules 11.)*
+24. **It's gone, and half kept as a joke: Luna brings it up**, and it sounds like a conspiracy theory right up her alley. There's another version that doesn't break and follows you for life, which is why you need to coat your wand with some random stuff. It's a tinfoil hat reference. **It doesn't exist.**
+25. **Peter tricks the charm; he doesn't remove it.** Otherwise a Ministry inspector who got hold of the wand would know something illegal was going on. Ollivander at the weighing of the wands comes to mind. **That is also why parents don't strip the Trace, or get somebody to do it: it's illegal.**
+26. **Harry brings the word up, and Hermione can't contain herself.**
+27. **Wands and their owners must be registered**, and **the official excuse for the Trace is safety.**
 
 ---
 
@@ -84,13 +94,14 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | T-03 | Where it was before the Ministry | 🟡 | **struck**: it was always at Hogwarts |
 | T-04 | Neville, and Squibs | 🟡 | answered by Rowling's text |
 | T-05 | Muggle-borns, Salazar, and B7 | 🔒 opportunity | open |
-| T-17 | Where they reach the page | design | open |
+| T-17 | Where they reach the page | 🔒 design | **closed**: B1, and Harry brings it up |
 | **B** | **The Trace** | | |
-| T-06 | What it hears: the wand's own casts | design | direction set (framing 16) |
-| T-07 | Wizarding homes, and the wards | design | open; the wards have little left to do |
-| T-08 | Which wands carry it: registration and heirlooms | 🔒 design | open |
-| T-09 | The castle, the train, and when the Trace wakes | design | open; the Book may help |
-| T-10 | Seventeen, and whether it truly ends | 🔒 design | open |
+| T-06 | What it hears: the wand's own casts | design | **closed**; one question passes to the scenes |
+| T-07 | Wizarding homes: no wards | design | **closed** |
+| T-08 | Which wands carry it: registration and heirlooms | 🔒 design | **closed** |
+| T-09 | The castle and the train: a concession | design | **closed** |
+| T-10 | Seventeen: it truly ends, and Luna's theory | 🔒 design | **closed** |
+| T-21 | The spaying tricks the charm, it doesn't remove it | design | **closed** |
 | **C** | **The scenes** | | |
 | T-18 | **Dobby's pudding, B2** | 🔴 **the main hole left** | open |
 | T-19 | Aunt Marge, B3 | 🟡 | open; probably nothing to fix |
@@ -131,15 +142,17 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 - **B7's Commission is refuted by it.** It says Muggle-borns stole their magic, and there is a book at Hogwarts with their names in it from childhood (Q-201). Snape is headmaster that year, so he has the tower.
 - **It doesn't answer Q-184:** it shows that they have magic, not where it comes from.
 
-### T-17 · Where they reach the page — open
+### T-17 · Where they reach the page: B1 · 🔒 touches a *(settled)* line — closed
 
-| Where | For | Against |
-|---|---|---|
-| **B1**, Hermione from *Hogwarts: A History* | Closest to Hagrid's line. Light | It's one more fact from Hermione, with nothing riding on it |
-| **B2**, Hermione, around the Chamber legend | *(Claude's recommendation.)* The year is about who belongs at Hogwarts, and she has been called a Mudblood. **The Quill wrote her down like anyone else, and Slytherin helped put it there.** She has a reason to say it | In canon she has left her copy at home and the library's are all out. She'd be quoting from memory, which is like her |
-| **B7**, the Commission year | The Book's names against the Ministry's lie | A payoff, so it needs one of the others first |
+**B1, in the aftermath of the corridor** (framing 19). *(Claude agrees, and drops the recommendation for B2.)*
 
-- **Seeing it** is harder than hearing about it, since no student ever goes there. *(Claude's candidate:)* told in B2, seen once in B7, or not seen at all.
+- **It answers Q-092.** Ron explains the word; he wasn't in the corridor, so it's new to him. Hermione is in the room. Harry's anger at Dracaena follows, to her face, as Q-092 already requires.
+- **The Book is the strict one, and that is her whole defence.** It refuses people. It didn't refuse her.
+- **She never says the other half aloud**, that she suspects she is weaker. The reader gets the tears and learns why in B2, when Dracaena wipes the floor with her at the Duelling Club. In B1 it's a fear; the proof comes later.
+- **B2 has no need of it.** The slur already comes back there in front of a crowd, at Flourish & Blotts (DIV-120), **and she charges.** Tears in B1 and fists in B2 is a progression; tears twice isn't. Our B2 delta doesn't list canon's slur on the Quidditch pitch at all, and a third would only repeat it. *(Claude's recommendation:)* cut it there on purpose, and give it a row.
+- **What it changes.** DIV-074 *(draft)* says Hermione says nothing about the slur, and [hermione-granger](../characters/hermione-granger.md) *(settled)* says it is never mentioned again, because she doesn't hand Harry her own wounds.
+  - **Closed** *(author, framing 26)*: **she still doesn't bring it up. Harry does**, by asking what the word means in front of her, with no idea what he's saying, **and she can't contain herself.** At the fold, the settled line changes from "never mentioned again" to "she never brings it up".
+- **B7 can pay it**, with the Commission calling Muggle-borns thieves (T-05).
 
 ---
 
@@ -147,40 +160,58 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 
 ### T-06 · What it hears — direction set
 
-**The wand's own casts, and nothing else** (framing 9, 16). The rule in a sentence: **the Trace knows the wand, not the hand.**
+**The wand's own casts, and nothing else** (framing 9, 16).
 
-- **It is clear**, and it makes "hushing" exact: a spayed wand stops reporting itself.
-- **Its weakness is part of the rule.** Whoever is holding the wand, its registered owner gets the blame. T-14, T-18 and T-20 all turn on that.
+- **It latches on to the wand's owner for one reason: to know when to break** (framing 20).
 - **It has nothing to say about magic done without a wand**: small children, elves, accidents.
+- **Corrected:** an earlier version of this item said the owner gets the blame whoever is holding the wand. That was Claude's inference from Dobby's pudding and never the author's rule.
+- **Passed to the scenes:** when **somebody else** casts with a child's wand, does the Trace report it? "The wand's own casts" says yes. "Latched on to the owner" could be read as no. T-14 and T-18 depend on the answer.
 - **Rejected by the author, so not re-proposed:** a Trace that hears magic around the wand (framing 16), and an artifact that hears raw magic (framing 8).
 
-### T-07 · Wizarding homes, and the wards — open
+### T-07 · Wizarding homes: no wards — closed
 
-The Ministry now knows exactly which wand cast, so canon's loophole is gone. **Pure-blood children lose their privilege** (framing 13).
+**The rule is the same in every house** (framing 21). Canon's loophole is gone, and pure-blood children lose their privilege.
 
-- **Without wards:** the rule is the same for everybody. **And it is a real grievance for the old families** (DIV-126 *(settled)*): the Ministry reaches into their houses and tells them what their own children may do. *(Claude's recommendation.)*
-- **With wards:** the privilege comes back by another door. It would give Peter's craft an origin, but the craft doesn't need one: he was clever, and he took the charm apart.
+- **It is a real grievance for the old families**, and it joins the ones DIV-126 *(settled)* already lists: their own children, in their own houses, forbidden their own gift.
+- **Peter's craft needs no origin in the wards.** He was clever, and he understood the charm.
 - **Canon's B6 explanation has to be rewritten** (T-20).
 
-### T-08 · Which wands carry it · 🔒 DIV-169 — open
+### T-08 · Which wands carry it · 🔒 DIV-169 — closed
 
-- **Registration as a condition of Hogwarts** (framing 12) closes the gap. Ollivander does new wands as he sells them; an heirloom is brought in and registered to the child.
+- **Every child's wand is registered, with its owner, as a condition of going to Hogwarts** (framing 12, 27). Ollivander does new wands as he sells them; an heirloom is brought in and registered to the child.
 - **It fits DIV-169 *(settled)* as written:** a licensed wand goes on the registry the day it's sold, and the unlicensed trade serves whoever wants a wand the Ministry can't trace.
 - **It has to be tied to the child, not only the wand**, since an heirloom's Trace broke when its last owner came of age.
 - **It covers Ron**, on Charlie's old wand until the end of B2, and Neville, on his father's.
 - **Asset:** Ollivander remembers every wand he has ever sold. With this in place, that is a little less charming. Never point at it.
 
-### T-09 · The castle, the train, and when it wakes — open
+### T-09 · The castle and the train: a concession — closed
 
-- **Framing 14:** while the castle has charge of a child, the Trace sleeps. That covers the grounds, Hogsmeade visits and the train.
-- **Hermione's spells before B1** need covering. *(Claude's candidate:)* the Trace first wakes when a child **leaves** Hogwarts for their first holiday. Before that they haven't been taught the rule.
-- **How the charm knows:** *(Claude's candidate)* the Book. The castle has every pupil's name in it, so it knows its own. **To watch:** the Book is the founders' and the Trace is the Ministry's, and the contrast in T-01 is better if the two stay apart. One line may do: the school agreed to it.
+**While Hogwarts has charge of a child, the Trace doesn't apply** (framing 14): the grounds, Hogsmeade visits, the train. **It is a concession, not a mechanism** (framing 22). Families wouldn't accept the Ministry ruling on their children's education, so the Ministry gave way at the school's door.
 
-### T-10 · Seventeen, and after · 🔒 DIV-126 — open
+- **It gives B5 its legal shape.** The Ministry can't simply reach into Hogwarts, so it has to legislate its way in, one decree at a time. **Umbridge is the concession being taken back**, and the families who won it have reason to mind.
+- **Hermione's spells before B1** were let go because she couldn't have known the rule. No mechanism needed.
+- **Dropped:** Claude's ideas that the Trace first wakes after the first year, and that it reads the Book.
 
-- **It dissolves at the first spell cast of age** (framing 10).
-- **`setting/magic.md` *(settled)* says nobody set out to build a surveillance state, and that every instrument of control began as a convenience.** The Trace is engineered to report on children, so it needs an innocent pretext: child safety, or the Statute of Secrecy.
-- **Whether it truly ends** (framing 11). *(Claude's recommendation:)* a suspicion the books never confirm. If it were true, the Order could never have hidden, and B7 would have to answer for it.
+### T-10 · Seventeen, and after · 🔒 DIV-126 — closed
+
+- **It dissolves at the first spell cast of age** (framing 10), **and that is the end of it.**
+- **Removing the lifelong surveillance** (framing 23). **Removed for good** (framing 24).
+  - It would blur the clear rule we just bought (framing 16).
+  - Even as an open secret it reaches B7: the Order, and three people in a tent, would have to be shown dispelling it.
+  - **It isn't needed for the darkness.** `setting/magic.md` *(settled)* says nobody set out to build a surveillance state; they built a convenience and the state followed. A Ministry that keeps its word about seventeen, and still leaves the registry lying there for Voldemort, says that better than a secret would.
+- **Luna's version** (framing 24). A Trace that never breaks, and something to coat your wand with against it. **It isn't true** (author). Unplaced: ours has her on the page from B2 (DIV-146).
+  - **To protect:** in B2 our Luna is the one who reports what she **saw**, and she is right while everybody throws it away. A reader who learned that will believe her here. *(Claude's candidate:)* **this one is something she was told, not something she saw**: her father's theory, out of *The Quibbler*. Her eyes stay reliable; her sources don't.
+  - *(Claude's candidate:)* **she says it to Harry**, whose wand really has been tampered with to fool the Trace, by someone far less silly. She is wrong about the charm and he can't say why he's so sure.
+- **The official excuse is safety** (framing 27). It keeps the Trace in line with `setting/magic.md` *(settled)*, where every instrument of control began as a convenience.
+  - *(Claude's candidate, not adopted:)* safety as **the Statute of Secrecy**, everybody's safety from the Muggles, as well as the children's own. It is hard for a pureblood to argue against in public, and it galls most in a house like the Manor, with no Muggle for miles.
+
+### T-21 · The spaying tricks the charm — closed
+
+**Peter left the Trace where it was and made it silent** (framing 25).
+
+- **Removing it is illegal, and it shows.** A child's wand is supposed to carry a Trace, so a missing one tells any inspector that something is going on. That is why parents don't strip it, or pay somebody to.
+- **His version passes inspection.** Whoever checks finds what should be there. It is why Ollivander finds nothing at the weighing of the wands (the author's lean in Q-202), and why wizards can handle Harry's wand after the Dark Mark without noticing (T-14).
+- **That is what "hushing" says**, and it is the measure of Peter: not breaking a Ministry charm, which any good wizard could, but fooling it.
 
 ---
 
@@ -192,7 +223,7 @@ In canon an elf does the magic, the Ministry blames Harry within minutes, and th
 
 | Option | For | Against |
 |---|---|---|
-| **Dobby does it with Harry's wand**, which is locked away with his school things | *(Claude's recommendation.)* The Trace is precise and still wrong, which **teaches the rule in B2: it knows the wand, not the hand.** Dobby wants Harry in trouble, so he would do it on purpose. It sets up Crouch and the Dark Mark two books later, with an elf and Harry's wand in both | Elves are banned from wands, and elf magic works on other principles (DIV-075). It needs a line on how he does it |
+| **Dobby does it with Harry's wand**, which is locked away with his school things | *(Claude's recommendation.)* The Trace is precise and still wrong, which teaches the rule in B2. **Needs T-06's open question answered yes.** Dobby wants Harry in trouble, so he would do it on purpose. It sets up Crouch and the Dark Mark two books later, with an elf and Harry's wand in both | Elves are banned from wands, and elf magic works on other principles (DIV-075). It needs a line on how he does it |
 | **Dobby tips the Ministry off** | Simple. He is already stealing Harry's post | The Ministry believes a note without checking its own Trace |
 | **Dobby forges the letter** | Simplest. No Ministry involved | Canon has the warning on record at the B5 hearing |
 | **Cut the letter** | No mechanism needed | The Dursleys have to learn the secret some other way |
@@ -205,7 +236,7 @@ An accident without a wand, so the Trace is silent. But a woman floating over Su
 
 In canon Dumbledore explains here that the Ministry can't tell who cast. Ours can tell which wand.
 
-- **It gets cleaner.** Tom takes the wand of a grown man, which carries no Trace. The Ministry finds Morfin's wand did it, and Morfin says he did. **The wand and not the hand, once more.**
+- **It gets cleaner.** Tom takes the wand of a grown man, which carries no Trace. The Ministry finds Morfin's wand did it, and Morfin says he did.
 - **To fix:** Dumbledore's explanation to Harry, which has to say this instead of canon's version.
 
 ### T-11 · The camping trip · DIV-176 — open
@@ -257,11 +288,10 @@ Canon shapes the escape around the Trace. Harry's has been silent for three year
 
 ## Order of work
 
-1. **T-18.** It is the one real hole the clear rule leaves.
-2. **T-07**, then **T-08** to **T-10**, which are close to done.
-3. **T-17**, where the Book and Quill reach the page.
-4. **The scenes**, T-11 to T-14.
-5. **T-15, T-16 and T-20** can become `Q-###` entries, or notes on Q-202 and Q-203.
+1. **T-06's leftover question**, whether the Trace reports somebody else casting with a child's wand. T-18 and T-14 depend on it. *(Claude's lean:)* yes.
+2. **T-18**, the main hole left, then the rest of section C.
+3. **T-15, T-16 and T-20** can become `Q-###` entries, or notes on Q-202 and Q-203.
+4. **T-05** waits for B7.
 
 ## Verified, logged so nobody re-checks
 
