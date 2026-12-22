@@ -110,6 +110,16 @@ What he already is in the bible needs no new reason: the man who frees himself o
 - **Ron tells his parents nothing.** The Weasleys know only what Dobby and Dumbledore tell them: that he is safe.
 - **The Dursleys never know.** They think he spent the summer at school.
 
+## The spaying: the jailbroken wand's real name · Q-202
+
+*(author, 2026-12-22)* **Peter wanted to call it "hushing"**, because it silences the wand. **James called it "spaying"**, so that they could talk about it in public, and because it's funnier. James's name stuck.
+
+- **The joke is double.** It ought to be "neutering", since a wand is a masculine implement: it shoots things. The wrong word adds deniability, because anyone listening hears boys talking about a cat or some other pet.
+- *(Claude's note:)* the word is also right about what the craft does. An unspayed cat yowls until the whole street knows; spay her and she goes quiet.
+- **Sirius tells Harry the story when he does the wand**, in the first days at Grimmauld, and **this is where Peter comes up as the one who invented it.** Sirius would bring it up here of his own accord: **he wants Harry to know Wormtail's other side**, the clever friend the other three had good reason to love (Q-003).
+- *(Claude's candidate:)* Harry says it should be "neutered", and Sirius says Remus made the same point.
+- **It comes back in Dumbledore's office**, at the end of B4 (below, DIV-177).
+
 ## The mirror · DIV-174
 
 **Given in the first days together**, with the jailbroken wand. **Scenes instead of letters, and private time with his only father figure** about his romantic woes: Harry would die of embarrassment asking about the Yule Ball in front of his friends.
@@ -150,7 +160,7 @@ What he already is in the bible needs no new reason: the man who frees himself o
 **Harry's heartbreak is shown at the end of B4.** Dumbledore tells him he goes back to the Dursleys, and **Sirius reluctantly agrees**: he has to get the old crowd back together and can't leave Harry unattended.
 
 - **In the office, the same night**, after Harry's account (DIV-086, DIV-058). **No deal was struck at Grimmauld**, so it is a reversal: a year after drawing on Dumbledore for Harry, Sirius gives him back of his own accord, because of the war.
-- **He consoles Harry with the jailbroken wand**, in words Dumbledore won't recognise: the craft's Marauder name, seeded when it was done (Q-202). It is a gift for the summers he can't rescue him from, and this is where he says so. A Marauder phrase in front of an adult who can't read it is canon's own habit (the Map, B3).
+- **He consoles Harry with the jailbroken wand**, in words Dumbledore won't recognise: the craft's Marauder name, seeded when it was done (*The spaying*, above; Q-202). *(Author's line, 2026-12-22, wording not final:)* *aAt least you'll have our cat for company. We had her spayed, remember? Your aunt and uncle can't complain about the noise.* It is a gift for the summers he can't rescue him from, and this is where he says so. A Marauder phrase in front of an adult who can't read it is canon's own habit (the Map, B3).
 - **Why the office** *(author, taking Claude's recommendation; can change)*: the consolation has an audience of one; Molly doesn't watch him grieve over a summer she knows nothing about; Dracaena is kept out of it, which leaves Q-075 untouched. The alternative, the hospital wing, would put her in the room when he learns Harry is going back, which Q-075's session may yet want. The hospital wing then carries out in public what was already agreed: **after the Fudge row Dumbledore has him change back, as in canon**, in front of Molly and Bill, who learn there that he is innocent, and of Dracaena, who already knows ([the-missing-name](../scenes/b4/the-missing-name.md)).
 - **The hospital wing is in his POV** ([the-hospital-wing](../scenes/b4/the-hospital-wing.md)), an hour after he gave Harry up, and the first thing he does in it is give him to somebody else.
 

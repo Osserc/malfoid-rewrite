@@ -2692,7 +2692,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 - **Canon:** after Fudge leaves the hospital wing, Dumbledore has Sirius change back in front of the room and sends him to alert the old crowd. Harry goes back to Privet Drive, as every summer.
 - **Ours:** **Harry's heartbreak is shown, in Dumbledore's office, the same night**, after his account. Dumbledore says he goes back to the Dursleys, and Sirius reluctantly agrees: he has to gather the old crowd and can't leave Harry unattended.
   - **It is a reversal, not a debt**: there was no deal at Grimmauld (DIV-172).
-  - **He consoles Harry with the jailbroken wand**, in the craft's Marauder name, which Dumbledore won't recognise (Q-202).
+  - **He consoles Harry with the jailbroken wand**, in the craft's Marauder name, "spaying", which Dumbledore won't recognise (Q-202).
   - **The hospital wing then carries it out in public**: after the Fudge row, canon's dispatch runs, and Molly and Bill learn he is innocent when he changes back.
   - **The office** is the author's choice, taking Claude's recommendation, and can change: the consolation has an audience of one, and Dracaena is kept out of it (Q-075).
 - **Why:** the summer at Privet Drive stays (Q-203), and the reader should watch Harry lose the home he had.
