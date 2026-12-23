@@ -46,6 +46,9 @@ In the author's terms, numbered so items can cite them. These are the premises t
 25. **Peter tricks the charm; he doesn't remove it.** Otherwise a Ministry inspector who got hold of the wand would know something illegal was going on. Ollivander at the weighing of the wands comes to mind. **That is also why parents don't strip the Trace, or get somebody to do it: it's illegal.**
 26. **Harry brings the word up, and Hermione can't contain herself.**
 27. **Wands and their owners must be registered**, and **the official excuse for the Trace is safety.**
+28. **The Trace reports whoever casts with the wand.** Otherwise siblings could swap wands, which would defeat the purpose of having it. A parent casting with a child's wand is such a corner case that it doesn't need a rule.
+29. **The Dark Mark is cast with somebody else's wand, probably Ron's.** Harry can cast with impunity, so he guards his. Priori Incantatem does the work, not the Trace. **The signal does get sent, and Ron is still innocent.**
+30. **It may be one of the things that turn Ron against Harry this year.** A lot of fuel has been poured, almost by accident, on Ron's inadequacy, especially with Harry having the time of his life with Sirius and getting his wand hushed. The author has more ideas that could drive Ron over the edge for good, at least until the First Task.
 
 ---
 
@@ -96,7 +99,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | T-05 | Muggle-borns, Salazar, and B7 | 🔒 opportunity | open |
 | T-17 | Where they reach the page | 🔒 design | **closed**: B1, and Harry brings it up |
 | **B** | **The Trace** | | |
-| T-06 | What it hears: the wand's own casts | design | **closed**; one question passes to the scenes |
+| T-06 | What it hears: the wand's own casts | design | **closed** |
 | T-07 | Wizarding homes: no wards | design | **closed** |
 | T-08 | Which wands carry it: registration and heirlooms | 🔒 design | **closed** |
 | T-09 | The castle and the train: a concession | design | **closed** |
@@ -108,7 +111,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | T-11 | The camping trip | design | open |
 | T-12 | The gloating, and who hears it | design | open |
 | T-13 | Dracaena asks Sirius | design | open; that she asks is the author's (framing 15) |
-| T-14 | The Dark Mark, cast with Harry's wand | 🔴 | open |
+| T-14 | The Dark Mark, cast with Ron's wand | design | **closed**; the fuel for Ron → Q-010 |
 | T-15 | The B5 hearing | 🔒 🔴 | open; a candidate answer |
 | T-16 | B7: the escape from Privet Drive | 🟡 | open |
 | T-20 | The Riddle murders, B6 | 🟡 | open; better than canon |
@@ -158,14 +161,14 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 
 ## B · The Trace
 
-### T-06 · What it hears — direction set
+### T-06 · What it hears — closed
 
 **The wand's own casts, and nothing else** (framing 9, 16).
 
 - **It latches on to the wand's owner for one reason: to know when to break** (framing 20).
 - **It has nothing to say about magic done without a wand**: small children, elves, accidents.
 - **Corrected:** an earlier version of this item said the owner gets the blame whoever is holding the wand. That was Claude's inference from Dobby's pudding and never the author's rule.
-- **Passed to the scenes:** when **somebody else** casts with a child's wand, does the Trace report it? "The wand's own casts" says yes. "Latched on to the owner" could be read as no. T-14 and T-18 depend on the answer.
+- **It reports the wand whoever is holding it** (framing 28). The owner matters only for the date it breaks. If it checked the hand, two siblings could swap wands and both cast freely. It also agrees with DIV-126 *(settled)*: a wand doesn't know whose hand it's in.
 - **Rejected by the author, so not re-proposed:** a Trace that hears magic around the wand (framing 16), and an artifact that hears raw magic (framing 8).
 
 ### T-07 · Wizarding homes: no wards — closed
@@ -210,7 +213,7 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 **Peter left the Trace where it was and made it silent** (framing 25).
 
 - **Removing it is illegal, and it shows.** A child's wand is supposed to carry a Trace, so a missing one tells any inspector that something is going on. That is why parents don't strip it, or pay somebody to.
-- **His version passes inspection.** Whoever checks finds what should be there. It is why Ollivander finds nothing at the weighing of the wands (the author's lean in Q-202), and why wizards can handle Harry's wand after the Dark Mark without noticing (T-14).
+- **His version passes inspection.** Whoever checks finds what should be there. It is why Ollivander finds nothing at the weighing of the wands (the author's lean in Q-202).
 - **That is what "hushing" says**, and it is the measure of Peter: not breaking a Ministry charm, which any good wizard could, but fooling it.
 
 ---
@@ -259,14 +262,14 @@ She asks (framing 15). The slot is the cave above Hogsmeade, after the Second Ta
 - **It isn't charity**, which she can't stand: she saved his life.
 - **Ripple to check:** her wand is hushed from B4 on. Nothing found so far depends on her being traced.
 
-### T-14 · The Dark Mark · B4 delta 8 — open
+### T-14 · The Dark Mark · B4 delta 8 — closed
 
-Somebody else casts it with Harry's wand, and Ministry wizards then examine the wand.
+**The wand is Ron's, probably** (framing 29). Harry guards his own.
 
-An underage wizard's registered wand cast that spell, and the Trace reported nothing. Someone could notice.
-
-- **Candidate** *(Claude)*: **nobody asks the Trace.** Its reports go to a desk in London, on the night of the World Cup final, and the men in the wood have the wand itself in their hands and make it show its last spell. They have their answer. Then Harry turns out to have been robbed, and the question is closed.
-- **It leaves a scare for the mirror** the next day, where Q-202 already puts it: Sirius sees how close it came.
+- **There is no hole left.** Ron's wand was never silenced. The Trace reports it, Priori Incantatem agrees, and Ron is innocent.
+- **Arthur is there**, and it's his son in trouble in front of his colleagues.
+- **To fix at the fold:** B4 delta 8, which says Harry's wand; the line in [sirius-black](../characters/sirius-black.md) about Harry's wand having been in the Ministry's hands; the matching point in Q-202.
+- **Fuel for the falling-out** (framing 30, Q-010). The bible keeps canon's quarrel after the Goblet, as a draft. This adds to it: Harry has a home with Sirius and a wand that can do as it likes, and Ron's wand is the one that conjures the Dark Mark. **The author has more ideas; they aren't for this file.**
 
 ### T-15 · The hearing · 🔒 DIV-084, DIV-085 — open
 
