@@ -1587,7 +1587,7 @@ Full beats: [the-chamber](../scenes/b2/the-chamber.md). What is still open from 
 
 *Answered: queen, and yes.* Recorded in **DIV-116**; the scene is [the-top-box](../scenes/b4/the-top-box.md).
 
-**Queen**, because it pairs with princess and sits inside the Sleeping Beauty motif. **The hand, yes** — *well, now I want a proper greeting* — and it reads as a woman amusing herself because that is exactly what it is: she is having a lark at her husband and her daughter, and Harry is the instrument. The thing that keeps it clean is that she is happily married and visibly so, and that she is known for teasing Lucius affectionately in public.
+**Queen**, because it pairs with princess and sits inside the Sleeping Beauty motif. **The hand, yes** — *well, now you owe me a proper greeting* — and it reads as a woman amusing herself because that is exactly what it is: she is having a lark at her husband and her daughter, and Harry is the instrument. The thing that keeps it clean is that she is happily married and visibly so, and that she is known for teasing Lucius affectionately in public.
 
 ### Q-150 · Where does Lindsay fit Dracaena for the Ball? (DIV-115, DIV-040)
 
