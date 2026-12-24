@@ -113,7 +113,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 
 - **1994-06/07, a week or two after term**: Sirius, having laid false trails, takes Harry out of Privet Drive on the motorbike. The Dursleys are Obliviated into believing he stayed at school. DIV-172
 - **1994-07, days later**: Dudley finds one of the twins' toffees in the empty room and the Ministry sends Arthur, who finds the Dursleys sure Harry is at Hogwarts in July. Mrs Figg reports the boy isn't there. The Weasleys ask Dobby, who comes to Grimmauld, goes back with *Harry Potter is safe!* and nothing more, and Arthur writes to Dumbledore. DIV-172, DIV-173
-- **1994-07**: Dumbledore at Grimmauld. Sirius won't send Harry back — *the quicker draw*, in Harry's hearing — and there is no deal. Dumbledore tells the Weasleys not to ask. The mirror and the jailbroken wand date from the first days. DIV-172, DIV-174, Q-202
+- **1994-07**: Dumbledore at Grimmauld. Sirius won't send Harry back — *the quicker draw*, in Harry's hearing — and there is no deal. Dumbledore tells the Weasleys not to ask. He also works out that Lily's protection has ended, and tells nobody (DIV-180). The mirror and the jailbroken wand date from the first days. DIV-172, DIV-174, Q-202
 - **1994-07-31**: Harry turns fourteen at Grimmauld. DIV-172
 - **Summer 1994**: Lupin comes to Grimmauld. Harry and Sirius take Buckbeak home to the Forest on a camping trip; Remus finds out afterwards. DIV-172, DIV-176
 - **1994-08, days before the World Cup**: the scar at Grimmauld, on the night of the Riddle House murder, with Sirius in the next room. Sirius writes to Dumbledore. Then Dobby Apparates Harry into the Burrow, the second visit Kreacher misses. DIV-172, DIV-173
@@ -203,7 +203,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 
 ## B7 · 1997–98
 
-- **1997-07, the Seven Potters**: Mundungus bolts and Moody fights alone. When the Expelliarmus gives Harry away he makes Voldemort deal with him, which is how Harry and Hagrid get out; Voldemort kills him. His eye is never recovered, and Harry carries it out of Umbridge's office to bury properly. DIV-103
+- **1997-07, the Seven Potters** (date and place open, Q-207): Mundungus bolts and Moody fights alone. When the Expelliarmus gives Harry away he makes Voldemort deal with him, which is how Harry and Hagrid get out; Voldemort kills him. His eye is never recovered, and Harry carries it out of Umbridge's office to bury properly. DIV-103
 - **1997-07**: Malfoy Manor. Burbage pleads with Snape and with Dracaena before she's killed. DIV-016
 - **1997-12, Christmas holidays**: the Malfoy Manor raid. Harry comes to apologise to Dracaena, Ron comes back through the Deluminator, and Dobby dies getting the prisoners and the Malfoys out, and Harry gives him a tomb without being asked, because Dobby asked for one for Winky three years earlier. Dracaena joins Harry, and her parents defect. DIV-049, DIV-050, DIV-051, DIV-052
 - **At least a few days later**: Shell Cottage. Dracaena can't Apparate, and Harry dances her away. She brews a batch of her mother's medicine, preserved by Hermione's new sealing spell, and once it's done the four leave. DIV-054, Q-041

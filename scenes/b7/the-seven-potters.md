@@ -1,7 +1,7 @@
 ---
 status: draft
 book: 7
-placement:      # tentative: the night of the move from Privet Drive, July 1997
+placement:      # open: not Privet Drive (Q-207); summer 1997, before the Ministry raid
 pov: Harry
 characters: [harry-potter, alastor-moody]
 threads: []
@@ -12,6 +12,8 @@ sketch:
 # The Seven Potters
 
 Canon's flight, with Moody's death fought for instead of reported. Mundungus, Hagrid, Lupin and the rest have no files yet; they are themselves.
+
+**Where it happens, and why they are flying, is open** *(2026-12-24)*: Harry has no reason to be at Privet Drive (DIV-180, Q-207). The beats below don't depend on the place.
 
 ## Purpose
 
@@ -45,4 +47,4 @@ Canon's flight, with Moody's death fought for instead of reported. Mundungus, Ha
 
 ## Open
 
-The choreography of the fight · what the Elder Wand hunt runs on now that this chase does not start it (Q-011, Q-029) · where and when he buries the eye
+Where it starts, and why they fly (Q-207) · the choreography of the fight · what the Elder Wand hunt runs on now that this chase does not start it (Q-011, Q-029) · where and when he buries the eye

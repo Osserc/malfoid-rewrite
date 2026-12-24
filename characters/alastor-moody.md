@@ -76,7 +76,7 @@ He makes the boy formidable, sincerely, and the damage is in the framing rather 
 - **Mobility is the other half and is not designed** (Q-149). He cannot simply be a walking fortress, and flashy magical movement would demote brooms and turn duels into spectacle.
 - **He teaches it to the whole class.** **Not a fifth rung, and DIV-102 is untouched** — the four private handovers stand and nothing precedes the maze. This is the classroom version of the succession (DIV-106), so the thing of his that outlives him is the one he gave away to everybody, and Harry receives it as one of a hundred. **It appears on his own ledger nowhere** (DIV-105).
 - **Harry finishes Krum with it** (Q-123): the eye that reads the draw is the Duelling Club's, the ground is his. From B5 the DA has it, and at Hogwarts in B7 the castle is ammunition rather than scenery.
-- **And it is what kills him.** In the air over Surrey there is no mass to raise and nothing to get behind (DIV-103).
+- **And it is what kills him.** In the air there is no mass to raise and nothing to get behind (DIV-103).
 
 
 ## The Killing Curse lesson *(settled)*
@@ -147,7 +147,7 @@ He drilled the boy and delivered him, and Cedric Diggory is dead. He knows the h
 
 **He says it the night they bring Harry out of Privet Drive** — the old routine restored on the way, a security question that proves nothing because nobody ever impersonated him, then the flight, and a hand on the shoulder at Grimmauld as the boy is sent upstairs. **And he is downstairs vouching for him inside the hour**, which is the whole character: he is not torn, he thinks both things are true, and he is right about both. It is a sentence, not a speech. Harry offers him the excuse — *you were under the Imperius* — which is word for word Lucius Malfoy's defence, handed to him by the Malfoy girl's boy, and **he declines it** (Q-117). Then he leaves; he is not asking to be forgiven and does not wait to find out whether he is. He asks Harry to pass it to her rather than going himself; when Harry does is Q-139. **It lands on a girl who has spent a year hating him for an act he did not commit** (DIV-104).
 
-### The last stand *(settled)* · DIV-103
+### The last stand *(settled; where it happens is open, Q-207)* · DIV-103
 
 **The Seven Potters.** Mundungus bolts and he takes it in stride — he brought the man knowing exactly what he was — then turns and fights, and **he is a terror**: the only time in seven books the reader sees him work with nothing on him. When Harry's Expelliarmus gives him away, **he makes Voldemort deal with him**, and that window is how Harry and Hagrid get out. Voldemort kills him, and he has done precisely what he said he would at the briefing: *I'll get you to the destination, Potter, if it's the last thing I do.*
 

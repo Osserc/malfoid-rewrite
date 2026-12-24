@@ -143,6 +143,8 @@ Canon already treats love as magic through Lily's sacrifice. How do we make it w
 
 *Also answered:* Harry's sacrifice in the forest protects no one (DIV-026).
 
+*And:* Lily's protection ends in summer 1994, and does nothing for Harry in the forest (DIV-180).
+
 Still open: how resonance relates to love as sacrifice, meaning Lily's protection. Also, why does Lily's sacrifice protect Harry when his protects no one? Readers who know canon will ask.
 
 ### Q-015 · Designing the radical system (DIV-007)
@@ -445,6 +447,7 @@ In canon Harry gets detention for the rest of term, so he misses the last Quiddi
 In canon, King's Cross is mostly Dumbledore explaining: the Horcrux in Harry and why he survived, the Hallows and his own past, then the choice to go on or go back. Some of that is already gone or changed: the Hallows and wand allegiance (DIV-024, Q-011), and the sacrifice's protection (DIV-026). Points to resolve:
 - **Who's there.** Dumbledore, as in canon, someone else, or no one, so the choice is Harry's alone.
 - **What it still has to explain**, now that the Hallows and the protection are gone. Ties in with Q-014: why Lily's sacrifice protected Harry when his protects no one.
+- **A candidate** *(author, 2026-12-24)*: Harry learns here that Lily's protection ended in 1994, and that Dumbledore knew (DIV-180). It belongs with him venting at Dumbledore and refusing the original plan. *(Claude's candidate:)* he answers that he would still have taken that summer.
 - **Does she ever learn** he came back for her? Does he tell her?
 - **How he knows** she's fighting alone: he sees her, senses her through resonance, or something else (Q-062, answered).
 
@@ -1382,7 +1385,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
   - **Under canon's rule the gift does nothing where other wizards are about.** The Trace detects magic near a minor, not who cast it, and the Ministry leaves wizarding homes to the parents (canon B6). It matters where Harry is the only wizard, which is Privet Drive. **It is a gift for the summers Sirius can't rescue him from**, and Sirius says as much at the end of B4 (below).
 - **The name** *(author, 2026-12-22)*: **"spaying"**, James's word; Peter wanted "hushing". Seeded when Sirius does the wand, and paid at the end of B4, in words Dumbledore won't recognise (DIV-177). Full reasoning in [sirius-black](../characters/sirius-black.md), *The spaying*. *(Claude's note:)* both names make the **wand** the thing that is silenced, which leans on Q-201.
   - **The B5 hearing** exists because the Trace catches the Patronus at Little Whinging (canon). Ours keeps the Dementors there (DIV-084, DIV-085). A jailbroken wand in Harry's hand that night changes what the Ministry sees.
-  - **B7.** Canon shapes the escape from Privet Drive around the Trace. The Seven Potters' fight is settled (DIV-103); its choreography is open.
+  - **B7.** Canon shapes the escape from Privet Drive around the Trace. Ours has no such escape: Q-207.
   - **The wild.** Under canon's rule, any magic near a minor away from a wizarding home registers. The summer's trip to take Buckbeak home (DIV-176) is where the jailbreak is shown working, so it's where what it covers is tested.
   - **A constraint from summer 1994:** the craft does not stop Dumbledore finding Grimmauld that July. He works out where Harry must be and goes there. *(Claude's reading:)* what the craft beats is detection, not deduction.
   - **The Dark Mark.** Weeks after the jailbreak, somebody else casts with Harry's wand and Ministry wizards examine it with Prior Incantato (B4 delta 8). *(Author, 2026-12-21:)* dealt with in the mirror conversation the day after the Cup.
@@ -1399,6 +1402,8 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
   - **The Department of Mysteries** is where DIV-099 *(settled)*, DIV-157 and DIV-159 put the climax. If the new lure keeps the place, only the lure changes.
   - **The two-way mirror.** Sirius gives it to Harry in summer 1994 (DIV-174), so a lure that depends on Sirius being out of reach needs a reason he is.
 - **Fixed whatever B5 becomes** *(author)*: **Harry spends summer 1995 at Privet Drive.** Sirius agrees to it at the end of B4, because he has to gather the old crowd and can't leave Harry unattended (DIV-177). DIV-065, Q-075, DIV-084 *(settled)*, DIV-085 and DIV-100 *(settled: "the night they bring him out of Privet Drive")* rest on it.
+  - **Dumbledore's reason** *(author, 2026-12-24)*: he fears Voldemort will spy through Harry, so Harry has to be kept in the dark, and there is no other house where he can be (DIV-180).
+    - **The mirror is the catch** *(Claude)*. Harry can talk to Sirius, who is at headquarters, so it only works if Sirius agrees to tell him nothing. It bears on *maybe Sirius does tell him*, below.
   - **What it weighs now.** Harry had a home for one summer and lost it, so B5's isolation "stands and gets worse", as DIV-065 asks. Sirius's confinement at Grimmauld has a new edge: he had the boy, and gave him back.
   - *(Claude's candidate, not adopted:)* **the house he lived in is gone.** Under the Fidelius it can't be found by anyone the secret hasn't been given to, which is why canon's Harry has to read Dumbledore's note before number twelve appears. Ours stands in a square he knows, in front of a door he has used, and it isn't there until he reads it.
 - **Widened by the author the same day: B5's topic and ending may change a lot.**
@@ -1433,6 +1438,21 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **The author's lean:** Harry and Dracaena alone.
 - **For the lean:** Sirius becomes mostly Harry and Dracaena's (DIV-175), and [the-kitchens](../scenes/b4/the-kitchens.md) stays *very likely* the first time Ron and Hermione are in a room with her without fighting (DIV-165). Both fall after the Second Task.
 - **If it's the two of them,** canon's exposition (Crouch, Bertha Jorkins) reaches Ron and Hermione another way, over the mirror, which the draft already allows.
+
+### Q-207 · How B7 opens, and where Moody makes his stand (DIV-103, DIV-180)
+
+**Opened 2026-12-24.** Lily's protection ended in 1994 (DIV-180), so Harry has no reason to go back to the Dursleys, and canon's escape from Privet Drive goes. **Left for B7 planning** *(author)*. We may not have the Seven Potters in canon's form at all.
+
+- **What stays** is DIV-103 *(settled)*: the promise, Mundungus, the fight in the air, the Expelliarmus, the death and the eye. The author wants the sequence kept, in a new home if need be.
+- **What the place has to give:** the enemy knows it, there is no quick way out, and it comes before the Ministry raid, because of the eye.
+- **Options, none chosen:**
+  - **Grimmauld** *(author's easiest solution, not committed)*: they have to break Harry out of there. The bike is already in the house. *(Claude:)* once Dumbledore is dead, Snape could give the address away, which would replace the birthday as the clock. **Costs:** Harry needs a reason to be in a house Snape knows, and the trio can't hide there in August, so Kreacher's locket story has to come earlier.
+  - *(Claude's)* **Leaving Hogwarts after the funeral.** Everyone knows the day, but it loses the bike.
+  - *(Claude's)* **The wedding.** It merges two chases, but leaves no room for the briefing or the decoys.
+- **What it inherits from the Trace work:**
+  - **Voldemort knows Harry's wand is silent**, from Wormtail, since summer 1996. His side can't count on the Trace to find Harry, and has to watch for him.
+  - **Why nobody simply leaves by magic.** The Trace never explained it. *(From memory:)* canon's infiltrated Ministry forbids Apparition, Portkeys and the Floo at that house. A new place needs its own reason.
+  - **Why Dobby can't just take him.** He can always go to Harry, and took him from Grimmauld to the Burrow in 1994 (DIV-173). *(Claude's candidate:)* by summer 1997 he is too far gone to carry anybody, and at Christmas he can only because the Manor is still partly his (DIV-050, DIV-179).
 
 ## Answered
 

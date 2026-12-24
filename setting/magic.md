@@ -247,7 +247,16 @@ Canon's own rule, never stated as one: the curse that tortures does not work on 
 
 Harry's death in the forest protects no one. Unlike canon, it doesn't stop Voldemort's spells from taking hold on the defenders. It opens the way to Voldemort's destruction, but everyone still has to play their part (see [themes](../core/themes.md)).
 
-Lily's protection is canon. Why her sacrifice protects and his doesn't, and how resonance relates to both, is open: Q-014.
+Why Lily's sacrifice protects and his doesn't, and how resonance relates to both, is open: Q-014.
+
+### Lily's protection *(draft)* · DIV-180
+
+Canon's, until summer 1994. **It does its work in B1, against Quirrell, and ends when Harry leaves Privet Drive for a real home.**
+
+- **What ends it is leaving for good, not feeling at home somewhere else.** Harry never felt at home at the Dursleys', and Hogwarts has been home since B1. But every summer he went back. When Sirius takes him to Grimmauld he goes meaning never to return, and nobody can cast it again, because Lily is dead. **Going back in 1995 doesn't restore it.**
+- **Voldemort never learns this.** He takes Harry's blood in the graveyard to get past something that is no longer there, and could have touched him anyway ([triwizard](triwizard.md)).
+- **It saves nobody in the forest.** The blood they share does nothing. Harry survives because he found a way (DIV-022).
+- **It never protected him from anyone but Voldemort**, who could always have sent Death Eaters.
 
 ### Resonance *(settled)* · DIV-021
 

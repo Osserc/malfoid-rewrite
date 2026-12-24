@@ -6,7 +6,7 @@ status: draft
 
 **Role:** Harry's godfather and his one link to his father; Narcissa's cousin, and the one adult who backs Harry and Dracaena. From B3 to B5 he is a presence on the page, not a run of letters.
 **Canon baseline:** Sirius Black. Anything not overridden follows canon.
-**Changes from canon:** DIV-170, DIV-171, DIV-172, DIV-173, DIV-174, DIV-175, DIV-176, DIV-177 · DIV-003, DIV-018, DIV-019, DIV-058, DIV-064, DIV-065, DIV-101
+**Changes from canon:** DIV-170, DIV-171, DIV-172, DIV-173, DIV-174, DIV-175, DIV-176, DIV-177, DIV-180 · DIV-003, DIV-018, DIV-019, DIV-058, DIV-064, DIV-065, DIV-101
 
 **Everything in this file is draft** *(author, 2026-12-21)*: a working version, so we know it is there without it binding us. Most of what it leaves open is deferred to the questions listed at the end.
 
@@ -34,7 +34,7 @@ What he already is in the bible needs no new reason: the man who frees himself o
 - **The knife is a sidearm** (DIV-171): at arm's length, before a wand comes up, you don't scuffle, you stab. *(Claude's observation:)* two Blacks carry blades, and Bellatrix's is silver. In B5 he gives Harry canon's knife that opens any lock.
 - **The motorbike.** Hagrid hid it in the Forbidden Forest in 1981 and more or less forgot it, because it is a painful memory. Sirius comes across it, or goes looking (he will have enchanted it so he could find it), and **in a lull he brings it home to Grimmauld.** Nobody hunts for a whole year without a break: when it looks as if he will make no progress for a while, he allows himself a moment of nostalgia. He went into Azkaban at about twenty-two and came out at thirty-three (born 1959, canon's family tree), and lost his best years there.
   - *(Claude's candidate, not adopted:)* **after December**, a low point after the second break-in, so Hagrid's story at the Three Broomsticks stands as canon has it.
-  - **It reaches Harry for B7 through the will** (DIV-078), so the Seven Potters take off on it from Grimmauld's keeping, not Hagrid's (DIV-103).
+  - **It reaches Harry for B7 through the will** (DIV-078), so the Seven Potters take off on it from Grimmauld's keeping, not Hagrid's (DIV-103; where from, Q-207).
 - **The Shack is Q-003, parked**: the night is too important to settle in passing. He arrives armed, and Peter's craft is new material for it. **Where the revenge goes** is noted there: canon's Sirius forgets Peter fairly quickly, but the turn may be usable in the staging.
 
 ## Summer 1994: Grimmauld · DIV-172
@@ -49,7 +49,7 @@ What he already is in the bible needs no new reason: the man who frees himself o
 - **Harry watches it done, and loves it.** It isn't a playbook, it's showing what magic can do *(author)*; DIV-096's permission is still Moody's to give.
   - **Planting a belief has canon precedent**: Hermione's parents in B7. In ours Obliviation is also Lockhart's crime (DIV-168).
   - *(Claude's candidate, not adopted:)* **the most Black thing he ever does.** The blood traitor wipes three Muggles and rewrites their week without a second thought. It is DIV-008 in his own hands, and he would hate to hear it.
-- **The protection is still covered:** Harry has been back at Privet Drive that year (canon, end of B5). Dumbledore's misgivings are about a wanted man with a fourteen-year-old, not about the protection.
+- **It ends Lily's protection** *(author, 2026-12-24)* · DIV-180. Harry leaves meaning never to come back. **Sirius's kindness is what ends it, and he is never told.**
 - **It answers, for one summer, the oldest charge against Dumbledore** ([problems](../problems/_index.md): *Dumbledore leaves a child with abusers*): somebody finally comes for him.
 
 ### How Dumbledore finds out
@@ -67,6 +67,7 @@ What he already is in the bible needs no new reason: the man who frees himself o
 ### Dumbledore at Grimmauld
 
 - **He walks in.** The Black family wards, bolstered by Peter's craft, keep out anyone who might come looking; the Ministry could not get past ancient magic, and nothing shows it to be that skilled. **Dumbledore gets past all of it because he is Dumbledore and knows where to look.** What the craft beats is detection, not deduction (Q-202).
+- **He works out that the protection is gone**, and never tells Sirius (DIV-180). *(Claude's candidate:)* the scene shows only that he goes quiet for a moment, and nobody explains it.
 - **Sirius tells him he won't send Harry back.** Dumbledore says nothing, and Sirius adds something like *I might not be a tenth of the wizard you are, but I'm confident I'm the quicker draw.*
   - **Harry hears it** *(author)*. It's badass, and he doesn't file it as instruction; at most he thinks back on it when Moody brings the subject up.
   - **It pays off the wand and the knife:** a combat wand broken in over a year, and a blade for arm's length. Spells are *drawn* in ours (DIV-007), so *the quicker draw* is literal, and the idiom suits a man with a Muggle motorbike. **Dumbledore has just shown he can get in; Sirius answers with speed and steel.**
@@ -166,7 +167,7 @@ What he already is in the bible needs no new reason: the man who frees himself o
 
 ## B5, and after
 
-- **Summer 1995 stays at Privet Drive**, and now weighs more: Harry had a home for one summer and lost it, and Sirius's confinement at Grimmauld has an edge, since he had the boy and gave him back. What B5 is about, the mirror included, is Q-203.
+- **Summer 1995 stays at Privet Drive**, so that Harry can be kept in the dark (DIV-180), and now weighs more: Harry had a home for one summer and lost it, and Sirius's confinement at Grimmauld has an edge, since he had the boy and gave him back. What B5 is about, the mirror included, is Q-203.
 - **Molly finds out.** Harry walks into Grimmauld in 1995 knowing the house, and Kreacher knows him. **It enrages her: as far as she is concerned, Sirius kidnapped her adopted son.** Her friction with him (DIV-098, DIV-099) gets a history, a whole summer she was told not to ask about.
 - **He still sees James** (DIV-099, *settled*), and the bigger role feeds it rather than curing it. The camping trip makes Harry a mini-James to him, and what he coaches over the mirror is James and Lily run again: a boy chasing a girl who can't stand him, the jackpot or an early grave. *(Claude's candidate, in Q-205:)* Lupin, who knew both, is the one who notices.
 - **Whether he dies is Q-204**, decided last. If he does, the will hands Harry Kreacher (DIV-078) and the motorbike.

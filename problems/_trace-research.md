@@ -12,7 +12,7 @@ status: open
 - **Items that touch a 🔒 or *(settled)* entry are marked.**
 - **State, second round, 2026-12-22:** the Ministry artifact is scrapped for Rowling's Book and Quill, and the Trace hears only the wand's own casts. Struck items keep a line saying why.
 - **State, third round, same day:** **the Trace's groundwork (section B) is closed**, and so is T-17. T-05 can wait for B7. **The scenes (section C) are next**, starting with T-18.
-- **State, fourth round, 2026-12-24:** **T-18 is closed** and recorded as DIV-178. **T-11, T-12, T-13, T-19 and T-20 are closed** and wait for the fold. Left in section C: T-15, T-16.
+- **State, fourth round, 2026-12-24:** **T-18 is closed** and recorded as DIV-178. **T-11, T-12, T-13, T-19 and T-20 are closed** and wait for the fold. **T-16 is closed** as moot, and recorded as DIV-180 and Q-207. Left in section C: T-15.
 
 ---
 
@@ -114,7 +114,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | T-13 | Dracaena asks Sirius, and Wormtail in B6 | 🔒 design | **closed**; the B6 scene itself is for its own session |
 | T-14 | The Dark Mark, cast with Ron's wand | design | **closed**; the fuel for Ron → Q-010 |
 | T-15 | The B5 hearing | 🔒 🔴 | open; a candidate answer |
-| T-16 | B7: the escape from Privet Drive | 🟡 | open |
+| T-16 | B7: the escape from Privet Drive | 🟡 | **closed**, moot → Q-207 |
 | T-20 | The Riddle murders, B6 | 🟡 | **closed** |
 
 ---
@@ -310,20 +310,15 @@ A spayed wand reports nothing, so the Ministry shouldn't know about the Patronus
 - **The risk:** a hearing about an underage cast that the Trace missed invites someone to examine the wand.
 - **Depends on Q-203**, which may change what B5 is about. *(Claude's lean:)* note the candidate there and don't settle it here.
 
-### T-16 · B7: the escape — open
+### T-16 · B7: the escape — closed, moot
 
-Canon shapes the escape around the Trace. Harry's has been silent for three years.
-
-- **The date still holds without it:** his mother's protection ends when he turns seventeen.
-- **Voldemort knows the wand is silent**, from Wormtail, since summer 1996 (T-13). So his side can't count on the Trace to give Harry away, and has to watch the house.
-- **Dobby is a hole here** *(Claude)*. He can always go to Harry, and in summer 1994 he took him straight to the Burrow (DIV-173). Something has to stop him doing it again. *(Claude's candidate:)* by summer 1997 he is too far gone to carry anybody, and at Christmas he can only because the Manor is still partly his (DIV-050, DIV-179).
-- **The method needs a look:** why they fly, when nothing would report him Apparating. *(From memory:)* canon also has the Ministry, already infiltrated, forbid the other ways out of the house. DIV-103 settles the fight, not this.
+**There may be no escape from Privet Drive at all** *(author, 2026-12-24)*. Lily's protection ended when Sirius gave Harry a home in 1994 (DIV-180), so he has no reason to go back there. How B7 opens, and where Moody makes his stand, is **Q-207**. What this item had found is there: Wormtail's giveaway, why nobody leaves by magic, and Dobby.
 
 ---
 
 ## Order of work
 
-1. **T-16**, then **T-15**, which waits on Q-203. They can become `Q-###` entries, or notes on Q-202 and Q-203.
+1. **T-15** waits on Q-203, and can become a note there.
 2. **T-05** waits for B7.
 
 ## Verified, logged so nobody re-checks
