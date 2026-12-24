@@ -407,17 +407,22 @@ A craft, with sales patter over it. A wandmaker reads an eleven-year-old and pic
 
 *(author, 2026-12-24)* **In a pocket inside the sleeve.** Robes have wide sleeves ([society](society.md), *Dress*), and the wand sits in the one opposite the wand hand. The pocket is charmed: **the wand can't fall out, and the hand that goes in finds it at once.**
 
+- **The charm is made for wands, and fits itself to whichever one goes in** *(author)*. Outside, the pocket is always the same small size; inside, it is exactly as long as the wand. So nothing shows, and **no movement can bend or snap it**.
+  - **That is why the hand finds it at once.** There is no spare room to rummage in, and the handle is always at the opening. Nothing pulls the wand to the hand, and nothing needs to.
+  - **It takes a wand and nothing else.** It is a tailor's charm that does one job, not the Extension Charm on Hermione's bag in B7, which is difficult magic and stays impressive.
+  - **The sleeve needs it as much as any other pocket:** Harry's wand is eleven inches (canon), longer than an eleven-year-old's forearm.
 - **The magic is in the cloth, not the wizard.** Nobody summons anything, so it is no exception to the wandless rule (below).
 - **It holds; it doesn't lock.** You would feel somebody tugging at it, but anyone who has hold of you can take it.
 - **You still have to reach**, so drawing a wand stays something people can see you do, or see you not do.
-- **Muggle clothes haven't got one, so there is a patch for them** *(author)*. It sticks inside a sleeve or a jacket and does the same job. Madam Malkin's sells it, to wizards who have to blend in with Muggles.
+- **Muggle clothes haven't got one, so there is a pocket you can move** *(author)*. It is a small pocket that sticks to any cloth, inside a sleeve or a jacket or on a pair of trousers, and comes off again when you change. Madam Malkin's sells it, to wizards who have to blend in with Muggles.
+  - **It works in summer, in short sleeves.** A Muggle sees somebody put a hand in a pocket, and that is all. A wand in plain sight would be a breach of the Statute of Secrecy, not just a bad look.
   - **Harry has one from summer 1994.** His wand is silenced (DIV-181), so he has to look after it all the time and still get at it quickly. *(Claude's suggestion:)* it comes from Sirius, along with the spaying.
   - **Ron hasn't, because his family is poor.** *(Claude's addition:)* and nobody buys one for a child who isn't allowed to cast in the holidays; Harry is the exception.
   - **So at the World Cup, with everyone in Muggle clothes, Ron's wand is the one in an ordinary pocket**, and it can be lifted without his noticing ([B4 delta](../books/b4/canon-delta.md) 8).
   - **Moody approves**, in 1995 ([alastor-moody](../characters/alastor-moody.md)).
 - **A right-handed Death Eater keeps the wand over the Mark**, which is on the inside of the left forearm (canon). What that is for Dracaena: [dracaena-malfoy](../characters/dracaena-malfoy.md), *The Mark*.
 
-**Not taken, so not re-proposed:** a wand that comes back to its owner from wherever it is, which would undo Disarming, the World Cup theft and the finale (DIV-127, 🔒 DIV-006); a holster, which looks ridiculous; an earring or piercing that stores it.
+**Not taken, so not re-proposed:** a wand that comes back to its owner from wherever it is, which would undo Disarming, the World Cup theft and the finale (DIV-127, 🔒 DIV-006); a holster, which looks ridiculous; an earring or piercing that stores it; a flat patch with the wand stuck to it, which leaves it in plain sight; a Muggle-repelling charm on the wand or the pocket, which is silly.
 
 ### Spares and swapping
 

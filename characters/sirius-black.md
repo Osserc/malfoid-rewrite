@@ -121,7 +121,7 @@ What he already is in the bible needs no new reason: the man who frees himself o
 - **Sirius tells Harry the story when he does the wand**, in the first days at Grimmauld, and **this is where Peter comes up as the one who invented it.** Sirius would bring it up here of his own accord: **he wants Harry to know Wormtail's other side**, the clever friend the other three had good reason to love (Q-003).
 - *(Claude's candidate:)* Harry says it should be "neutered", and Sirius says Remus made the same point.
 - **It comes back in Dumbledore's office**, at the end of B4 (below, DIV-177).
-- *(Claude's suggestion, 2026-12-24:)* **the wand patch comes with it** (DIV-185, [magic](../setting/magic.md)): a wand the Ministry can't hear is worth looking after. A shop-bought thing handed over in passing, not a third gift with its own scene.
+- *(Claude's suggestion, 2026-12-24:)* **the movable wand pocket comes with it** (DIV-185, [magic](../setting/magic.md)): a wand the Ministry can't hear is worth looking after. A shop-bought thing handed over in passing, not a third gift with its own scene.
 
 **What it does** *(author, 2026-12-24)* · DIV-181. **Peter left the Trace where it was and made it silent.** Whoever inspects the wand finds what should be there, where a missing Trace would tell them something illegal was going on. That is what "hushing" says, and it is the measure of Peter: **not breaking a Ministry charm, which any good wizard could, but fooling it.** Nobody else, Ollivander included, will ever work the secret out.
 

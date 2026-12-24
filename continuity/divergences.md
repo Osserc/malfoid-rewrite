@@ -2818,8 +2818,8 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 
 - **Status:** draft
 - **Canon:** wands go in a pocket, usually somewhere in the robes.
-- **Ours:** **a charmed pocket inside the sleeve opposite the wand hand.** The wand can't fall out, and the hand finds it at once. It holds but doesn't lock, and it never brings back a wand that has been lost or taken.
-  - **For Muggle clothes there is a patch** that does the same job. Harry has one from summer 1994; Ron hasn't, and his is the wand stolen at the World Cup.
+- **Ours:** **a charmed pocket inside the sleeve opposite the wand hand.** The wand can't fall out, the hand finds it at once, and the pocket fits itself to the wand inside while staying small outside, so the wand never shows or bends. It holds but doesn't lock, and it never brings back a wand that has been lost or taken.
+  - **For Muggle clothes there is a movable pocket** that sticks to any cloth and does the same job. Harry has one from summer 1994; Ron hasn't, and his is the wand stolen at the World Cup.
   - **Moody's canon telling-off in B5**, over the wand in Harry's back pocket, **becomes a grunt of approval.**
 - **Why:** an ordinary pocket is a poor place for the most important thing a wizard owns, and there had to be a magical answer. A recall would have broken Disarming and the finale.
 - **Home:** [setting/magic.md](../setting/magic.md)
