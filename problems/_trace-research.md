@@ -12,7 +12,7 @@ status: open
 - **Items that touch a 🔒 or *(settled)* entry are marked.**
 - **State, second round, 2026-12-22:** the Ministry artifact is scrapped for Rowling's Book and Quill, and the Trace hears only the wand's own casts. Struck items keep a line saying why.
 - **State, third round, same day:** **the Trace's groundwork (section B) is closed**, and so is T-17. T-05 can wait for B7. **The scenes (section C) are next**, starting with T-18.
-- **State, fourth round, 2026-12-24:** **T-18 is closed** and recorded as DIV-178. Next: the rest of section C.
+- **State, fourth round, 2026-12-24:** **T-18 is closed** and recorded as DIV-178. **T-11, T-12, T-13, T-19 and T-20 are closed** and wait for the fold. Left in section C: T-15, T-16.
 
 ---
 
@@ -108,14 +108,14 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | T-21 | The spaying tricks the charm, it doesn't remove it | design | **closed** |
 | **C** | **The scenes** | | |
 | T-18 | Dobby's pudding, B2 | design | **closed** → DIV-178 |
-| T-19 | Aunt Marge, B3 | 🟡 | open; probably nothing to fix |
-| T-11 | The camping trip | design | open |
-| T-12 | The gloating, and who hears it | design | open |
-| T-13 | Dracaena asks Sirius | design | open; that she asks is the author's (framing 15) |
+| T-19 | Aunt Marge, B3 | 🟡 | **closed** |
+| T-11 | The camping trip | design | **closed** |
+| T-12 | The gloating, and who hears it | design | **closed** |
+| T-13 | Dracaena asks Sirius, and Wormtail in B6 | 🔒 design | **closed**; the B6 scene itself is for its own session |
 | T-14 | The Dark Mark, cast with Ron's wand | design | **closed**; the fuel for Ron → Q-010 |
 | T-15 | The B5 hearing | 🔒 🔴 | open; a candidate answer |
 | T-16 | B7: the escape from Privet Drive | 🟡 | open |
-| T-20 | The Riddle murders, B6 | 🟡 | open; better than canon |
+| T-20 | The Riddle murders, B6 | 🟡 | **closed** |
 
 ---
 
@@ -233,36 +233,64 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 - **For T-14:** by the World Cup, Harry has seen an elf cast with a wand.
 - **At the fold:** DIV-178 links here for the Trace. Point it at the Trace's own entry before deleting this file.
 
-### T-19 · Aunt Marge — open, probably nothing to fix
+### T-19 · Aunt Marge — closed
 
-An accident without a wand, so the Trace is silent. But a woman floating over Surrey gets noticed, and in canon the Ministry is already looking out for Harry because of Sirius. Fudge waves it away as before.
+**No wand, so no Trace** *(author, 2026-12-24)*. A flash of wild magic out of anger, which a child can't control, and expelling him for it would be absurd.
 
-### T-20 · The Riddle murders · B6 — open
+- **How the Ministry knows:** a floating woman is conspicuous, and it has whole departments for this kind of thing.
+- **And somebody was most likely stationed near Privet Drive already**, expecting Sirius to try to get to Harry.
 
-In canon Dumbledore explains here that the Ministry can't tell who cast. Ours can tell which wand.
+### T-20 · The Riddle murders · B6 — closed
 
-- **It gets cleaner.** Tom takes the wand of a grown man, which carries no Trace. The Ministry finds Morfin's wand did it, and Morfin says he did.
-- **To fix:** Dumbledore's explanation to Harry, which has to say this instead of canon's version.
+**Riddle takes Morfin's wand, as in canon. No Trace required** *(author, 2026-12-24)*. A grown man's wand carries none, the Ministry finds that Morfin's wand did it, and Morfin says he did.
 
-### T-11 · The camping trip · DIV-176 — open
+- **How he manages it with a wand that isn't his** *(author)*: he is exceptional, and it is Dark magic, which draws heavily on the caster's malice (`setting/magic.md`, *Dark Magic runs on intent*, draft).
+- *(Claude's note:)* our rule gives him the motive for the borrowing: he is sixteen, and his own wand would have reported him.
+- **To fix at the fold:** Dumbledore's explanation to Harry, which has to say this instead of canon's version.
 
-Works as it is: a spayed wand, no other wizards about, and nothing registers. Told in summary, as decided. **It is the one scene that doesn't wait for anything here.**
+### T-11 · The camping trip · DIV-176 — closed
 
-### T-12 · The gloating — open
+**It works as it is; nothing to add** *(author, 2026-12-24)*. A spayed wand, no other wizards about, and nothing registers. Told in summary, as decided.
 
-- **At the Burrow, to Ron and Hermione.** The twins are sixteen and would want theirs done on the spot, and Arthur works for the Ministry. So Harry can't gloat to the whole house, unless being overheard is the joke.
-- **To Dracaena, on the World Cup afternoon** (DIV-175), when he takes her off under the Cloak. **The guard:** that scene must give her nothing that says Harry loves her (DIV-041). Showing off is safe.
-- **What he can say about it.** The craft is Sirius's, and she works out that afternoon that Sirius is innocent. The two fit together.
+### T-12 · The gloating — closed
 
-### T-13 · Dracaena asks Sirius · DIV-175, Q-206 — open
+*(Author, 2026-12-24.)*
 
-She asks (framing 15). The slot is the cave above Hogsmeade, after the Second Task.
+- **To Ron and Hermione he is open.** He shows off what Sirius gave him while he fills them in on the summer, the dream and the scar included. **Not in front of the house:** the twins would want theirs done on the spot, and Arthur works for the Ministry.
+- **To Dracaena, on the World Cup afternoon** (DIV-175), he is just happy to show her **what her bravery bought him.** She is the reason he is having the best summer of his life.
+- **The guard** (DIV-041 *(settled)*), *(author)*: **no debt is settled here.** What she sees is a boy overjoyed at something she did for him, thanking her because of it. **So she files it under how he is**: he's nice to everyone, *of course he'd do this.*
+- **Harry mentions that Hermione is envious**, and she takes it as confirmation: there is nothing else behind it, and he is thinking of "his girlfriend" even when the two of them are alone. **It fuels the ferret** (DIV-095).
+- **To fix at the fold:** DIV-175's *Why* says his gratitude is the first thing he gives her that she can't misread. Now she does misread it.
+- **It plants T-13:** this is where she learns the thing exists.
 
-- **Why:** not to be outdone by Harry. That holds whatever T-07 decides.
+### T-13 · Dracaena asks Sirius, and Wormtail in B6 · 🔒 touches DIV-020 · DIV-175, Q-206 — closed
+
+**She absolutely asks, on the grounds that she wants to have fun too** *(author, 2026-12-24)*. The slot is the cave above Hogsmeade, after the Second Task.
+
 - **Without wards the envy is plain and total:** a Malfoy can't cast in her own house, and Harry Potter can cast anywhere.
-- **Asset** *(Claude's candidate)*: if she refuses "spaying" and says "hush", she is using **Peter's word**. Sirius would feel it. Whether she knows depends on whether Harry told her the whole story. Never explain it.
 - **It isn't charity**, which she can't stand: she saved his life.
-- **Ripple to check:** her wand is hushed from B4 on. Nothing found so far depends on her being traced.
+- **She won't say "spaying", ever; it's ridiculous** *(author)*. She says "hush", which is **Peter's word**.
+
+**What it is for in B6** *(author, 2026-12-24)*. Voldemort recruits her by force, and Bellatrix "teaches" her, Occlumency included, as canon's Snape says. **Bellatrix hates her, and it will not be good for Dracaena.** The specifics wait for their own scene.
+
+- **Wormtail remarks that her wand is hushed**, so they don't need to find her a black-market one to practise the Unforgivables with.
+- **He recognises his own work, and he is the only person who can.** Nobody else, Ollivander included, will work the secret out (T-21).
+- **She never masters what Bellatrix wants, because she doesn't want to.** It agrees with the intent rule (DIV-084) and with the Cruciatus she can't finish (DIV-096).
+
+- **How it comes up** *(author agrees)*: Wormtail has told them he can do this. It is mostly useless to Death Eaters, who are all of age. **So he is the one asked to hush her wand, and he finds it already done.**
+- **He can't keep Harry's quiet** *(author)*. Voldemort has just put Dracaena through the wringer, and Wormtail has no mental defences. **So Voldemort knows from summer 1996 that Harry's wand is silent** → T-16.
+
+**Occlumency** *(author)*. **Snape taught her, and that stands** (DIV-020 *(settled)*). Bellatrix doesn't teach: **she harasses her with Legilimency to make her practise.**
+
+- **Dracaena learns first-hand what a good teacher and a bad one feel like.** If Snape stays insufferable with Harry in B5, it is a parallel: the good teacher she had is the bad one Harry had.
+- **In B6 Snape finds traces of Bellatrix** when he tries to read her, and notes only that her defences are stronger, sharper.
+- **To fix at the fold:** DIV-020, which leaves Bellatrix out, and her roster line.
+
+**Also closed** *(author)*:
+
+- **She calls it "hushing" in front of Wormtail**: the name he wanted and James overruled. Never point at it.
+- **Wormtail simply says it was Sirius.** He has no reason not to, and Bellatrix has nothing to work out. She killed him weeks before (if Q-204 keeps his death), so it is one more reason to hate her niece.
+- **She never uses the Imperius on Rosmerta.** The Unforgivables won't take for her, so it is the potion. Recorded in [imperius](imperius.md), so that nobody reverts it later.
 
 ### T-14 · The Dark Mark · B4 delta 8 — closed
 
@@ -287,15 +315,16 @@ A spayed wand reports nothing, so the Ministry shouldn't know about the Patronus
 Canon shapes the escape around the Trace. Harry's has been silent for three years.
 
 - **The date still holds without it:** his mother's protection ends when he turns seventeen.
+- **Voldemort knows the wand is silent**, from Wormtail, since summer 1996 (T-13). So his side can't count on the Trace to give Harry away, and has to watch the house.
+- **Dobby is a hole here** *(Claude)*. He can always go to Harry, and in summer 1994 he took him straight to the Burrow (DIV-173). Something has to stop him doing it again. *(Claude's candidate:)* by summer 1997 he is too far gone to carry anybody, and at Christmas he can only because the Manor is still partly his (DIV-050, DIV-179).
 - **The method needs a look:** why they fly, when nothing would report him Apparating. *(From memory:)* canon also has the Ministry, already infiltrated, forbid the other ways out of the house. DIV-103 settles the fight, not this.
 
 ---
 
 ## Order of work
 
-1. **The rest of section C.**
-2. **T-15, T-16 and T-20** can become `Q-###` entries, or notes on Q-202 and Q-203.
-3. **T-05** waits for B7.
+1. **T-16**, then **T-15**, which waits on Q-203. They can become `Q-###` entries, or notes on Q-202 and Q-203.
+2. **T-05** waits for B7.
 
 ## Verified, logged so nobody re-checks
 
