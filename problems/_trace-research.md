@@ -14,6 +14,7 @@ status: open
 - **State, third round, same day:** **the Trace's groundwork (section B) is closed**, and so is T-17. T-05 can wait for B7. **The scenes (section C) are next**, starting with T-18.
 - **State, fourth round, 2026-12-24:** **T-18 is closed** and recorded as DIV-178. **T-11, T-12, T-13, T-19 and T-20 are closed** and wait for the fold. **T-16 is closed** as moot, and recorded as DIV-180 and Q-207.
 - **State, last round, 2026-12-24:** **every item is closed or struck.** What's left is to verify the work and fold it in: see *Handoff*, at the end.
+- **State, verification, same day:** the closed items were checked against the bible and against canon. T-06, T-09, T-14, T-19 and T-20 are amended, **T-22 is new and closed**, and the handoff's fold list is longer. **What's left is the fold.**
 
 ---
 
@@ -51,6 +52,9 @@ In the author's terms, numbered so items can cite them. These are the premises t
 28. **The Trace reports whoever casts with the wand.** Otherwise siblings could swap wands, which would defeat the purpose of having it. A parent casting with a child's wand is such a corner case that it doesn't need a rule.
 29. **The Dark Mark is cast with somebody else's wand, probably Ron's.** Harry can cast with impunity, so he guards his. Priori Incantatem does the work, not the Trace. **The signal does get sent, and Ron is still innocent.**
 30. **It may be one of the things that turn Ron against Harry this year.** A lot of fuel has been poured, almost by accident, on Ron's inadequacy, especially with Harry having the time of his life with Sirius and getting his wand hushed. The author has more ideas that could drive Ron over the edge for good, at least until the First Task.
+31. **Riddle overpowers Morfin with his hands, and only *then* Stuns him.** The Stun in canon is Dumbledore's reconstruction, and Morfin is old, in a decrepit house, in no position to resist anyone. *(The alternative, Voldemort discovering his own version of hushing, isn't taken.)*
+32. **Lumos doesn't count.** There's no point in persecuting what could pass for a glowy stick, and the Ministry even knows *which* magic was cast. With the Statute of Secrecy as the pretext, Lumos is fine.
+33. **The graveyard would have been reported, but couldn't be.** It changes nothing for the plot, and we don't invent a Hogwarts shroud that covers it.
 
 ---
 
@@ -71,6 +75,10 @@ In the author's terms, numbered so items can cite them. These are the premises t
 | Moody plans the escape as if magic done near Harry would register too | B7 | checked |
 | Hermione tries a few spells before her first day, unpunished | B1 | checked |
 | Students cast on the Hogwarts Express | several | memory |
+| Harry casts Lumos in the street just before the Knight Bus comes, and nobody mentions it | B3 | the spell checked, the silence memory |
+| Hermione and Ron cast Lumos in the wood after the World Cup | B4 | checked |
+| Harry lights his wand at Little Whinging before the Patronus, and the Ministry's letter charges only the Patronus | B5 | memory |
+| Riddle Stuns Morfin, takes his wand, kills the Riddles with it and plants a false memory. The Stun is Dumbledore's reconstruction | B6 | checked; the reconstruction: author, from the book |
 
 **So, on the author's question:** no, it isn't explicit. What canon states is a rule that can't be enforced in a wizarding home. We're free to decide how much anyone takes advantage.
 
@@ -117,6 +125,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | T-15 | The B5 hearing | 🔒 🔴 | **closed as deferred** to B5 planning → Q-203 |
 | T-16 | B7: the escape from Privet Drive | 🟡 | **closed**, moot → Q-207 |
 | T-20 | The Riddle murders, B6 | 🟡 | **closed** |
+| T-22 | The graveyard, B4: the report that was never sent | 🟡 | **closed** |
 
 ---
 
@@ -177,6 +186,10 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 - **It has nothing to say about magic done without a wand**: small children, elves, accidents.
 - **Corrected:** an earlier version of this item said the owner gets the blame whoever is holding the wand. That was Claude's inference from Dobby's pudding and never the author's rule.
 - **It reports the wand whoever is holding it** (framing 28). The owner matters only for the date it breaks. If it checked the hand, two siblings could swap wands and both cast freely. It also agrees with DIV-126 *(settled)*: a wand doesn't know whose hand it's in.
+- **It reports which spell and which wand, and nothing about the surroundings.** So the Ministry can't tell whether a Muggle was there to see it.
+- **Lumos doesn't count** *(author, 2026-12-24; framing 32)*. The Ministry sees it and doesn't bother with a light. Canon's Lumos in B3 and B4 stand as they are.
+  - *(Claude's condition, agreed:)* **the exemption comes from the spell, never from the place.** If being out of Muggles' sight excused a cast, Dracaena could do as she liked at the Manor, and the grievance in T-07 would be gone.
+  - **Lumos is the only one named**, so there is never a list to draw up.
 - **Rejected by the author, so not re-proposed:** a Trace that hears magic around the wand (framing 16), and an artifact that hears raw magic (framing 8).
 
 ### T-07 · Wizarding homes: no wards — closed
@@ -197,7 +210,7 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 
 ### T-09 · The castle and the train: a concession — closed
 
-**While Hogwarts has charge of a child, the Trace doesn't apply** (framing 14): the grounds, Hogsmeade visits, the train. **It is a concession, not a mechanism** (framing 22). Families wouldn't accept the Ministry ruling on their children's education, so the Ministry gave way at the school's door.
+**Where Hogwarts has charge of a child, the Trace doesn't apply** (framing 14): the castle and its grounds, Hogsmeade visits, the train, **and nowhere else.** A Tournament task doesn't stretch it to a graveyard in Little Hangleton (T-22). **It is a concession, not a mechanism** (framing 22). Families wouldn't accept the Ministry ruling on their children's education, so the Ministry gave way at the school's door.
 
 - **It gives B5 its legal shape.** The Ministry can't simply reach into Hogwarts, so it has to legislate its way in, one decree at a time. **Umbridge is the concession being taken back**, and the families who won it have reason to mind.
 - **Hermione's spells before B1** were let go because she couldn't have known the rule. No mechanism needed.
@@ -246,6 +259,7 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 
 - **How the Ministry knows:** a floating woman is conspicuous, and it has whole departments for this kind of thing.
 - **And somebody was most likely stationed near Privet Drive already**, expecting Sirius to try to get to Harry.
+- **The Lumos in the street, just before the Knight Bus,** is a wand cast, and it doesn't count (T-06). Nothing in B3 changes.
 
 ### T-20 · The Riddle murders · B6 — closed
 
@@ -253,6 +267,10 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 
 - **How he manages it with a wand that isn't his** *(author)*: he is exceptional, and it is Dark magic, which draws heavily on the caster's malice (`setting/magic.md`, *Dark Magic runs on intent*, draft).
 - **Why he borrows it** *(author confirms, 2026-12-24)*: he is sixteen, and his own wand would have reported him.
+- **How he gets the wand** *(author, 2026-12-24; framing 31)*: **with his hands.** Morfin is old and can't resist him. **Only then does he Stun him, with Morfin's own wand.** Riddle's wand never comes out.
+  - **Not taken:** Riddle finding his own version of hushing. *(Claude's reasons:)* it would make Peter's craft something Riddle got to first, and he would have no more need of a borrowed wand.
+  - *(Claude's note:)* the false memory is cast with Morfin's wand too, for the same reason. The wand could have shown it, but Morfin confessed, so nobody looked further.
+- *(Claude's, an asset:)* **the same trick three times.** Dobby with Harry's wand (B2), Crouch with Ron's (B4), Riddle with Morfin's (B6): each time the wand is identified and the wrong person is blamed. B2 teaches the reader the rule B6 turns on. **Never point at it.**
 - **To fix at the fold:** Dumbledore's explanation to Harry, which has to say this instead of canon's version.
 
 ### T-11 · The camping trip · DIV-176 — closed
@@ -304,6 +322,7 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 **The wand is Ron's, probably** (framing 29). Harry guards his own.
 
 - **There is no hole left.** Ron's wand was never silenced. The Trace reports it, Priori Incantatem agrees, and Ron is innocent.
+- *(Claude's staging:)* **in the wood, before the Mark,** Harry and Hermione light their wands, which doesn't count (T-06). **Ron reaches for his and it's gone.**
 - **Arthur is there**, and it's his son in trouble in front of his colleagues.
 - **To fix at the fold:** B4 delta 8, which says Harry's wand; the line in [sirius-black](../characters/sirius-black.md) about Harry's wand having been in the Ministry's hands; the matching point in Q-202.
 - **Fuel for the falling-out** (framing 30, Q-010). The bible keeps canon's quarrel after the Goblet, as a draft. This adds to it: Harry has a home with Sirius and a wand that can do as it likes, and Ron's wand is the one that conjures the Dark Mark. **The author has more ideas; they aren't for this file.**
@@ -323,36 +342,47 @@ A spayed wand reports nothing, so the Ministry shouldn't know about the Patronus
 
 **There may be no escape from Privet Drive at all** *(author, 2026-12-24)*. Lily's protection ended when Sirius gave Harry a home in 1994 (DIV-180), so he has no reason to go back there. How B7 opens, and where Moody makes his stand, is **Q-207**. What this item had found is there: Wormtail's giveaway, why nobody leaves by magic, and Dobby.
 
+### T-22 · The graveyard · B4 delta 40 — closed
+
+**The Trace would have reported Harry's wand, and couldn't, because the wand is silenced** *(author, 2026-12-24; framing 33)*. He duels Voldemort in Little Hangleton, outside anything the school's concession covers (T-09).
+
+- **It changes nothing in the plot.** No invented cover from Hogwarts is needed.
+- **The irony** *(Claude's)*: Sirius's gift cost Harry the one Ministry record that would have put his wand there that night. **No character ever notices, and the book never says it.**
+
 ---
 
 ## Handoff: verify, then fold
 
-**For a fresh session.** Every item is closed or struck, but most of it exists only in this file. **Verify first, and report to the author before folding.** Follow *Recording a decision* in `CLAUDE.md`, and don't commit.
+**For a fresh session.** Every item is closed or struck, but most of it exists only in this file. **The verification is done; fold next.** Follow *Recording a decision* in `CLAUDE.md`, and don't commit.
 
 ### Already in the bible
 
 Recorded during this work, so check them rather than write them again: DIV-178 (the pudding), DIV-179 (what Dobby runs on), DIV-180 (Lily's protection), Q-207 (how B7 opens), the amendments dated 2026-12-24, and the mechanism in [imperius](imperius.md). The three `DIV`s are drafts; only the author settles them.
 
-### To verify
+### Verified, 2026-12-24
 
-1. **The closed items agree with each other**, and with every 🔒 and *(settled)* entry they name. Later framings overrule earlier ones.
-2. **The 2026-12-24 amendments agree everywhere**: ledger, home files, timeline, reveals, outlines.
-3. **Canon marked *memory*** in the table above, before anything rests on it.
+1. **The closed items agree with each other**, and with the 🔒 and *(settled)* entries they name. The only settled text that changes is what the fold list names. Later framings overrule earlier ones.
+2. **The 2026-12-24 amendments**: no contradiction found in the ledger, timeline, reveals and outlines, as far as they touch the Trace.
+3. **Still open: canon marked *memory*** in the table above. Check it against the books before anything rests on it.
 
 ### To fold
 
-1. **The Trace** (T-06 to T-10): a new `DIV`, with its home in [magic](../setting/magic.md), *What standardisation did to the world*. It answers the Trace point in Q-201.
+1. **The Trace** (T-06 to T-10, Lumos included): a new `DIV`, with its home in [magic](../setting/magic.md), *What standardisation did to the world*. It answers the Trace point in Q-201. The same section says *the Trace on children*: ours is on the wand.
 2. **The Book and the Quill** (T-01, T-04): a new `DIV`, since they aren't in the seven novels. T-05 goes in as a line at most.
-3. **The spaying** (T-21): [sirius-black](../characters/sirius-black.md) and Q-202, whose open points on the Trace are now answered.
+3. **The spaying** (T-21): [sirius-black](../characters/sirius-black.md) and Q-202, whose open points on the Trace are now answered. Two of its bullets still argue from canon's rule (other wizards nearby, and the wild).
+   - **The rescue** in [sirius-black](../characters/sirius-black.md) and DIV-172: Sirius hides his magic at Privet Drive because the Ministry would pin it on Harry, and our Trace wouldn't hear his wand. It needs another reason. *(Claude's candidate:)* somebody may be watching the street for him, as in T-19.
+   - **The reveals row on Peter's craft:** Ron, Hermione and Dracaena know it exists from summer 1994 (T-12). Whether Harry tells them it was Peter's is open.
 4. **Hermione and the slur** (T-17): a row in the B2 delta for the Quidditch pitch, kept as Ron's scene and still a draft. For B1: Q-092, DIV-074, and the *(settled)* line in [hermione-granger](../characters/hermione-granger.md), which becomes *she never brings it up*.
 5. **Luna's theory** (T-10): unplaced, and she has no character file yet. Her roster line, or a `Q-###`.
-6. **The Dark Mark** (T-14): B4 delta 8, the line in [sirius-black](../characters/sirius-black.md), Q-202. The fuel for Ron goes to Q-010.
+6. **The Dark Mark** (T-14): B4 delta 8, with the lights in the wood, the line in [sirius-black](../characters/sirius-black.md), Q-202. The fuel for Ron goes to Q-010.
 7. **The gloating** (T-12): DIV-175, including its *Why*, which says she can't misread his gratitude. Now she does.
 8. **Dracaena's wand** (T-13): DIV-175 and Q-206 for the asking. For B6: DIV-020 *(settled)*, Bellatrix's roster line, the B6 outline, and the reveals row on Peter's craft, where Voldemort's side learns that both wands are silent.
-9. **The Riddle murders** (T-20) and **Aunt Marge** (T-19): wherever B6 and B3 keep their canon changes. T-19 changes nothing in canon and may need no entry.
+9. **The Riddle murders** (T-20): B6 has no canon delta yet. *(Claude's suggestion:)* the B6 outline, under *Still to place*. **Aunt Marge** (T-19) changes nothing in canon and may need no entry.
 10. **The hearing** (T-15): a note in Q-203, marked as deferred, with the candidate as Claude's.
-11. **DIV-178 links to this file.** Point it at the Trace's new entry.
-12. **Then delete this file**, once `grep -rn "_trace-research"` finds nothing else.
+11. **The graveyard** (T-22): one line, in B4 delta 40 or with the spaying.
+12. **Q-200** was waiting for the Trace work to be on paper. That half is now met; the other plotline it waits on isn't.
+13. **DIV-178 links to this file.** Point it at the Trace's new entry.
+14. **Then delete this file**, once `grep -rn "_trace-research"` finds nothing else.
 
 ## Verified, logged so nobody re-checks
 
