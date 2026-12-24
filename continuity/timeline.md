@@ -115,6 +115,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 - **1994-06/07, a week or two after term**: Sirius, having laid false trails, takes Harry out of Privet Drive on the motorbike. The Dursleys are Obliviated into believing he stayed at school. DIV-172
 - **1994-07, days later**: Dudley finds one of the twins' toffees in the empty room and the Ministry sends Arthur, who finds the Dursleys sure Harry is at Hogwarts in July. Mrs Figg reports the boy isn't there. The Weasleys ask Dobby, who comes to Grimmauld, goes back with *Harry Potter is safe!* and nothing more, and Arthur writes to Dumbledore. DIV-172, DIV-173
 - **1994-07**: Dumbledore at Grimmauld. Sirius won't send Harry back — *the quicker draw*, in Harry's hearing — and there is no deal. Dumbledore tells the Weasleys not to ask. He also works out that Lily's protection has ended, and tells nobody (DIV-180). The mirror and the jailbroken wand date from the first days. DIV-172, DIV-174, Q-202
+- **1994-07, the first days at Grimmauld** *(draft)*: Sirius, as a dog, takes Harry to Camden for clothes of his own. Harry burns Dudley's old ones with the silenced wand. DIV-187, [camden](../scenes/b4/camden.md)
 - **1994-07-31**: Harry turns fourteen at Grimmauld. DIV-172
 - **Summer 1994**: Lupin comes to Grimmauld. Harry and Sirius take Buckbeak home to the Forest on a camping trip; Remus finds out afterwards. DIV-172, DIV-176
 - **1994-08, days before the World Cup**: the scar at Grimmauld, on the night of the Riddle House murder, with Sirius in the next room. Sirius writes to Dumbledore. Then Dobby Apparates Harry into the Burrow, the second visit Kreacher misses. DIV-172, DIV-173
@@ -169,6 +170,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 - **End of B4 (June 1995)**: Lucius orders Dracaena to cut ties with Potter. She refuses, throwing Harry's silence about him back at him, and he comes up with the "keeping tabs on Potter" strategy. DIV-013, DIV-040, DIV-047, Q-022
 - **Summer 1995**: Snape teaches Dracaena Occlumency, and sees her memories of Harry. DIV-020, DIV-031, Q-043
 - **Summer 1995**: Dracaena writes to Harry at Privet Drive all summer. Dobby carries the letters, past an Order that is watching his post. DIV-065, Q-075, Q-076
+- **Summer 1995, Privet Drive** *(draft)*: Vernon tries to bully Harry, who casts in front of him, and no owl comes. After that he goes where he likes, and buys himself new clothes. DIV-187
 
 ## B5 · 1995–96
 

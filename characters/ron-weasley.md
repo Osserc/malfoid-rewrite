@@ -42,6 +42,8 @@ status: draft
 
 *(draft)* Q-010. Canon's falling-out holds, jealousy and all, and DIV-005 gives it a second edge. Canon's Ron resents the glory; ours watches the whole school find out that the person Harry would miss most is Malfoy. His best friend has been lying to him for months, and lying about *her*, the girl who has sneered at his family since they were eleven. Which wound leads is open, and so is what he makes of the relationship once it's public.
 
+**The summer Harry had** *(author, 2026-12-24; draft)* · DIV-187. **They used to be the two boys in hand-me-downs, and now there is only one.** Harry comes back with clothes of his own and a cool godfather, who took him camping across England on a hippogriff and gave him a wand he can use in the holidays. Ron has a mouldy set of dress robes and Pigwidgeon. *(Claude's:)* the owl was a present from Sirius too (canon), so the same man gave Harry a summer and Ron something he is embarrassed by. **He is glad for Harry when he sees him, and it goes sour later.** Harry offers him nothing, because he knows a Weasley wouldn't take it.
+
 ## End of B4: the second rift *(settled)* · DIV-063
 
 Canon's quarrel mends and the three part at King's Cross as friends. Ours opens a second break in the last days of term, and it doesn't mend before the summer.

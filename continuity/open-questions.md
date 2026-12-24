@@ -104,7 +104,7 @@ What's Ron's role without the hostage spot? Does the Harry–Ron falling-out sti
 
 *Also answered:* the glory is no longer his only ground. **The Second Task tells the whole school he is not the person Harry would miss most**, which is the sharper version of his wound and the one the locket should use in B7 instead of canon's dead Hermione taunt (DIV-005, DIV-124, Q-157).
 
-*More fuel (draft, author, 2026-12-24):* **the Dark Mark is conjured with Ron's wand** (DIV-181), in the summer Harry has a home with Sirius and a wand that can do as it likes. It lands on Ron's inadequacy, and may be one of the things that turn him against Harry this year. **The author has more ideas that could drive him over the edge for good, at least until the First Task.**
+*More fuel (draft, author, 2026-12-24):* **the Dark Mark is conjured with Ron's wand** (DIV-181), in the summer Harry has a home with Sirius and a wand that can do as it likes. It lands on Ron's inadequacy, and may be one of the things that turn him against Harry this year. **The author has more ideas that could drive him over the edge for good, at least until the First Task.** The first of them: Harry comes back from Sirius in clothes of his own, and Ron is the only one left in hand-me-downs (DIV-187, [ron-weasley](../characters/ron-weasley.md)).
 
 Still open: how the reconciliation goes, and what Ron makes of the relationship once it's public.
 
@@ -638,6 +638,7 @@ Harry and Dracaena live at Malfoy Manor and Kreacher restores it. Open:
 - **What Kreacher keeps of Dobby.** One object, one thing he will not explain to the children. He is the only one who ever knew Dobby was dying, so the remembering is his. Without it the ending reads as Dobby's death being paid back.
 - **Lucius and Narcissa's place in it,** and how often they are at the Manor.
 - **How much of it is on the page** versus left to the reader.
+- **The leather jacket** *(author, 2026-12-24)*: it could be handed down to their children. Whether the epilogue shows it is open. DIV-187, [duelling-club](../threads/duelling-club.md)
 - **Why the apology waits until B7 at all** *(answered, DIV-154)*. Not an apology withheld: **an act unavailable.** Nothing she could do would have restored anything, until Shell Cottage handed her a debt she could execute.
 - **Post-story material.** Anything past the epilogue is *what might happen*, not canon, and has no home in the repo. Directories for post-epilogue episodes can be added later; not a priority. *Author's lean, for whenever that happens:* Dracaena campaigns for Hermione's method behind closed doors, in the rooms Hermione cannot get into (Q-100).
 
@@ -1402,6 +1403,9 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **The hearing, deferred on purpose** *(author, 2026-12-24)*. Harry's wand is silent (DIV-181), so the Ministry shouldn't know about the Patronus at Little Whinging, and our B5 already has the hearing, with Fudge's line in it (DIV-084).
   - *(Claude's candidate, not adopted:)* **Umbridge saw it.** She drove the Dementors there and held them herself (DIV-085), so she was close by. The report comes from her, and she can't say how she knows. The charge then arrives with no Trace record behind it, and anyone who knows about the wand, such as Harry or Sirius, could work out that **somebody was there**.
   - **The risk:** a hearing about a cast the Trace missed invites someone to examine the wand.
+  - **What DIV-187 adds** *(draft, 2026-12-24)*. In June Harry casts in front of Vernon, and no owl comes. **So by August the reader and the Dursleys have both seen that the Ministry can't hear this wand, and then a letter arrives.**
+    - *(Claude's candidate:)* **that makes the letter the clue.** Harry has every reason to know it is impossible, which plays straight into Umbridge having been there.
+    - **The Dursleys are now witnesses** to a cast the Ministry never recorded, and to Harry saying the wand is illegal.
 - **Fixed whatever B5 becomes** *(author)*: **Harry spends summer 1995 at Privet Drive.** Sirius agrees to it at the end of B4, because he has to gather the old crowd and can't leave Harry unattended (DIV-177). DIV-065, Q-075, DIV-084 *(settled)*, DIV-085 and DIV-100 *(settled: "the night they bring him out of Privet Drive")* rest on it.
   - **Dumbledore's reason** *(author, 2026-12-24)*: he fears Voldemort will spy through Harry, so Harry has to be kept in the dark, and there is no other house where he can be (DIV-180).
     - **The mirror is the catch** *(Claude)*. Harry can talk to Sirius, who is at headquarters, so it only works if Sirius agrees to tell him nothing. It bears on *maybe Sirius does tell him*, below.
@@ -1426,7 +1430,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 **Opened 2026-12-21**, from the Sirius research. In DIV-172 (draft), Sirius takes Harry out of Privet Drive a week or two after term ends, and Harry stays at Grimmauld until the World Cup. The rescue, Dumbledore's visit, Dobby's, Lupin's arrival and the scar are drafted in [characters/sirius-black.md](../characters/sirius-black.md). **What fills the rest of the summer is open**, and belongs to B4 planning.
 
 - **The rule** *(author)*: **a happy summer.** Sirius is no combat instructor and sets no homework; that is for school, and friends.
-- **The page budget** *(author)*: **a couple of full scenes; the rest is mentioned**, told in summary or recounted to Ron and Hermione.
+- **The page budget** *(author)*: **a couple of full scenes; the rest is mentioned**, told in summary or recounted to Ron and Hermione. **[Camden](../scenes/b4/camden.md) is one of them** *(draft, 2026-12-24)* · DIV-187.
 - **The guard:** B4 is the year Moody builds Harry (DIV-102). Sirius blesses rather than teaches, which is how the Conjunctivitis Curse already reaches Harry (B4 delta 21a). A summer of lessons would crowd Moody's year and blur DIV-101's contrast between the two men.
 - **What's to hand:** the house; Mrs Black's portrait, which Sirius can't get off the wall; Kreacher; Buckbeak, until he's taken home to the Forest (DIV-176: a camping trip, told in summary); the mirror; the tapestry, names only, where Harry learns Dracaena is Sirius's family (DIV-172); Harry's fourteenth birthday, which falls there; a full moon, once Lupin has arrived. *(Claude's candidate, not adopted:)* no Wolfsbane without Snape, so Padfoot keeps the wolf company as at school, with Harry on the other side of the door.
 - *(Claude's framing, not adopted:)* **the summer is the best of him and the seed of his death.** He defies Dumbledore out of love, and the same trait kills him at the Ministry. He is the godfather who sees James (DIV-099), and the reader can just see that he isn't quite looking at the boy in front of him. **Once Lupin arrives, he is the one who notices.**

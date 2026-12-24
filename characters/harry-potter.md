@@ -242,7 +242,32 @@ _Open._
 
 ## Appearance
 
-Canon.
+Canon, except for what he wears.
+
+### Clothes *(draft)* · DIV-187
+
+*(author, 2026-12-24)* **Until summer 1994 he wears Dudley's cast-offs, and sometimes Vernon's (canon).** Then Sirius takes him to Camden, and he burns the lot ([camden](../scenes/b4/camden.md)).
+
+- **What he wears from then on is simple:** dark jeans, plain T-shirts, an open checked shirt, and the leather jacket Sirius pestered him into. What people notice isn't the style. It is that everything fits.
+- **He lands in the Burrow in them** (DIV-173), and everybody sees it. *(The reactions are Claude's.)*
+  - The twins whistle, and Arthur wants to know about the zip.
+  - Ron says "wicked", and means it. What it does to him later: [ron-weasley](ron-weasley.md), *B4: the falling-out*.
+  - **Molly hugs him, and stops.** The clothes fit, and somebody else saw to it. She has been told not to ask, so she still has it in her when she finds out in B5 whose doing it was (DIV-172).
+- **He wears the jacket to the World Cup** *(author)*, and Dracaena loves it ([sirius-black](sirius-black.md), *Dracaena*).
+  - **By B5 he has outgrown it, and it goes into her hoard** ([duelling-club](../threads/duelling-club.md), DIV-059).
+- **He doesn't offer to lend Ron anything** *(author)*. He learned long ago that the Weasleys won't accept it. **Paying Dobby to improve the Burrow is how he repays his foster family** (DIV-076).
+- **Summer 1995: he buys more, by himself** *(author)*. *(Claude's:)* he has shot up (canon), and the Camden jeans are too short. The Dursleys don't stop him, because of the wand (below). **Told in narration, with no scene of its own**: Harry likes his new clothes, and they are one of the things his wand bought him.
+
+### Vernon and the owl *(draft)* · DIV-187
+
+*(author, 2026-12-24)* **June 1995, back at Privet Drive.** Vernon starts bullying him again. Harry casually casts something, and his uncle waits for the owl that will expel him, and watches in terror as it doesn't come. *My godfather gave me an illegal wand*, says Harry, smirking, or something like it.
+
+- **Vernon knows the rule** from the warning Harry got in B2 (canon), and has relied on it ever since.
+- **It is the consolation from Dumbledore's office, put to use** (DIV-177): Sirius couldn't keep him, but he saw to it that the Dursleys can't hurt him.
+- **It is the first sight of B5's temper**, and it is Harry's own (*Harsher than canon*, above).
+- **It frees him to come and go, and that is all.** There is still nobody to go and see, so the summer is as lonely as DIV-065 needs.
+- *(Claude's candidate:)* it opens on Vernon demanding to know why the school won't keep him this year, as he thinks it did last summer ([sirius-black](sirius-black.md), *Assets*).
+- **What it does to the letter about the Patronus in August** is in Q-203.
 
 ## Relationships
 

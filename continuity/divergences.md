@@ -2833,3 +2833,15 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 - **Why:** comedy in the happy year, and it lands on Snape, who sat them together in the first place (DIV-056).
 - **Home:** [scenes/b5/the-swapped-robes.md](../scenes/b5/the-swapped-robes.md)
 - **Ripples:** Q-043 · DIV-013, DIV-020, DIV-056, DIV-060, DIV-184 · [books/b5/outline.md](../books/b5/outline.md) · [threads/harry-dracaena.md](../threads/harry-dracaena.md)
+
+### DIV-187 · Harry gets clothes of his own
+
+- **Status:** draft
+- **Canon:** Harry wears Dudley's cast-offs, and sometimes Vernon's, for the whole series, and never buys Muggle clothes.
+- **Ours:** **in July 1994 Sirius, as a dog, takes him to Camden, and he burns the old ones with the silenced wand.** He comes back with a leather jacket, which Sirius insisted on.
+  - **The Burrow notices**, Molly above all. Ron is the only one left in hand-me-downs (Q-010).
+  - **He wears the jacket to the World Cup, and Dracaena loves it.** She tells him he is *almost acceptable*, and knows it was Sirius's doing. **In B5, when he has outgrown it, it goes into her hoard**, and one day it could go to their children.
+  - **In June 1995 he casts in front of Vernon, and no owl comes.** After that he comes and goes as he likes, and buys his own clothes.
+- **Why:** Sirius would never stand for the cast-offs, and it shows at a glance what the summer did for Harry. It also breaks up a pair: he and Ron were poor together, and in B4 they aren't.
+- **Home:** [characters/harry-potter.md](../characters/harry-potter.md), *Clothes*; the trip itself is [scenes/b4/camden.md](../scenes/b4/camden.md)
+- **Ripples:** Q-010, Q-096, Q-203, Q-205 · DIV-012, DIV-041, DIV-059, DIV-060, DIV-065, DIV-076, DIV-172, DIV-173, DIV-175, DIV-177, DIV-181 · [characters/ron-weasley.md](../characters/ron-weasley.md) · [characters/sirius-black.md](../characters/sirius-black.md) · [books/b4/canon-delta.md](../books/b4/canon-delta.md) · [books/b4/outline.md](../books/b4/outline.md) · [books/b5/outline.md](../books/b5/outline.md) · [continuity/timeline.md](timeline.md) · [continuity/reveals.md](reveals.md) · [threads/harry-dracaena.md](../threads/harry-dracaena.md) · [threads/duelling-club.md](../threads/duelling-club.md)
