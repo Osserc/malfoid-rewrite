@@ -51,7 +51,17 @@ Canon default. Dry, half-mocking, even with friends.
 
 ## Appearance
 
-Canon default. *(draft)* His robe is the only fitted one in the castle: black, and buttoned from hem to chin (DIV-183, [society](../setting/society.md)). Whether there is a reason for the buttons: Q-208.
+Canon default. *(draft)* His robe is the only fitted one in the castle: black, and buttoned from hem to chin (DIV-183, [society](../setting/society.md)). The reason for the buttons is below.
+
+### The old robe *(draft)* · DIV-183, DIV-184
+
+*(author, 2026-12-24)* **As a boy he wore an old-fashioned closed robe with little under it, because his family was poor.** The school allows it ([hogwarts](../setting/hogwarts.md)): the list only says black, and that cut was once the fashion there.
+
+- **It keeps canon's memory in B5 as it is.** James hangs him upside down, the robe falls over his head, and there is only underwear beneath. Everyone else has a uniform on.
+- **The same robe could pass for prestige**, on somebody from an old family. On him it doesn't.
+- *(Claude's candidate:)* **the memory follows an exam (canon), so everyone has their robes fastened** and his looks like all the others, until James turns him over.
+- *(Claude's candidate:)* **it was his mother's**, like the old textbook in B6, and bleached with the school's spell, like Ron's.
+- **It is why the grown man is buttoned to the chin.** Never pointed at.
 
 ## Relationships
 
@@ -79,4 +89,4 @@ Tracked in [continuity/reveals.md](../continuity/reveals.md).
 
 ## Open questions
 
-Q-011, Q-041, Q-042, Q-043, Q-044, Q-208
+Q-011, Q-041, Q-042, Q-043, Q-044

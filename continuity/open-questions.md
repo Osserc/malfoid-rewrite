@@ -1456,13 +1456,11 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
   - **Why nobody simply leaves by magic.** The Trace never explained it. *(From memory:)* canon's infiltrated Ministry forbids Apparition, Portkeys and the Floo at that house. A new place needs its own reason.
   - **Why Dobby can't just take him.** He can always go to Harry, and took him from Grimmauld to the Burrow in 1994 (DIV-173). *(Claude's candidate:)* by summer 1997 he is too far gone to carry anybody, and at Christmas he can only because the Manor is still partly his (DIV-050, DIV-179).
 
-### Q-208 · Snape's memory in B5, now that robes are open (DIV-183, DIV-184)
-
-**Opened 2026-12-24.** In canon James hangs Snape upside down, his robe falls over his head, and there is only underwear beneath. Our robes are worn over a uniform, so the humiliation needs restaging, if we keep the scene.
-
-- *(Claude's candidate, not adopted:)* young Snape wears an old-fashioned closed robe with little under it, because his family is poor and it is what there was. Canon's beat stands, and it is a reason for the grown man to button himself to the chin.
-
 ## Answered
+
+### Q-208 · Snape's memory in B5, now that robes are open (DIV-183, DIV-184) — **answered**
+
+**Answered by the author 2026-12-24** *(draft)*. **Canon's humiliation stands.** Young Snape wears an old closed robe with little under it, because his family is poor. It counts as a school robe because the list only says black and the cut was once the fashion at Hogwarts. → [severus-snape](../characters/severus-snape.md), *The old robe*; [hogwarts](../setting/hogwarts.md).
 
 ### Q-092 · Who tells Harry what Mudblood means, and when (DIV-074) — **answered**
 

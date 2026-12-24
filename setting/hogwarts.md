@@ -56,19 +56,21 @@ Helga Hufflepuff brought her own bound elf and settled it into the castle, to gi
 
 *(author, 2026-12-24)* **Pupils wear a uniform under an open black robe** ([society](society.md), *Dress*): white shirt, tie, grey jumper, grey trousers or a pleated skirt.
 
+- **The robe has clasps, and the rule is that they are done up.** Nobody enforces it outside feasts and exams, and most pupils wear theirs loose.
+- **The list only says "black robes", so there is room to vary.** The school robe has changed with the fashion, and nobody ever made everyone wear the same one. **The old closed cut still counts**: it was the fashion at Hogwarts once, and on the right pupil it passes for prestige. With everyone fastened, it hardly stands out. That is what young Snape wears ([severus-snape](../characters/severus-snape.md), *The old robe*).
+
 **The colours come at the Sorting, by magic.** The supplies list asks for plain black because that is all a child needs to buy. When the Hat calls the House, its colour comes into the robe from the hems, like dye soaking into cloth.
 
 - **How much of it takes the colour depends on the robe.** A cheap one gets a thin edge. An expensive one gets the lining, the cuffs and the embroidery too: Dracaena's is lined in green and worked in silver.
 - **The tie takes it as well** *(Claude's)*.
 - **An older pupil's new robe takes it the first time they set foot in their common room.**
-- **A robe takes its colour once, from its wearer's House, and keeps it**, whoever wears it afterwards and whatever room they walk into. Otherwise a swapped robe would put itself right, and there would be no scene in B5 ([the-swapped-robes](../scenes/b5/the-swapped-robes.md)).
+- **A robe takes its colour once, from its wearer's House, and keeps it**, whoever wears it afterwards and whatever room they walk into. Only the school's own spell clears it (next). Otherwise a swapped robe would put itself right, and there would be no scene in B5 ([the-swapped-robes](../scenes/b5/the-swapped-robes.md)).
+- **Hand-me-downs are bleached** *(author)*. The school gives poorer families a spell that takes the old colour out and lets the castle dye the robe again at the Sorting. Without it, a Weasley sorted into Hufflepuff would spend seven years in red.
+  - **Ron's robes were Bill's (canon), and Molly has bleached them, but there are still red smudges.** Everyone on the train can see what he is wearing and where it came from.
 - **So "Hogwarts robes" is a complete order.** It tells Madam Malkin and Lindsay everything they need to know.
 - **Why** *(author)*: the whole school in the same black is boring, and it rules out the fun, the swap above all.
 
-What follows from it *(Claude's candidates, not adopted)*:
-
-- **The train is the last time they match.** Everyone is in plain black. Malfoy is sorted before Potter, so she is already in green when she watches his hems go red.
-- **Ron is wearing the answer before the Hat goes on.** His robes were Bill's (canon), so they are already red.
+*(Claude's candidate, not adopted:)* **the train is the last time they match.** Harry and Dracaena are both in plain black. Malfoy is sorted before Potter, so she is already in green when she watches his hems go red.
 
 ## Classes
 

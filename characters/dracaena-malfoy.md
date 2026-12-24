@@ -247,6 +247,8 @@ Open: Q-084.
 - At the Battle of Hogwarts, McGonagall covers her (DIV-023) while carrying the one weapon that would kill her outright, and neither of them knows it.
 - Whether it is ever used on the page, and whether she ever learns it: Q-111.
 
+*(draft, 2026-12-24)* **Her wand lies over it** · DIV-185. She is right-handed, so the wand is in her left sleeve, and the Mark is on the inside of the left forearm (canon). **Every time she draws, she touches it.** Never pointed at.
+
 ## B6: the Cabinet, finished wounded *(draft)* · DIV-043
 
 **The injury is a cost to the mission, not a pause in it** *(author)*. **She still completes the Cabinet**, working tirelessly while wounded and recovering, and **she discharges herself from the Hospital Wing** — Snape cannot very well stop her, and **he cannot keep her in a bed without explaining to somebody why she is in it.**
@@ -465,7 +467,7 @@ Grey eyes (canon default), not the princess's purple. Otherwise canon default, o
 
 ## Wand
 
-Hawthorn and unicorn hair (canon default). It matters: it's the wand she and Harry share in the final duel, his hand over hers (DIV-006, DIV-023). She is right-handed, so she carries it in her left sleeve, and what that might mean in B6 is a candidate in [magic](../setting/magic.md) (*Where it is carried*, DIV-185).
+Hawthorn and unicorn hair (canon default). It matters: it's the wand she and Harry share in the final duel, his hand over hers (DIV-006, DIV-023). She is right-handed and carries it in her left sleeve ([magic](../setting/magic.md), DIV-185), which from B6 is over the Mark (above).
 
 ## Relationships
 

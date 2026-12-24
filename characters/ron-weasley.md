@@ -15,6 +15,8 @@ status: draft
 - **Wound / fear:** being the family failure (canon). Sharpened in B4: **the Second Task tells the whole school he is not the person Harry would miss most** (DIV-005).
 - **Lie he believes:** *(draft)* that worth is a placement. **The prefect badge in B5 confirms the lie** — it is awarded, it is a ranking, and Harry didn't get one. What answers it arrives three years earlier and is not awarded by anybody (DIV-121).
 
+**His school robes** *(draft)* · DIV-184: Bill's, bleached by Molly, with red smudges still showing when he gets on the train ([hogwarts](../setting/hogwarts.md)).
+
 ## Chess, and Pansy Parkinson *(draft)* · DIV-121
 
 **The first thing in the series that is purely his.** From B2 he teaches Pansy Parkinson wizard chess, she learns, she starts taking games off him, and they become quillpals — chess first, then whatever else turns up. It is carried in report rather than in scenes: "Parkinson" in offhand remarks, drifting to "Pansy" with nobody commenting. Full entry: [ron-pansy](../threads/ron-pansy.md).

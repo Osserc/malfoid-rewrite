@@ -410,8 +410,12 @@ A craft, with sales patter over it. A wandmaker reads an eleven-year-old and pic
 - **The magic is in the cloth, not the wizard.** Nobody summons anything, so it is no exception to the wandless rule (below).
 - **It holds; it doesn't lock.** You would feel somebody tugging at it, but anyone who has hold of you can take it.
 - **You still have to reach**, so drawing a wand stays something people can see you do, or see you not do.
-- **Muggle clothes haven't got one.** At the World Cup everyone is in Muggle clothes, so Ron's wand is in an ordinary pocket and can be lifted without his noticing ([B4 delta](../books/b4/canon-delta.md) 8).
-- *(Claude's candidate, not adopted:)* **in B6 it lies over the Mark.** Dracaena is right-handed, so her wand is in her left sleeve, and every time she draws it she touches the thing on her arm.
+- **Muggle clothes haven't got one, so there is a patch for them** *(author)*. It sticks inside a sleeve or a jacket and does the same job. Madam Malkin's sells it, to wizards who have to blend in with Muggles.
+  - **Harry has one from summer 1994.** His wand is silenced (DIV-181), so he has to look after it all the time and still get at it quickly. *(Claude's suggestion:)* it comes from Sirius, along with the spaying.
+  - **Ron hasn't, because his family is poor.** *(Claude's addition:)* and nobody buys one for a child who isn't allowed to cast in the holidays; Harry is the exception.
+  - **So at the World Cup, with everyone in Muggle clothes, Ron's wand is the one in an ordinary pocket**, and it can be lifted without his noticing ([B4 delta](../books/b4/canon-delta.md) 8).
+  - **Moody approves**, in 1995 ([alastor-moody](../characters/alastor-moody.md)).
+- **A right-handed Death Eater keeps the wand over the Mark**, which is on the inside of the left forearm (canon). What that is for Dracaena: [dracaena-malfoy](../characters/dracaena-malfoy.md), *The Mark*.
 
 **Not taken, so not re-proposed:** a wand that comes back to its owner from wherever it is, which would undo Disarming, the World Cup theft and the finale (DIV-127, 🔒 DIV-006); a holster, which looks ridiculous; an earring or piercing that stores it.
 

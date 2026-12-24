@@ -2797,30 +2797,33 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 
 - **Status:** draft
 - **Canon:** everyone wears robes and nobody quite says what they are. They seem to be closed and pulled on over the head, sometimes over clothes and sometimes over very little. Wizards dressing as Muggles get it absurdly wrong.
-- **Ours:** **a loose, ankle-length gown with very wide sleeves, open down the front, over ordinary clothes** about a century out of date. Adults wear any colour, and pointed hats. Money shows in the lining and the embroidery; poverty is faded and patched, never in rags. Fitted robes are rare: Snape's, and Lindsay's.
+- **Ours:** **a loose, ankle-length gown with very wide sleeves, open down the front, over ordinary clothes** about a century out of date. Adults wear any colour, and pointed hats. Money shows in the lining and the embroidery; poverty is faded and patched, never in rags. Fitted robes are rare: Snape's, and Lindsay's. A robe has clasps and can be fastened; the closed cut is the older fashion.
   - **Wizards passing for Muggles look old-fashioned, not ridiculous.** Canon's campsite joke is given up knowingly.
 - **Why:** the reader has to be able to picture it, and a school of identical black shapes is dull.
 - **Home:** [setting/society.md](../setting/society.md)
-- **Ripples:** Q-208 · DIV-115, DIV-184, DIV-185 · [characters/severus-snape.md](../characters/severus-snape.md) · [books/b4/canon-delta.md](../books/b4/canon-delta.md) (row 5)
+- **Ripples:** Q-208 (answered) · DIV-115, DIV-184, DIV-185 · [characters/severus-snape.md](../characters/severus-snape.md) · [books/b4/canon-delta.md](../books/b4/canon-delta.md) (row 5)
 
 ### DIV-184 · House colours come into the robes at the Sorting
 
 - **Status:** draft
 - **Canon:** the supplies list asks for plain black robes, and they stay black.
 - **Ours:** **a uniform and tie under an open black robe, and the House's colour comes into it by magic at the Sorting**, from the hems. The better the robe, the more of it takes the colour. An older pupil's new robe takes it on first entering their common room.
-  - **A robe takes its colour once and keeps it**, whoever wears it.
+  - **A robe takes its colour once and keeps it**, whoever wears it. Hand-me-downs are the exception: the school gives poorer families a spell to bleach them, so the castle can dye them again. Ron's still show red smudges.
+  - **The list only asks for black**, so older cuts still count, young Snape's among them.
 - **Why:** it explains the plain black on the list, and it lets robes be swapped (DIV-186).
 - **Home:** [setting/hogwarts.md](../setting/hogwarts.md)
-- **Ripples:** Q-208 · DIV-183, DIV-186 · [books/b1/canon-delta.md](../books/b1/canon-delta.md) (row 12) · [books/b1/outline.md](../books/b1/outline.md) · [books/b2/canon-delta.md](../books/b2/canon-delta.md) (row 14)
+- **Ripples:** Q-208 (answered) · DIV-183, DIV-186 · [characters/ron-weasley.md](../characters/ron-weasley.md) · [characters/severus-snape.md](../characters/severus-snape.md) · [books/b1/canon-delta.md](../books/b1/canon-delta.md) (row 12) · [books/b1/outline.md](../books/b1/outline.md) · [books/b2/canon-delta.md](../books/b2/canon-delta.md) (row 14)
 
 ### DIV-185 · The wand is carried in the sleeve
 
 - **Status:** draft
 - **Canon:** wands go in a pocket, usually somewhere in the robes.
 - **Ours:** **a charmed pocket inside the sleeve opposite the wand hand.** The wand can't fall out, and the hand finds it at once. It holds but doesn't lock, and it never brings back a wand that has been lost or taken.
+  - **For Muggle clothes there is a patch** that does the same job. Harry has one from summer 1994; Ron hasn't, and his is the wand stolen at the World Cup.
+  - **Moody's canon telling-off in B5**, over the wand in Harry's back pocket, **becomes a grunt of approval.**
 - **Why:** an ordinary pocket is a poor place for the most important thing a wizard owns, and there had to be a magical answer. A recall would have broken Disarming and the finale.
 - **Home:** [setting/magic.md](../setting/magic.md)
-- **Ripples:** 🔒 DIV-006, DIV-126, DIV-127, DIV-181, DIV-183 · [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) · [books/b4/canon-delta.md](../books/b4/canon-delta.md) (row 8)
+- **Ripples:** 🔒 DIV-006, DIV-015, DIV-126, DIV-127, DIV-181, DIV-183 · [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) · [characters/alastor-moody.md](../characters/alastor-moody.md) · [characters/sirius-black.md](../characters/sirius-black.md) · [books/b4/canon-delta.md](../books/b4/canon-delta.md) (row 8)
 
 ### DIV-186 · B5: the swapped robes
 
