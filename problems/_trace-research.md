@@ -12,7 +12,8 @@ status: open
 - **Items that touch a 🔒 or *(settled)* entry are marked.**
 - **State, second round, 2026-12-22:** the Ministry artifact is scrapped for Rowling's Book and Quill, and the Trace hears only the wand's own casts. Struck items keep a line saying why.
 - **State, third round, same day:** **the Trace's groundwork (section B) is closed**, and so is T-17. T-05 can wait for B7. **The scenes (section C) are next**, starting with T-18.
-- **State, fourth round, 2026-12-24:** **T-18 is closed** and recorded as DIV-178. **T-11, T-12, T-13, T-19 and T-20 are closed** and wait for the fold. **T-16 is closed** as moot, and recorded as DIV-180 and Q-207. Left in section C: T-15.
+- **State, fourth round, 2026-12-24:** **T-18 is closed** and recorded as DIV-178. **T-11, T-12, T-13, T-19 and T-20 are closed** and wait for the fold. **T-16 is closed** as moot, and recorded as DIV-180 and Q-207.
+- **State, last round, 2026-12-24:** **every item is closed or struck.** What's left is to verify the work and fold it in: see *Handoff*, at the end.
 
 ---
 
@@ -93,11 +94,11 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | | Item | Kind | State |
 |---|---|---|---|
 | **A** | **The Book and the Quill** | | |
-| T-01 | What they are, and why they beat the artifact | design | direction set (framing 17) |
+| T-01 | What they are, and why they beat the artifact | design | **closed** (framing 17) |
 | T-02 | The seer comparison | 🔒 | **struck**: went with the artifact |
 | T-03 | Where it was before the Ministry | 🟡 | **struck**: it was always at Hogwarts |
-| T-04 | Neville, and Squibs | 🟡 | answered by Rowling's text |
-| T-05 | Muggle-borns, Salazar, and B7 | 🔒 opportunity | open |
+| T-04 | Neville, and Squibs | 🟡 | **closed** |
+| T-05 | Muggle-borns, Salazar, and B7 | 🔒 opportunity | **closed**: not a problem |
 | T-17 | Where they reach the page | 🔒 design | **closed**: B1, and Harry brings it up |
 | **B** | **The Trace** | | |
 | T-06 | What it hears: the wand's own casts | design | **closed** |
@@ -113,7 +114,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | T-12 | The gloating, and who hears it | design | **closed** |
 | T-13 | Dracaena asks Sirius, and Wormtail in B6 | 🔒 design | **closed**; the B6 scene itself is for its own session |
 | T-14 | The Dark Mark, cast with Ron's wand | design | **closed**; the fuel for Ron → Q-010 |
-| T-15 | The B5 hearing | 🔒 🔴 | open; a candidate answer |
+| T-15 | The B5 hearing | 🔒 🔴 | **closed as deferred** to B5 planning → Q-203 |
 | T-16 | B7: the escape from Privet Drive | 🟡 | **closed**, moot → Q-207 |
 | T-20 | The Riddle murders, B6 | 🟡 | **closed** |
 
@@ -121,7 +122,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 
 ## A · The Book and the Quill
 
-### T-01 · What they are — direction set
+### T-01 · What they are — closed
 
 Rowling's version as it stands: a quill that hopes and a book that doubts, in a locked tower, since the founders.
 
@@ -135,11 +136,15 @@ Rowling's version as it stands: a quill that hopes and a book that doubts, in a 
 
 Both were problems with a machine in the Ministry. A quill that notices a child's magic isn't a seer's reading, so DIV-157 isn't touched.
 
-### T-04 · Neville, and Squibs — answered
+### T-04 · Neville, and Squibs — closed
+
+**Nothing to add** *(author, 2026-12-24)*.
 
 The Book refused him for eight years, so his family's fear was justified. Filch is somebody the Quill may have tried to write and the Book never took.
 
-### T-05 · Muggle-borns, Salazar, and B7 · 🔒 touches DIV-008, DIV-140 — open
+### T-05 · Muggle-borns, Salazar, and B7 · 🔒 touches DIV-008, DIV-140 — closed
+
+**Not a problem** *(author, 2026-12-24)*. It most likely never surfaces. At most it's an offhand comment, during the raid or when they learn of the accusation. **Don't build a beat on it.** The points below are background.
 
 - **The irony survives and gets sharper** (framing 7). The Book asks one question, whether there is enough magic, and never who the parents are. **Salazar was one of the four who put it there.** Either he agreed to it, or it's what the quarrel was about.
 - **It keeps to DIV-140 *(settled)*,** which says the book must not rule on whether his creed is true. That a Muggle-born has magic was never in dispute. What her casting does to magic was.
@@ -153,10 +158,12 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 - **It answers Q-092.** Ron explains the word; he wasn't in the corridor, so it's new to him. Hermione is in the room. Harry's anger at Dracaena follows, to her face, as Q-092 already requires.
 - **The Book is the strict one, and that is her whole defence.** It refuses people. It didn't refuse her.
 - **She never says the other half aloud**, that she suspects she is weaker. The reader gets the tears and learns why in B2, when Dracaena wipes the floor with her at the Duelling Club. In B1 it's a fear; the proof comes later.
-- **B2 has no need of it.** The slur already comes back there in front of a crowd, at Flourish & Blotts (DIV-120), **and she charges.** Tears in B1 and fists in B2 is a progression; tears twice isn't. Our B2 delta doesn't list canon's slur on the Quidditch pitch at all, and a third would only repeat it. *(Claude's recommendation:)* cut it there on purpose, and give it a row.
+- **B2 has no need of it.** The slur already comes back there in front of a crowd, at Flourish & Blotts (DIV-120), **and she charges.** Tears in B1 and fists in B2 is a progression; tears twice isn't. Our B2 delta doesn't list canon's slur on the Quidditch pitch at all, so it needs a row.
+  - **The pitch stays, for now** *(author, 2026-12-24; not committed)*. It's Ron's scene: he hears Dracaena call Hermione that, goes for her with the broken wand, and curses himself with the slugs. *(Overrules Claude's recommendation to cut it.)*
+  - *(Claude's note:)* it can't be the **first** time he hears her say it. He's at Flourish & Blotts in August, holding Hermione back (DIV-120, draft). **It can be the first time he can answer**: his hands are full in the shop, and he can't cast outside school.
 - **What it changes.** DIV-074 *(draft)* says Hermione says nothing about the slur, and [hermione-granger](../characters/hermione-granger.md) *(settled)* says it is never mentioned again, because she doesn't hand Harry her own wounds.
   - **Closed** *(author, framing 26)*: **she still doesn't bring it up. Harry does**, by asking what the word means in front of her, with no idea what he's saying, **and she can't contain herself.** At the fold, the settled line changes from "never mentioned again" to "she never brings it up".
-- **B7 can pay it**, with the Commission calling Muggle-borns thieves (T-05).
+- **B7 doesn't have to pay it**: an offhand comment at most (T-05).
 
 ---
 
@@ -204,10 +211,10 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
   - Even as an open secret it reaches B7: the Order, and three people in a tent, would have to be shown dispelling it.
   - **It isn't needed for the darkness.** `setting/magic.md` *(settled)* says nobody set out to build a surveillance state; they built a convenience and the state followed. A Ministry that keeps its word about seventeen, and still leaves the registry lying there for Voldemort, says that better than a secret would.
 - **Luna's version** (framing 24). A Trace that never breaks, and something to coat your wand with against it. **It isn't true** (author). Unplaced: ours has her on the page from B2 (DIV-146).
-  - **To protect:** in B2 our Luna is the one who reports what she **saw**, and she is right while everybody throws it away. A reader who learned that will believe her here. *(Claude's candidate:)* **this one is something she was told, not something she saw**: her father's theory, out of *The Quibbler*. Her eyes stay reliable; her sources don't.
-  - *(Claude's candidate:)* **she says it to Harry**, whose wand really has been tampered with to fool the Trace, by someone far less silly. She is wrong about the charm and he can't say why he's so sure.
+  - **To protect:** in B2 our Luna is the one who reports what she **saw**, and she is right while everybody throws it away. A reader who learned that will believe her here. **This one is something she was told, not something she saw: it comes from *The Quibbler*** *(author, 2026-12-24)*, so it's her father's theory. Her eyes stay reliable; her sources don't.
+  - *(Claude's, agreed 2026-12-24:)* **she says it to Harry**, whose wand really has been tampered with to fool the Trace, by someone far less silly. She is wrong about the charm and he can't say why he's so sure.
 - **The official excuse is safety** (framing 27). It keeps the Trace in line with `setting/magic.md` *(settled)*, where every instrument of control began as a convenience.
-  - *(Claude's candidate, not adopted:)* safety as **the Statute of Secrecy**, everybody's safety from the Muggles, as well as the children's own. It is hard for a pureblood to argue against in public, and it galls most in a house like the Manor, with no Muggle for miles.
+  - *(Claude's, agreed 2026-12-24:)* safety as **the Statute of Secrecy**, everybody's safety from the Muggles, as well as the children's own. It is hard for a pureblood to argue against in public, and it galls most in a house like the Manor, with no Muggle for miles.
 
 ### T-21 · The spaying tricks the charm — closed
 
@@ -245,7 +252,7 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 **Riddle takes Morfin's wand, as in canon. No Trace required** *(author, 2026-12-24)*. A grown man's wand carries none, the Ministry finds that Morfin's wand did it, and Morfin says he did.
 
 - **How he manages it with a wand that isn't his** *(author)*: he is exceptional, and it is Dark magic, which draws heavily on the caster's malice (`setting/magic.md`, *Dark Magic runs on intent*, draft).
-- *(Claude's note:)* our rule gives him the motive for the borrowing: he is sixteen, and his own wand would have reported him.
+- **Why he borrows it** *(author confirms, 2026-12-24)*: he is sixteen, and his own wand would have reported him.
 - **To fix at the fold:** Dumbledore's explanation to Harry, which has to say this instead of canon's version.
 
 ### T-11 · The camping trip · DIV-176 — closed
@@ -301,14 +308,16 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 - **To fix at the fold:** B4 delta 8, which says Harry's wand; the line in [sirius-black](../characters/sirius-black.md) about Harry's wand having been in the Ministry's hands; the matching point in Q-202.
 - **Fuel for the falling-out** (framing 30, Q-010). The bible keeps canon's quarrel after the Goblet, as a draft. This adds to it: Harry has a home with Sirius and a wand that can do as it likes, and Ron's wand is the one that conjures the Dark Mark. **The author has more ideas; they aren't for this file.**
 
-### T-15 · The hearing · 🔒 DIV-084, DIV-085 — open
+### T-15 · The hearing · 🔒 DIV-084, DIV-085 — closed as deferred
+
+**Deferred on purpose until we're back to planning B5** *(author, 2026-12-24)*. Nothing is decided. The problem and the candidate go to Q-203 at the fold, so they aren't lost with this file.
 
 A spayed wand reports nothing, so the Ministry shouldn't know about the Patronus. The hearing is in our B5 already, with Fudge's line that Dementors can't leave Ministry control.
 
 - **Candidate** *(Claude)*: **Umbridge saw it, and this is the stronger for a clear rule.** In DIV-085 *(draft)* she drove the Dementors to Little Whinging and held them there herself, so she was close by. The report comes from her, and she can't say how she knows.
 - **What it buys:** the charge arrives with no Trace record behind it. Someone who knows the wand is spayed, such as Harry or Sirius, could work out that **somebody was there**.
 - **The risk:** a hearing about an underage cast that the Trace missed invites someone to examine the wand.
-- **Depends on Q-203**, which may change what B5 is about. *(Claude's lean:)* note the candidate there and don't settle it here.
+- **Depends on Q-203**, which may change what B5 is about.
 
 ### T-16 · B7: the escape — closed, moot
 
@@ -316,10 +325,34 @@ A spayed wand reports nothing, so the Ministry shouldn't know about the Patronus
 
 ---
 
-## Order of work
+## Handoff: verify, then fold
 
-1. **T-15** waits on Q-203, and can become a note there.
-2. **T-05** waits for B7.
+**For a fresh session.** Every item is closed or struck, but most of it exists only in this file. **Verify first, and report to the author before folding.** Follow *Recording a decision* in `CLAUDE.md`, and don't commit.
+
+### Already in the bible
+
+Recorded during this work, so check them rather than write them again: DIV-178 (the pudding), DIV-179 (what Dobby runs on), DIV-180 (Lily's protection), Q-207 (how B7 opens), the amendments dated 2026-12-24, and the mechanism in [imperius](imperius.md). The three `DIV`s are drafts; only the author settles them.
+
+### To verify
+
+1. **The closed items agree with each other**, and with every 🔒 and *(settled)* entry they name. Later framings overrule earlier ones.
+2. **The 2026-12-24 amendments agree everywhere**: ledger, home files, timeline, reveals, outlines.
+3. **Canon marked *memory*** in the table above, before anything rests on it.
+
+### To fold
+
+1. **The Trace** (T-06 to T-10): a new `DIV`, with its home in [magic](../setting/magic.md), *What standardisation did to the world*. It answers the Trace point in Q-201.
+2. **The Book and the Quill** (T-01, T-04): a new `DIV`, since they aren't in the seven novels. T-05 goes in as a line at most.
+3. **The spaying** (T-21): [sirius-black](../characters/sirius-black.md) and Q-202, whose open points on the Trace are now answered.
+4. **Hermione and the slur** (T-17): a row in the B2 delta for the Quidditch pitch, kept as Ron's scene and still a draft. For B1: Q-092, DIV-074, and the *(settled)* line in [hermione-granger](../characters/hermione-granger.md), which becomes *she never brings it up*.
+5. **Luna's theory** (T-10): unplaced, and she has no character file yet. Her roster line, or a `Q-###`.
+6. **The Dark Mark** (T-14): B4 delta 8, the line in [sirius-black](../characters/sirius-black.md), Q-202. The fuel for Ron goes to Q-010.
+7. **The gloating** (T-12): DIV-175, including its *Why*, which says she can't misread his gratitude. Now she does.
+8. **Dracaena's wand** (T-13): DIV-175 and Q-206 for the asking. For B6: DIV-020 *(settled)*, Bellatrix's roster line, the B6 outline, and the reveals row on Peter's craft, where Voldemort's side learns that both wands are silent.
+9. **The Riddle murders** (T-20) and **Aunt Marge** (T-19): wherever B6 and B3 keep their canon changes. T-19 changes nothing in canon and may need no entry.
+10. **The hearing** (T-15): a note in Q-203, marked as deferred, with the candidate as Claude's.
+11. **DIV-178 links to this file.** Point it at the Trace's new entry.
+12. **Then delete this file**, once `grep -rn "_trace-research"` finds nothing else.
 
 ## Verified, logged so nobody re-checks
 
