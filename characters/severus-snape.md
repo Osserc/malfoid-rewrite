@@ -43,6 +43,8 @@ It backfires, slowly and completely. Years of being made to work side by side is
 
 *(settled)* DIV-020. He teaches Dracaena in summer 1995, and his cover holds with Lucius: a general precaution for someone working under cover. The lessons continue their old apprenticeship. They also show him her memories of Harry: his favourite pupil, getting chummy with the son of his arch-enemy. What he does with it: Q-043.
 
+*(draft, 2026-12-24)* In B6 he finds traces of Bellatrix when he tries to read her, and notes only that her defences are stronger, sharper ([dracaena-malfoy](dracaena-malfoy.md), *Summer 1996*).
+
 ## Voice
 
 Canon default. Dry, half-mocking, even with friends.

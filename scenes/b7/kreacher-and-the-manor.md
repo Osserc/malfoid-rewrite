@@ -49,6 +49,8 @@ Dobby and Kreacher meet at Grimmauld, earlier than canon's meeting and with far 
 
 - **Not about manners.** Kreacher is a house that has never been anything else, looking at a thing with no house that is becoming something else. Dobby is what Kreacher would be if Grimmauld ever let him go, and the contempt is horror.
 - **He can see Dobby is dying,** alone of everyone, and says so constantly as an insult. Nobody listens, because he is Kreacher. After Christmas, Harry remembers he was told.
+- **He says Dobby should have been dust already** *(added 2026-12-24)* · DIV-179. He is right, and he can't see what is keeping him. Everyone takes it for spite. It is the only hint the reader gets.
+
 ### How it starts *(settled)*: the portrait
 
 Harry asks Dobby whether anything can be done about Mrs Black's shrieking portrait, which is fixed to the wall by magic nobody in the Order has beaten.

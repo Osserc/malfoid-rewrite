@@ -22,6 +22,7 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 🔒 locked; everything else here is settled.
 
 - Dracaena is back in the cage; her promise is broken. DIV-015
+- *(draft)* **Summer 1996, before the book:** Bellatrix tries to make her master the Unforgivables and fails, and harasses her with Legilimency. Wormtail is asked to hush her wand, finds it already done, and says it was Sirius; so Voldemort learns Harry's is silent too. DIV-020, DIV-181, [dracaena-malfoy](../../characters/dracaena-malfoy.md)
 - Start of term: the hollow weeks. She's distant, only physical with Harry, won't talk, keeps disappearing, and quits the Quidditch team. DIV-015
 - Harry is captain and winning, with her on no team and never opposite him on a pitch again. It's worth nothing to him. DIV-066, DIV-067, [quidditch](../../threads/quidditch.md)
 - First Potions lesson: Harry smells her perfume in the Amortentia, and she knows the potion but doesn't raise her hand. He beats her at the Draught of Living Death using the Prince's notes. She and Hermione both notice his tricks resemble her technique. DIV-011, DIV-045, Q-042, [slughorns-first-lesson](../../scenes/b6/slughorns-first-lesson.md)
@@ -50,6 +51,12 @@ Decided beats without a position in the book. **The beats themselves are settled
 - **The Trelawney conversation**, which is canon kept by rule 1 and **is still not among the decided beats above.** It delivers **only** the eavesdropper — no confirmation about Dracaena, because she never gloats (DIV-163) — and the Snape reveal that follows is in Dumbledore's office, as canon. **It carries Q-187's dependency:** if B5 ends with Dumbledore naming the eavesdropper, this scene has nothing left to deliver.
 - **Where in the year Slughorn's doctored memory becomes visibly incomplete** (Q-191).
 - **What Snape's punishment actually is** — its own session (Q-057), with the constraint that **no version may put Harry under supervision on the night of the cave.**
+- **The Riddle murders** *(draft, 2026-12-24)* · DIV-181. Dumbledore's lesson on how Riddle framed his uncle, which has to give our reasons instead of canon's (that the Ministry can't tell who cast).
+  - **Riddle borrows Morfin's wand because he is sixteen and his own would have reported him.** A grown man's wand carries no Trace. The Ministry finds that Morfin's wand did it, and Morfin says he did.
+  - **He takes it with his hands.** Morfin is old, in a decrepit house, and in no position to resist anyone. **Only then does he Stun him, with Morfin's own wand.** Riddle's never comes out. Canon's Stun is Dumbledore's reconstruction, so nothing contradicts it.
+  - **How he manages it with a wand that isn't his:** he is exceptional, and it is Dark magic, which draws on the caster's malice ([magic](../../setting/magic.md), *Dark Magic runs on intent*).
+  - *(Claude's note:)* the false memory is cast with Morfin's wand too. The wand could have shown it, but Morfin confessed, so nobody looked further.
+  - **Not taken:** Riddle finding his own version of hushing. It would make Peter's craft something Riddle got to first, and he would have no need of a borrowed wand.
 
 ## Acts
 

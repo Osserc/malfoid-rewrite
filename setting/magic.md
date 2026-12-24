@@ -247,7 +247,16 @@ Canon's own rule, never stated as one: the curse that tortures does not work on 
 
 Harry's death in the forest protects no one. Unlike canon, it doesn't stop Voldemort's spells from taking hold on the defenders. It opens the way to Voldemort's destruction, but everyone still has to play their part (see [themes](../core/themes.md)).
 
-Lily's protection is canon. Why her sacrifice protects and his doesn't, and how resonance relates to both, is open: Q-014.
+Why Lily's sacrifice protects and his doesn't, and how resonance relates to both, is open: Q-014.
+
+### Lily's protection *(draft)* · DIV-180
+
+Canon's, until summer 1994. **It does its work in B1, against Quirrell, and ends when Harry leaves Privet Drive for a real home.**
+
+- **What ends it is leaving for good, not feeling at home somewhere else.** Harry never felt at home at the Dursleys', and Hogwarts has been home since B1. But every summer he went back. When Sirius takes him to Grimmauld he goes meaning never to return, and nobody can cast it again, because Lily is dead. **Going back in 1995 doesn't restore it.**
+- **Voldemort never learns this.** He takes Harry's blood in the graveyard to get past something that is no longer there, and could have touched him anyway ([triwizard](triwizard.md)).
+- **It saves nobody in the forest.** The blood they share does nothing. Harry survives because he found a way (DIV-022).
+- **It never protected him from anyone but Voldemort**, who could always have sent Death Eaters.
 
 ### Resonance *(settled)* · DIV-021
 
@@ -359,7 +368,7 @@ The Lullasp is a snake said to straddle the waking and the dreaming realms. Its 
 - **Without a wand** *(amended 2026-12-21)* · Q-199. **Any Legilimens can read without a wand**, at reduced potency and with varying competence, **and it takes conscious effort**: nobody reads a person they have no reason to. Canon has Snape do it to Harry after Sectumsempra. **Voldemort does it to everyone in front of him, out of habit**; with his own followers he usually has no reason to do more. It is perception, not action, so the wandless rule does not cover it (*Wandless magic*, below).
 - **Tweaking.** A skilled Occlumens can tweak what wandless Legilimency perceives. Lying outright to Voldemort's face takes far more: Snape can, Lucius can't. Voldemort's arrogance helps both of them.
 - **The Malfoys.** No one is born an Occlumens, but the discipline the Malfoys instil lends itself to learning it.
-- **Dracaena** learns it from Snape in summer 1995. Against Voldemort in summer 1996 her walls break with ease (DIV-015). In the final duel she doesn't wall him out: she wraps Harry's mind in hers (DIV-021).
+- **Dracaena** learns it from Snape in summer 1995. Against Voldemort in summer 1996 her walls break with ease (DIV-015), and Bellatrix's harassment that summer makes them sharper ([dracaena-malfoy](../characters/dracaena-malfoy.md)). In the final duel she doesn't wall him out: she wraps Harry's mind in hers (DIV-021).
 - **Memory work** *(settled)* · DIV-168. A master can read a memory out of someone who is telling it, take it, edit it without a seam and Obliviate the original. **So a memory is evidence, not proof.** Lockhart is the series' one: [gilderoy-lockhart](../characters/gilderoy-lockhart.md).
 
 ## Riding an Imperius *(settled)* · DIV-086
@@ -460,7 +469,7 @@ A wand is not the only focus ever made, and staves and other instruments carry w
 
 ### What standardisation did to the world *(settled)*
 
-**Anything teachable can be regulated.** Wands turned magic into a curriculum, and a curriculum acquires a building, an examiner and a registry. Wizarding Britain's whole apparatus of control is downstream of the focus: one school, one licensed wandmaker (DIV-169), a wand registry, the Trace on children, Apparition licences, and chimneys joined to the Floo Network at the Ministry's discretion — and severable at its discretion too.
+**Anything teachable can be regulated.** Wands turned magic into a curriculum, and a curriculum acquires a building, an examiner and a registry. Wizarding Britain's whole apparatus of control is downstream of the focus: one school, one licensed wandmaker (DIV-169), a wand registry, the Trace on children's wands (DIV-181, below), Apparition licences, and chimneys joined to the Floo Network at the Ministry's discretion — and severable at its discretion too.
 
 - **Nobody set out to build a surveillance state. They built a standard, and the state followed.** Every instrument of control in the books is a convenience first.
 - **This is the purebloods' real grievance, and it is a good one** (DIV-008, Q-016). The complaint is not truly that Muggle-borns are weak. It is that the measure of a witch stopped being what she *is* and became what she was **issued** — and whoever issues it owns the lot of them. Snapping a wand is a sentence almost no other civilisation could pass on a person.
@@ -483,5 +492,24 @@ A wand is not the only focus ever made, and staves and other instruments carry w
 - **Fit.** Nobody read Hagrid for this wand, so it began as a stranger's; decades of wear have made it his, and wear is the larger of the two (*What "the wand chooses the wizard" means*, above). His magic is crude because he had two years of schooling, not because of the wand.
 - **B1 seeds it twice, on purpose** *(author)*. Leaving for Ollivander's, his line becomes an innocent one: Ollivander's is the only maker he would trust with Harry's wand, the best there is, and Harry should not settle for less — **true, and exactly what a man with an unlicensed wand would say**, and he shifts as he says it. In the shop canon's tell stands: asked about his old wand, he denies using the pieces too quickly and grips the umbrella. **Neither tell is ever pointed at.**
 - **B2 sharpens it.** The year Ron's broken wand is worse than useless is the year anyone who sees the umbrella work has grounds to wonder. Whether and when the reader is told is Q-200.
+
+### The Trace *(draft)* · DIV-181
+
+**A charm on a child's wand that reports what the wand casts, until its owner comes of age.** The Ministry's own invention, and a modern one: a tag. The founders made something wise that nobody understands (the Book and the Quill, [hogwarts](hogwarts.md)); the Ministry made this.
+
+- **What it hears: the wand's own casts, and nothing else.** Not magic done near the child, and not magic done without a wand: small children, accidents, elves. **So Aunt Marge is no offence** (B3, canon): a flash of temper, no wand, and expelling a child for it would be absurd.
+- **What it says: which wand, and which spell.** Nothing about the hand holding it, and nothing about the surroundings. If it checked the hand, two siblings could swap wands and both cast freely. A parent casting with a child's wand is too rare to need a rule.
+- **Which wands carry it.** Every child's wand is registered with its owner, as a condition of going to Hogwarts. Ollivander does the new ones as he sells them; an heirloom is brought in and registered to the child, since its old Trace broke when its last owner came of age. That covers Ron on Charlie's wand and Neville on his father's.
+- **It latches on to the owner for one reason: to know when to break.** It dissolves at the first spell cast of age, **and that is the end of it.** It was engineered that way, as a political statement. A wand bought by an adult has none. **There is no lifelong surveillance**: the wizarding world would riot, and anyone worth their salt can detect a persistent charm on themselves. A Ministry that keeps its word about seventeen, and still leaves a registry lying there for Voldemort, says more than a secret would (*nobody set out to build a surveillance state*, above).
+- **The official reason is safety**: the children's, and everybody's, through the Statute of Secrecy. It is hard to argue against in public, and it galls most in a house like the Manor, with no Muggle for miles.
+- **The rule is the same in every house.** No wards block it, and canon's loophole for wizarding homes is gone. **Pure-blood children lose their privilege, and the old families are incensed**: their own children, in their own houses, forbidden their gift until an age set by a bureaucrat, possibly even a Mudblood.
+- **Hogwarts is a concession, not a mechanism.** The families wouldn't have the Ministry ruling on their children's education, so it gave way at the school's door: the castle and its grounds, Hogsmeade visits, the train, **and nowhere else.** **That is why the Ministry needs a whole run of laws to get inside in B5.** Umbridge is the concession being taken back.
+- **Lumos doesn't count.** The Ministry sees it and doesn't bother with a light. **The exemption comes from the spell, never from the place**: if being out of Muggles' sight excused a cast, Dracaena could do as she liked at the Manor. Lumos is the only one ever named, so there is no list to draw up. Canon's stand as they are: Harry before the Knight Bus (B3), and the wood after the World Cup (B4).
+- **Hermione's spells before her first day** (B1, canon) were let go, because she couldn't have known.
+- **Removing it is illegal, and it shows.** A child's wand is supposed to carry one, so a missing Trace tells any inspector that something is going on. That is why parents don't strip it, or pay somebody to. **What Peter did was fool it**: [sirius-black](../characters/sirius-black.md), *The spaying*.
+- **The same trick three times.** Dobby with Harry's wand (B2, DIV-178), Crouch with Ron's (B4, [delta](../books/b4/canon-delta.md) 8), Riddle with Morfin's (B6, [outline](../books/b6/outline.md)). Each time the wand is identified and the wrong person is blamed. B2 teaches the reader the rule B6 turns on. **Never point at it.** Nor at Ollivander, who remembers every wand he ever sold, which is now a little less charming.
+- **Luna's version** *(unplaced)*. There is another Trace that never breaks, and you have to coat your wand with something against it. **It isn't true.** She has it from *The Quibbler*, so it is her father's theory: **it is something she was told, not something she saw**, and her eyes stay reliable (DIV-146). She says it to Harry, whose wand really has been tampered with to fool the Trace, and he can't say why he's so sure she's wrong.
+
+**Not taken, so not re-proposed:** a Trace that hears magic around the wand; an artefact at the Ministry that reads the currents of magic; warded homes; tracking after seventeen.
 
 **Still open:** what the Dark Arts do to a caster, which is the other half of the old Q-027 and stays there.

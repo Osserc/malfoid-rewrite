@@ -36,4 +36,6 @@ He goes back for her: not for the job, not for Voldemort.
 
 ## Open
 
+**Candidate** *(author, 2026-12-24)*: Harry learns here that his mother's protection ended in 1994 and that Dumbledore knew (DIV-180, Q-061).
+
 Q-061 (what's left of King's Cross) · Q-029 (his wand)

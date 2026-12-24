@@ -23,10 +23,11 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 
 - *(draft)* **Summer 1994 at Grimmauld.** A week or two after term Sirius takes Harry out of Privet Drive, leaving the Dursleys sure he stayed at school. A toffee, Arthur, Mrs Figg and Dobby lead Dumbledore to the house; Sirius won't give Harry back — *the quicker draw*, in Harry's hearing — and there is no deal. A happy summer: the birthday, the mirror and the jailbroken wand, Kreacher a year early, the tapestry, Lupin, Buckbeak's camping trip. The scar comes at Grimmauld, and Sirius writes to Dumbledore. DIV-172, DIV-174, DIV-176, Q-202, Q-205, [sirius-black](../../characters/sirius-black.md)
 - *(draft)* Dobby Apparates Harry from Grimmauld into the Burrow; the toffee reaches him in Ron's letter. He stays at the Burrow after the Cup, and he and Sirius talk the Dark Mark over on the mirror the next day. DIV-173, DIV-174
-- *(draft)* **The World Cup afternoon:** before the final Harry takes Dracaena off under the Cloak to thank her for saving his godfather, and she works out Sirius was framed. It gives her nothing that says it is her he loves. DIV-175, DIV-041
+- *(draft)* **The World Cup afternoon:** before the final Harry takes Dracaena off under the Cloak to thank her for saving his godfather, and she works out Sirius was framed. It gives her nothing that says it is her he loves: he shows her the silenced wand, mentions Hermione is envious, and she draws the wrong conclusion. DIV-175, DIV-041
 - At the World Cup he says out loud, to Ron and Hermione, that it's no wonder Dracaena is pretty — and is certain he only thought it. DIV-117
 - Then he meets Narcissa, calls her a queen, and charms her flat by accident. She has a lark at her husband's and her daughter's expense, and her alliance with Harry starts there. Arthur warns him to be careful, and he has no idea what of. DIV-116, [the-top-box](../../scenes/b4/the-top-box.md)
 - Then the veela come on, and they don't touch Harry: he's already in love without knowing it. DIV-037
+- *(draft)* **The Dark Mark is cast with Ron's wand.** Harry guards his own. Ron is innocent, and it is his name in front of his father's colleagues. DIV-181, Q-010
 - Before the Ball, Narcissa sends Lindsay Madison to Hogsmeade with a dress of her own choosing. Not the one Dracaena asked for. DIV-115, DIV-040, [the-fitting](../../scenes/b4/the-fitting.md)
 - Harry never asks Cho, and Cho is nothing to anybody. Dracaena saw the veela leave him cold and has decided the girl is Hermione, who is always next to him. DIV-041
 - It is the real Moody all year, under the Imperius, with Crouch Jr asleep in the trunk holding him down. His teaching is genuinely his, which is why Harry's help was real and why Voldemort needed nobody to fake it. DIV-086, [alastor-moody](../../characters/alastor-moody.md)
@@ -57,7 +58,7 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - On the eve of the Second Task, Dumbledore has a word with her. DIV-046
 - Harry goes down on a gillyweed extract Dracaena brewed. At the lake she claims him and kisses him in front of the school. DIV-038, DIV-039, [second-task](../../scenes/b4/second-task.md)
 - Fleur tests Harry's heart with her charm, then hands Dracaena a public win. DIV-037, DIV-038, [the-little-basilisk](../../scenes/b4/the-little-basilisk.md)
-- *(draft)* After the Second Task, Dracaena comes to Sirius's cave above Hogsmeade, his since B3. Whether Ron and Hermione come too: Q-206. DIV-175
+- *(draft)* After the Second Task, Dracaena comes to Sirius's cave above Hogsmeade, his since B3, and asks him to hush her wand. Whether Ron and Hermione come too: Q-206. DIV-175
 - Krum joins the Duelling Club because he is curious about Harry, and at the weighing of the wands tells him why he ended a match Bulgaria was losing: the captain called it, and he agreed. DIV-066, DIV-090
 - Hooch calls a special flying lesson for the first years, with a world-class player in the castle. An exhibition, not a contest; nobody duels. DIV-091, [the-flying-lesson](../../scenes/b4/the-flying-lesson.md)
 - The Third Task is a fight. Cedric beats Fleur, Harry beats Krum, and Harry beats Cedric in front of the Cup, wearing her ribbon, in front of the whole school. DIV-089, [the-third-task](../../scenes/b4/the-third-task.md)

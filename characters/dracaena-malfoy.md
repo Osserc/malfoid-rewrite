@@ -202,6 +202,17 @@ Open: Q-084.
 
 *(settled)* DIV-020. She learns it from Snape in the summer between B4 and B5, continuing their old apprenticeship (DIV-031). The Malfoy discipline helps. Snape's stated reason is a general precaution for someone working under cover. It isn't enough: at their first meeting in summer 1996, Voldemort shatters her walls with ease (DIV-015). In the final duel she uses it another way. Instead of walling him out, she wraps Harry's mind in hers (DIV-021). Rules: [setting/magic.md](../setting/magic.md).
 
+## Summer 1996: Bellatrix, and the hushed wand *(draft)* · DIV-020, DIV-181
+
+*(author, 2026-12-24)* Voldemort recruits her by force, and Bellatrix is set to "teach" her. **Bellatrix hates her, and it will not be good for Dracaena.** The specifics wait for their own scene.
+
+- **She never masters what Bellatrix wants, because she doesn't want to.** The Unforgivables won't take for her: it is the intent rule (DIV-084), and the Cruciatus she can't finish (DIV-096) is the same fact. So with Rosmerta it is a potion ([imperius](../problems/imperius.md)).
+- **Bellatrix doesn't teach her Occlumency. She harasses her with Legilimency to make her practise.** Snape taught her, and that stands. **She learns first-hand what a good teacher and a bad one feel like**, and if Snape stays insufferable with Harry in B5, it is a parallel: the good teacher she had is the bad one Harry had. In B6 Snape finds traces of Bellatrix when he tries to read her, and notes only that her defences are stronger, sharper.
+- **The wand.** To practise at sixteen she would need one the Trace can't report. Wormtail has told them he can do this, which is mostly useless to Death Eaters, who are all of age. **So he is asked to hush hers, and finds it already done.** He recognises his own work, and he is the only person who can.
+  - **She calls it "hushing" in front of him**: the name he wanted and James overruled. Never point at it.
+  - **He simply says it was Sirius.** He has no reason not to. Bellatrix killed Sirius weeks before (if Q-204 keeps his death), so it is one more reason to hate her niece.
+  - **So Voldemort knows from summer 1996 that Harry's wand is silent too.** Wormtail can't keep it from him: Voldemort has just put Dracaena through the wringer, and Wormtail has no mental defences. What it does to B7: Q-207.
+
 ## Patronus
 
 *(settled)* DIV-027. Mist from B3, when she studies the charm for Harry, until the Yule Ball gives her a corporeal one. Gone in B6, back at the Battle of Hogwarts. It's a dragon. Full arc: [threads/patronus.md](../threads/patronus.md).

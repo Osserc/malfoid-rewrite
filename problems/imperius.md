@@ -19,7 +19,9 @@ Draco holds Madam Rosmerta under the Imperius Curse for most of the school year,
 
 ## Options
 
-### The mechanism — the author's lean first
+### The mechanism — closed: the potion
+
+**Not the Imperius** *(author, 2026-12-24)*. **The Unforgivables won't take for Dracaena, because she doesn't want them to.** Bellatrix spends summer 1996 trying to make her master them and fails. It is the intent rule (DIV-084), and the Cruciatus she can't finish (DIV-096) is the same fact. **So she needs another way to use Rosmerta, and it is the potion.** The other two options below are kept only as the ones not taken. What the potion does to Rosmerta is still open.
 
 - **A potion she brews, that Rosmerta drinks regularly.** *(Author: the leading candidate is not a curse at all — and possibly not an Imperius at all by then.)* **Why it is in character to the point of cruelty:**
   - **Her craft is Snape's craft and it started *for mama*.** He has been her potions master since she was five (DIV-031) and what he was treating was Narcissa (DIV-030). **The talent built to keep her mother alive is turned on an innocent barmaid's mind.** The whole descent in one object, and it needs no commentary anywhere.
@@ -38,7 +40,7 @@ Draco holds Madam Rosmerta under the Imperius Curse for most of the school year,
 
 ## Resolution
 
-_Open._ Deferred by the author, 2026-12-08, with nothing committed.
+_Open._ **The mechanism is closed, 2026-12-24: a potion, never the curse.** The damage, and what B7 owes for it, is still open. It gets its `DIV` when that is decided.
 
 ## Ripples
 
@@ -48,4 +50,4 @@ _Open._ Deferred by the author, 2026-12-08, with nothing committed.
 - **Q-192** *(allocated; opens at the B6 year fold)* — *her methods are brewed and remote* is one of the arguments there for replacing the necklace rather than nerfing it.
 - **No `Q-###` of its own.** This file is the parking place.
 
-*Touches:* DIV-030, DIV-031, DIV-086 *(settled)*, DIV-096 · [setting/magic.md](../setting/magic.md)
+*Touches:* DIV-030, DIV-031, DIV-084, DIV-086 *(settled)*, DIV-096 · [setting/magic.md](../setting/magic.md)

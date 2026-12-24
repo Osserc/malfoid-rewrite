@@ -152,6 +152,5 @@ It also runs the other way round from this file's own argument. Here the old hou
 - Q-085 · her reading needs a second sighting between B4 and B6 (the B1 statement is recorded above)
 - Q-086 · what actually happened at the end
 - Q-089 · the B5 payoff at the veil
-- Q-092 · who tells Harry what Mudblood means, and when
 
-*Answered:* Q-087 (where it hangs and the shape of the discovery), Q-088 (he registers it about Clea, not about himself), Q-091 (the elves — linked, as a contrast, and inverted).
+*Answered:* Q-092 (who tells Harry what Mudblood means), Q-087 (where it hangs and the shape of the discovery), Q-088 (he registers it about Clea, not about himself), Q-091 (the elves — linked, as a contrast, and inverted).

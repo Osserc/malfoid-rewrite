@@ -20,6 +20,16 @@ Why wizarding Britain is small and shrinking: [society](society.md). What that m
 
 Not a weapon in a cellar: **an immortality engine, with the basilisk as the vessel.** It is the castle's second embedded founder — Hufflepuff put a house-spirit in to keep children warm and fed, Slytherin put himself in to last forever, **and neither is remembered accurately** (DIV-075). Full entry: [chamber-of-secrets](chamber-of-secrets.md).
 
+## The Book and the Quill *(settled)* · DIV-182
+
+**The Book of Admittance and the Quill of Acceptance**, from Rowling's later writing rather than the seven novels. **They stand as she has them:** a quill that hopes and a book that doubts, in a small locked tower no student visits, untouched since the four founders put them there.
+
+- **The Quill** tries to write a child's name at the first whiff of magic. **The Book** is stricter, and snaps shut until it has seen real evidence. Nobody gets into Hogwarts without being in it, and it has kept out every Squib. It refused Neville until he was eight, so his family's fear was justified. **We add nothing to that.**
+- **Nobody understands the magic.** It is ancient, it can't be repeated, and it is there so that magical children are found: another proof of the lost craft (DIV-035).
+- **It writes a name, once.** It can't track anybody, and it is not the Trace (DIV-181, [magic](magic.md)).
+- **It explains Hagrid's line in B1**, that Harry's name has been down since he was born.
+- **It asks whether there is enough magic, never who the parents are.** That is Hermione's whole defence in B1 (DIV-074): it refuses people, and it didn't refuse her. **Don't build a beat on the rest**: Salazar being one of the four who put it there, or its giving the lie to B7's Commission, is an offhand comment at most. It doesn't rule on his creed (DIV-140), and it doesn't say where a Muggle-born's magic comes from (Q-184).
+
 ## The Malfoy room *(settled)* · DIV-060
 
 A small round chamber below the dungeons, two corridors from the Slytherin common room, reached by a stair that opens out of a dead end. Nobody knows who built it; it may be another of Salazar Slytherin's, which the Chamber makes likelier rather than less (DIV-139). Brutus Malfoy found it while at school, about three centuries ago, charmed it shut behind a password and passed it down the family.

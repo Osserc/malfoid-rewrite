@@ -50,6 +50,7 @@ So once they're inside, he breaks from the plan on purpose and heads for her roo
 - **Kreacher knew** and said so as an insult, and nobody listened (DIV-078).
 - **He spends his house to empty it.** The residual claim is the only reason his Apparition works here at all; the last trip out is the one with no return.
 - **And he was already nearly gone.** Five years of Harry's errands and the Weasleys' absurd improvements, paid for out of Harry's vault and built out of Dobby (DIV-076). The kindness is what wore him down.
+- **He spends the last of the prize here** *(draft)* · DIV-179. What has kept him going since B4 is a little of the Goblet's charge, and it goes on getting Dracaena and her family out. Nobody knows, and it is never said.
 - **His death is real,** unlike Kreacher's would be: there is no house left to make him again. Freedom is what makes it final, and he chooses it anyway.
 - **The Malfoys too.** He saves the family that abused him, because Harry asked, and to Dobby they're Harry's family.
 - **Afterwards.** He leaves no body. Harry scatters his ashes and makes him a tomb anyway, on the cliff at Shell Cottage ([apparate-dancing](apparate-dancing.md)).
