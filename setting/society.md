@@ -52,6 +52,23 @@ Wizarding Britain is small and shrinking. The figures are illustrative: somethin
 - **Not the elves.** House-elf labour doesn't quietly make the economy work. That would make pure-blood society indefensible and undercut DIV-008. It also can't: one old house keeps one elf, so there are a few dozen in Britain, and they shrink as the houses empty. Elves index the decline; they were never its engine (DIV-075, [house-elves](house-elves.md)).
 - **The way out** of the decline, after the war: Q-048.
 
+## Dress *(draft)* · DIV-183
+
+*(author, 2026-12-24)* **A robe is a loose, heavy gown to the ankle, open down the front, with very wide sleeves, worn over ordinary clothes.** No lapels, no belt of its own, nothing fitted. A few clasps down the front let it be fastened. It is an outer garment: worn open, what is underneath shows.
+
+- **Why we settle it.** Canon never really says what a robe looks like, and plenty of readers can't picture one. Closed, it is a bathrobe or a cassock, and everybody at school is a black shape. Open, it has a silhouette, colours, and a uniform and tie to see.
+- **Where it comes from** *(Claude's)*: the scholar's gown. Learned people wore one in 1689, when the Statute of Secrecy was signed, and wizards never stopped.
+- **Adults wear any colour and pattern they like**, matching or not, and pointed hats.
+- **Money shows in the cloth, the lining and the embroidery.** A poor wizard's robe is faded, patched and out of date, **never in rags**: anyone with a wand can mend a tear.
+- **Underneath, they are about a century behind**: waistcoats, cravats, long skirts. **So a wizard passing for a Muggle looks old-fashioned rather than ridiculous.** Canon's joke, the atrocious combinations at the World Cup, is given up knowingly: ours are easier to picture.
+- **Fashion moves here too.** The closed robe is the older cut, and it was once the fashion at Hogwarts as well ([hogwarts](hogwarts.md)). **On an old family it reads as prestige; on a poor boy it reads as his mother's.**
+- **A fitted robe is rare, and says something about its owner.** Snape wears the only one at Hogwarts, tight and black and buttoned from hem to chin. Lindsay's crow feathers are the other ([lindsay-madison](../characters/lindsay-madison.md)).
+- **How it sorts people at a glance.** Arthur Weasley: patched moss green, the hat crooked. Madam Malkin: mauve. Lucius: black velvet, silver lining, silver embroidery, the cane. Dumbledore: the old closed cut, deep blue with silver stars.
+
+What the school wears, and how it gets its colours: [hogwarts](hogwarts.md). Where the wand goes: [magic](magic.md).
+
+**Not taken, so not re-proposed:** robes cut like a cassock or a long tailored coat for everybody. Drawn, they look like Victorian gentlemen, not wizards.
+
 ## Gender, inheritance and marriage
 
 _Open._ See Q-001.

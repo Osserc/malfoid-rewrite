@@ -86,6 +86,7 @@ What he already is in the bible needs no new reason: the man who frees himself o
 - **Mrs Black's portrait**, which Sirius can't get off the wall, gives Harry a year-old grudge for B5, when Dobby gets it down.
 - **The tapestry, names only.** **This is where Harry learns Dracaena is Sirius's family:** Narcissa, Bellatrix, Andromeda's burn. Sirius says Bella is in Azkaban and nothing about the Longbottoms, so the Pensieve keeps them (B4 delta 35). And the Ball plant gets its referent: Harry knows Narcissa is one of the cousins Sirius means (DIV-101). No faces, so nothing gets ahead of the Top Box (DIV-116).
 - **Lupin comes, eventually.** Sirius trusts him, and so does Harry. **A sad, partial recreation of the Marauders**: two of four, the third the traitor whose craft wiped Privet Drive, and James's son in the fourth chair. It may be where he asks Harry to call him Remus, as a family friend would.
+- **Camden** *(author, 2026-12-24)*: he takes Harry shopping for clothes of his own, as a dog. DIV-187, [camden](../scenes/b4/camden.md).
 - **Buckbeak goes home** on a camping trip (DIV-176).
 
 ### The scar
@@ -121,6 +122,7 @@ What he already is in the bible needs no new reason: the man who frees himself o
 - **Sirius tells Harry the story when he does the wand**, in the first days at Grimmauld, and **this is where Peter comes up as the one who invented it.** Sirius would bring it up here of his own accord: **he wants Harry to know Wormtail's other side**, the clever friend the other three had good reason to love (Q-003).
 - *(Claude's candidate:)* Harry says it should be "neutered", and Sirius says Remus made the same point.
 - **It comes back in Dumbledore's office**, at the end of B4 (below, DIV-177).
+- *(Claude's suggestion, 2026-12-24:)* **the movable wand pocket comes with it** (DIV-185, [magic](../setting/magic.md)): a wand the Ministry can't hear is worth looking after. A shop-bought thing handed over in passing, not a third gift with its own scene.
 
 **What it does** *(author, 2026-12-24)* · DIV-181. **Peter left the Trace where it was and made it silent.** Whoever inspects the wand finds what should be there, where a missing Trace would tell them something illegal was going on. That is what "hushing" says, and it is the measure of Peter: **not breaking a Ministry charm, which any good wizard could, but fooling it.** Nobody else, Ollivander included, will ever work the secret out.
 
@@ -153,6 +155,7 @@ What he already is in the bible needs no new reason: the man who frees himself o
   - **The silenced wand, and how she misreads it** *(author, 2026-12-24)*. He is just happy to show her **what her bravery bought him**: she is the reason he is having the best summer of his life. **No debt is settled here.** What she sees is a boy overjoyed at something she did for him, thanking her because of it, **so she files it under how he is**: he's nice to everyone, *of course he'd do this.*
   - **Harry mentions that Hermione is envious**, and she takes it as confirmation: there is nothing else behind it, and he is thinking of "his girlfriend" even when the two of them are alone. **It fuels the ferret** (DIV-095).
   - **It is where she learns the thing exists**, which plants the cave.
+  - **The new clothes** *(author, 2026-12-24)* · DIV-187. Harry looks good in them, and after a year of Muggle Studies (DIV-012) she can tell. He has the leather jacket on, and **she loves it** *(author)*. All she will say is that he is *almost acceptable*. **She never puts it down to Hermione**, who has had four years to do something about his clothes and hasn't. Sirius is the likelier answer, and he is the reason Harry has carried her off in the first place. **That helps:** if it comes from her mother's cousin, she feels more entitled to like it.
   - **It feeds two settled beats** without pointing at either: the veela don't touch him (DIV-037), and *no wonder Dracaena is that pretty* comes from the stands a few hours later (DIV-117).
 - **The cave, after the Second Task** (B4 delta 32). **She comes**, so nothing moves and DIV-019's order of events holds: he sees her for the first time since B3 after the Ball. It can be a cosy retreat, available later; what they talk about is open, since the exposition has other outlets now. **Whether Ron and Hermione come is Q-206**, with the author leaning towards the two of them alone.
   - **She asks him to hush her wand** *(author, 2026-12-24)*, on the grounds that she wants to have fun too. **The envy is plain and total:** a Malfoy can't cast in her own house, and Harry Potter can cast anywhere. It isn't charity, which she can't stand: she saved his life.

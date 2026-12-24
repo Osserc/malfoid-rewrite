@@ -15,6 +15,8 @@ status: draft
 - **Wound / fear:** being the family failure (canon). Sharpened in B4: **the Second Task tells the whole school he is not the person Harry would miss most** (DIV-005).
 - **Lie he believes:** *(draft)* that worth is a placement. **The prefect badge in B5 confirms the lie** — it is awarded, it is a ranking, and Harry didn't get one. What answers it arrives three years earlier and is not awarded by anybody (DIV-121).
 
+**His school robes** *(draft)* · DIV-184: Bill's, bleached by Molly, with red smudges still showing when he gets on the train ([hogwarts](../setting/hogwarts.md)).
+
 ## Chess, and Pansy Parkinson *(draft)* · DIV-121
 
 **The first thing in the series that is purely his.** From B2 he teaches Pansy Parkinson wizard chess, she learns, she starts taking games off him, and they become quillpals — chess first, then whatever else turns up. It is carried in report rather than in scenes: "Parkinson" in offhand remarks, drifting to "Pansy" with nobody commenting. Full entry: [ron-pansy](../threads/ron-pansy.md).
@@ -39,6 +41,8 @@ status: draft
 ## B4: the falling-out
 
 *(draft)* Q-010. Canon's falling-out holds, jealousy and all, and DIV-005 gives it a second edge. Canon's Ron resents the glory; ours watches the whole school find out that the person Harry would miss most is Malfoy. His best friend has been lying to him for months, and lying about *her*, the girl who has sneered at his family since they were eleven. Which wound leads is open, and so is what he makes of the relationship once it's public.
+
+**The summer Harry had** *(author, 2026-12-24; draft)* · DIV-187. **They used to be the two boys in hand-me-downs, and now there is only one.** Harry comes back with clothes of his own and a cool godfather, who took him camping across England on a hippogriff and gave him a wand he can use in the holidays. Ron has a mouldy set of dress robes and Pigwidgeon. *(Claude's:)* the owl was a present from Sirius too (canon), so the same man gave Harry a summer and Ron something he is embarrassed by. **He is glad for Harry when he sees him, and it goes sour later.** Harry offers him nothing, because he knows a Weasley wouldn't take it.
 
 ## End of B4: the second rift *(settled)* · DIV-063
 

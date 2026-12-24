@@ -115,6 +115,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 - **1994-06/07, a week or two after term**: Sirius, having laid false trails, takes Harry out of Privet Drive on the motorbike. The Dursleys are Obliviated into believing he stayed at school. DIV-172
 - **1994-07, days later**: Dudley finds one of the twins' toffees in the empty room and the Ministry sends Arthur, who finds the Dursleys sure Harry is at Hogwarts in July. Mrs Figg reports the boy isn't there. The Weasleys ask Dobby, who comes to Grimmauld, goes back with *Harry Potter is safe!* and nothing more, and Arthur writes to Dumbledore. DIV-172, DIV-173
 - **1994-07**: Dumbledore at Grimmauld. Sirius won't send Harry back — *the quicker draw*, in Harry's hearing — and there is no deal. Dumbledore tells the Weasleys not to ask. He also works out that Lily's protection has ended, and tells nobody (DIV-180). The mirror and the jailbroken wand date from the first days. DIV-172, DIV-174, Q-202
+- **1994-07, the first days at Grimmauld** *(draft)*: Sirius, as a dog, takes Harry to Camden for clothes of his own. Harry burns Dudley's old ones with the silenced wand. DIV-187, [camden](../scenes/b4/camden.md)
 - **1994-07-31**: Harry turns fourteen at Grimmauld. DIV-172
 - **Summer 1994**: Lupin comes to Grimmauld. Harry and Sirius take Buckbeak home to the Forest on a camping trip; Remus finds out afterwards. DIV-172, DIV-176
 - **1994-08, days before the World Cup**: the scar at Grimmauld, on the night of the Riddle House murder, with Sirius in the next room. Sirius writes to Dumbledore. Then Dobby Apparates Harry into the Burrow, the second visit Kreacher misses. DIV-172, DIV-173
@@ -169,6 +170,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 - **End of B4 (June 1995)**: Lucius orders Dracaena to cut ties with Potter. She refuses, throwing Harry's silence about him back at him, and he comes up with the "keeping tabs on Potter" strategy. DIV-013, DIV-040, DIV-047, Q-022
 - **Summer 1995**: Snape teaches Dracaena Occlumency, and sees her memories of Harry. DIV-020, DIV-031, Q-043
 - **Summer 1995**: Dracaena writes to Harry at Privet Drive all summer. Dobby carries the letters, past an Order that is watching his post. DIV-065, Q-075, Q-076
+- **Summer 1995, Privet Drive** *(draft)*: Vernon tries to bully Harry, who casts in front of him, and no owl comes. After that he goes where he likes, and buys himself new clothes. DIV-187
 
 ## B5 · 1995–96
 
@@ -181,6 +183,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 - **1995–96**: Lucius meets Voldemort regularly, never at the Manor, and tells him he has planted his daughter as a spy. DIV-020
 - **The first DA meeting, 1995–96**: the session goes well, and then a student asks for the thing that beat Krum. Harry tries it confidently, on Dracaena, and it falls flat; she breaks it in seconds and he retires the technique for good. Afterwards she stays behind and tells him why she tried to have it ruled out a year earlier — the first time she says the reason out loud. DIV-136, [the-worse-copy](../scenes/b5/the-worse-copy.md)
 - **Later that year, at the DA**: at Harry's asking, Dracaena teaches Hermione the snare — competence granted and nothing warmer, and the room reads it as a truce. DIV-138
+- **1995–96** (date open, after she gives him the password) *(draft)*: Harry and Dracaena turn up late to Potions in each other's robes and ties. DIV-186, [the-swapped-robes](../scenes/b5/the-swapped-robes.md)
 - **From 1996-04**: the Inquisitorial Squad forms after Dumbledore's flight (canon). She uses its privileges to take Harry to Hogsmeade on "errands": their dates, run as Squad business, the pretext being the outing rather than the relationship. He picks her pear perfume. DIV-013, [the-pear-perfume](../scenes/b5/the-pear-perfume.md)
 - **1996-06-05**: Dracaena turns 16.
 - **1996-06**: the Quidditch final, on the day of the Department of Mysteries (canon). Gryffindor win it and Ron comes good, but Slytherin take the Cup on aggregate. DIV-066, DIV-067
