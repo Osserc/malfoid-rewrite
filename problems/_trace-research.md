@@ -12,6 +12,7 @@ status: open
 - **Items that touch a 🔒 or *(settled)* entry are marked.**
 - **State, second round, 2026-12-22:** the Ministry artifact is scrapped for Rowling's Book and Quill, and the Trace hears only the wand's own casts. Struck items keep a line saying why.
 - **State, third round, same day:** **the Trace's groundwork (section B) is closed**, and so is T-17. T-05 can wait for B7. **The scenes (section C) are next**, starting with T-18.
+- **State, fourth round, 2026-12-24:** **T-18 is closed** and recorded as DIV-178. Next: the rest of section C.
 
 ---
 
@@ -106,7 +107,7 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | T-10 | Seventeen: it truly ends, and Luna's theory | 🔒 design | **closed** |
 | T-21 | The spaying tricks the charm, it doesn't remove it | design | **closed** |
 | **C** | **The scenes** | | |
-| T-18 | **Dobby's pudding, B2** | 🔴 **the main hole left** | open |
+| T-18 | Dobby's pudding, B2 | design | **closed** → DIV-178 |
 | T-19 | Aunt Marge, B3 | 🟡 | open; probably nothing to fix |
 | T-11 | The camping trip | design | open |
 | T-12 | The gloating, and who hears it | design | open |
@@ -220,16 +221,17 @@ The Book refused him for eight years, so his family's fear was justified. Filch 
 
 ## C · The scenes
 
-### T-18 · Dobby's pudding · B2 delta 1, DIV-075 — open
+### T-18 · Dobby's pudding · B2 delta 1 — closed, and recorded as DIV-178
 
-In canon an elf does the magic, the Ministry blames Harry within minutes, and the letter tells the Dursleys that he isn't allowed to use magic. Under our rule Harry's wand cast nothing, so nothing is reported.
+**Dobby does it with Harry's wand, and canon's set piece stands whole** *(author, 2026-12-24)*. The Trace reports the wand (T-06), the owl comes, and the Masons and Vernon both follow from the owl.
 
-| Option | For | Against |
-|---|---|---|
-| **Dobby does it with Harry's wand**, which is locked away with his school things | *(Claude's recommendation.)* The Trace is precise and still wrong, which teaches the rule in B2. **Needs T-06's open question answered yes.** Dobby wants Harry in trouble, so he would do it on purpose. It sets up Crouch and the Dark Mark two books later, with an elf and Harry's wand in both | Elves are banned from wands, and elf magic works on other principles (DIV-075). It needs a line on how he does it |
-| **Dobby tips the Ministry off** | Simple. He is already stealing Harry's post | The Ministry believes a note without checking its own Trace |
-| **Dobby forges the letter** | Simplest. No Ministry involved | Canon has the warning on record at the B5 hearing |
-| **Cut the letter** | No mechanism needed | The Dursleys have to learn the secret some other way |
+- **The way through:** is an elf using a wand that much of a problem? Magic is magic, and B4 needs it anyway.
+- **He needs the wand**, being too far from the Manor to move things, **and he wants the trouble.**
+- **The letter says nothing about a wand** *(author)*. If that were standard, it would tell every child to use a parent's.
+- **Dropped:** the letter naming the wand; Dobby learning about the Trace from Dracaena (Lucius moaning is enough); Molly thinking he is dying; an enchanted-objects rule for the barrier and the Bludger, replaced by the Malfoys' presence.
+- **Also recorded from this item:** the diary's three dates (DIV-143), King's Cross (DIV-076), and what Dobby runs on (DIV-179).
+- **For T-14:** by the World Cup, Harry has seen an elf cast with a wand.
+- **At the fold:** DIV-178 links here for the Trace. Point it at the Trace's own entry before deleting this file.
 
 ### T-19 · Aunt Marge — open, probably nothing to fix
 
@@ -291,10 +293,9 @@ Canon shapes the escape around the Trace. Harry's has been silent for three year
 
 ## Order of work
 
-1. **T-06's leftover question**, whether the Trace reports somebody else casting with a child's wand. T-18 and T-14 depend on it. *(Claude's lean:)* yes.
-2. **T-18**, the main hole left, then the rest of section C.
-3. **T-15, T-16 and T-20** can become `Q-###` entries, or notes on Q-202 and Q-203.
-4. **T-05** waits for B7.
+1. **The rest of section C.**
+2. **T-15, T-16 and T-20** can become `Q-###` entries, or notes on Q-202 and Q-203.
+3. **T-05** waits for B7.
 
 ## Verified, logged so nobody re-checks
 

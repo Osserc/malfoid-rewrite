@@ -27,6 +27,7 @@ Where one family line has lived in one house long enough, the house takes on the
 
 - **So it is no argument about wands.** Nothing an elf does bears on what wands are for, and the two systems never need reconciling.
 - **The ban on elves carrying wands is a category error,** not suppression of a rival tradition. Wizards legislate against elves because they take them for critters, like goblins. They are not. They are spirits — and the people writing the law have forgotten what they are looking at (*The forgetting*, below).
+- **An elf can use a wand** *(added 2026-12-24)* · DIV-178. A wand is a conduit and an elf is in the current like every other magical being (DIV-126, DIV-156). It suits them badly: at home their own magic is far better. **Away from home, where they are weak, it is what lets them lift a thing at all.** The ban was never written because of that. People think elves are creatures, and creatures may not carry wands.
 
 ## The demesne *(settled)* · DIV-075
 
@@ -35,6 +36,8 @@ Their power is enormous and almost entirely local.
 - **Within the house** they can do very nearly anything to it and to the things in it: build, repair, clean, move, hide, heat, extend. Given material, an elf can enlarge its own house. It cannot conjure from nothing.
 - **They always know when the household calls.** Anywhere in the demesne, and at any distance, if the call comes from one of their own people.
 - **Anchored, not confined.** They can go out, and the further they go the weaker they get. Projecting beyond the house costs them. This is why elf errands in the wider world are small and brief, and why a travelling elf is a feeble thing compared to the same elf at home.
+- **The household carries some of the house with it** *(added 2026-12-24)* · DIV-178. The chain runs elf, house, household, so a housed elf with its people near is stronger than one far from both. **This is a housed elf's rule:** a person with no house behind them gives an elf nothing to draw on (*The exit, and the glitch*, below).
+- **How they travel** *(added 2026-12-24)* · DIV-178. An elf can Apparate to its own people wherever they are, or to a place it has already been. Anywhere else, it has to get there first.
 
 ## What sustains them *(settled)* · DIV-075, Q-102
 
@@ -76,6 +79,11 @@ A long time ago — before Hogwarts — wizards used dark magic to bind the elve
 
 - **A partial bind.** Dobby is anchored to a person and to no demesne. He has an owner and no house to draw on, which is why he is feeble everywhere, why he can lodge at the Burrow without belonging to it, and why the Manor's claim on him never quite lapsed.
 - **It is killing him, slowly.** A proper bind would have held him indefinitely, small and cheap and alive. The partial one lets him revert towards his true shape, and the true shape needs a house he has not got. The five-year unravelling is the gap between those two facts (DIV-050).
+- **What he runs on** *(added 2026-12-24)* · DIV-179. **First a reserve:** he walks out of the Manor with a manor's worth in him and nothing refilling it, which lasts from June 1993 to about autumn 1994. **Then the Goblet's charge.** Harry ordinarily has nothing to give him, having no house. In B4 he does: the charge is a surplus riding on the champions, and a little of Harry's spills down the bond while Dobby is in the castle beside him.
+  - **It buys time and nothing else.** He is no stronger, he keeps growing taller, and he is still dying. What was going to run out in B4 runs out in B7.
+  - **He is only there because of Winky.** He spends the year failing to save her, and trying is what saves him ([the-kitchens](../scenes/b4/the-kitchens.md)).
+  - **And it is the last of the prize.** The ritual burns the rest in the graveyard (DIV-087). This little goes on getting Dracaena and her family out of the Manor. **Nobody ever works it out, and the book never says it.**
+  - **Two different deaths.** Winky dies because she has nothing left to want. Dobby wants to live, and runs out.
 - **Clothes do nothing to him now.** Dismissal works through the house, and there is no house. Harry could not free him a second time if he tried, and Dobby could walk away any day he chose. He doesn't, which makes Harry a shelter rather than an owner and makes every day Dobby stays a choice he renews.
 - **It is a bug, not a loophole.** An oversight by the original casters, a thousand years old, sitting in the Burrow eating toast. **And a bug means the thing has seams** — which is the first real evidence anyone has ever had that this magic can be worked at all, and the ground Hermione's method is built on (Q-100).
 
@@ -123,7 +131,7 @@ Full beats: [the-sock](../scenes/b2/the-sock.md) (B2) · [malfoy-manor](../scene
 - **He has a soft spot for Dracaena** and smuggles her sweets against Lucius's wishes — which he can do because no order ever forbade it.
 - **Lucius knew what the sock meant,** and discarded it anyway. Not malice and not temper: he takes a filthy Muggle sock off the diary and flings it aside as rubbish, and Dobby catches it. The agency is Dobby's and the indifference is Lucius's, and that is the whole indictment. His parting line to Harry — *I hope you know what you have just done, Mr Potter* — is the only warning anyone gives, and Harry can't read it ([the-sock](../scenes/b2/the-sock.md)).
 - **He is the only unhoused elf there has ever been**, anchored to a person instead of a building, and the configuration only works because Harry has no house for the curse to grip. Neither Privet Drive nor the Burrow is his: one he hates, one is borrowed.
-- **He lives at the Burrow** from B2 — lodging, not a demesne. He is weak everywhere.
+- **He lives at the Burrow** from B2 — lodging, not a demesne. He is weak everywhere. Harry asks Molly at King's Cross ([the-sock](../scenes/b2/the-sock.md), *Afterwards*).
 - **He is hungry, for the first time in his existence.** As far back as he can remember he never ate anything: he was a spirit in a house, and spirits do not eat. Unhoused, the body the binding gave him behaves like any other body and starts asking (Q-102). Nobody tells him what the feeling is, because nobody alive knows there is anything to tell.
 - **He never asks anyone for work or wages.** He has a person, which is the whole of what he has ever wanted, and being kept by Harry is not a humiliation to be worked off — it is the arrangement. Wanting to be independent of the one who feeds you is a wizard's instinct and he has no access to it (DIV-077).
 - **The first meal is Molly's cooking,** at the Burrow, in the summer of 1993. Not a house's output: a woman standing at a stove, working, by hand, for him. He is the first elf in a thousand years to be fed by somebody, and he bawls his eyes out. **Harry is not there** — he spends that summer in Diagon Alley — so Dobby tells him about it instead, at length and at speed, and Harry cannot work out why it matters so much.
@@ -132,7 +140,7 @@ Full beats: [the-sock](../scenes/b2/the-sock.md) (B2) · [malfoy-manor](../scene
 - **And it is how Harry pays the Weasleys.** They will not accept anything from him, so he does it sideways and absurdly: a small room added on for himself that nobody asked for, the structure quietly shored up, a repair here and there, all of it on the most transparent pretexts and all of it paid for. Dobby is already lending Molly a hand; this lets him be the architect he has always wanted to be, which is the oldest thing in him — an elf's first power is enlarging the house it keeps.
 - **Which means Harry is spending him.** Every improvement comes out of a thing with no house to draw on. Harry's generosity and Harry's homelessness are killing him together, and neither of them knows it.
 - **Except the Manor,** where the residual claim still holds: he is still something of a Malfoy geist, which is why his Apparition works there at all, and works repeatedly, until it doesn't.
-- **He unravels, slowly, for five years.** Freed of the house that shrank him, he reverts towards the true shape — and the true shape needs a house to sustain, and he has not got one. So the reversion *is* the dying. He grows taller by degrees across the books and everyone who notices assumes freedom agrees with him. Harry asks him in B3 whether he has got taller. That is the first sign he is dying, and the reader only learns it in B7.
+- **He unravels, slowly, for five years.** Freed of the house that shrank him, he reverts towards the true shape — and the true shape needs a house to sustain, and he has not got one. So the reversion *is* the dying. He grows taller by degrees across the books and everyone who notices assumes freedom agrees with him. Harry asks him in B3 whether he has got taller. That is the first sign he is dying, and the reader only learns it in B7. What makes it five years and not one is DIV-179 (*The exit, and the glitch*, above).
 - **His death is real** because he is unhoused: there is no house to make him again, and the last of what he was made of goes with him ([malfoy-manor](../scenes/b7/malfoy-manor.md), DIV-050).
 
 ## The Manor *(settled)*

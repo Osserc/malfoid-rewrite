@@ -672,6 +672,7 @@ The castle's elf is bound like every other, which means somebody stands in the h
 
 - **A hole in the archive** where the history should be (B5).
 - **A working anomaly she can study.** Dobby is a thousand-year-old oversight eating toast at the Burrow: a master with no house, which the original casters never imagined and made no provision for. **The curse has a bug, so it has seams, so it can be worked.** She sees the first symptom years early, when Dobby gets Mrs Black's portrait off a wall no elf should be able to touch ([kreacher-and-the-manor](../scenes/b7/kreacher-and-the-manor.md)).
+- **And a clue inside the anomaly** *(added 2026-12-24)* · DIV-179. Dobby is kept going for years by something that isn't a house. She doesn't know what, and whether she ever notices, or uses it, is open.
 
 **Fixed points** *(settled)*
 

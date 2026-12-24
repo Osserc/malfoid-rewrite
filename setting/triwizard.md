@@ -43,6 +43,7 @@ What he wants most is a body back, and the Goblet's hoard is too good an occasio
 - **Potter is the bonus.** His name costs nothing the fourth slot was not already costing, and buys a chance at the premium outcome. If he loses, Voldemort rises anyway, out of somebody else. Vain and petty, and still not a man who stakes everything on a boy winning a footrace.
 - **Nobody rigs the Tournament,** therefore. Crouch spends the year teaching rather than sabotaging, Fleur and Krum are left their dignity, and **the victory is Harry's.** The trap is that his genuine victory is the key — and that it was never the only key.
 - **The charge is fuel, and the ritual burns it.** Voldemort leaves the graveyard with a body and no permanent gain. Harry leaves it stripped of the only prize that would ever have meant anything to him, and keeps the gold he does not want (DIV-062).
+- **All but a trickle** *(added 2026-12-24)* · DIV-179. Before the graveyard, a little of what rides on Harry has already spilled down his bond to Dobby. It is too little to matter to the pot, and nobody ever knows. Full entry: [house-elves](house-elves.md).
 - **He is handed it at the moment it cannot save him.** The pot lands in him when the victory resolves: the greatest surge of power he will ever feel, arriving while he is bound to a headstone with a dead boy three feet away and his wand out of reach. Then it is drawn out of him.
 
 ### The fourth champion *(settled)* · DIV-087
