@@ -10,12 +10,13 @@ status: open
 - **The end state:** every item closed or struck, the content folded into its home through *Recording a decision* (L-24 lists the homes), and **this file deleted.**
 - Started 2026-12-24, from a read of DIV-028, DIV-041, DIV-059, DIV-060, DIV-061, DIV-064, DIV-142, DIV-145 to DIV-148, DIV-163, DIV-168, DIV-175, DIV-181, Q-039, Q-073, Q-075, Q-179, Q-203, the B2 delta and outline, the timeline, [sleeping-beauty](../threads/sleeping-beauty.md), [the-malfoy-room](../scenes/b4/the-malfoy-room.md), [lap-pillow](../scenes/b3/lap-pillow.md), [the-train-home](../scenes/b4/the-train-home.md), [sirius-black](../characters/sirius-black.md) and the sketches [pansies-and-glue](../sketches/b2/pansies-and-glue.md) and [the-dragons-hoard](../sketches/b4/the-dragons-hoard.md).
 - **Items that touch a 🔒 or *(settled)* entry are marked.**
+- **State, first pass on the items, 2026-12-24:** L-01, L-04, L-05 and L-07 are closed. L-06 and L-08 are closed except for one point each. **Next: L-09 to L-13.**
 
 ---
 
 ## The author's framing, recorded before it is lost
 
-In the author's terms, numbered so items can cite them. These are the premises the work runs against, not findings. **From 9 on is the second round, and overrules what came before.**
+In the author's terms, numbered so items can cite them. These are the premises the work runs against, not findings. **9 to 19 are the second round and 20 to 27 the third. Later rounds overrule earlier ones.**
 
 1. **Harry's "Voldemort powers" deserve more use**, and Parseltongue is the most under-used of them. In canon it mostly serves to get him suspected as the Heir in B2. Dracaena hands him the perfect spell for it, Serpensortia, which basically gives him a familiar.
 2. **Pearl comes from the wider Malfoid tradition**, as the familiar of Dracaena or of their children.
@@ -36,6 +37,14 @@ In the author's terms, numbered so items can cite them. These are the premises t
 17. **B6:** Dracaena simply wouldn't say anything to her. Either Pearl tells Harry that she cries, which he may have worked out already, since she looks gaunt; or Pearl says Dracaena is not a good sleeper any more and she doesn't want to go near her.
 18. **The Malfoy room:** Pearl isn't there, but she's mentioned. Something like *Pearl is a Lullasp, by the way*, a blank look from Harry, and Dracaena marvelling that he never questioned what Pearl is. **The catch:** if Pearl has been to the Manor before the World Cup, Dracaena would probably have told him there, since Harry would be summoning Pearl out of the Manor and Pearl would be voicing her complaints. **She comes because she perceives Dracaena around.**
 19. **Losing Parseltongue is for later.**
+20. **The Lullasp really is a dream snake.** The line that calls it a legend is amended.
+21. **The chain is Harry's psychology, not the draw.** Dracaena gets a random Lullasp because of her pyjamas, and that's Pearl. Harry gets Pearl because the memory of the demonstration is so strong that he can only ever picture *her*, and not just a snake. The draw explains nothing, since a correct spell is always drawn the same; individual flair could be introduced one day, but isn't needed now. **The more he summons her, the stronger the connection in his mind.**
+22. **If she comes, it's because she's interested, and that means Dracaena being around.** It's cute that Harry "has" a "familiar" he can't summon on command. **There's no danger of a radar:** he'd have to keep casting just to confirm she isn't there.
+23. **She starts very young and matures along with the characters.** That's why she's almost always useless, *but* she's allowed to simply report what she sees. She's a glutton. Lullasps don't eat dreams: they find them soothing.
+24. **Dracaena names her.** She believes the snake is hers, so she claims naming rights. Not at the World Cup: by then Pearl has been around for almost two years, mostly around Dracaena. It happens at the Manor, at the end of second year: Narcissa asks for the snake's name and Dracaena realises she doesn't know it.
+25. **Funny first, then dangerous.** The demonstration ends on a bad note for the attack that follows, and it illustrates *pure-blood is safe, Muggle-born is in danger*.
+26. **In B2 Pearl keeps to the nights.** She doesn't know Dracaena that well yet. She becomes more permanent gradually, until Dracaena struts about with her coiled on her arm. **That waits for a later year:** in B2 it would read as claiming to be some kind of consort of the Heir, which is hilarious and unwarranted.
+27. **Dracaena tells nobody, which also keeps it a surprise for her mother.** So she can't be seen with the snake, or somebody would write home about it. Somebody will write home about the demonstration, but there it's just a funny scene.
 
 ---
 
@@ -65,27 +74,27 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 | | Item | Kind | State |
 |---|---|---|---|
 | **A** | **The creature** | | |
-| L-01 | What a Lullasp looks like | design | direction set (framing 10) |
+| L-01 | What a Lullasp looks like, and that it's real | design | **closed** (framing 10, 20) |
 | L-02 | Wings | design | **closed**: no |
 | L-03 | Dracaena's pyjamas are Pearl's own skin | design | **struck** (framing 11) |
-| L-04 | Why the spell brings a Lullasp, and then always Pearl | 🟠 | open |
-| L-05 | **When she comes, and when she doesn't** | 🟠 | open; **decide this first** |
-| L-06 | Her voice, her name, her age | design | open |
+| L-04 | Why the spell brings a Lullasp, and then always Pearl | design | **closed** (framing 21) |
+| L-05 | When she comes, and when she doesn't | design | **closed** (framing 22) |
+| L-06 | Her voice, her name, her age | design | **closed** (framing 23, 24); her size in 1992 open |
 | **B** | **B2** | | |
-| L-07 | The demonstration, restaged | 🔒 design | open; an order recommended |
-| L-08 | What Dracaena makes of it | 🔒 design | direction set for the scene; the nights open |
+| L-07 | The demonstration, restaged | 🔒 design | **closed** (framing 25) |
+| L-08 | What Dracaena makes of it | 🔒 design | **closed** (framing 26, 27); **which year she struts is open**, and L-16 depends on it |
 | L-09 | The voices in the walls | 🔴 | direction set (framing 13); **one condition** |
 | L-10 | Harry is afraid of the gift | design | direction set (framing 12) |
 | L-11 | Where he meets her: the library, and Binns | design | open |
 | L-12 | She mustn't make him less alone | 🔒 🟠 | open |
 | L-13 | The first Serpensortia: the last duel of the year | 🔒 design | open; Claude's candidate |
 | **C** | **B3 to B5** | | |
-| L-14 | The Manor, summer 1993 | design | open; leaning yes |
+| L-14 | The Manor, summer 1993 | design | direction set (framing 24) |
 | L-15 | The World Cup afternoon | 🔒 design | direction set |
 | L-16 | When Harry learns the word *Lullasp* | 🟠 | open |
 | L-17 | Privet Drive, summer 1995 | design | direction set (framing 7) |
 | L-18 | Scenes she stays out of | 🔒 | open |
-| L-19 | Whose snake is she | design | direction set; the flip open |
+| L-19 | Whose snake is she | design | direction set; how Dracaena comes to call her *mine* is open |
 | **D** | **B6 and after** | | |
 | L-20 | B6: the bad sleeper | 🔒 design | open; two options |
 | L-21 | Voldemort speaks it too | 🔴 | open; L-20 can answer it |
@@ -98,12 +107,12 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 
 ## A · The creature
 
-### L-01 · What a Lullasp looks like — direction set
+### L-01 · What a Lullasp looks like, and that it's real — closed
 
-Milk-white, with a fine pattern that moves. The sketch of the Malfoy room already describes the pyjamas that way: white at first glance, and on a closer look a lattice of thin lines that shifts slowly.
+**Author, 2026-12-24.** Milk-white, with a fine pattern that moves. **And it really is a dream snake:** DIV-064 says it's *said to* straddle the two realms, and that line is amended.
 
-- **What it buys:** the cloth and the animal carry the same pattern, so anyone who knows one can recognise the other. L-08 and L-16 both run on that.
-- **DIV-064 needs one change.** It says the Lullasp is *said to* straddle the two realms. With Pearl on the page, it does.
+- **The sketch already agrees.** The Malfoy room's pyjamas look white at first, and on a closer look show a lattice of thin lines that shifts slowly.
+- **The cloth and the animal carry the same pattern,** so anyone who knows one can recognise the other. L-08 and L-16 both run on that.
 - **The cloth still does nothing for sleep** (DIV-064, DIV-061). The animal is strange; the pyjamas only grow.
 
 ### L-02 · Wings — closed: no
@@ -114,21 +123,23 @@ Agreed 2026-12-24. She coils around a sleeping girl and travels through dreams, 
 
 Claude's proposal, refused by the author (framing 11). **Not to be re-proposed.** It takes the albino with it.
 
-### L-04 · Why the spell brings a Lullasp, and then always Pearl — open
+### L-04 · Why the spell brings a Lullasp, and then always Pearl — closed
 
-- **Dracaena's first cast:** a random Lullasp, because she has slept in the skin of one all her life (framing 3, 11).
-- **Harry's:** *(Claude's candidate)* hers is the only Serpensortia he has ever seen, so he copies her draw and gets her kind of snake. Reading her draw is what saves him in the Chamber ([the-chamber](../scenes/b2/the-chamber.md)). It also gives her an argument: he stole her spell, so it's her snake.
-- **Why it's Pearl and no other:** with L-03 struck, the draw explains a Lullasp but not *this* one. The simplest answer is that Pearl is the one who stayed.
-- **Nobody on the page ever works it out** (framing 5, *for some reason*). No general rule about what Serpensortia does for other people is needed.
+**Author, 2026-12-24** (framing 21). **What comes out is the snake the caster has in mind.**
 
-### L-05 · When she comes, and when she doesn't — open
+- **Dracaena** gets a random Lullasp because of her pyjamas. That one is Pearl.
+- **Harry** gets Pearl because the demonstration marked him so deeply that he can't picture *a snake*, only *her*. Each time he calls her the connection in his mind gets stronger.
+- *(Claude's note:)* **both halves are one mechanism.** The snake Dracaena knows best is the one she has slept in all her life, hood and slippers included. She pictures the kind, so she gets any Lullasp; he pictures one animal, so he gets that one.
+- **It needs no new rule.** The form is standard and the same for everyone (DIV-126), and what's in the caster's mind already matters elsewhere: the Patronus runs on a memory.
+- **Struck: he copies her draw.** Claude's candidate. A correct spell is always drawn the same, so the draw can't pick out one snake.
+- **Nobody on the page works it out** (framing 5).
 
-*(Claude's proposal, built on framing 4 and 18.)* Two halves:
+### L-05 · When she comes, and when she doesn't — closed
+
+**Author, 2026-12-24** (framing 22). Both halves agreed:
 
 1. **On her own, she turns up where somebody is asleep.**
-2. **Called, she comes if Dracaena is near.** The author's line for the World Cup, used as the rule everywhere.
-
-It answers most of the series without a special case:
+2. **Called, she comes if she's interested, and what interests her is Dracaena being around.**
 
 | When | Is Dracaena near? | Does Pearl come? |
 |---|---|---|
@@ -140,25 +151,33 @@ It answers most of the series without a special case:
 | B7, on the run | no | no |
 | B7, after the Manor | yes | she can come back |
 
-- **What it buys:** Harry thinks Pearl is moody. The reader can work out what she's really telling him.
-- **The care it needs:** in B7 she could be used to find Dracaena. It only stays a non-issue if Harry never sees the pattern.
-- **If it's not wanted,** each refusal needs its own reason. For Privet Drive the spare one is that he has nightmares and Pearl likes quiet sleepers.
+- **Asset: Harry "has" a "familiar" he can't summon on command.** He thinks she's moody. The reader can work out what she's really telling him. **Never point at it.**
+- **She's no use as a radar,** so it isn't a hole: he'd have to keep casting only to learn that Dracaena isn't there.
 
-### L-06 · Her voice, her name, her age — open
+### L-06 · Her voice, her name, her age — closed, one point open
 
-- **Voice.** The author's two samples set it: *slither up the nice lady*, and the treacle tart. Childish, greedy, pleased with herself. **She notices what's warm, loud or edible, and never what people are up to.** That limit isn't only comic: she spends her nights on Dracaena, and Harry can ask her anything. Without it she could tell him before the Ball that Dracaena dreams about him, which breaks DIV-041 *(settled)*.
-- **Name.** Somebody has to call her Pearl before August 1994, when both of them use it. Open: Dracaena, Harry, or Narcissa.
-- **Age.** Young in 1992 (framing 11). If she's still there for the children, she's about twenty-five by canon's epilogue. That needs no rule: ordinary pythons live that long *(memory)*.
+**Author, 2026-12-24** (framing 23, 24).
+
+- **Age.** Very young in 1992, and **she grows up along with them.** Her childishness in B2 is her age, not her species.
+- **Voice.** *Slither up the nice lady*, and the treacle tart. **She reports what she sees, and has no idea what it means.** That's why she's almost always useless without ever being wrong.
+- **A glutton.** Lullasps don't eat dreams; they find them soothing. *(Claude's note:)* it explains the nonsense. Of all the dreams in the castle, the ones she passes on are about food.
+- **Name.** **Dracaena names her, at the Manor, in summer 1993** (L-14). Narcissa asks what the snake is called, Dracaena realises she doesn't know, and she isn't going to say so. She calls her Pearl on the spot, by right of ownership.
+  - 🟡 Until then nobody has a name for her, and Harry has to have learnt it by the World Cup. One line in B3 does it, and it's a good place for the quarrel over who owns her (L-19).
+- **What she can say about Dracaena.** She sleeps on her, Harry can ask her anything, and she reports what she sees. *(Claude's candidate:)* **let her say it, and let Harry misread it.** *The nice lady says your name when she's asleep.* He takes it that Malfoy plots against him in her sleep too. It's what Q-035 asks for: her sincerity in plain sight, and Harry dismissing it.
+  - *(Corrected:)* the first draft forbade this and cited DIV-041. That entry is about Dracaena thinking he loves Hermione, and it isn't touched.
+- **Open: how big she is in December 1992.** Very young suggests tiny, and L-07 needs her to frighten a hall. *(Claude's recommendation:)* long enough to go up a girl and round her shoulders, and no more. Nobody knows what she is or whether she's venomous, **and most of the fear is of Potter anyway.**
 
 ---
 
 ## B · B2
 
-### L-07 · The demonstration, restaged · 🔒 touches DIV-142, DIV-146 — open
+### L-07 · The demonstration, restaged · 🔒 touches DIV-142, DIV-146 — closed
+
+**Author, 2026-12-24: funny first, then dangerous** (framing 25). It ends on a bad note for the attack that follows, and it shows that a pure-blood is safe and a Muggle-born is in danger.
 
 What the scene has to do: reveal Harry, turn the castle on him (DIV-142), confirm Dracaena's case (DIV-146), and leave Justin as the next victim (B2 delta 12).
 
-**The order Claude recommends, which is the author's, joined up:**
+**The order:**
 
 1. Dracaena casts, showing off. What comes out is small, white and confused.
 2. Pearl stays put and hisses. Harry tells her there's nothing wrong.
@@ -171,15 +190,28 @@ What the scene has to do: reveal Harry, turn the castle on him (DIV-142), confir
 - **Why Justin comes last.** The castle sees two things side by side: **the snake curls up on a pure-blood and rears at a Muggle-born, and Potter spoke to it both times.** That is exactly what the Heir would do. With the Dracaena beat alone, the scene is odd and doesn't accuse him of anything.
 - **What it improves on.** Canon's Harry does something brave and is misread. Ours also does something silly and is misread, so he has a small share in it.
 - **Why not Lockhart:** in ours he never draws in front of anyone if he can help it, and Dracaena has noticed (DIV-168).
-- **The alternative:** Justin first, Dracaena last. It ends on the better picture for the romance, but the castle is left with the joke instead of the threat.
+- **Not taken:** Justin first, Dracaena last. The castle would be left with the joke instead of the threat.
 - **No clash with the sketch.** [pansies-and-glue](../sketches/b2/pansies-and-glue.md) has Dracaena remember the snake with a smile, and only as a clue. It could take one more line.
 
-### L-08 · What Dracaena makes of it · 🔒 touches DIV-146 — open
+### L-08 · What Dracaena makes of it · 🔒 touches DIV-146 — closed, one point open
 
-- **In the scene:** spellbound, not afraid (framing 15). It fits DIV-146: she needs him to be nothing or to be great, and he has just turned out to have Slytherin's own gift.
-- **She recognises the pattern** *(Claude's, from framing 10)*. It's the one on her pyjamas. **That's why she suspects a Lullasp,** and she can't tell anyone, because the next question is how she knows.
-- **The nights** *(Claude's candidate, not yet answered by the author)*. The snake Potter talked to in front of everybody is now in her bed, so **she concludes he sent it.** It's gone by morning, so she can't prove it, or be sure she didn't dream it. It gives Q-179 a beat.
-- **Why she doesn't write to her mother about it:** it belongs to the investigation, and she keeps that out of the letters (DIV-146).
+**Author, 2026-12-24** (framing 15, 26, 27).
+
+- **In the scene:** spellbound, not afraid. It fits DIV-146: she needs him to be nothing or to be great, and he has just turned out to have Slytherin's own gift.
+- **She recognises the pattern:** it's the one on her pyjamas. **That's why she suspects a Lullasp.**
+- **The first night.** The snake Potter talked to in front of everybody is in her bed, so **she concludes he sent it.** It's gone by morning, so she can't prove it, or be sure she didn't dream it. It gives Q-179 a beat.
+- **Only at night, all through B2.** Pearl doesn't know her that well yet.
+- **She tells nobody.** It belongs to the investigation, which she keeps out of the letters anyway (DIV-146), **and it's a surprise for her mother.** So nobody may see her with the snake, or they'd write home.
+- **The letters about the demonstration give nothing away.** To the ones who write, it was a funny scene, and the news in it is that Potter is a Parselmouth.
+- *(Claude's candidate:)* **how *his spy* becomes *my snake*.** It keeps coming back and does nothing but sleep, so she decides Potter's spy has gone over to her side. **It's a win over Potter, so she's allowed to keep it**: the engine of DIV-009. By the summer she believes it enough to give the snake a name.
+
+**Open: which year she struts about with Pearl on her arm.** Not B2. Three things to weigh:
+
+| | For | Against |
+|---|---|---|
+| **B3** | She has just learnt it's a real Lullasp, and she'd want to show off | **She'd say the word to anyone who asked, so it couldn't be news in June 1995** (L-16) |
+| **B4** | After the Ball, she's with him in public | The same problem, until the last week of term |
+| **B5** *(Claude's recommendation)* | Harry knows by then. She thinks she's above every rule (DIV-013), so she does it under Umbridge's nose. **And *consort of the Heir* is no longer unwarranted: she's Potter's girlfriend, wearing Potter's snake** | Late |
 
 ### L-09 · The voices in the walls — direction set, on one condition 🔴
 
@@ -204,7 +236,7 @@ Both of the author's options work, and L-05 joins them: **she turns up where som
   - **The echo:** at Madam Malkin's he asked whether she was Sleeping Beauty (DIV-009). Here she's asleep, with a serpent around her. **Never point at it.** The cost: until now her first sleep in front of him is at the bottom of the lake (🔒 DIV-005).
   - *(Claude's candidate:)* **she wakes, and Potter is standing over her, hissing.** Pearl has gone. One more entry for the case file.
 - **History of Magic.** The whole class is asleep, so Pearl is delighted. A good place for the treacle tart.
-- **What she must not say in either:** anything about what Dracaena dreams (L-06).
+- **What she may say about Dracaena, and how Harry takes it:** L-06.
 
 ### L-12 · She mustn't make him less alone · 🔒 touches DIV-142, DIV-146 — open
 
@@ -227,9 +259,9 @@ B2 runs on Harry's isolation, and DIV-146 says the demonstration ties him to *th
 
 ## C · B3 to B5
 
-### L-14 · The Manor, summer 1993 — open, leaning yes
+### L-14 · The Manor, summer 1993 — direction set
 
-Narcissa finds a snake asleep on her daughter and is delighted: it's a real Lullasp. The set was her family's tradition and her idea (DIV-064), so she's the one who'd know.
+Narcissa finds a snake asleep on her daughter and is delighted: it's a real Lullasp. **Then she asks what it's called, and Dracaena names her on the spot** (framing 24, L-06). The set was her family's tradition and her idea (DIV-064), so she's the one who'd know.
 
 - **It gives Narcissa something between B2 and B4** (Q-039).
 - **Lucius** has a white snake in the house that Harry Potter can talk to, weeks after a basilisk nearly had his daughter.
@@ -242,7 +274,7 @@ Narcissa finds a snake asleep on her daughter and is delighted: it's a real Lull
 
 - Harry shows her what the wand can do. Out comes Pearl, dragged from the Manor and complaining about it, and only he can understand the complaints. Dracaena wants to know what *her* snake is doing in *his* wand.
 - **She comes because Dracaena is there** (framing 18, L-05).
-- **The guard holds:** nothing here tells her Harry loves her, as long as Pearl keeps to L-06.
+- **The guard holds:** nothing here tells her Harry loves her, and whatever Pearl says about Dracaena goes to Harry, who misreads it (L-06).
 - They're alone and the wand is silent (DIV-181), so nobody sees or hears the cast.
 
 ### L-16 · When Harry learns the word *Lullasp* — open
@@ -255,6 +287,7 @@ The author's catch (framing 18): if Pearl has been living at the Manor, why woul
 | **B** *(Claude's recommendation)* | **She starts to, and stops.** The next question is how she knows, and the answer is her pyjamas | Keeps the author's line for the room. Dracaena passing up a lecture is funny, and a tell. Harry doesn't ask, which is what she marvels at in June | Needs one line to show her stopping |
 
 - **With B, the room pays it off by sight.** He sees the pattern moving on her sleeve and knows it. The sketch barely changes: she already says she wasn't planning to show him that outfit.
+- 🟠 **B needs her not to have told the school.** If she struts about with Pearl in B3 or B4, somebody asks what it is (L-08).
 - 🟡 **Sirius could spoil it.** He had a set as a child (DIV-064), and Harry spends July 1994 with him. Harry must not describe Pearl to him.
 
 ### L-17 · Privet Drive, summer 1995 — direction set
@@ -277,9 +310,9 @@ Somebody sleeps in all of these, so by L-05 she *could* turn up. She doesn't.
 
 - **The case for Dracaena:** she summoned her, Pearl sleeps on her, and Pearl went home with her.
 - **The case for Harry:** Pearl talks to him, and answers his wand.
-- *(Claude's candidate:)* **it flips.** In B2 each would insist she's the other's: she's evidence. From L-13 on, each insists she's theirs.
+- **It starts the other way round.** In B2 Dracaena takes her for Potter's snake (L-08). By the summer she's sure enough that Pearl is hers to name her (framing 24).
 - **Harry is the only interpreter,** and Dracaena can't check a word of it. It's the one piece of magic he has and she doesn't.
-- **If L-05 stands, it has an answer** and neither of them ever finds it: Pearl comes to him because of her.
+- **It has an answer** and neither of them ever finds it: Pearl comes to him because of her (L-05).
 
 ---
 
