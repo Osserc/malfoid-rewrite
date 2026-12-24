@@ -210,13 +210,14 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 
 ### DIV-020 · Occlumency: the Malfoys, and Snape's lessons
 
-- **Status:** settled. **Amended 2026-12-21 (Q-199): Legilimency without a wand belongs to every practitioner, not to Voldemort alone.**
+- **Status:** settled. **Amended 2026-12-21 (Q-199): Legilimency without a wand belongs to every practitioner, not to Voldemort alone.** **Amended 2026-12-24: Bellatrix harasses her in summer 1996, and teaches her nothing.**
 - **Canon:** Draco is an Occlumens, taught by his aunt Bellatrix (mentioned in B6). Lucius isn't shown to be one.
 - **Ours:**
   - **The family:** no one is born an Occlumens, but the discipline the Malfoys instil lends itself to learning it.
   - **Lucius** is a skilled Occlumens. He can't lie to Voldemort's face as Snape does, but in their regular B5 meetings he tweaks what Voldemort perceives through wandless Legilimency. He tells Voldemort he has planted his daughter as a spy on Potter (DIV-013). Voldemort never comes to the Manor before B6.
   - **Dracaena** learns Occlumency from Snape in the summer between B4 and B5 (the author has the hook). Snape's cover holds: he's a fine Occlumens, and he has plausible deniability with Lucius, since he trained her as a general precaution for someone working under cover, not to deceive Voldemort.
   - **It isn't enough.** In summer 1996 Voldemort shatters her walls with ease (DIV-015). In the final duel she uses it another way (DIV-021).
+  - **Bellatrix doesn't teach her** *(added 2026-12-24)*. That summer she uses Legilimency on her, to make her practise. **Dracaena learns first-hand what a good teacher and a bad one feel like**, and in B6 Snape finds her defences sharper. Full entry: [dracaena-malfoy](../characters/dracaena-malfoy.md), *Summer 1996*.
   - **Without a wand** *(amended 2026-12-21)*. Any Legilimens can read without a wand, at reduced potency, and it takes conscious effort: nobody reads a person they have no reason to. Canon has Snape do it to Harry after Sectumsempra. **What this entry used to call Voldemort's passive Legilimency is simply this**, done to everyone in front of him out of habit. It is perception, not action, so the wandless rule does not cover it (DIV-126).
 - **Why:** Legilimency isn't mind reading, and Voldemort is very arrogant. That leaves Lucius room to tweak and Snape room to hide.
 - **Home:** [setting/magic.md](../setting/magic.md) (the rules) · [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) (her lessons) · [characters/lucius-malfoy.md](../characters/lucius-malfoy.md) (Lucius)
@@ -818,7 +819,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **The flaw.** He is shown it at eleven and still isn't careful. It comes due at Sectumsempra — an unknown spell, cast in anger, permanent damage (DIV-032). Never joined up in the text; the reader does it or doesn't.
 - **Why:** it turns a B1 one-liner into the spine of the escapism theme and plants B5, B6 and B7 at once. Putting her in it costs nothing and buys three things: the warning reaches Harry from the girl who will make the same mistake, the reader meets her competence before her cruelty has an explanation, and the hand that shuts down his rescue in B1 is the one that refuses rescue in B6.
 - **Home:** [setting/painted-life.md](../setting/painted-life.md) · [scenes/b1/painted-life.md](../scenes/b1/painted-life.md)
-- **Ripples:** Q-085, Q-089, Q-091, Q-092 · Q-087, Q-088 answered · DIV-043, DIV-072, DIV-074 · [books/b1/outline.md](../books/b1/outline.md) · [continuity/reveals.md](reveals.md) · [characters/hermione-granger.md](../characters/hermione-granger.md)
+- **Ripples:** Q-085, Q-089, Q-091 · Q-087, Q-088, Q-092 answered · DIV-043, DIV-072, DIV-074 · [books/b1/outline.md](../books/b1/outline.md) · [continuity/reveals.md](reveals.md) · [characters/hermione-granger.md](../characters/hermione-granger.md)
 
 ### DIV-074 · B1: the first Mudblood, and Harry doesn't know the word
 
@@ -829,11 +830,15 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **The word is *fascinating*, not *interesting*** *(2026-12-18)*. *Interesting* is polite. *Fascinating* is what you say about a specimen, so it is an indictment in its own right, and it hands her the fuel. **It comes back over Norbert** ([norbert](../scenes/b1/norbert.md)): in Hagrid's hut she throws the same word at Hermione — *something else 'fascinating', I bet* — and it is the same charge, a living thing treated as a curio. Never point at the rhyme.
   - **What she says.** That this is why Potter should choose his friends more carefully; that these Mudbloods have no respect for traditions and accomplishments that are not theirs. The grievance is real and is aimed at Hermione's *method*, not her blood — which does not make it less of a slur, and is exactly why it isn't a cheap one. A live demonstration of DIV-008 out of an eleven-year-old's mouth.
   - **Nobody defends her.** Hermione goes still and digs her nails into Harry's arm. Harry feels it, gives her a worried look, files the whole thing under Malfoy being arrogant, and moves on — **because he does not know what the word means.** Canon has him learn it in B2 from Ron; here he simply hasn't got it yet, so the slur lands, hurts, and passes unanswered in front of him.
-  - **The aftermath.** He finds out later, off the page or on it, and is furious with her — which to Dracaena is Potter turning on her for calling a spade a spade, the day after she thought they had got on. Another clumsy approach punished, and more fuel for the grudge. Who tells him and when: Q-092.
-  - **Hermione says nothing about it.** She does not bring her own injury to the boy she has appointed herself to look after. That silence is the big-sister engine, not forbearance ([hermione-granger](../characters/hermione-granger.md)).
+  - **The aftermath.** He finds out later, off the page or on it, and is furious with her — which to Dracaena is Potter turning on her for calling a spade a spade, the day after she thought they had got on. Another clumsy approach punished, and more fuel for the grudge.
+    - **How he finds out** *(added 2026-12-24, Q-092)*. **Harry asks what the word means in front of her**, with no idea what he's saying. **Ron explains**: he wasn't in the corridor, so it is new to him.
+    - **And Hermione can't contain herself.** With tears in her eyes she says she has every right to be there: **the Book said so** (DIV-182). It is the strict one. It refuses people, and it didn't refuse her.
+    - **Why it hurts this much:** in ours she is indeed a weaker witch than a pureblood ([society](../setting/society.md)), and yet the Book said she may come. **She never says that half aloud.** In B1 it is a fear; the proof comes in B2, when Dracaena wipes the floor with her at the Duelling Club.
+    - **Tears in B1, fists in B2.** At Flourish & Blotts the word comes back in front of a crowd, and she charges (DIV-120).
+  - **Hermione never brings it up herself** *(amended 2026-12-24)*. She does not bring her own injury to the boy she has appointed herself to look after. That silence is the big-sister engine, not forbearance ([hermione-granger](../characters/hermione-granger.md)).
 - **Why:** the slur stops being a label and becomes an argument, which is what DIV-008 needs, and Harry's ignorance lets it land on the reader without being resolved on the page. It also sets up B4, where the last one said in his hearing gets her bounced down a corridor and then told in a hospital bed that it was hideous (DIV-095) — and the promise she actually makes about his friends comes months later, after the Ball (Q-135) — and B6, where she goes back on it on purpose to make him hate her (DIV-015).
 - **Home:** [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) · [scenes/b1/painted-life.md](../scenes/b1/painted-life.md)
-- **Ripples:** Q-092 · DIV-008, DIV-015, DIV-038, DIV-073, DIV-095, DIV-165 · [characters/hermione-granger.md](../characters/hermione-granger.md) · [threads/sleeping-beauty.md](../threads/sleeping-beauty.md)
+- **Ripples:** Q-092 (answered) · DIV-008, DIV-015, DIV-038, DIV-073, DIV-095, DIV-120, DIV-165, DIV-182 · [characters/hermione-granger.md](../characters/hermione-granger.md) · [threads/sleeping-beauty.md](../threads/sleeping-beauty.md)
 
 ### DIV-075 · House-elves are houses, bound by a forgotten crime
 
@@ -1861,7 +1866,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **Elf magic sits off this axis** and is no argument about any of it; the wand ban is a wizarding category error (DIV-075). *(Amended 2026-12-24:)* an elf can still use a wand, badly (DIV-178). The ban is there because people take elves for creatures.
 - **Why:** the magic system kept stalling because it was being designed from the inside out. Starting from what a wand is *for* produces the skill-versus-power axis the bible already runs on (Hermione, Pansy, Ron, interposition), gives resonance a reason to need a wand, gives DIV-008 its strongest argument, and explains Ron's wand without a word of new plot.
 - **Home:** [setting/magic.md](../setting/magic.md)
-- **Ripples:** Q-027 (wand half answered, narrowed to the Dark Arts), Q-015 (wandless answered), Q-016, Q-011, Q-029, Q-200, Q-201 · DIV-169 · DIV-007, DIV-008, DIV-020, DIV-021, DIV-024, DIV-054, DIV-068, DIV-075, DIV-107, DIV-127, DIV-168 · [setting/society.md](../setting/society.md) · [setting/house-elves.md](../setting/house-elves.md) · DIV-178
+- **Ripples:** Q-027 (wand half answered, narrowed to the Dark Arts), Q-015 (wandless answered), Q-016, Q-011, Q-029, Q-200, Q-201 · DIV-169 · DIV-007, DIV-008, DIV-020, DIV-021, DIV-024, DIV-054, DIV-068, DIV-075, DIV-107, DIV-127, DIV-168 · [setting/society.md](../setting/society.md) · [setting/house-elves.md](../setting/house-elves.md) · DIV-178, DIV-181
 
 ### DIV-127 · Expelliarmus takes the weapon
 
@@ -2609,7 +2614,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **B1 seeds it twice** *(author)*. Leaving for Ollivander's, his line becomes innocent: Ollivander's is the only maker he would trust with Harry's wand, the best there is, and Harry should not settle for less. True, and exactly what a man with an unlicensed wand would say, and he shifts as he says it. In the shop, canon's tell stands: he denies using the pieces too quickly and grips the umbrella. Neither tell is pointed at.
 - **Why:** the broken-wand rule (DIV-126) turned canon's umbrella from whimsy into a hole, in the same book where Ron's broken wand is load-bearing. Canon already supplies other makers (B6), so the fix costs no invention, and it puts the Ministry's hold over wands on the page in B1 through the most harmless man in the book, which the author has further plans for (Q-201). **Considered and dropped:** Dumbledore mending the wand with the Elder Wand — canon's own precedent, but it tied the fix to the open Elder Wand lore (Q-011); mending it without a wand, since permanence belongs to the focus; the umbrella as a cruder staff with a half-giant's body paying the cost, which invents rehousing a core and makes blood the answer to a wand question; and the broken wand simply misfiring, which the fire, the boat and the pumpkins all contradict.
 - **Home:** [setting/magic.md](../setting/magic.md)
-- **Ripples:** Q-200, Q-201, Q-011, Q-029 · DIV-008, DIV-126 (amended), DIV-139, DIV-165 · [books/b1/canon-delta.md](../books/b1/canon-delta.md) · [books/b1/outline.md](../books/b1/outline.md) · [characters/albus-dumbledore.md](../characters/albus-dumbledore.md) · [characters/_roster.md](../characters/_roster.md) · [continuity/reveals.md](reveals.md) · [continuity/timeline.md](timeline.md) · [setting/society.md](../setting/society.md)
+- **Ripples:** Q-200, Q-201, Q-011, Q-029 · DIV-008, DIV-126 (amended), DIV-139, DIV-165, DIV-181 · [books/b1/canon-delta.md](../books/b1/canon-delta.md) · [books/b1/outline.md](../books/b1/outline.md) · [characters/albus-dumbledore.md](../characters/albus-dumbledore.md) · [characters/_roster.md](../characters/_roster.md) · [continuity/reveals.md](reveals.md) · [continuity/timeline.md](timeline.md) · [setting/society.md](../setting/society.md)
 
 ### DIV-170 · B3: Sirius at large
 
@@ -2641,7 +2646,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 - **Status:** draft
 - **Canon:** Harry spends summer 1994 at Privet Drive until the Weasleys fetch him for the World Cup. Sirius is abroad and they write; Harry writes to him about the scar. Harry first sees Grimmauld, Kreacher and the tapestry in B5.
 - **Ours:** a week or two after term, Sirius takes Harry out of Privet Drive, and Harry lives at Grimmauld until the World Cup.
-  - **False trails first**, so nobody is still after him. **Then the clean job:** detection blocked with Peter's craft (Q-202), and the Dursleys Obliviated into believing Harry stayed at school for the summer.
+  - **False trails first**, so nobody is still after him. **Then the clean job:** his tracks covered with Peter's craft (Q-202), and the Dursleys Obliviated into believing Harry stayed at school for the summer.
   - **The chain:** a toffee a few days later brings Arthur, who sees only that the Dursleys think Harry is at Hogwarts in July; Mrs Figg reports the boy isn't there; the Weasleys ask Dobby, who says *Harry Potter is safe!* and nothing more; Arthur writes to Dumbledore.
   - **Dumbledore at Grimmauld.** He gets past the Black wards, bolstered by Peter's craft, because he is Dumbledore and knows where to look. Sirius won't send Harry back: *the quicker draw*, in Harry's hearing. **No deal.** Dumbledore tells the Weasleys not to ask.
   - **It ends Lily's protection** *(added 2026-12-24)*. Dumbledore works that out at Grimmauld and doesn't say so (DIV-180).
@@ -2650,7 +2655,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **Who knows:** Ron and Hermione know he's with Sirius, not where; the Weasley parents only that he is safe. Molly finds out in B5 and is enraged.
 - **Why:** scenes instead of letters, so that his death weighs more (Q-204); one summer with family that B5 takes back; and the oldest charge against Dumbledore, leaving a child with abusers, answered in character for one year ([problems](../problems/_index.md)).
 - **Home:** [characters/sirius-black.md](../characters/sirius-black.md)
-- **Ripples:** Q-202, Q-203, Q-205 · DIV-065, DIV-075, DIV-076, DIV-078, DIV-096, DIV-098, DIV-099, DIV-101, DIV-116, DIV-168, DIV-173, DIV-174, DIV-176, DIV-177, DIV-180 · [books/b4/canon-delta.md](../books/b4/canon-delta.md) (rows 2, 3) · [books/b4/outline.md](../books/b4/outline.md) · [books/b5/outline.md](../books/b5/outline.md) · [characters/albus-dumbledore.md](../characters/albus-dumbledore.md) · [continuity/timeline.md](timeline.md) · [continuity/reveals.md](reveals.md)
+- **Ripples:** Q-202, Q-203, Q-205 · DIV-065, DIV-075, DIV-076, DIV-078, DIV-096, DIV-098, DIV-099, DIV-101, DIV-116, DIV-168, DIV-173, DIV-174, DIV-176, DIV-177, DIV-180, DIV-181 · [books/b4/canon-delta.md](../books/b4/canon-delta.md) (rows 2, 3) · [books/b4/outline.md](../books/b4/outline.md) · [books/b5/outline.md](../books/b5/outline.md) · [characters/albus-dumbledore.md](../characters/albus-dumbledore.md) · [continuity/timeline.md](timeline.md) · [continuity/reveals.md](reveals.md)
 
 ### DIV-173 · Dobby takes Harry to the Burrow, and the toffee
 
@@ -2675,7 +2680,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **Summer 1995 and B5** are Q-203.
 - **Why:** it puts Sirius in scenes all through B4, and gives Harry his only father figure for the thing he can't talk about to anybody else.
 - **Home:** [characters/sirius-black.md](../characters/sirius-black.md)
-- **Ripples:** Q-075, Q-202, Q-203, Q-204 · DIV-019, DIV-037, DIV-099, DIV-101, DIV-117, DIV-172
+- **Ripples:** Q-075, Q-202, Q-203, Q-204 · DIV-019, DIV-037, DIV-099, DIV-101, DIV-117, DIV-172, DIV-181
 
 ### DIV-175 · Dracaena and Sirius: the World Cup afternoon, and the cave
 
@@ -2684,10 +2689,12 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 - **Ours:** **Sirius becomes mostly Harry and Dracaena's**; Ron and Hermione are sidelined a bit, not removed.
   - **She leaves the escape with an inkling that he was framed** (DIV-018).
   - **The World Cup afternoon confirms it.** Before the final, in daylight, Harry takes her off under the Cloak to thank her for saving his godfather, and is so happy about it that she works out the rest. **She tells no one.** It must give her nothing that says Harry loves her: that evening she decides the girl is Hermione (DIV-041).
-  - **The cave, after the Second Task: she comes.** He sees her for the first time since B3, after the Ball, so DIV-019's order holds. Whether Ron and Hermione come is Q-206.
-- **Why:** the one adult who backs the two of them becomes theirs, and Harry's gratitude is the first thing he ever gives her that she can't misread.
+    - **He shows her the silenced wand**, happy to show her what her bravery bought him: she is the reason he is having the best summer of his life.
+    - **And she misreads it.** No debt is settled here. She sees a boy overjoyed at something she did for him, and files it under how he is: he's nice to everyone, *of course he'd do this.* **He mentions that Hermione is envious, and she takes it as confirmation**: he is thinking of "his girlfriend" even when the two of them are alone. **It fuels the ferret** (DIV-095).
+  - **The cave, after the Second Task: she comes.** He sees her for the first time since B3, after the Ball, so DIV-019's order holds. **She asks him to hush her wand**, on the grounds that she wants to have fun too. Whether Ron and Hermione come is Q-206.
+- **Why:** the one adult who backs the two of them becomes theirs, and Harry's gratitude is plain, warm and entirely about her, and she still talks herself out of it. Her silenced wand comes back in summer 1996 ([dracaena-malfoy](../characters/dracaena-malfoy.md), *Summer 1996*).
 - **Home:** [characters/sirius-black.md](../characters/sirius-black.md) · the romance's side: [threads/harry-dracaena.md](../threads/harry-dracaena.md)
-- **Ripples:** Q-206 · DIV-018, DIV-019, DIV-037, DIV-041, DIV-117, DIV-165 · [books/b4/canon-delta.md](../books/b4/canon-delta.md) (row 32) · [continuity/reveals.md](reveals.md)
+- **Ripples:** Q-202, Q-206 · DIV-018, DIV-019, DIV-020, DIV-037, DIV-041, DIV-095, DIV-117, DIV-165, DIV-181 · [books/b4/canon-delta.md](../books/b4/canon-delta.md) (row 32) · [continuity/reveals.md](reveals.md)
 
 ### DIV-176 · Buckbeak goes home, and Hagrid learns
 
@@ -2729,7 +2736,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **Getting to Privet Drive.** No Malfoy is there and he has never been, so he goes piece by piece, by night, Apparating over the stretch he already knows and walking on. He has had months to do it (DIV-143).
 - **Why:** canon's scene ties the report, the Masons and Vernon together with one owl, and nothing we tried in its place did. An elf with a wand costs little: the current is the same for everyone (DIV-156), and B4 needs it anyway, since Winky can only be suspected over a wand if elves can use one.
 - **Home:** [books/b2/canon-delta.md](../books/b2/canon-delta.md) (row 1) · the elf rules: [setting/house-elves.md](../setting/house-elves.md)
-- **Ripples:** DIV-075, DIV-076, DIV-126, DIV-143, DIV-148, DIV-156 · the Trace itself is still being worked out in [problems/_trace-research.md](../problems/_trace-research.md) (T-06, T-18)
+- **Ripples:** DIV-075, DIV-076, DIV-126, DIV-143, DIV-148, DIV-156, DIV-181 (the Trace)
 
 ### DIV-179 · What Dobby runs on: a reserve, then the Goblet's charge
 
@@ -2759,3 +2766,29 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 - **Why:** it served in B1 and nothing of ours needs it afterwards. It never stopped anyone but Voldemort, who could always have sent Death Eaters. And it leaves Harry no reason to go back to the Dursleys in B7, so that book has to open another way (Q-207).
 - **Home:** [setting/magic.md](../setting/magic.md)
 - **Ripples:** Q-014, Q-061, Q-203, Q-207 · DIV-022, DIV-026, DIV-087, DIV-103, DIV-172, DIV-177 · [setting/triwizard.md](../setting/triwizard.md) · [characters/sirius-black.md](../characters/sirius-black.md) · [characters/albus-dumbledore.md](../characters/albus-dumbledore.md) · [scenes/b7/kings-cross.md](../scenes/b7/kings-cross.md) · [continuity/timeline.md](timeline.md) · [continuity/reveals.md](reveals.md)
+
+### DIV-181 · The Trace is on the wand
+
+- **Status:** draft
+- **Canon:** the Trace is on the child, and hears magic done near anyone under seventeen without saying who did it. In wizarding homes the Ministry leaves it to the parents. It misses a good deal, and nobody explains why.
+- **Ours:** **a charm on a child's wand, which reports what that wand casts and nothing else**, whoever is holding it.
+  - **It breaks at the first spell cast of age**, and there is nothing after it. Luna's lifelong version isn't true.
+  - **The rule is the same in every house**, so pure-blood children lose their privilege and the old families are incensed.
+  - **The school is a concession**: castle, grounds, Hogsmeade visits, train, and nowhere else.
+  - **Lumos doesn't count**, because of which spell it is and never because of where it is cast.
+  - **Peter's craft fools it** and leaves it in place (Q-202).
+  - **The Dark Mark is cast with Ron's wand**, not Harry's, who can cast freely and guards his own ([B4 delta](../books/b4/canon-delta.md) 8).
+  - **Riddle takes Morfin's wand with his hands**, because his own would report him ([B6 outline](../books/b6/outline.md)).
+  - **The graveyard would have been reported, and wasn't**, because Harry's wand is silent (B4 delta 40).
+- **Why:** canon's is so imprecise that it reads like someone trying to appropriate a natural phenomenon, badly. The rules have to be clear, and a Trace that hears magic around the wand would only bring back what we dislike about it. It is also another instrument of control that began as a convenience (DIV-126), and it gives the purebloods a grievance about their own children (DIV-008). *(To check against the books, from memory: that the Weasley children are expected not to cast in the holidays; casting on the train; and that the B5 letter charges only the Patronus, though Harry had lit his wand.)*
+- **Home:** [setting/magic.md](../setting/magic.md)
+- **Ripples:** Q-010, Q-181, Q-200, Q-201, Q-202, Q-203, Q-207 · DIV-008, DIV-126, DIV-146, DIV-169, DIV-172, DIV-174, DIV-175, DIV-178, DIV-182 · [characters/sirius-black.md](../characters/sirius-black.md) · [books/b4/canon-delta.md](../books/b4/canon-delta.md) · [books/b5/outline.md](../books/b5/outline.md) · [books/b6/outline.md](../books/b6/outline.md) · [continuity/timeline.md](timeline.md)
+
+### DIV-182 · The Book of Admittance and the Quill of Acceptance
+
+- **Status:** settled
+- **Canon:** the novels never say how Hogwarts knows who is magical. Hagrid says Harry's name has been down since he was born. Rowling's later writing supplies a quill that records magical children and a stricter book that decides.
+- **Ours:** **we use them as she has them**, and they reach the page in B1, when Hermione says the Book let her in (DIV-074).
+- **Why:** they do what a Ministry artefact was going to do, and better: ancient, understood by nobody, automatic, and there to make sure magical children are found. It leaves the Ministry with only the modern half, the Trace (DIV-181).
+- **Home:** [setting/hogwarts.md](../setting/hogwarts.md)
+- **Ripples:** Q-092 (answered), Q-184, Q-201 · DIV-035, DIV-074, DIV-140, DIV-181 · [books/b1/canon-delta.md](../books/b1/canon-delta.md) (rows 4, 26c)

@@ -104,6 +104,8 @@ What's Ron's role without the hostage spot? Does the Harry–Ron falling-out sti
 
 *Also answered:* the glory is no longer his only ground. **The Second Task tells the whole school he is not the person Harry would miss most**, which is the sharper version of his wound and the one the locket should use in B7 instead of canon's dead Hermione taunt (DIV-005, DIV-124, Q-157).
 
+*More fuel (draft, author, 2026-12-24):* **the Dark Mark is conjured with Ron's wand** (DIV-181), in the summer Harry has a home with Sirius and a wand that can do as it likes. It lands on Ron's inadequacy, and may be one of the things that turn him against Harry this year. **The author has more ideas that could drive him over the edge for good, at least until the First Task.**
+
 Still open: how the reconciliation goes, and what Ron makes of the relationship once it's public.
 
 ### Q-011 · The Elder Wand and the Hallows (DIV-006, DIV-024)
@@ -599,12 +601,6 @@ Still open: **one line in B1 is a long carry to B6.** It wants a second sighting
 ### Q-086 · What actually happened at the end of the Dessendres (DIV-072)
 
 Vague by choice. The outward facts are fixed: Aline went in, Renoir went in after her, the manor burned from an ordinary cause and took everything but Clea's landscape with it. What is left open is how it went for the people inside — the last years, who understood what, whether the fire found a family already finished. The constraints are negative: no creature turning on its maker, and the fire is never a verdict or anyone's choice. Open only in the sense that we have to keep choosing not to answer it.
-
-### Q-092 · Who tells Harry what Mudblood means, and when (DIV-074)
-
-The slur lands in B1 and passes in front of him because he hasn't got the word yet. He finds out afterwards and turns on her for it — which from her side is Potter rounding on her the day after the one afternoon she thought went well, for calling a spade a spade. Open: who tells him (Ron is canon's teacher for the word and conveniently wasn't in the corridor, which would make his opting out load-bearing and give Harry a borrowed, second-hand anger); how much later; whether it is its own scene or folded into an existing one; and whether Hermione is in the room for it, given that she deliberately said nothing.
-
-- **Ruled out** *(author, 2026-12-19)*: **a freeze-out.** Whoever tells him, he is angry at her **to her face**, not silent towards her. *Being shouted at is contact; being unpersoned is the train again* — and a boy who has stopped speaking to her cannot be half-complimented in a library in the spring, which [norbert](../scenes/b1/norbert.md) runs on.
 
 ### Q-089 · The B5 payoff at the veil (DIV-072)
 
@@ -1178,6 +1174,7 @@ The constraint it inherits: **she starts from nothing**, so whatever it looks li
 
 - **What is settled:** she is coaxed, she takes the arrangement for friendship, Dracaena treats her as an asset and calls her *her goon*, she tries out the weird gifts in private when she thinks nobody is looking (DIV-010's engine again), and she gives something back — absurdly expensive, meaningless to Luna, **who keeps the wrapping.**
 - **The one anomaly the informants can report** is that she is strangely friendly to Loony Lovegood. Nobody in that circle is equipped to know what it means, her father included.
+- **A line of hers to place** *(author, 2026-12-24)*: her theory of a Trace that never breaks, told to Harry. Written out in [magic](../setting/magic.md), *The Trace* (DIV-181).
 - **Open:** whether Luna ever works out what her reports were, whether anybody tells her, and what B3 does with her (candidate: the Buckbeak night's legwork). Also whether she and Colin Creevey want character files of their own.
 
 ### Q-182 · Is Dracaena ever credited with the investigation? (DIV-146, DIV-149)
@@ -1353,7 +1350,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 **Opened 2026-12-21.** B1 seeds Hagrid's unlicensed wand twice and never points at it, so the reader can suspect it from Ollivander's on ([magic](../setting/magic.md), *The licence, and the trade under it*).
 
 - **Whether the reader is ever told**, or left with the seeds and the broken-wand rule to work it out. Candidates: **B2**, where Ron's broken wand is worse than useless and anyone who sees the umbrella work has grounds to wonder, Ron above all; **B6**, when the trade under the licence surfaces with Ollivander gone; **B7** (Q-201).
-- **The B2 scene, if it is B2** *(author's candidate, not committed)*. **Hagrid tells Ron something cryptic, along the lines of getting himself a proper wand.** It reads first as advice about a broken one; on a reread it is a man who knows the difference between a wand and a proper one. **Not to be committed until the Trace work and another plotline the author has in mind are on paper**, because the reveal belongs to them (Q-201).
+- **The B2 scene, if it is B2** *(author's candidate, not committed)*. **Hagrid tells Ron something cryptic, along the lines of getting himself a proper wand.** It reads first as advice about a broken one; on a reread it is a man who knows the difference between a wand and a proper one. **Not to be committed until another plotline the author has in mind is on paper**, because the reveal belongs to it (Q-201). *(The Trace work it also waited on is done: DIV-181.)*
 - **His textbooks** *(author's candidate, not committed)*. **Hagrid has kept his old schoolbooks, and some newer editions bought cheap**: he has tried to keep up with the course on his own, and he has an autodidact's limits. The hut in the B2 scene above is where the trio could see them. What it carries:
   - **The wand rule from the outside** (DIV-126). A spell can be written down, taught, drilled and corrected; Hagrid has the written part and nobody to watch or correct his form. **His crude magic is the rule, not a joke at his expense**, and the pig's tail becomes a self-taught Transfiguration.
   - **The purebloods' grievance with a human face** (DIV-008). The state took a boy's wand and his teachers, and he spent half a century trying to sit the course alone. He would never make the argument, and he is the best evidence for it.
@@ -1363,34 +1360,35 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **Ollivander.** *(Claude's candidate, not adopted:)* he is the licensed man, notices the grip on the umbrella, and lets it go.
 - **When and where Hagrid got it.** Unimportant until a page needs it; Knockturn Alley fits.
   - **A page may need it in B3** *(author's candidate, not committed, 2026-12-21)*. Sirius buys his combat wand in Knockturn Alley (DIV-170, draft), and if the seller is an old hand he says something like *you've come to the right place, I even served half-giants, a long time ago.*
-  - *(Claude's note:)* **it isn't heavy-handed in B3**, because the reader doesn't know Hagrid is half-giant until Rita prints it in B4 (B4 delta 27). **It is a timed seed instead:** a careful reader can put the umbrella together in B4. Whether that is the moment is this question's call, and it waits on the Trace work like the rest of it.
+  - *(Claude's note:)* **it isn't heavy-handed in B3**, because the reader doesn't know Hagrid is half-giant until Rita prints it in B4 (B4 delta 27). **It is a timed seed instead:** a careful reader can put the umbrella together in B4. Whether that is the moment is this question's call, and it waits on the author's other plotline like the rest of it.
 
 ### Q-201 · The licence and the trade under it, in B6–B7 (DIV-169, DIV-126)
 
-**Opened 2026-12-21.** The author has plans for the Ministry's hold over wands, the Trace among them, not yet on paper. What DIV-169 hands them:
+**Opened 2026-12-21.** The author has plans for the Ministry's hold over wands, not all of them on paper. What DIV-169 hands them:
 
 - **B6.** Ollivander vanishes, and people who relied on the licensed maker have to go to the others. Canon's line about making do with other makers becomes the standard cracking.
 - **B7.** Canon's Muggle-born Registration Commission takes Muggle-borns' wands as stolen. In ours that is the registry turned into a weapon, and the unlicensed trade is where a disarmed witch goes.
-- **The Trace.** How it works, and whether it touches wands at all; canon puts it on the child.
+- **The Trace** *(answered 2026-12-24)*: it is on the wand, and every child's wand is registered with its owner. DIV-181. **It leaves the registry lying there for Voldemort's Ministry.**
 
-### Q-202 · Peter's craft: the jailbreak and the stealth (Q-201, Q-003)
+### Q-202 · Peter's craft: the jailbreak and the stealth (DIV-181, Q-003)
 
-**Opened 2026-12-21**, from the Sirius research, now [characters/sirius-black.md](../characters/sirius-black.md) (draft). **The details are the author's, not yet pinned down, and not to be pressed.**
+**Opened 2026-12-21**, from the Sirius research, now [characters/sirius-black.md](../characters/sirius-black.md) (draft). **Mostly answered 2026-12-24, with the Trace** (DIV-181). The details of the craft itself are the author's, and not to be pressed.
 
 - **The author's direction.** **Peter Pettigrew worked out how to trick the Trace**, and gave his friends free, undetected underage magic. **It is what the other Marauders saw in him:** the stealthy one did more than hide behind his famous friends.
 - **Sirius uses the craft as a grown man.** In B3 he wards his cave above Hogsmeade against inspection and detection with it. In summer 1994 he covers his tracks with it when he takes Harry out of Privet Drive, and it bolsters the Black family's own wards on Grimmauld *(author, 2026-12-21)*. **And he "jailbreaks" Harry's wand with it, as a gift, in their first days together at Grimmauld, with the two-way mirror** *(author, 2026-12-21)*. DIV-170, DIV-172, DIV-174.
-- **What it touches, listed only:**
-  - **Q-201: whether the Trace touches wands at all.** Jailbreaking the wand suggests it does, or that it can be fooled through the wand.
+- **Answered:**
+  - **What it does to a wand** *(author, 2026-12-24)*: it tricks the Trace and leaves it in place, so the wand passes inspection. [sirius-black](../characters/sirius-black.md), *The spaying*.
   - **Where the reader learns it was Peter's** *(author, 2026-12-22)*: **from the gift itself.** Sirius tells Harry, because he wants him to know Wormtail's other side ([sirius-black](../characters/sirius-black.md), *The spaying*). *(Claude's lean:)* he says it once, and the narration never explains it.
-  - **Under canon's rule the gift does nothing where other wizards are about.** The Trace detects magic near a minor, not who cast it, and the Ministry leaves wizarding homes to the parents (canon B6). It matters where Harry is the only wizard, which is Privet Drive. **It is a gift for the summers Sirius can't rescue him from**, and Sirius says as much at the end of B4 (below).
-- **The name** *(author, 2026-12-22)*: **"spaying"**, James's word; Peter wanted "hushing". Seeded when Sirius does the wand, and paid at the end of B4, in words Dumbledore won't recognise (DIV-177). Full reasoning in [sirius-black](../characters/sirius-black.md), *The spaying*. *(Claude's note:)* both names make the **wand** the thing that is silenced, which leans on Q-201.
-  - **The B5 hearing** exists because the Trace catches the Patronus at Little Whinging (canon). Ours keeps the Dementors there (DIV-084, DIV-085). A jailbroken wand in Harry's hand that night changes what the Ministry sees.
-  - **B7.** Canon shapes the escape from Privet Drive around the Trace. Ours has no such escape: Q-207.
-  - **The wild.** Under canon's rule, any magic near a minor away from a wizarding home registers. The summer's trip to take Buckbeak home (DIV-176) is where the jailbreak is shown working, so it's where what it covers is tested.
+  - **It works everywhere**, since the Trace hears only the wand: the wild included, which is why the camping trip needs nothing more (DIV-176). **It is still a gift for the summers Sirius can't rescue him from**, and Sirius says as much at the end of B4 (DIV-177).
+  - **The name**: "spaying", James's word; Peter wanted "hushing". Seeded when Sirius does the wand, and paid at the end of B4, in words Dumbledore won't recognise (DIV-177).
+  - **The Dark Mark** *(author, 2026-12-24)*: cast with Ron's wand, so Harry's is never in the Ministry's hands (B4 delta 8).
+  - **The craft is Peter's, and Peter is with Voldemort from summer 1994.** By the time Voldemort is back, Grimmauld is under the Fidelius *(author, 2026-12-21)*. **It comes out in summer 1996**, when he finds his own work on Dracaena's wand ([dracaena-malfoy](../characters/dracaena-malfoy.md), *Summer 1996*).
   - **A constraint from summer 1994:** the craft does not stop Dumbledore finding Grimmauld that July. He works out where Harry must be and goes there. *(Claude's reading:)* what the craft beats is detection, not deduction.
-  - **The Dark Mark.** Weeks after the jailbreak, somebody else casts with Harry's wand and Ministry wizards examine it with Prior Incantato (B4 delta 8). *(Author, 2026-12-21:)* dealt with in the mirror conversation the day after the Cup.
+- **Still open:**
   - **The weighing of the wands.** Ollivander, the licensed maker (DIV-169), handles the wand in November (B4 delta 19). *(Author's lean, 2026-12-21:)* he detects nothing, because the trick is that good. It pairs with the Map: the Marauders were superbly skilled.
-  - **The craft is Peter's, and Peter is with Voldemort from summer 1994.** *(Author, 2026-12-21:)* no real issue. Both are far away, and by the time Voldemort is back, Grimmauld is under the Fidelius.
+  - **Whether Harry tells Ron, Hermione or Dracaena that it was Peter's.** They know the craft exists from summer 1994.
+  - **Why Sirius covers his tracks at Privet Drive**, now that the Trace wouldn't hear him: a candidate is in [sirius-black](../characters/sirius-black.md), *The rescue, and the clean job*.
+  - **The B5 hearing**: Q-203. **B7**: Q-207.
 
 ### Q-203 · What B5 is about: the lure, the visions, the ending (DIV-099, DIV-147, DIV-161)
 
@@ -1401,6 +1399,9 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
   - **The B5 outline keeps canon's year of the connection "entire"** (DIV-147, DIV-161). The corridor dreams build towards the vision, so they need a new payoff.
   - **The Department of Mysteries** is where DIV-099 *(settled)*, DIV-157 and DIV-159 put the climax. If the new lure keeps the place, only the lure changes.
   - **The two-way mirror.** Sirius gives it to Harry in summer 1994 (DIV-174), so a lure that depends on Sirius being out of reach needs a reason he is.
+- **The hearing, deferred on purpose** *(author, 2026-12-24)*. Harry's wand is silent (DIV-181), so the Ministry shouldn't know about the Patronus at Little Whinging, and our B5 already has the hearing, with Fudge's line in it (DIV-084).
+  - *(Claude's candidate, not adopted:)* **Umbridge saw it.** She drove the Dementors there and held them herself (DIV-085), so she was close by. The report comes from her, and she can't say how she knows. The charge then arrives with no Trace record behind it, and anyone who knows about the wand, such as Harry or Sirius, could work out that **somebody was there**.
+  - **The risk:** a hearing about a cast the Trace missed invites someone to examine the wand.
 - **Fixed whatever B5 becomes** *(author)*: **Harry spends summer 1995 at Privet Drive.** Sirius agrees to it at the end of B4, because he has to gather the old crowd and can't leave Harry unattended (DIV-177). DIV-065, Q-075, DIV-084 *(settled)*, DIV-085 and DIV-100 *(settled: "the night they bring him out of Privet Drive")* rest on it.
   - **Dumbledore's reason** *(author, 2026-12-24)*: he fears Voldemort will spy through Harry, so Harry has to be kept in the dark, and there is no other house where he can be (DIV-180).
     - **The mirror is the catch** *(Claude)*. Harry can talk to Sirius, who is at headquarters, so it only works if Sirius agrees to tell him nothing. It bears on *maybe Sirius does tell him*, below.
@@ -1436,6 +1437,7 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 **Opened 2026-12-21**, from the Sirius research, now [characters/sirius-black.md](../characters/sirius-black.md). Canon's visit to the cave, after the Second Task, is the trio's (B4 delta 32). In DIV-175 (draft) Dracaena comes too, and nothing says whether Ron and Hermione still do. **It doesn't need deciding yet** *(author)*.
 
 - **The author's lean:** Harry and Dracaena alone.
+- **What it now carries:** she asks Sirius to hush her wand (DIV-175).
 - **For the lean:** Sirius becomes mostly Harry and Dracaena's (DIV-175), and [the-kitchens](../scenes/b4/the-kitchens.md) stays *very likely* the first time Ron and Hermione are in a room with her without fighting (DIV-165). Both fall after the Second Task.
 - **If it's the two of them,** canon's exposition (Crouch, Bertha Jorkins) reaches Ron and Hermione another way, over the mirror, which the draft already allows.
 
@@ -1455,6 +1457,14 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
   - **Why Dobby can't just take him.** He can always go to Harry, and took him from Grimmauld to the Burrow in 1994 (DIV-173). *(Claude's candidate:)* by summer 1997 he is too far gone to carry anybody, and at Christmas he can only because the Manor is still partly his (DIV-050, DIV-179).
 
 ## Answered
+
+### Q-092 · Who tells Harry what Mudblood means, and when (DIV-074) — **answered**
+
+**Answered 2026-12-24** *(draft)*. DIV-074, DIV-182.
+
+- **Ron explains it, in B1, in the aftermath of the corridor, with Hermione in the room.** Harry asks what the word means, with no idea what he's saying, and she can't contain herself.
+- **Harry's anger at Dracaena follows, to her face.** **Ruled out** *(author, 2026-12-19)*: **a freeze-out.** *Being shouted at is contact; being unpersoned is the train again* — and a boy who has stopped speaking to her cannot be half-complimented in a library in the spring, which [norbert](../scenes/b1/norbert.md) runs on.
+- Whether it is its own scene or folded into another is left to B1 planning (beat 26c).
 
 ### Q-199 · Legilimency without a wand, and what Lockhart could see (DIV-168, DIV-020) — **answered**
 

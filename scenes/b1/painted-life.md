@@ -15,7 +15,7 @@ sketch: ../../sketches/b1/painted-life.md
 
 The escapism theme stops being an assertion and becomes a thing Harry has stood in front of. It also does three jobs nothing else in B1 does: it shows Dracaena competent before it shows her cruel, it puts the true Dessendre story in her mouth rather than a book's, and it lets her shut down a rescue five years before she refuses one.
 
-Chapter-length, not scene-length. The aftermath of the slur is a separate scene (Q-092).
+Chapter-length, not scene-length. The aftermath of the slur comes later (DIV-074).
 
 ## Beats
 
@@ -47,6 +47,5 @@ Chapter-length, not scene-length. The aftermath of the slur is a separate scene 
 
 - Q-085 · her reading wants a second sighting between B4 and B6
 - Q-091 · whether Hermione's reaction here connects forward to SPEW
-- Q-092 · who tells Harry what the word means, and how angry he gets
 - The portraits are an audience for the whole scene and nothing uses them yet
 - Whether the thread picks the painting up again in B4, when Harry passes it on the way to the egg
