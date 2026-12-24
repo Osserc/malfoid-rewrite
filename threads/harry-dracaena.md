@@ -201,6 +201,7 @@ Full entry: DIV-163. **Where these beats fall in the book is the B6 outline sess
 | B5 | The dream: happy with him, under cover (DIV-013) | |
 | B5 | The first match: he steals it off her lead and she kisses him on the pitch, barely minding the loss. Harry beats Montague for what he says about her and is banned for life; she cheers him on and goes unpunished (DIV-067) | [the-pitch-kiss](../scenes/b5/the-pitch-kiss.md) |
 | B5 | She gives him the password to her room (DIV-060) | |
+| B5 | *(draft)* They lose track of time in her room and turn up to Snape's lesson, one after the other, in each other's robes and ties (DIV-186) | [the-swapped-robes](../scenes/b5/the-swapped-robes.md) |
 | B5 | Cho tries her luck with Harry — the train, the Owlery, canon's beats kept — and Dracaena is lurking behind every one. Played for laughs; the school clocks it, Harry does not, and he spends the encounters wishing she would turn up and get him out of it. Not jealousy: she has already won (DIV-041) | |
 | B5 | **Nothing is secret from the school.** They quarrel in front of Umbridge, she docks him points for invented infractions, and tells anyone who asks that she is disciplining him and will make a proper wizard out of Potter yet (DIV-013) | [sleeping-beauty](sleeping-beauty.md) |
 | B5 | Their dates, run as Squad business: from April she takes him to Hogsmeade on Inquisitorial Squad "errands", as her errand boy. The pretext is for getting out of the castle, not for hiding anything. He picks her perfume (DIV-013) | [the-pear-perfume](../scenes/b5/the-pear-perfume.md) |

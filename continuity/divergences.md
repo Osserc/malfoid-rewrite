@@ -2792,3 +2792,41 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 - **Why:** they do what a Ministry artefact was going to do, and better: ancient, understood by nobody, automatic, and there to make sure magical children are found. It leaves the Ministry with only the modern half, the Trace (DIV-181).
 - **Home:** [setting/hogwarts.md](../setting/hogwarts.md)
 - **Ripples:** Q-092 (answered), Q-184, Q-201 · DIV-035, DIV-074, DIV-140, DIV-181 · [books/b1/canon-delta.md](../books/b1/canon-delta.md) (rows 4, 26c)
+
+### DIV-183 · Robes are open, loose, and worn over clothes
+
+- **Status:** draft
+- **Canon:** everyone wears robes and nobody quite says what they are. They seem to be closed and pulled on over the head, sometimes over clothes and sometimes over very little. Wizards dressing as Muggles get it absurdly wrong.
+- **Ours:** **a loose, ankle-length gown with very wide sleeves, open down the front, over ordinary clothes** about a century out of date. Adults wear any colour, and pointed hats. Money shows in the lining and the embroidery; poverty is faded and patched, never in rags. Fitted robes are rare: Snape's, and Lindsay's.
+  - **Wizards passing for Muggles look old-fashioned, not ridiculous.** Canon's campsite joke is given up knowingly.
+- **Why:** the reader has to be able to picture it, and a school of identical black shapes is dull.
+- **Home:** [setting/society.md](../setting/society.md)
+- **Ripples:** Q-208 · DIV-115, DIV-184, DIV-185 · [characters/severus-snape.md](../characters/severus-snape.md) · [books/b4/canon-delta.md](../books/b4/canon-delta.md) (row 5)
+
+### DIV-184 · House colours come into the robes at the Sorting
+
+- **Status:** draft
+- **Canon:** the supplies list asks for plain black robes, and they stay black.
+- **Ours:** **a uniform and tie under an open black robe, and the House's colour comes into it by magic at the Sorting**, from the hems. The better the robe, the more of it takes the colour. An older pupil's new robe takes it on first entering their common room.
+  - **A robe takes its colour once and keeps it**, whoever wears it.
+- **Why:** it explains the plain black on the list, and it lets robes be swapped (DIV-186).
+- **Home:** [setting/hogwarts.md](../setting/hogwarts.md)
+- **Ripples:** Q-208 · DIV-183, DIV-186 · [books/b1/canon-delta.md](../books/b1/canon-delta.md) (row 12) · [books/b1/outline.md](../books/b1/outline.md) · [books/b2/canon-delta.md](../books/b2/canon-delta.md) (row 14)
+
+### DIV-185 · The wand is carried in the sleeve
+
+- **Status:** draft
+- **Canon:** wands go in a pocket, usually somewhere in the robes.
+- **Ours:** **a charmed pocket inside the sleeve opposite the wand hand.** The wand can't fall out, and the hand finds it at once. It holds but doesn't lock, and it never brings back a wand that has been lost or taken.
+- **Why:** an ordinary pocket is a poor place for the most important thing a wizard owns, and there had to be a magical answer. A recall would have broken Disarming and the finale.
+- **Home:** [setting/magic.md](../setting/magic.md)
+- **Ripples:** 🔒 DIV-006, DIV-126, DIV-127, DIV-181, DIV-183 · [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) · [books/b4/canon-delta.md](../books/b4/canon-delta.md) (row 8)
+
+### DIV-186 · B5: the swapped robes
+
+- **Status:** draft
+- **Canon:** nothing like it.
+- **Ours:** Harry and Dracaena lose track of time in the Malfoy room, run for class, and **each puts on the other's robe and tie by accident.** The class is Potions. They stagger their arrival, which only gives everyone time to look at both of them.
+- **Why:** comedy in the happy year, and it lands on Snape, who sat them together in the first place (DIV-056).
+- **Home:** [scenes/b5/the-swapped-robes.md](../scenes/b5/the-swapped-robes.md)
+- **Ripples:** Q-043 · DIV-013, DIV-020, DIV-056, DIV-060, DIV-184 · [books/b5/outline.md](../books/b5/outline.md) · [threads/harry-dracaena.md](../threads/harry-dracaena.md)

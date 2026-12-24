@@ -403,6 +403,18 @@ A craft, with sales patter over it. A wandmaker reads an eleven-year-old and pic
 - **Ron is the proof, and it costs us nothing.** He spends two years on **Charlie's hand-me-down** — chosen for somebody else and, worse, **broken in** by somebody else, which is the heavier of the two problems — then breaks it, and gets one of his own. Nobody remarks on the replacement because nobody ever expected the old one to fit — and what the reader notices is that he is better at magic from B3 onwards. Canon hands us that and never explains it.
 - **So the Elder Wand's exception lands harder** (DIV-024, Q-011). In a world where every other wand is a well-fitted tool out of a shop, the one wand that genuinely has a history and a will is far stranger than it was when all wands were held to be a little alive.
 
+### Where it is carried *(draft)* · DIV-185
+
+*(author, 2026-12-24)* **In a pocket inside the sleeve.** Robes have wide sleeves ([society](society.md), *Dress*), and the wand sits in the one opposite the wand hand. The pocket is charmed: **the wand can't fall out, and the hand that goes in finds it at once.**
+
+- **The magic is in the cloth, not the wizard.** Nobody summons anything, so it is no exception to the wandless rule (below).
+- **It holds; it doesn't lock.** You would feel somebody tugging at it, but anyone who has hold of you can take it.
+- **You still have to reach**, so drawing a wand stays something people can see you do, or see you not do.
+- **Muggle clothes haven't got one.** At the World Cup everyone is in Muggle clothes, so Ron's wand is in an ordinary pocket and can be lifted without his noticing ([B4 delta](../books/b4/canon-delta.md) 8).
+- *(Claude's candidate, not adopted:)* **in B6 it lies over the Mark.** Dracaena is right-handed, so her wand is in her left sleeve, and every time she draws it she touches the thing on her arm.
+
+**Not taken, so not re-proposed:** a wand that comes back to its owner from wherever it is, which would undo Disarming, the World Cup theft and the finale (DIV-127, 🔒 DIV-006); a holster, which looks ridiculous; an earring or piercing that stores it.
+
 ### Spares and swapping
 
 - **The gain from swapping is small unless you are used to the wand,** and the accumulation runs both ways — the caster's fluency and the wand's wear. A wand you have drilled ten thousand radicals on answers before you finish asking; one you have owned a week is a stranger, and one broken in by its last owner argues with you. Where swapping is real, it is in slow work — enchanting, warding, specialist drill — never in a fight.

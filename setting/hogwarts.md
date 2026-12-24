@@ -52,6 +52,24 @@ Helga Hufflepuff brought her own bound elf and settled it into the castle, to gi
 - **Dumbledore does not know,** or never mentions it. He is not omniscient, there is nothing here that would reach him, and him never being told keeps the school's non-involvement total — and leaves open whether the Headmaster stands in the household's place at all (Q-099).
 - **The cover story.** The school remembers Hufflepuff's kindness and nothing else: the kindest of the four took a cursed thing and moved it somewhere nicer. Every elf story Hermione digs through has that shape.
 
+## Uniform and House colours *(draft)* · DIV-184
+
+*(author, 2026-12-24)* **Pupils wear a uniform under an open black robe** ([society](society.md), *Dress*): white shirt, tie, grey jumper, grey trousers or a pleated skirt.
+
+**The colours come at the Sorting, by magic.** The supplies list asks for plain black because that is all a child needs to buy. When the Hat calls the House, its colour comes into the robe from the hems, like dye soaking into cloth.
+
+- **How much of it takes the colour depends on the robe.** A cheap one gets a thin edge. An expensive one gets the lining, the cuffs and the embroidery too: Dracaena's is lined in green and worked in silver.
+- **The tie takes it as well** *(Claude's)*.
+- **An older pupil's new robe takes it the first time they set foot in their common room.**
+- **A robe takes its colour once, from its wearer's House, and keeps it**, whoever wears it afterwards and whatever room they walk into. Otherwise a swapped robe would put itself right, and there would be no scene in B5 ([the-swapped-robes](../scenes/b5/the-swapped-robes.md)).
+- **So "Hogwarts robes" is a complete order.** It tells Madam Malkin and Lindsay everything they need to know.
+- **Why** *(author)*: the whole school in the same black is boring, and it rules out the fun, the swap above all.
+
+What follows from it *(Claude's candidates, not adopted)*:
+
+- **The train is the last time they match.** Everyone is in plain black. Malfoy is sorted before Potter, so she is already in green when she watches his hems go red.
+- **Ron is wearing the answer before the Hat goes on.** His robes were Bill's (canon), so they are already red.
+
 ## Classes
 
 Canon's timetable, which already puts Gryffindor and Slytherin in the same Potions room. The one thing we add is Snape's seating: he puts Harry next to Dracaena, and it backfires on him (DIV-056, [severus-snape](../characters/severus-snape.md)).

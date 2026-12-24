@@ -465,7 +465,7 @@ Grey eyes (canon default), not the princess's purple. Otherwise canon default, o
 
 ## Wand
 
-Hawthorn and unicorn hair (canon default). It matters: it's the wand she and Harry share in the final duel, his hand over hers (DIV-006, DIV-023).
+Hawthorn and unicorn hair (canon default). It matters: it's the wand she and Harry share in the final duel, his hand over hers (DIV-006, DIV-023). She is right-handed, so she carries it in her left sleeve, and what that might mean in B6 is a candidate in [magic](../setting/magic.md) (*Where it is carried*, DIV-185).
 
 ## Relationships
 
