@@ -12,7 +12,7 @@ status: open
 
 ## Still open
 
-- **Parseltongue:** does Harry lose it? Parked by the author, with the children's familiar (L-22, L-23).
+- **When in B3 she asks for the names** (L-22). Early September is Claude's suggestion.
 - **Hedwig at the Manor** (L-27): agreed as an idea, not planned out on purpose.
 - **The miniature Horntail** ([inbox](../inbox.md)). It should stay a model: she had to give up a real dragon in B1 ([norbert](../scenes/b1/norbert.md)), and this is one she can keep. It adds a third line to the menagerie joke.
 - **Scabbers** (L-26) is agreed provisionally.
@@ -30,7 +30,7 @@ status: open
 - **She moves between the real world and dreams,** so she needs no open doors, and a noise sends her back. Off the page she's in the dream realm, or snoring in one of Dracaena's drawers. She's there to be dropped in when we like, never forced in.
 - **She says what she sees and has no idea what it means,** so she's never wrong and almost always useless.
 - **She eats anything small that moves,** and dreams alter the flavour of the prey. After her first Chocolate Frog she has a taste for magical sweets.
-- **She learns names from Harry,** the only one she can talk to. Dracaena starts as *the nice lady*, is *Malfoy* for years, and becomes *Dracaena* when Harry starts saying it.
+- **She learns names from Harry,** the only one she can talk to. Dracaena starts as *the nice lady*, is *Malfoy* for years, and becomes *Dracaena* once that's what Harry calls her. She learns all three in B3 (*Parseltongue*, below).
 
 **Why the spell brings her.** What comes out is the snake the caster has in mind. Dracaena has slept in Lullasp skin all her life, so she gets a Lullasp, any Lullasp, and it's Pearl. Harry can't forget the demonstration, so he only ever pictures Pearl, and every time he calls her the link gets stronger. The spell itself is the same for everyone (DIV-126). Nobody on the page ever works it out.
 
@@ -55,8 +55,8 @@ On her own, she turns up where somebody is asleep. Called, she comes if she's in
 ### Whose snake she is (L-19)
 
 - **Dracaena:** she summoned her, Pearl sleeps on her and went home with her, and she named her. **Harry:** Pearl talks to him and answers his wand.
-- **In steps:** in B2 Dracaena takes her for Potter's spy, then for her own; at the last duel his snake prefers her; at the Manor she names her; in August 1993 they argue it out; at the World Cup *her* snake comes out of *his* wand. One more line at the Potions bench in September, if wanted ([potions-servant](../scenes/b3/potions-servant.md)).
-- **Harry is the only interpreter,** and she can't check a word of it.
+- **In steps:** in B2 Dracaena takes her for Potter's spy, then for her own; at the last duel his snake prefers her; at the Manor she names her; in August 1993 they argue it out; at the World Cup *her* snake comes out of *his* wand. In B3 she asks him for the names (*Parseltongue*, below).
+- **Harry is the only interpreter,** and she can't check a word of it until the lessons in B5.
 - **There is an answer, and neither finds it:** Pearl comes to him because of her. *(quiet)*
 
 ### Scenes she stays out of (L-18)
@@ -194,21 +194,55 @@ Aunt Marge is coming, and Harry needs somewhere to send Hedwig. In canon it's Ro
 
 ## B6 (L-20, L-21) · touches DIV-015, DIV-163
 
-1. **Summer 1996, the Manor.** Pearl senses Voldemort, or the Death Eaters who come before him (Q-030), and hides. Dracaena sees her cowering. He's a Parselmouth too, and never gets to talk to her.
-2. **After that she won't sleep on Dracaena,** because of the dreams.
-3. **At school Harry calls, and she comes.** *Dracaena isn't a good sleeper any more.* He's what Dracaena dreamt about most, and he dreams of her.
+1. **Summer 1996, the Manor.** Pearl senses Voldemort, or the Death Eaters who come before him (Q-030), and hides. Dracaena sees her cowering, and by now she understands her: Pearl is scared of *the bad man*. He's a Parselmouth too, and never gets to talk to her.
+2. **After that she just keeps hiding.** She won't sleep on Dracaena any more, because of the dreams, but **she never tells her so.** *The bad man* is enough.
+3. **At school Harry calls, and she goes to him.** He asks about Dracaena, and gets *Dracaena isn't a good sleeper any more.* He's what Dracaena dreamt about most, and he dreams of her.
 
 - **It's the next best thing for both of them.** Pearl is the nearest he can get to Dracaena, and he's the nearest Pearl can get to her dreams. *(quiet)*
-- **That line is all he gets.** About the Manor Pearl only knows that it frightened her, so DIV-163 holds.
+- **That line is all he gets, so DIV-163 holds.** She doesn't mention *the bad man*: she lives in the present, and with Harry he isn't there any more. Asked about Dracaena, she says what matters to her now.
+- *(Claude)* Dracaena knows about the bad man, Harry knows about the bad sleep, and neither ever hears the other half. *(quiet)*
 - She stays a small thing: the Patronus already tracks the dream (DIV-027).
 
 ---
 
-## Parked: Parseltongue (L-22, L-23)
+## Parseltongue (L-22, L-23) · touches DIV-016, DIV-022, DIV-147
 
-- **The bible says nothing.** Rowling has said that Harry loses it with the fragment, but [in a 2007 web chat](https://www.slashfilm.com/1791916/can-harry-potter-speak-snakes-after-deathly-hallows), outside the novels. Our own rule points the same way: what comes from the fragment goes in the forest (DIV-147, Q-024).
-- He goes on "translating" anyway, and Dracaena knows he's making it up.
-- **The children's familiar** depends on it.
+**It can be learned. Harry loses the gift in the forest, and Dracaena, who learnt it from him, teaches it back.**
+
+- **Why he loses it.** It comes from the fragment, so it goes with the fragment (DIV-147, Q-024). His soul is entirely his own again.
+- **Why it can be learned.** It would be a shame to leave Pearl unintelligible to everyone.
+- **Canon's precedent is Dumbledore.** He follows the Gaunts in Ogden's memory, and Morfin and Riddle in the other, and he's no heir of Slytherin: he learned it, as he learned Mermish. Rowling has [confirmed that he understood it](https://hpana.com/news/20137), and in the same chat that Harry loses it. Later that year she said she [didn't see it as a language you can learn](https://www.the-leaky-cauldron.org/?p=9279), partly because nobody could teach you. None of this is in the novels, so ours needs a `DIV`.
+
+### How it works
+
+- **With the gift you hear English. A learner hears hissing, and knows what it means.**
+- **So Harry can only "try" to teach.** He feels himself speaking English, and he can only do it to a snake. He relays what Pearl says and Dracaena works it out.
+- **She has the ear for it:** she's a musician. It's craft and not magic, so the lyre's rule holds (DIV-167).
+- **What they end up speaking is really Pearltongue.** Pearl's vocabulary and interests are very narrow, which helps them learn. It also means they can't talk easily with a better-educated snake, and that's fine. *(Claude)* It keeps Dracaena from ever being a spy on Voldemort and Nagini.
+- **Harry stays a learner for good.** He never hears English again.
+- *(Claude)* **It's the one part of his loss the reader can hear** (DIV-022). What he loses was never his, and what she teaches him is. *(quiet)*
+
+### Beats
+
+| When | What happens |
+|---|---|
+| **B3, the names** | She worked out early that Pearl always uses the same hiss for her, but not what it says. She asks Harry how to say the snake's name, hers and his. **He ends up having to say all of hers: *nice lady*, *Malfoy* and *Dracaena*** |
+| **B4** | No lessons. Before the Ball there's no pretext, and after it she's helping him prepare, so there's no time |
+| **B5, the lessons** | They have the time. *(Claude)* She catches him softening one of Pearl's remarks: *that's not what she said* |
+| **Summer 1996** | *The bad man* (*B6*, above) |
+| **B7, Burbage** | Voldemort offers the body to Nagini in Parseltongue. **Only Dracaena understands, because *dinner* was one of the first words she learnt from Pearl** ([charity-burbage](../scenes/b7/charity-burbage.md), DIV-016) |
+| **After the forest** | Pearl hisses, and all Harry hears is hissing. **He goes on "translating", and Dracaena knows he's making it up, because she understood.** *(Claude)* *That's not what she said*, again. Then she teaches him |
+
+- *(Claude)* **B3 fits best in early September:** she's had Pearl all summer with nobody to ask, and she's still coming to him about the books. After Hermione's birthday she isn't (DIV-152).
+- *(Claude)* **The first time he says *Dracaena*, it's to a snake,** and all she hears is a hiss. She hears it in English at the final ([sketch](../sketches/b3/the-quidditch-final.md)). *(quiet)*
+- *(Claude)* **To Pearl he's *Harry*, so that's the hiss she learns for him.** In English she goes on saying *Potter*: the balcony has to stay the first time she uses his name ([yule-ball](../scenes/b4/yule-ball.md)).
+- *(Claude)* **After the Ball, Pearl's hiss for her changes.** She knows all three by now, so she knows what Harry has started calling her.
+- *(Claude)* **Burbage needs Dracaena's POV,** which that scene hasn't settled. Nobody else at the table can tell the reader what was said.
+
+### Later
+
+- **The Chamber in B7 is deferred.** Dracaena could be the one who opens it (Q-176). We don't know what that looks like yet, so it's only noted. *(Claude)* The word isn't one of Pearl's, but she heard Harry say it at the basin in B2.
+- **The children's familiar works** (L-23). They can probably pick it up by ear, and build on it if they meet enough snakes. Not our problem.
 
 ## Struck, not to be proposed again
 
@@ -218,6 +252,8 @@ Aunt Marge is coming, and Harry needs somewhere to send Hedwig. In canon it's Ro
 - Justin first and Dracaena last at the demonstration.
 - A private first Serpensortia.
 - Dracaena starting to explain Lullasps at the World Cup.
+- Parseltongue lessons in B4.
+- Pearl telling Dracaena why she won't sleep on her, or telling Harry about *the bad man*.
 - In B6: Pearl saying that Dracaena cries (it spends the end of [after-sectumsempra](../scenes/b6/after-sectumsempra.md)), the empty drawer, Pearl moving in on Ron, and *she has another snake now*.
 
 ## Check against the books
@@ -226,15 +262,18 @@ From memory only; the other canon points were checked online.
 
 - B2: Harry hears the voice only three times; no attacks between December and May; Lucius is at Hagrid's hut that night; Dumbledore's talk after the Chamber; Harry's love of treacle tart.
 - B3: Marge arrives the day after his birthday; Hermione is in France.
-- B7: Voldemort is back in Harry's head. In B6 he shuts Harry out *(checked)*.
+- B6: Dumbledore follows the Parseltongue in both Gaunt memories.
+- B7: Voldemort is back in Harry's head. In B6 he shuts Harry out *(checked)*. He offers Burbage's body to Nagini.
 
 ## Where it all goes (L-24)
 
-- **New `DIV`s:** Pearl, with her own `characters/pearl.md` and a roster row; the Nightingale Charm, in [magic](../setting/magic.md).
-- **Amended:** DIV-064 (the Lullasp is real), DIV-146 (the staging and the hunt), DIV-142 and DIV-118 (the castle splits).
-- **Questions:** Q-073 and Q-179 mostly answered; a line each for Q-039 and Q-101.
+- **New `DIV`s:** Pearl, with her own `characters/pearl.md` and a roster row; the Nightingale Charm, and Parseltongue, both in [magic](../setting/magic.md).
+- **Amended:** DIV-064 (the Lullasp is real), DIV-146 (the staging and the hunt), DIV-142 and DIV-118 (the castle splits), DIV-016 (Nagini's dinner). A ripple each on DIV-022 and DIV-147, for the lost gift.
+- **Questions:** Q-073 and Q-179 mostly answered; a line each for Q-039, Q-096 (the children), Q-101 and Q-176 (the Chamber).
 - **B2:** delta rows 11, 12 and 21, new rows for the hunt, Scabbers and the last duel, the outline, [duelling-club](../threads/duelling-club.md), [dracaena-malfoy](../characters/dracaena-malfoy.md), [ron-weasley](../characters/ron-weasley.md).
-- **B3:** the outline, for Hedwig and the name.
+- **B3:** the outline, for Hedwig, Pearl's name and the three names.
 - **B4:** the World Cup afternoon in [sirius-black](../characters/sirius-black.md), the delta and DIV-175; [the-malfoy-room](../scenes/b4/the-malfoy-room.md).
-- **B5, B6:** a line in each outline. **Timeline** and **reveals** throughout.
-- **New scenes:** the demonstration, the hunt with the library, Scabbers, the last duel, the naming at the Manor.
+- **B5, B6:** a line in each outline, the lessons in B5.
+- **B7:** the outline, and [charity-burbage](../scenes/b7/charity-burbage.md).
+- **Timeline** and **reveals** throughout.
+- **New scenes:** the demonstration, the hunt with the library, Scabbers, the last duel, the naming at the Manor, the names in B3, the translation after the war.
