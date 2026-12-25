@@ -1,18 +1,18 @@
 ---
 status: draft
 book: 3
-placement: Early autumn 1993, while she's milking the injury
+placement: Early autumn 1993, while she's milking the injury and before she asks about the books in October (tentative)
 pov:
 characters: [dracaena-malfoy, harry-potter]
 threads: [harry-dracaena, sleeping-beauty]
-divergences: [DIV-017]
+divergences: [DIV-017, DIV-152]
 ---
 
 # The Potions Servant
 
 ## Purpose
 
-A first look at her soft side, in front of witnesses, while she's still at her pettiest.
+A first look at her soft side, in front of witnesses, while she's still at her pettiest. *(draft, 2026-12-25)* It's also the thaw that lets her ask him about the books ([harry-dracaena](../../threads/harry-dracaena.md), DIV-152).
 
 ## Beats
 

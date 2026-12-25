@@ -22,10 +22,11 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 🔒 locked, *(draft)* draft; everything else here is settled.
 
 - The Seven Potters: Mundungus bolts, Moody fights and is a terror, and when the Expelliarmus gives Harry away he makes Voldemort deal with him — which is how Harry and Hagrid get out. Voldemort kills him, having told the room at the briefing exactly what he intended to do. **The Order never recovers anything of him**, eye included. Where it happens is open: not Privet Drive (DIV-180, Q-207). DIV-103, [the-seven-potters](../../scenes/b7/the-seven-potters.md)
-- Burbage pleads with Snape and with Dracaena before she's killed. DIV-016, [charity-burbage](../../scenes/b7/charity-burbage.md)
+- Burbage pleads with Snape and with Dracaena before she's killed. *(draft)* Voldemort offers the body to Nagini in Parseltongue, and only Dracaena understands. DIV-016, DIV-190, [charity-burbage](../../scenes/b7/charity-burbage.md)
 - At Christmas, Harry and Hermione raid Malfoy Manor with Dobby, looking for a way to destroy the locket. Harry breaks off to apologise to Dracaena; she decides to fight and asks him to get her family out. DIV-049, DIV-052, [malfoy-manor](../../scenes/b7/malfoy-manor.md)
 - Ron comes back into the raid through the Deluminator. The sword stays at Hogwarts for Neville. DIV-051, [malfoy-manor](../../scenes/b7/malfoy-manor.md)
 - Dobby dies of exhaustion getting everyone out, Harry last. He has been unravelling since B2, and what crumbles out of him is the true shape of an elf, wearing Malfoy colouring. Everyone sees it, nobody knows what it means, and Hermione explains it afterwards. DIV-050, DIV-075, [malfoy-manor](../../scenes/b7/malfoy-manor.md)
+- *(draft)* After the war, all Harry hears from Pearl is hissing: he lost Parseltongue in the forest. He goes on "translating", Dracaena knows he's making it up, and she teaches it back to him. DIV-190, DIV-022, [the-translation](../../scenes/b7/the-translation.md)
 - *(draft)* After the war, Hermione's method gets Kreacher out of Grimmauld Place, which dies when he leaves it. The mechanism is undesigned and is her whole S.P.E.W. arc. DIV-078, Q-100, [kreacher-and-the-manor](../../scenes/b7/kreacher-and-the-manor.md)
 - *(settled)* The epilogue: Harry and Dracaena live at Malfoy Manor, which will never make an elf of its own again, and Kreacher colonises it. DIV-078, Q-096, Q-097
 - Dracaena stays at Harry's side. Lucius and Narcissa defect, and are at Hogwarts for the battle. DIV-052

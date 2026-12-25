@@ -357,10 +357,37 @@ Canon treats brooms as a ladder: a better broom is faster and better at everythi
 
 ## Sloughsilk *(draft)* · DIV-064
 
-The Lullasp is a snake said to straddle the waking and the dreaming realms. Its sloughed skin, sloughsilk, has peculiar magical properties, the useful one being that it takes growing charms extraordinarily well: a sloughsilk garment adapts to its wearer as they sleep and grows with them, so a set made for a newborn still fits at fifteen.
+The Lullasp is a snake that straddles the waking and the dreaming realms, and really does move between them *(amended 2026-12-25)*: the series' one is [Pearl](../characters/pearl.md) (DIV-188). They're all milk-white, with a fine pattern that moves, and the cloth keeps the pattern. Its sloughed skin, sloughsilk, has peculiar magical properties, the useful one being that it takes growing charms extraordinarily well: a sloughsilk garment adapts to its wearer as they sleep and grows with them, so a set made for a newborn still fits at fifteen.
 
 - **A Black tradition.** A sloughsilk set for a new baby is a Black family custom. Narcissa had one made for Dracaena — pyjamas, a snake-headed hood, and snake slippers, which are not traditional at all. Sirius had one as a child, which Harry can ask him about.
-- **It does nothing for sleep.** The dreaming-realm lore is where the creature's name comes from, not a property of the cloth. Harry's nightmares are not solved by what anyone is wearing (DIV-061).
+- **It does nothing for sleep.** The dreaming realm is where the creature goes, not a property of the cloth. Harry's nightmares are not solved by what anyone is wearing (DIV-061).
+
+## The Nightingale Charm *(draft)* · DIV-189
+
+**The European adaptation of a Japanese spell,** named after the floors that chirp under an intruder's feet. **It sings when somebody crosses it, and only the caster hears.**
+
+- **The incantation is *Garrio*,** first person singular, like *Accio*, *Protego* and *Arceo*. It means *to chirp* and *to chatter, to prattle*: one verb for the bird and the telltale. English has *garrulous* from the same family, so a reader can half-hear it.
+- **The original is *saezuru*,** which means exactly the same two things, so whoever brought the spell over simply translated it. Dracaena finds it in a book in the Hogwarts library, already in Latin. How much of this reaches the page is open; a line in the book would do.
+- **It takes a name, or none.** *Garrio Potter* sings for that name alone, and a surname covers the whole family. *Garrio* on its own sings for anybody who isn't the caster. The name goes in like the object in *Accio*.
+  - **The logic behind it is *nomen deferre*,** "to report a name", which is how a Roman accuser laid a charge. Never on the page.
+- **It isn't demanding, but it wears off,** so the caster has to keep recasting it and can only cover a few places.
+- **An Invisibility Cloak doesn't help:** whoever is under it is still walking over the charm.
+- **The Caterwauling Charm is its louder cousin** (canon), cat to its bird.
+- **Why no teacher does it:** without a name, a castle full of children never stops singing, and to put a name in it you have to have decided who did it. Sirius in B3 is hidden by Peter's craft (DIV-170).
+
+**In the back pocket:** *Garrio Umbridge* outside the DA in B5, and Harry asking who she learnt to do that on. It can't be what warns them of the raid (DIV-125). What she does with it in B2: [dracaena-malfoy](../characters/dracaena-malfoy.md).
+
+## Parseltongue *(draft)* · DIV-190
+
+**It can be learned. The gift is something else:** Harry's comes from the fragment, and goes with it in the forest (DIV-147). Dumbledore learned it, as he learned Mermish.
+
+- **With the gift you hear English. A learner hears hissing, and knows what it means.**
+- **So Harry can only "try" to teach.** He feels himself speaking English, and he can only do it to a snake. He relays what Pearl says and Dracaena works it out.
+- **She has the ear for it:** she's a musician. It's craft and not magic, so the lyre's rule holds (DIV-167).
+- **What they end up speaking is really Pearltongue.** Pearl's vocabulary and interests are very narrow, which helps them learn. It also means they can't talk easily with a better-educated snake, and that's fine: it keeps Dracaena from ever being a spy on Voldemort and Nagini.
+- **Harry stays a learner for good.** He never hears English again.
+
+The beats, book by book: [harry-dracaena](../threads/harry-dracaena.md).
 
 ## Legilimency and Occlumency *(settled)* · DIV-020
 

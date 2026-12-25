@@ -112,7 +112,7 @@ She wears her hair in a bob. **She is not made pretty at any point.** There is n
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B1 | Dracaena's friend, as arranged | | |
-| B2 | Dragged to the Duelling Club; Dracaena takes the hair back (DIV-122) | Walks out of the club, and finds the chess club the same evening (DIV-121) | Learning the game off a Weasley by owl, and too happy to have noticed the first discrepancy (DIV-094) |
+| B2 | Dragged to the Duelling Club; Dracaena takes the hair back (DIV-122) | Walks out of the club, and finds the chess club the same evening (DIV-121). In the winter she screams at a snake on Dracaena's bed and is told she dreamt it; in spring she realises she didn't (DIV-188, [the-snake-hunt](../scenes/b2/the-snake-hunt.md)) | Learning the game off a Weasley by owl, and too happy to have noticed the first discrepancy (DIV-094) |
 | B3 | Quillpals | Starts noticing the arithmetic (DIV-093); Lupin hands her a shaking Dracaena and she doesn't ask | "Parkinson" has become "Pansy" |
 | B4 | The missing badge won't go away (DIV-093) | **The Yule Ball on Ron's arm.** She restyles his robes, adds her flair, and is praised for something for the first time (DIV-123) | Christmas: *show me, show me* — and she refuses to touch the jumper, because it is perfect |
 | B5 | Ron tells her about the Hog's Head | **Joins the DA on his word, ahead of Dracaena** (DIV-125) | **Molly makes her a jumper.** She works out what it means, and has to decide what to say (Q-156) |

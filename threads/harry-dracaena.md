@@ -58,21 +58,21 @@ Why Harry never asks Cho at all: asking Ravenclaw's Seeker first and only then D
 
 ## The books, and the first gift *(settled)* · DIV-152
 
-**A chain of six steps from the B2 infirmary to September 1993.** It is how Salazar's creed reaches the reader (DIV-140, DIV-151), and it costs her a great deal.
+**A chain of six steps from the B2 infirmary to October 1993.** It is how Salazar's creed reaches the reader (DIV-140, DIV-151), and it costs her a great deal.
 
 1. **B2, the infirmary.** Both of them beat up, bickering, laughing. Harry asks — not even directly — whether she knows a book that might say something about what Riddle said about Slytherin. **She scoffs, and she is delighted,** because she gets to educate him, and rattles off titles. **He enjoys her not being awful to him for once, which is why he remembers it. Neither of them is doing anything on purpose.**
    - ***The books are already in her house, and nobody has ever read them.*** The Malfoy library is enormous; that is where the titles come from, and without it a twelve-year-old has no reason to have any to offer. **The house kept the doctrine and the family forgot it.**
    - **She has not read them either.** She knows the titles because a Malfoy knows the family's intellectual furniture, and she is twelve and showing off. **Harry's idle question is what sends her to read her own heritage**, and she would die before admitting that is why.
-   - **It is not the lap pillow's threshold and must not steal it.** That one is the first *touch* while composed; **this is the first *gift* with no cruelty in it.** The order helps: she gives freely in B2, is burned for it in September, **and offers the lap pillow anyway.** It makes that scene braver.
+   - **It is not the lap pillow's threshold and must not steal it.** That one is the first *touch* while composed; **this is the first *gift* with no cruelty in it.** The order helps: she gives freely in B2, is burned for it in October, **and offers the lap pillow anyway.** It makes that scene braver.
 2. **August 1993, Diagon Alley.** Harry is there a fortnight (canon) and asks **Florean Fortescue**, who already helps him with his homework over free sundaes, where to find such books. **They are rare; Fortescue orders them through his contacts**, which makes the gift **considered** rather than grabbed off a shelf. No coordination with the robe shop is needed (DIV-119). *(Free, and nobody connects it: canon disappears Fortescue in B6. **The man who helped Harry find the old creed is taken by the people who buried it.**)*
 3. **19 September 1993, Hermione's birthday** (canon). Harry gives her the books.
 4. **Dracaena reads the same books with her father,** having stewed on it all summer. She does not tell him about Riddle — **she could not hold the line**, and the breeding remark is the one thing she withholds to save face — so **her motive is verification rather than piety: she does not know whether a dead boy told her the truth.** Reading together rather than a lecture, and **the only father-daughter bonding beat on the page anywhere in the early books** (Q-183).
 5. **What Lucius does with it.** His instincts collide and **the daughter wins** (DIV-030, DIV-152). He is moved and proud for entirely wrong reasons, and **has no idea the titles came to his house because a book talked to his daughter** — while he is writing to it monthly (DIV-143). One thought he cannot put anywhere: *my ancestors would not have knelt to a half-blood who calls himself a lord.* **A seed for B7 and nothing more.**
-6. **The discovery.** She sees Hermione reading those titles → assumes coincidence → is reminded she recommended them to Harry → **asks him what he thought of them** → he says they were a gift, for Hermione → **and she stomps off on the verge of tears.**
+6. **The discovery, in October** *(the date is draft, 2026-12-25)*. **It takes a thaw first, and the thaw is the Potions bench**, with the sling still on ([potions-servant](../scenes/b3/potions-servant.md)): on the train she was too angry about the menagerie ([the-menagerie](../scenes/b3/the-menagerie.md)), and the next day came Buckbeak. She sees Hermione reading those titles → assumes coincidence → is reminded she recommended them to Harry → **asks him what he thought of them** → he says they were a gift, for Hermione → **and she stomps off on the verge of tears.**
    - ***Step three is worse than it looks.*** **She has opinions. She has come to talk about them with him** — she prepared a conversation about her own heritage for the boy who asked. DIV-131's engine exactly, **and it was never about the books.**
    - **The humiliation she feels is being *used*, and she is wrong.** He was not being mean and never thought about it for a second. **Nobody in the chain behaves badly**, which is what keeps it the good kind of cruel. *(Claude's lean: Harry's POV, so the reader is ahead of him.)*
-   - **Guardrails.** **She concludes nothing** — September 1993 is a wound she cannot yet name, never a finding, and the verdict still lands at the World Cup by way of the veela (DIV-041). **The spite has the container the bible already built** (DIV-017): the stretch runs from late September to the remedial Boggart and ends there. **And the autumn is not uniformly nasty** — the Potions-servant daydream is in the same weeks, because hurt makes her escalate both registers at once.
-   - **And it is why the play-acting is sustained** (DIV-017): the sting does not cause Buckbeak's condemnation, **it is why she keeps it up when she could have let it drop.**
+   - **Guardrails.** **She concludes nothing** — October 1993 is a wound she cannot yet name, never a finding, and the verdict still lands at the World Cup by way of the veela (DIV-041). **The spite has the container the bible already built** (DIV-017): the stretch runs from October to the remedial Boggart and ends there. **And the autumn is not uniformly nasty** — the Potions-servant daydream comes just before the sting, and afterwards hurt makes her escalate both registers at once.
+   - **And it is why the play-acting is sustained** (DIV-017): the sting does not cause Buckbeak's condemnation, **it is why she keeps it up when she could have let it drop**, and why she does the Dementor impression in November. If she asked after the sling comes off, both would need another reason.
 
 ## The leak *(draft)* · DIV-117
 
@@ -142,6 +142,22 @@ Full entry: DIV-163. **Where these beats fall in the book is the B6 outline sess
 
 *(draft)* It greatly annoys her. She enjoyed the rough and tumble of their rivalry, the duelling and the Quidditch ([duelling-club](duelling-club.md), [quidditch](quidditch.md)). Eventually she confronts him about Sectumsempra and asks him to stop. When, where, and what she says: Q-069.
 
+## Parseltongue, and who teaches whom *(draft)* · DIV-190
+
+**She learns it from him, he loses it, and she gives it back.** How it works: [magic](../setting/magic.md). The snake in the middle of it: [pearl](../characters/pearl.md).
+
+| When | What happens | Where |
+|---|---|---|
+| **B3, the names** | On the train, off the back of the menagerie line: if she has to keep his animals, she wants at least to know what Pearl calls them all. One hiss always means her, and Harry has to tell her it's *nice lady* | [the-menagerie](../scenes/b3/the-menagerie.md) |
+| **B4** | No lessons. Before the Ball there's no pretext, and after it she's helping him prepare, so there's no time | |
+| **B5, the lessons** | They have the time. She catches him softening one of Pearl's remarks: *that's not what she said* | |
+| **Summer 1996** | She understands Pearl on her own: *the bad man* | [pearl](../characters/pearl.md), *B6* |
+| **B7, Burbage** | Voldemort speaks to Nagini, and only Dracaena understands. *Dinner* was one of the first words she learnt | [charity-burbage](../scenes/b7/charity-burbage.md) |
+| **After the war** | All Harry hears is hissing. He goes on "translating", and she knows he's making it up. *That's not what she said*, again. Then she teaches him | [the-translation](../scenes/b7/the-translation.md) |
+
+- **What he loses was never his, and what she teaches him is.** Never point at it.
+- **She never says *Harry* before the Ball**, in this or anything else. He's under no such rule about hers, and no scene has to be the first.
+
 ## By book
 
 | Book | Beat | Where |
@@ -159,19 +175,22 @@ Full entry: DIV-163. **Where these beats fall in the book is the B6 outline sess
 | B2 on | Flitwick's Duelling Club: evenly matched, they learn to read each other and come to enjoy the fights (DIV-028) | [duelling-club](duelling-club.md) |
 | B2 | The glue demonstration: she dislocates his shoulder in front of the club, laughs herself sick, then comes to the infirmary, pokes the arm almost tenderly and proposes doing it again (DIV-127) | [the-glue-demonstration](../scenes/b2/the-glue-demonstration.md) |
 | B2 | **She spends the year prosecuting him as the Heir of Slytherin**, which is what keeps her beside him while the whole castle leaves — and it is the one behaviour towards him that does not change all year. Nobody remarks on it (DIV-146, DIV-142) | [the-chamber](../scenes/b2/the-chamber.md) |
+| B2 | *(draft)* **Winter: he finds her asleep in the library with a snake round her**, saying his name. She wakes to Potter hissing beside her, and keeps the Chocolate Frog card as evidence (DIV-188, DIV-059) | [the-snake-hunt](../scenes/b2/the-snake-hunt.md) |
 | B2 | The Chamber: she catches him at the basin and insists on coming down. They fight the basilisk and fail as two people, he reads Expelliarmus in her draw, and they kill it as one with the sword glued to his hand. They stab the diary together, **she hugs him with no reserve at all**, and then hauls him out (DIV-129, DIV-131) | [the-chamber](../scenes/b2/the-chamber.md) |
 | B2 | **The infirmary afterwards: he asks about the books and she is delighted to educate him.** The first gift with no cruelty in it, and it detonates a year later (DIV-152) | [the-chamber](../scenes/b2/the-chamber.md) |
+| B2 | *(draft)* The last duel of the year: his first Serpensortia, and his snake goes straight up her. She wins the scarf (DIV-059, DIV-188) | [the-last-duel](../scenes/b2/the-last-duel.md) |
 | B2 on | They always watch each other's Quidditch matches, and mark each other on the pitch: with the Snitch cut down to 30, Seekers are each other's job (DIV-066) | [quidditch](quidditch.md) |
 | B3 | Diagon Alley, before term: Lindsay asks after the princess and Harry vents in forensic detail, then will not let her agree with him (DIV-119, DIV-117) | [the-robe-shop](../scenes/b3/the-robe-shop.md) |
-| B3 | **September: Harry gives her books to Hermione Granger** — the ones she recommended him, which she has been reading with her father — and she walks away humiliated, by nobody's fault. It is what makes the autumn's spite sustained rather than a tantrum (DIV-152, DIV-017) | |
+| B3 | *(draft)* The train, 1 September: *is my house a menagerie for you, Potter?* They argue out whose snake Pearl is, and it's a somewhat happy scene. The next day Buckbeak happens (DIV-188, DIV-190) | [the-menagerie](../scenes/b3/the-menagerie.md) |
 | B3 | Potions: she makes him her servant and is strangely sweet under the barbs (DIV-017) | [potions-servant](../scenes/b3/potions-servant.md) |
+| B3 | **In September Harry gives her books to Hermione Granger** — the ones she recommended him, which she has been reading with her father. **In October** *(the date is draft)* **she asks him what he thought of them**, and walks away humiliated, by nobody's fault. It is what makes the autumn's spite sustained rather than a tantrum (DIV-152, DIV-017) | |
 | B3 | She stops doing the Dementor impression at him after facing her own Boggart, and never says why. He registers only the absence (DIV-017) | [remedial-boggart](../scenes/b3/remedial-boggart.md) |
 | B3 | The Defence exam: she fails the Boggart in public and he doesn't know what to make of it, between Ron gloating and Hermione digging (DIV-017) | [the-trunk](../scenes/b3/the-trunk.md) |
 | B3 | The slap: he's close enough to see her face and isn't sure what he saw (DIV-069) | [the-slap](../scenes/b3/the-slap.md) |
 | B3 | The Quidditch final: she plays clean, loses fairly, and is left alone on the pitch. He goes back, crouches and offers the hand she offered on the train (DIV-009, DIV-069). They fly off together and both get detention. The mask is back on by morning, and he can't make sense of it (Q-082) | [the-quidditch-final](../scenes/b3/the-quidditch-final.md) |
 | B3 | She spies on his Patronus lessons and studies the charm for him. The lap-pillow scene, which becomes his Patronus memory (DIV-018) | [lap-pillow](../scenes/b3/lap-pillow.md) |
 | B3 | 🔒 She saves Buckbeak (DIV-003). At the lake she confesses the swarm is her fault, his Patronus saves them all with a first flicker of resonance, and she flies Buckbeak to Sirius (DIV-018). His opinion of her turns | [buckbeak-rescue](../scenes/b3/buckbeak-rescue.md) |
-| B4 | *(draft)* The World Cup afternoon, before the final: he takes her off under the Cloak to thank her for saving his godfather, and is so happy about it that she works out Sirius was framed. She tells no one. He shows her the silenced wand her bravery bought him, and she puts it down to him being nice to everyone; Hermione's envy confirms it for her. She loves his leather jacket, and tells him he is *almost acceptable* (DIV-175, DIV-041, DIV-187) | [sirius-black](../characters/sirius-black.md) |
+| B4 | *(draft)* The World Cup afternoon, before the final: he takes her off under the Cloak to thank her for saving his godfather, and is so happy about it that she works out Sirius was framed. She tells no one. He shows her the silenced wand her bravery bought him, and out of it comes Pearl (DIV-188), and she puts it down to him being nice to everyone; Hermione's envy confirms it for her. She loves his leather jacket, and tells him he is *almost acceptable* (DIV-175, DIV-041, DIV-187) | [sirius-black](../characters/sirius-black.md) |
 | B4 | The World Cup: the veela don't touch him. He's in love before he knows it (DIV-037). She notices, and assumes it's Hermione — who is sitting right next to him (DIV-041). In the same hour he says it out loud to Ron and Hermione without knowing it (DIV-117), then calls her mother a queen and charms her flat (DIV-116) | [the-top-box](../scenes/b4/the-top-box.md) |
 | B4 | The first week: she draws on Hermione in a corridor and Crouch beats her half to death down it as a ferret — bleeding, spitting blood, in shock. McGonagall draws on Moody. Harry carries her to the hospital wing unasked, in front of everybody, furious with her the whole way, and **she will not let go of him**: the first time anyone ever did violence to her body, and she latches on to the one person she reads as protection. Once she is mended he tells her what she did was hideous. She answers nothing, decides the carry meant nothing because he is like that with everyone, and carries the charge to Christmas (DIV-095, DIV-079, Q-135) | [the-ferret](../scenes/b4/the-ferret.md) |
 | B4 | Sirius plants the idea of asking her, on the mirror *(draft, DIV-174)*, in his own register: with Slytherin women it is the jackpot or an early grave, and either way it is worth it — he means his mother and his cousins (DIV-019, DIV-101) | [yule-ball](../scenes/b4/yule-ball.md) |
@@ -201,7 +220,8 @@ Full entry: DIV-163. **Where these beats fall in the book is the B6 outline sess
 | B5 | The dream: happy with him, under cover (DIV-013) | |
 | B5 | The first match: he steals it off her lead and she kisses him on the pitch, barely minding the loss. Harry beats Montague for what he says about her and is banned for life; she cheers him on and goes unpunished (DIV-067) | [the-pitch-kiss](../scenes/b5/the-pitch-kiss.md) |
 | B5 | She gives him the password to her room (DIV-060) | |
-| B5 | *(draft)* His outgrown leather jacket goes into her hoard, the first thing there she didn't win (DIV-187, DIV-059) | |
+| B5 | *(draft)* His outgrown leather jacket goes into her hoard, the first thing there she has no excuse for (DIV-187, DIV-059) | |
+| B5 | *(draft)* She wears Pearl round her shoulders, and he teaches her what the snake says (DIV-188, DIV-190) | |
 | B5 | *(draft)* They lose track of time in her room and turn up to Snape's lesson, one after the other, in each other's robes and ties (DIV-186) | [the-swapped-robes](../scenes/b5/the-swapped-robes.md) |
 | B5 | Cho tries her luck with Harry — the train, the Owlery, canon's beats kept — and Dracaena is lurking behind every one. Played for laughs; the school clocks it, Harry does not, and he spends the encounters wishing she would turn up and get him out of it. Not jealousy: she has already won (DIV-041) | |
 | B5 | **Nothing is secret from the school.** They quarrel in front of Umbridge, she docks him points for invented infractions, and tells anyone who asks that she is disciplining him and will make a proper wizard out of Potter yet (DIV-013) | [sleeping-beauty](sleeping-beauty.md) |
@@ -211,6 +231,7 @@ Full entry: DIV-163. **Where these beats fall in the book is the B6 outline sess
 | B6 | She's gone: Marked, faith dead, promise broken. The hollow weeks: only physical, silent, disappearing (DIV-015) | |
 | B6 | First Potions lesson: he smells her perfume in the Amortentia (DIV-045). He beats her with the Prince's notes, and she notices his tricks resemble her technique (DIV-011, Q-042) | [slughorns-first-lesson](../scenes/b6/slughorns-first-lesson.md) |
 | B6 | He offers the reopened Duelling Club as a date. She refuses, and they break up (DIV-015, DIV-028, Q-031) | [the-breakup](../scenes/b6/the-breakup.md) |
+| B6 | *(draft)* Pearl comes whenever he calls. All he gets out of her is that *Dracaena doesn't sleep well any more* (DIV-188, DIV-163) | [pearl](../characters/pearl.md) |
 | B6 | Sectumsempra, in front of the Mirror of Erised, scars her for life, and Snape buries it. **She begins the Cruciatus and cannot finish it; he does not see that, and fires first** (DIV-096). He can never forget it; she comes to like them (DIV-032, DIV-043) | [sectumsempra](../scenes/b6/sectumsempra.md) |
 | B6 | In the Hospital Wing she casts him as the Dark Lord's like and offers him her body with contempt. His last hope dies | [after-sectumsempra](../scenes/b6/after-sectumsempra.md) |
 | B6 | In the weeks after she throws him out he dissects the duel and works out she stopped. **It exonerates her and damns him, and it arrives in time to be useless** (DIV-096) | [after-sectumsempra](../scenes/b6/after-sectumsempra.md) |
@@ -221,6 +242,7 @@ Full entry: DIV-163. **Where these beats fall in the book is the B6 outline sess
 | B7 | On his way to the forest he stops for her and tells her never to give up hope — **and lies about his odds, because she would have stopped him** (DIV-022) | [before-the-forest](../scenes/b7/before-the-forest.md) |
 | B7 | At King's Cross he goes back for her: not for the job, not for Voldemort (DIV-048) | [kings-cross](../scenes/b7/kings-cross.md) |
 | B7 | With Harry shown dead, she challenges Voldemort. Harry rises and joins her, his hand over hers on her wand (DIV-023). 🔒 They duel Voldemort together; their "love" rebounds the Killing Curse (DIV-006) | [final-duel](../scenes/b7/final-duel.md) |
+| B7 | *(draft)* After the war: he has lost Parseltongue, and she teaches it back to him (DIV-190) | [the-translation](../scenes/b7/the-translation.md) |
 
 ## The arm *(draft)* · DIV-127, DIV-129
 
@@ -265,3 +287,4 @@ Full entry: DIV-163. **Where these beats fall in the book is the B6 outline sess
 | B7 his hand over hers on her wand | Resonance building across the books, kept vague for now (DIV-021, Q-028). Harry wandless (Q-029) | B1–B6 (Q-028), B7 |
 | B7 full resonance only after the forest | Near-misses spoiled by the parasite, which answers her rather than merely being there (DIV-021, DIV-147). His edge comes from the same thing and goes with it in the forest | B1–B6 (Q-028); B7, the Manor (draft) |
 | B7 the Occlumency embrace | Her Occlumency (DIV-020), broken by Voldemort (DIV-015). His B5 failure to stay in Harry's mind (canon) | B5, summer 1996 |
+| B7 *that's not what she said*, the second time (DIV-190) | The same line in the B5 lessons, when she catches him softening one of Pearl's remarks | B5 |

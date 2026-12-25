@@ -171,6 +171,8 @@ Fixed point: Apparition takes no wand ([magic](../setting/magic.md), DIV-054).
 
 **Still a constraint:** whatever system gets built has to leave the draw readable by anyone who knows the forms, since DIV-021, DIV-107 and DIV-108 all depend on it.
 
+**A data point on incantations** *(Claude's note, 2026-12-25)*: *Garrio* is a Japanese spell translated into Latin, and it still works (DIV-189). So whatever the word adds, it isn't in the sound. DIV-126 only says that motion and incantation are both scaffolding, and *Arceo* that the caster's intent decides what the word does.
+
 **A standing lead, from DIV-156** *(author's option, not chosen)*: the radicals are **found, then worn smooth** — shapes the current answers to, of which the set in use is a standardisation of the few thousand that worked. It would make the canon of radicals a political artefact as much as a technical one, which is where DIV-126 already lives; it would give *what makes a spell hard* nearly free, since an unworn road is hard; and it leaves the other traditions as other roads. **It opens no door at the finale** — resonance runs *on* the standard, because the standard is what two people can share.
 
 ### Q-016 · What is the pureblood point? (DIV-008)
@@ -284,6 +286,8 @@ Points to resolve:
 
 Candidate (author): when she first meets Voldemort, Narcissa is trembling and holding her belly. He has tortured her for Lucius's failure, and the torture has retriggered her curse (DIV-030). It would also answer the leverage point in Q-041.
 
+**A constraint** *(draft, 2026-12-25, DIV-188)*: Pearl senses him, or the Death Eaters who come before him, and hides from *the bad man* at the Manor that summer. Either reading works, so it doesn't decide where the meeting happens.
+
 ### Q-031 · The breakup (DIV-015)
 
 A few weeks into B6 she breaks up with Harry, brutally enough to lead in the end to Sectumsempra. How does it happen, what does she say, and what makes it that brutal? Harry's side ties into Q-024.
@@ -314,7 +318,9 @@ At the lake, Harry's opinion of her turns because four things add up ([buckbeak-
 
 *And B3's two strongest, both from DIV-069:* the slap, where he's close enough to see her face and isn't sure what he saw ([the-slap](../scenes/b3/the-slap.md)), and the final ([the-quidditch-final](../scenes/b3/the-quidditch-final.md)). The final works by giving him two incompatible readings of the same thing: she tells him in private that she won't win dirty, and then in public screams at her own Beater about *her* match being stolen. The sincere half is the one only he heard, and he has every reason to discount it — which is exactly the shape this question wants. Same book, same day, he also sees how ugly her anger is when it isn't aimed at him (DIV-071), so what's accumulating isn't a soft picture of her.
 
-**Still open: B1 and B2 have nothing yet.** The turn needs groundwork earlier than the book it pays off in.
+*B2 has one of its own* **(draft, 2026-12-25, DIV-188)**: the library, where he finds her asleep with the snake round her and hears what she says in her sleep: *Potter... catch you...* It can be read both ways, and he takes the obvious one ([the-snake-hunt](../scenes/b2/the-snake-hunt.md)).
+
+**Still open:** whether that's enough.
 
 ### Q-036 · The sheltering father (DIV-001, DIV-013, DIV-020)
 
@@ -346,6 +352,7 @@ Still open:
 - **Harry's ally.** It shows in B4, when she confirms Lucius's suspicions before the Ball and plays Harry's advocate (DIV-040). Where else? Candidates: the brooms and the books (DIV-010), the end-of-B4 strategy (DIV-013, Q-022), her B7 lie (Q-032).
 - *Partly answered (DIV-120):* **she first sees Harry at Flourish & Blotts in B2**, on the floor without his glasses, while she is prising her husband off Arthur Weasley — he never sees her. The alliance itself starts two years later at the World Cup (DIV-116).
 - *Further answered (DIV-130):* **the gap is the letters.** Dracaena has always written home in two versions, one for each parent, **and both parents read both.** From the bookshop onward Narcissa is reading them for one name — beside a husband reading the same pages and seeing a feud — and saying nothing. That is the whole of her B2–B4 and it needs no further staging than the one scene in B2. **Still open:** whether anything else shows in B3, and whether she ever writes back about him.
+- *And in B3* **(draft, 2026-12-25, DIV-188)**: **she finds the Lullasp in the summer of 1993**, asks its name, and reads the rest off the stammering ([naming-pearl](../scenes/b3/naming-pearl.md)). If Hedwig comes to stay that August, she has seen his snake and his owl.
 - **Who cast the curse**, and were they caught? A Death Eater still at large could resurface after Voldemort's return.
 - **Does Dracaena know** why she's an only child? Tracked in [reveals.md](reveals.md).
 
@@ -535,8 +542,9 @@ Lucius Summoned the ribbon off Harry's wrist and Stunned Avery to open him a way
 
 The hoard in B4 only lands if the custom and her first win are on the page years earlier. Open:
 
-- **The challenge.** Her forfeit, at the **last duel of their second year**, and the bout she wins. Does it get a scene or a paragraph? *(Moved from Christmas: canon puts the club's first meeting on 17 December, so there is no rivalry yet at the holidays for a forfeit to grow out of — and the later date means the scarf first appears in public in B3, which is where the House starts noticing anyway, DIV-094.)*
+- **The challenge.** Her forfeit, at the **last duel of their second year**, and the bout she wins. **Answered** *(draft, 2026-12-25)*: **it gets a scene**, [the-last-duel](../scenes/b2/the-last-duel.md). Dracaena is already winning when Harry tries his first Serpensortia, and she takes the scarf. *(Moved from Christmas: canon puts the club's first meeting on 17 December, so there is no rivalry yet at the holidays for a forfeit to grow out of — and the later date means the scarf first appears in public in B3, which is where the House starts noticing anyway, DIV-094.)*
 - **What he's won off her,** and whether we ever see his own trove before he admits to it. *Partly answered:* one of her gloves, worn on his catching hand at the B3 final, opposite a Seeker's glove of his on hers (DIV-069). That puts the custom in front of the whole school without either of them explaining it, which is the planting this question asks for — and it leaves B4's room as the reveal of what the hoard *means* rather than that it exists.
+- **The card.** *Answered* *(draft, 2026-12-25)*: it isn't a trophy but evidence, from the library in B2 (DIV-188, [the-snake-hunt](../scenes/b2/the-snake-hunt.md)).
 - **The banner.** Where a Gryffindor banner in a Slytherin's secret room came from. A trophy is the funniest answer; a Quidditch spoil is the other.
 
 ### Q-075 · The night terrors after term ends (DIV-061, DIV-063, DIV-065)
@@ -544,6 +552,7 @@ The hoard in B4 only lands if the custom and her first win are on the page years
 In her room Harry sleeps. At Privet Drive he's alone, cut off, and the one thing that worked is three hundred miles away. Open:
 
 - **What happens over the summer,** and what she does about it. The author has this worked out and is holding it for its own session; nothing is written down yet.
+- **Pearl** *(draft, 2026-12-25, DIV-188)*: he calls her and she doesn't come. He complains in a letter, and Dracaena writes back that Pearl is asleep on her bed. It waits for that session too.
 - **The Order.** When they discover the correspondence (DIV-065), and how badly they take it. Sirius takes her side.
 - **The mirror** *(2026-12-21)*: Harry has had the two-way mirror since summer 1994, so it is in his trunk at Privet Drive (DIV-174). What it changes about that summer is Q-203's; the summer itself stays the author's.
 - **Into B5.** Canon's opening rage keeps its cause and gains a target: the people protecting him tell him nothing, and the Death Eater's daughter writes every week.
@@ -639,6 +648,7 @@ Harry and Dracaena live at Malfoy Manor and Kreacher restores it. Open:
 - **Lucius and Narcissa's place in it,** and how often they are at the Manor.
 - **How much of it is on the page** versus left to the reader.
 - **The leather jacket** *(author, 2026-12-24)*: it could be handed down to their children. Whether the epilogue shows it is open. DIV-187, [duelling-club](../threads/duelling-club.md)
+- **The children's familiar** *(2026-12-25)*: with Pearl in the house they can probably pick up Pearltongue by ear, and build on it if they meet enough snakes (DIV-190). Not our problem.
 - **Why the apology waits until B7 at all** *(answered, DIV-154)*. Not an apology withheld: **an act unavailable.** Nothing she could do would have restored anything, until Shell Cottage handed her a debt she could execute.
 - **Post-story material.** Anything past the epilogue is *what might happen*, not canon, and has no home in the repo. Directories for post-epilogue episodes can be added later; not a priority. *Author's lean, for whenever that happens:* Dracaena campaigns for Hermione's method behind closed doors, in the rooms Hermione cannot get into (Q-100).
 
@@ -712,6 +722,8 @@ It is the whole political payload, and it cuts both ways on purpose.
 - **She cannot accept it there.** Taking it would mean Potter was right and her father was the villain. She walks away with the grievance intact and ruminates on it for months.
 - **It is the second piece of the same case.** B3 already turns her against her father over Buckbeak — a creature in her care destroyed by him. Dobby is the first piece, planted a year earlier, and the two together are what she is actually weighing. Where exactly it lands in B3, and whether it is its own scene, is open.
 - **Nothing resolves.** To Harry the elf is free and happy; to her he is a year dead and standing in the corridor. The gap never closes, and she cannot ask about it without admitting she cared.
+
+**Before it comes the train** *(draft, 2026-12-25, DIV-188)*. On 1 September she has it out with Harry over Pearl and Hedwig ([the-menagerie](../scenes/b3/the-menagerie.md)), and **the row isn't about the owl.** He thinks they ended the year on good terms, and she can't mention the elf without admitting she cared.
 
 **What she is doing in B2 is now planned** (DIV-146), so the only thing still waiting on the book is where in B3 the Dobby encounter sits.
 
@@ -1123,7 +1135,7 @@ Three jobs compete for two objects: **(a)** destroy the locket at the Manor; **(
 - **The fang trip was already on the way out when the Manor raid came in, and the two cannot both be free** *(author)*. If the raid yields nothing it reads as a contrivance to get Dracaena into the gang; if it yields the means, we need not commit to Ron reproducing a snake noise from memory.
 - **But the carcass may have a better job than being a cache.** If Harry walks into the forest on a theory rather than on Dumbledore's instruction, somebody has to have built the theory — and **the only other soul-engine in Britain is lying in a basement at Hogwarts.** The parasite rule is the hypothesis; the basilisk is the specimen. **B2's chamber is what makes B7's forest survivable**, and the one person alive who has been down there is the Malfoy girl. *Risks:* it gives Hermione a second archive-and-method plot alongside Q-100, and it needs the Chamber re-opened.
 - **b and c are not the same use of the corpse.** A cache and a specimen can coexist, but only if somebody goes back down, which reopens what removing the fang trip was meant to close.
-- **And whoever reopens it is a character decision.** Canon has Ron reproduce a noise from memory; **ours has the girl with the ear** (DIV-011, DIV-109), who was standing next to him at the basin.
+- **And whoever reopens it is a character decision.** Canon has Ron reproduce a noise from memory; **ours has the girl with the ear** (DIV-011, DIV-109), who was standing next to him at the basin. *(2026-12-25)* **And by then she has learnt some Parseltongue** (DIV-190), so she could be the one who opens it. We don't know what that looks like yet, so it's only noted.
 
 **The convergence is now on the record** *(2026-12-08)*. This question was written a month ago from the other end — *the parasite rule is the hypothesis; the basilisk is the specimen* — and **DIV-022 has since been amended to say the same thing from the front: Harry walks out executing his own plan, not on a glimmer that Dumbledore might be wrong.** So the carcass's third job is no longer optional colour; **it is what the amended ending rests on.**
 
@@ -1163,6 +1175,15 @@ What the book does have is an **axis**: *Harry's isolation from the castle* ([bo
 
 **Deliberately not built** *(author)*, and a separate conversation. DIV-146 settles what she is watching, when it starts, who informs her, why she tells nobody and how it ends at the basin. **What it does not do is lay out the seven months** — what she tries, what she writes down, what she gets wrong, and how a twelve-year-old with no idea what she is doing builds a case out of Halloween and a Parselmouth.
 
+**Mostly answered** *(draft, 2026-12-25)* · DIV-188, DIV-189. The seven months now have a shape:
+
+1. **Hallowe'en:** the suspect. **December:** the Parseltongue.
+2. **Luna**, all year, whose reports she throws away.
+3. **The winter: the snake.** She hunts Potter's spy and keeps it ([the-snake-hunt](../scenes/b2/the-snake-hunt.md)).
+4. **The spring: the nightingale**, cast on Harry and Ron. She's too late for Hagrid's arrest, loses them on the Aragog night, and is there at the basin ([dracaena-malfoy](../characters/dracaena-malfoy.md)).
+
+**Still open:** what she writes down, and any failed attempt we decide we want a scene for.
+
 The constraint it inherits: **she starts from nothing**, so whatever it looks like has to be something she builds badly, and the reader has to be able to see both that it is clever and that it is twelve.
 
 ### Q-180 · What no love lost between the Malfoys and Voldemort buys the spy story (DIV-153, DIV-013, DIV-040)
@@ -1182,13 +1203,13 @@ The constraint it inherits: **she starts from nothing**, so whatever it looks li
 
 She works out that Harry is the Heir, is wrong, and is standing at the basin when the wall opens anyway. **The gloat covers the Chamber and says nothing about the seven months before it** (DIV-149) — so: does the castle ever learn she worked it out, or only that she was down there? Does Harry? Does anybody ever point out that the one person who prosecuted him all year is the one who went down with him?
 
-### Q-183 · Where the September 1993 discovery sits, and whether the reading beat is a scene (DIV-152)
+### Q-183 · Where the autumn 1993 discovery sits, and whether the reading beat is a scene (DIV-152)
 
 Two loose ends on the books chain.
 
-- **Where exactly the discovery sits** between Hermione's birthday on 19 September and the remedial Boggart, which is the far wall of the spiteful stretch (DIV-017).
+- **Where exactly the discovery sits** between Hermione's birthday on 19 September and the remedial Boggart, which is the far wall of the spiteful stretch (DIV-017). **Answered** *(author, 2026-12-25; the date is draft)*: **October, with the sling still on**, after the Potions bench has thawed her enough to ask. DIV-152, [harry-dracaena](../threads/harry-dracaena.md).
 - **Whether the reading-with-Lucius beat is a scene or a reference.** The author's lean is that a reference may be enough.
-- ~~And one nobody has asked: what Harry does with having heard the breeding remark.~~ **Answered 2026-12-08, and this bullet is closed.** **He keeps it**, and the choice is made in B2, in the debrief where he hands Dumbledore everything else about the Chamber: **it is her humiliation and not his to hand over** (DIV-148). **What B6 adds is the cost of keeping it** — the one place in six years where it nearly comes out is a sentence he cannot finish, stopped by his own anger (*“and how he wanted to use Dracaena to… to…”*, [horcruxes](../scenes/b6/horcruxes.md)). **A failure of the body, not a decision; the decision was made four years earlier.** Whether Dumbledore infers it from the half-sentence is **deliberately not decided and deliberately not a question** — he never acts on it, never raises it, and dies before it could matter. *Logged so that a later session does not mistake the silence for an oversight.* **This question stays open for its first two bullets.** Same answer at Q-165.
+- ~~And one nobody has asked: what Harry does with having heard the breeding remark.~~ **Answered 2026-12-08, and this bullet is closed.** **He keeps it**, and the choice is made in B2, in the debrief where he hands Dumbledore everything else about the Chamber: **it is her humiliation and not his to hand over** (DIV-148). **What B6 adds is the cost of keeping it** — the one place in six years where it nearly comes out is a sentence he cannot finish, stopped by his own anger (*“and how he wanted to use Dracaena to… to…”*, [horcruxes](../scenes/b6/horcruxes.md)). **A failure of the body, not a decision; the decision was made four years earlier.** Whether Dumbledore infers it from the half-sentence is **deliberately not decided and deliberately not a question** — he never acts on it, never raises it, and dies before it could matter. *Logged so that a later session does not mistake the silence for an oversight.* **This question stays open for its second bullet.** Same answer at Q-165.
 
 ### Q-184 · Muggle-borns and the current (DIV-156)
 

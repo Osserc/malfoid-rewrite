@@ -5,7 +5,7 @@ placement: The last days of term, late June 1995, three nights after the Third T
 pov: harry-potter
 characters: [harry-potter, dracaena-malfoy]
 threads: [harry-dracaena, sleeping-beauty, duelling-club]
-divergences: [DIV-060, DIV-061, DIV-059, DIV-064]
+divergences: [DIV-060, DIV-061, DIV-059, DIV-064, DIV-188]
 sketch: ../../sketches/b4/the-dragons-hoard.md
 ---
 
@@ -21,7 +21,7 @@ The hoard made literal, and the lap pillow paid off in a register nobody can mis
 2. *(settled)* He arrives an hour early at a dead end in the dungeons, works himself into a state about traps, and her voice comes from under the floor.
 3. *(settled)* **The stair.** The stone opens into a spiral stair, clean and maintained, lit green. On the way down he thinks of the graveyard: the green is the colour of the curse that killed his parents, and Cedric four days ago. The reader gets this before she does.
 4. *(settled)* **The room.** Circular, small, luxurious, green-lit: canopy bed, large mirror over the fireplace, round sofa, bathtub. She's at a cauldron, failing, which he has never seen before.
-5. *(settled)* **The sloughsilk** (DIV-064). She's in white pyjamas with a snake hood and snake slippers, out of her armour and smug about it. Black family tradition — he should ask Sirius.
+5. *(settled)* **The sloughsilk** (DIV-064). She's in white pyjamas with a snake hood and snake slippers, out of her armour and smug about it. Black family tradition — he should ask Sirius. *(draft, 2026-12-25)* *Pearl is a Lullasp, by the way.* A blank look from Harry: they've argued about that snake for two years, and he never once asked. The pattern is on her sleeve (DIV-188).
 6. *(settled)* **The light.** While he's staring at her, the green goes out and a soft purple comes up at a flick of her wand. He sees it in the mirror and doesn't register what it was. She read it off his face, said nothing and asked nothing. Not asking is the kindness.
 7. *(settled)* **The daydream.** In the violet light he goes somewhere else: a sofa, a window, a blanket, hot chocolate, her in his lap. Domestic, not romantic, and he has no name for it. He doesn't work out what it was. The only one in B4 → the Mirror in B6 (DIV-043).
 8. *(settled)* **The hoard** (DIV-059). He teases her that the room could use some red or gold, and finds a Gryffindor banner — which, under the green, he'd have taken for a Slytherin standard. Her changing the light for him is what lets him see it. Under it, a stand: a quill, a Chocolate Frog card, a worn Seeker's glove, his old scarf, won off him at the last duel of their second year. He owns up to a smaller trove of her things.
