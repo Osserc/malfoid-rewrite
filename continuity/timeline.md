@@ -69,15 +69,24 @@ _Marauders era, the first war. Not yet worked out._
 - **1992-10-31**: Mrs Norris, the message on the wall, and Harry found at the scene. **The castle turns on him — which is Riddle's instrument, not weather — and Dracaena's investigation starts the same minute.** She has the target and no motive, and spends six weeks looking for one. DIV-142, DIV-146
 - **1992-11**: the Gryffindor–Slytherin match. A rogue Bludger breaks Harry's arm and he beats Dracaena to the Snitch anyway; **Lockhart vanishes the bones**, and Dracaena, on the pitch, sees his real draw for the first time. That night Dobby visits him in the hospital wing, and **Colin Creevey is brought in petrified**, taken to isolate the carrier. DIV-168, DIV-142, DIV-145
 - **1992-12**: Lockhart's one-off duelling demonstration ends in disaster, **and the conjured snake is Dracaena's.** Harry speaks Parseltongue, which confirms her case and gives her a mechanism — and attaches to him the one person who will not leave. Lockhart declines a second session, the students petition for a club, and Flitwick takes over. DIV-146, DIV-028, DIV-168
+- **1992-12-17** *(draft)*: how it goes. The snake, a Lullasp, goes up Dracaena and then rears at Justin, and Harry speaks to it both times. Snape misses it once. DIV-188, [the-demonstration](../scenes/b2/the-demonstration.md)
 - **1992-12**, the same month: **the glue demonstration**, the walkout, the chess club, the recounting and the two letters home — one afternoon, told four times in one evening. DIV-127, DIV-121, DIV-094, DIV-130
 - **Through 1992–93**: **Luna Lovegood reports the carrier's year to Dracaena, who throws all of it away.** Colin Creevey's fan club keeps Ginny on the page; Colin is taken to isolate her, and the castle reads his petrification as the reason she looks frayed. DIV-146, DIV-145, DIV-142
+- **Winter 1993** *(draft)*: the snake comes back to sleep on Dracaena. Pansy screams, Dracaena hunts it, Harry finds her asleep in the library with it round her, and the Nightingale Charm shows her what it is. She keeps it and tells nobody. DIV-188, DIV-189, [the-snake-hunt](../scenes/b2/the-snake-hunt.md)
+- **From the winter of 1993** *(draft)*: Pearl tells Harry about voices in the walls. They're people dreaming, and one of them is the basilisk. DIV-188
+- **Spring 1993** *(draft)*: she casts the charm for *Weasley*, hears Ginny walking at night, blames the twins and narrows it to *Potter*. DIV-189
+- **Spring 1993, before Hermione is petrified** *(draft)*: Pearl eats Scabbers and spits him out in the Gryffindor common room. DIV-188, [pearl-and-scabbers](../scenes/b2/pearl-and-scabbers.md)
+- **Spring 1993**, Hermione's petrification: the castle splits over whether Harry did it. DIV-142, DIV-118
+- **Spring 1993**, the night of Hagrid's arrest *(draft)*: the nightingale sings, Dracaena gets there too late, and she has to hide from her father. DIV-189
 - **Spring 1993**, the Aragog night: the Anglia comes out of the Forest. **She loses the two boys and sees the car come out**, which is proof enough for her and retroactively credits Luna's reported lights. Neither of them is ever told. DIV-146
 - **1993-05/06**, the Chamber: **she catches Harry at the basin and goes down with him.** Four go down; a cave-in puts Ron and Lockhart on the far side; Riddle offers Harry's body a trade and says he will take the Malfoy girl as his wife; they fail as two people and kill the basilisk as one; Fawkes answers the venom and nothing else; they stab the diary together. **Ron digs through and carries Ginny out.** DIV-129, DIV-142, DIV-146, DIV-147
 - **1993-05/06**, the same hour: Ron and Dracaena are sent to the infirmary first; the office runs as canon; **Dumbledore insinuates the diary's provenance, which is the only reason Harry can aim the sock**; and Snape tells Lucius afterwards, handing over Narcissa's potion. He hugs his daughter over an injury he caused. **She does not know whose the diary was.** DIV-148
 - **1993-05/06**, end of term: the sock. Lucius discards it as rubbish, never imagining an elf could catch it, and Dobby catches it. Dobby begins to dissolve, begs Harry to keep him, and Harry accepts him as a friend rather than a master — the only time in a thousand years it has worked, witnessed by nobody. Malfoy Manor begins to go cold. DIV-075, DIV-076
 
 - **1993-06**: **the award goes to Harry and Dracaena**, and she tells the castle she killed the basilisk, with Ron as the corroborating witness. Gryffindor has to applaud a Malfoy. DIV-149
+- **1993-06, the last duel of the year**, maybe the very last day: her first forfeit, and she wins his scarf. *(draft)* He tries his first Serpensortia, and Pearl goes straight up her. DIV-059, DIV-188, [the-last-duel](../scenes/b2/the-last-duel.md)
 - **1993-06, King's Cross**: Harry takes Molly aside and asks her to look after his elf; she accepts, he calls, and Dobby goes home with the Weasleys, with Harry's vault behind him. Dracaena doesn't see him. DIV-076
+- **Summer 1993, the first days** *(draft)*: Pearl has come home in the luggage. Narcissa finds her and asks her name, and Dracaena makes one up. DIV-188, [naming-pearl](../scenes/b3/naming-pearl.md)
 - **Summer 1993**: she stews on what Riddle said about Slytherin, and **comes out of it with a creed and a hatred of Voldemort that lasts the rest of the series.** She tells nobody, and withholds the breeding remark from both parents to save face. DIV-151, DIV-153
 - **Summer 1993**: Dobby eats for the first time in his existence — Molly's cooking, at the Burrow — and cries over it. Harry is in Diagon Alley and misses it, and hears about it afterwards. Out of the yoke and fed, Dobby feels better than he ever has: the false dawn. DIV-076, Q-102
 
@@ -89,8 +98,11 @@ _Marauders era, the first war. Not yet worked out._
 - **1993-07-31**: Privet Drive. Hagrid's Monster Book arrives for Harry's birthday; he wrestles it shut and thinks of Dracaena, fondly and privately, two years to the day since Madam Malkin's. Q-155, DIV-120, DIV-009
 - **1993-08**: Diagon Alley, over Harry's fortnight there. He asks **Florean Fortescue** where to find books on what Riddle said about Slytherin; they are rare, and Fortescue orders them through his contacts. DIV-152
 - **1993-08, the day before term**: Diagon Alley. Harry forgot robes; Lindsay ribs him about Hermione, asks after the princess, and gets her answer. DIV-119, DIV-117, DIV-118
+- **1993-08, before Aunt Marge arrives** *(draft, an idea)*: Harry sends Hedwig to the Manor. DIV-188
+- **1993-09-01, the Hogwarts Express, before the Dementors** *(draft)*: she has it out with him over Pearl and Hedwig, and he tells her what Pearl calls them. DIV-188, DIV-190, [the-menagerie](../scenes/b3/the-menagerie.md)
 - **1993-09**: The hippogriff lesson. Hagrid says to stroke the spine gently and Harry has a private laugh at Dracaena as a grumpy cat, minutes before she gets clawed (Q-155, DIV-120). She milks the injury for weeks: the match delay, the Potions servant. She sits out her class's Boggart lesson in her sling. DIV-017
-- **1993-09-19**: Hermione's birthday (canon). **Harry gives her the books** — the ones Dracaena recommended him in the infirmary, and has spent the summer reading with her father. **She asks him what he thought of them, is told they were a gift for Granger, and walks off humiliated.** It is why the autumn's play-acting is sustained rather than a tantrum. DIV-152, DIV-017
+- **1993-09-19**: Hermione's birthday (canon). **Harry gives her the books** — the ones Dracaena recommended him in the infirmary, and has spent the summer reading with her father. DIV-152
+- **1993-10** *(the date is draft)*, with the sling still on: she sees Hermione reading them. **She asks him what he thought of them, is told they were a gift for Granger, and walks off humiliated.** It is why the autumn's play-acting is sustained rather than a tantrum. DIV-152, DIV-017
 - **Autumn 1993**: she reads the old creed with Lucius, who is moved and proud for entirely wrong reasons and never learns where the interest came from. DIV-152
 - **Autumn 1993**, after the November swarm drops Harry off his broom: she does the Dementor impression at him herself. DIV-017
 - **Late autumn 1993**, once the sling comes off and before the Ravenclaw match: the remedial Boggart lesson, alone with Lupin. It is Harry, telling her he wishes he'd never met her. She freezes, understands none of it, and tells no one. The order is now load-bearing — the lesson has to fall between the swarm and the prank, or the prank loses its cause. DIV-017, [remedial-boggart](../scenes/b3/remedial-boggart.md)
@@ -119,7 +131,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 - **1994-07-31**: Harry turns fourteen at Grimmauld. DIV-172
 - **Summer 1994**: Lupin comes to Grimmauld. Harry and Sirius take Buckbeak home to the Forest on a camping trip; Remus finds out afterwards. DIV-172, DIV-176
 - **1994-08, days before the World Cup**: the scar at Grimmauld, on the night of the Riddle House murder, with Sirius in the next room. Sirius writes to Dumbledore. Then Dobby Apparates Harry into the Burrow, the second visit Kreacher misses. DIV-172, DIV-173
-- **1994-08, the World Cup, before the final**: Harry takes Dracaena off under the Cloak to thank her for saving Sirius, and she works out he was framed. He shows her the silenced wand. DIV-175
+- **1994-08, the World Cup, before the final**: Harry takes Dracaena off under the Cloak to thank her for saving Sirius, and she works out he was framed. He shows her the silenced wand, and Pearl comes out of it. DIV-175, DIV-188
 - **1994-08, the night of the Cup** *(draft)*: the Dark Mark is cast with Ron's wand. The Trace reports it, and Ron is innocent. DIV-181
 - **1994-08, the day after the Cup**: Harry and Sirius talk the Dark Mark over on the mirror. Harry stays at the Burrow until term. DIV-173, DIV-174
 - **1994-08**: Quidditch World Cup. The veela don't touch Harry: he's already in love without knowing it. Dracaena notices, and assumes it's Hermione, who is sitting with him. Arthur and Lucius are unmoved too. DIV-037, DIV-041, Q-050
@@ -170,6 +182,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 - **End of B4 (June 1995)**: Lucius orders Dracaena to cut ties with Potter. She refuses, throwing Harry's silence about him back at him, and he comes up with the "keeping tabs on Potter" strategy. DIV-013, DIV-040, DIV-047, Q-022
 - **Summer 1995**: Snape teaches Dracaena Occlumency, and sees her memories of Harry. DIV-020, DIV-031, Q-043
 - **Summer 1995**: Dracaena writes to Harry at Privet Drive all summer. Dobby carries the letters, past an Order that is watching his post. DIV-065, Q-075, Q-076
+- **Summer 1995, Privet Drive** *(draft)*: he calls Pearl and she doesn't come. DIV-188, Q-075
 - **Summer 1995, Privet Drive** *(draft)*: Vernon tries to bully Harry, who casts in front of him, and no owl comes. After that he goes where he likes, and buys himself new clothes. DIV-187
 
 ## B5 · 1995–96
@@ -179,6 +192,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 - **1995–96, standing**: Moody is on Sirius's side of the argument about how much Harry is told. Lupin settles nothing, they are overruled, and neither man is looking at Harry. DIV-099, Q-140
 - **1995-08, the night they bring Harry out of Privet Drive**: the old routine on the way, a security question that proves nothing because nobody ever impersonated Moody, the flight, and then a hand on the shoulder at Grimmauld as Harry is sent upstairs. *I failed you both.* He declines the Imperius excuse when Harry offers it, asks him to relay it to Dracaena, and is downstairs vouching for him inside the hour. When Harry relays it: Q-139. DIV-100, DIV-099
 - **1995-09**: Umbridge shuts down the Duelling Club, one of her first acts. DIV-028
+- **1995–96** *(draft)*: Dracaena wears Pearl round her shoulders, and Harry teaches her what the snake says. DIV-188, DIV-190
 - **1995-11**: the first match. Harry steals it off her lead, she kisses him on the pitch, Harry and George beat Montague for what he says about her, and Umbridge bans them and Fred for life. DIV-066, DIV-067, [the-pitch-kiss](../scenes/b5/the-pitch-kiss.md)
 - **1995–96**: Lucius meets Voldemort regularly, never at the Manor, and tells him he has planted his daughter as a spy. DIV-020
 - **The first DA meeting, 1995–96**: the session goes well, and then a student asks for the thing that beat Krum. Harry tries it confidently, on Dracaena, and it falls flat; she breaks it in seconds and he retires the technique for good. Afterwards she stays behind and tells him why she tried to have it ruled out a year earlier — the first time she says the reason out loud. DIV-136, [the-worse-copy](../scenes/b5/the-worse-copy.md)
@@ -190,10 +204,12 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 - **1996-06**: Department of Mysteries. **Moody is in the rescue party, as in canon, and ours is a terror there instead of being dropped by Dolohov in one move — and it changes nothing.** Sirius dies a few feet away, and he works out what his own argument has cost (DIV-099, Q-140). Sirius dies; Lucius is arrested (canon). In his office Dumbledore tells Harry to treasure the love he has left (DIV-046). Soon after, she comforts Harry and promises to be there for him. DIV-014
 - **Summer 1996**: She is Marked and meets Voldemort for the first time. He shatters her Occlumency with ease, and her faith dies. Lucius is in Azkaban (Q-030). DIV-015
 - **Summer 1996** *(draft)*: Bellatrix harasses her with Legilimency and can't make the Unforgivables take. Wormtail finds her wand already hushed, and Voldemort learns Harry's is too. DIV-020, DIV-181
+- **Summer 1996** *(draft)*: Pearl hides from *the bad man* at the Manor, and stops sleeping on Dracaena. DIV-188, Q-030
 
 ## B6 · 1996–97
 
 - **1996-09**, start of term: she's distant and hollow, only physical with Harry, keeps disappearing, and quits the Quidditch team. DIV-015
+- **From 1996-09** *(draft)*: Pearl comes to Harry whenever he calls. DIV-188
 - **1996-09**: First Potions lesson with Slughorn. Harry smells her perfume in the Amortentia, and she doesn't bother to name it. Harry beats her at the Draught of Living Death using the Prince's notes. She and Hermione both notice his tricks resemble her technique. DIV-011, DIV-045, Q-042
 - **Late 1996-09** (tentative): Flitwick reopens the Duelling Club. Harry offers it as a date; she refuses, and their fight ends in the breakup. DIV-015, DIV-028, Q-031, [the-breakup](../scenes/b6/the-breakup.md)
 - **1996–97**: she can't cast a Patronus. DIV-027
@@ -210,11 +226,12 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 ## B7 · 1997–98
 
 - **1997-07, the Seven Potters** (date and place open, Q-207): Mundungus bolts and Moody fights alone. When the Expelliarmus gives Harry away he makes Voldemort deal with him, which is how Harry and Hagrid get out; Voldemort kills him. His eye is never recovered, and Harry carries it out of Umbridge's office to bury properly. DIV-103
-- **1997-07**: Malfoy Manor. Burbage pleads with Snape and with Dracaena before she's killed. DIV-016
+- **1997-07**: Malfoy Manor. Burbage pleads with Snape and with Dracaena before she's killed. *(draft)* Only Dracaena understands what Voldemort says to Nagini. DIV-016, DIV-190
 - **1997-12, Christmas holidays**: the Malfoy Manor raid. Harry comes to apologise to Dracaena, Ron comes back through the Deluminator, and Dobby dies getting the prisoners and the Malfoys out, and Harry gives him a tomb without being asked, because Dobby asked for one for Winky three years earlier. Dracaena joins Harry, and her parents defect. DIV-049, DIV-050, DIV-051, DIV-052
 - **At least a few days later**: Shell Cottage. Dracaena can't Apparate, and Harry dances her away. She brews a batch of her mother's medicine, preserved by Hermione's new sealing spell, and once it's done the four leave. DIV-054, Q-041
 - **1998-05-02**: Battle of Hogwarts. Her Patronus drives off the Dementors for a while (DIV-027). After Snape's memories, Harry stops for Dracaena on his way to the forest and tells her never to give up hope (DIV-022). With Harry shown dead, she challenges Voldemort. Harry, who went back for her at King's Cross (DIV-048), rises and joins her, and together they defeat him (DIV-006, DIV-023), while Neville and the DA hold off the risen dead and the Dementors (DIV-025). Lucius and Narcissa fight Bellatrix (DIV-053)
 
 ## After
 
+- ***(draft)*** **After the war**: Pearl hisses, and all Harry hears is hissing. Dracaena catches him making up the translation, and teaches him. DIV-190, [the-translation](../scenes/b7/the-translation.md)
 - ***(draft)*** **After the war**: Hermione's method gets Kreacher out of Grimmauld Place, which dies when he leaves it. Harry and Dracaena live at Malfoy Manor, which will never make an elf of its own again, and Kreacher colonises it and plays with their children. He is the only one who ever knew Dobby was dying. DIV-078, Q-096, Q-100

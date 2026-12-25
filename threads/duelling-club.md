@@ -64,28 +64,28 @@ She shields on the point of her wand — coin-sized Protegos placed exactly wher
 
 ## The trophies, and the two hoards *(settled)* · DIV-059
 
-At some point the bouts acquire a forfeit: the loser gives the winner a trophy, something of their own. It starts as her challenge at the last duel of their second year, and she wins it, taking his Gryffindor scarf. *(Not Christmas: canon puts the club's first meeting on 17 December, so by the holidays there is no rivalry yet for a forfeit to come out of.)*
+At some point the bouts acquire a forfeit: the loser gives the winner a trophy, something of their own. It starts as her challenge at the last duel of their second year, and she wins it, taking his Gryffindor scarf ([the-last-duel](../scenes/b2/the-last-duel.md)). *(Not Christmas: canon puts the club's first meeting on 17 December, so by the holidays there is no rivalry yet for a forfeit to come out of.)*
 
 - **Both of them keep everything they win,** and neither has ever broached the subject with the other. She parades her spoils — the scarf, and at the B3 final one of his Seeker's gloves, worn on the pitch while he wears one of hers (DIV-069). What is never said out loud is what the things have come to mean, or where they end up.
 - **And the scarf is public evidence — but she only ever wears it when she has a reason to.** She never puts it on to be seen in it. A wool scarf in warm weather looks ridiculous, and looking ridiculous is the one thing her taste does not permit (DIV-070).
 - **What happens instead is that it becomes the scarf she reaches for.** A cold evening at home over the summer of 1993, a cold morning at school, every Hogsmeade weekend from October. By B3 the reaching is automatic and she thinks nothing of it, **which is the whole point: she needs the excuse, and the weather keeps handing her one.** Same engine as the compliment at Madam Malkin's — she wants the thing, so she finds the terms on which she is allowed to have it (DIV-009).
 - **Which is why "trophy" holds for about a year.** Nobody can call it a parade when she only ever has it on when everyone has something on. It is most visible on a winter Hogsmeade weekend, where a Slytherin in Gryffindor colours is standing in a crowd of scarves. Her House stops believing it from B3 regardless — Pansy first, Daphne next, and for opposite reasons (DIV-094).
-- **Hers,** by B4, is a shrine in the Malfoy room (DIV-060): a quill, a Chocolate Frog card with Dumbledore on it, a worn Seeker's glove and the scarf, on a stand under a Gryffindor banner. *(draft)* Where the banner came from is open.
+- **Hers,** by B4, is a shrine in the Malfoy room (DIV-060): a quill, a Chocolate Frog card with Dumbledore on it, a worn Seeker's glove and the scarf, on a stand under a Gryffindor banner. *(draft)* Where the banner came from is open. *(draft)* **The card isn't a trophy, it's evidence:** Pearl ate his Chocolate Frog in the library in B2, and she kept what was left on the table ([the-snake-hunt](../scenes/b2/the-snake-hunt.md)).
 - *(draft, author, 2026-12-24)* **In B5 the leather jacket joins hers** (DIV-187). Harry has outgrown it, and it is better with her than thrown away or at the bottom of his trunk. She loved it at the World Cup and said only that he was *almost acceptable*.
-  - *(Claude's:)* **it is the first thing on the stand she didn't win.** The Duelling Club is shut, so there is no forfeit to hide behind. She says it would only go to waste.
+  - **It's the first thing there she has no excuse for** *(amended 2026-12-25)*. The rest are trophies, and the card is evidence. The Duelling Club is shut, so there's no forfeit to hide behind. She says it would only go to waste.
   - *(Claude's:)* **in B6 it is still there beside the scarf** when Harry opens the empty room ([hogwarts](../setting/hogwarts.md)).
   - *(author)* **One day it could go to their children** (Q-096).
 - **His** is a smaller trove of her things in his dormitory. He admits to it the night he finds hers ([the-malfoy-room](../scenes/b4/the-malfoy-room.md)).
 - **What it's for.** It turns years of feuding into a physical record, and it makes her sincerity something she has been accumulating in secret since B2 — one more thing that should have told Harry and didn't (Q-035).
-- *(draft)* **Planting it.** The custom and her first win need to be on the page in B2–B3 for the B4 reveal to land. Where: Q-073.
+- *(draft)* **Planting it.** The custom and her first win need to be on the page in B2–B3 for the B4 reveal to land. The B2 half has its scene now, [the-last-duel](../scenes/b2/the-last-duel.md); what's left is Q-073.
 
 ## By book
 
 | Book | Beat | Where |
 |---|---|---|
 | B1 | | |
-| B2 | Lockhart's one-off demonstration ends in disaster, **and the conjured snake is Dracaena's** — she exposes Harry as a Parselmouth, turns the castle on him, and spends the year prosecuting him for it (DIV-146). He declines a second session; the petition; Flitwick takes over (DIV-168) | [books/b2/canon-delta.md](../books/b2/canon-delta.md) |
-| B2 | The trophy forfeit starts, with her challenge at the **last duel of the year**. She wins his Gryffindor scarf (DIV-059, Q-073) | |
+| B2 | Lockhart's one-off demonstration ends in disaster, **and the conjured snake is Dracaena's** — she exposes Harry as a Parselmouth, turns the castle on him, and spends the year prosecuting him for it (DIV-146). He declines a second session; the petition; Flitwick takes over (DIV-168) | [the-demonstration](../scenes/b2/the-demonstration.md) |
+| B2 | The trophy forfeit starts, with her challenge at the **last duel of the year**. She wins his Gryffindor scarf, with Pearl coming out of his wand and going straight up her (DIV-059, DIV-188) | [the-last-duel](../scenes/b2/the-last-duel.md) |
 | B2 | Pansy is dragged in, lasts two or three sessions, and walks out — on the afternoon of the glue demonstration, which is therefore the one session she misses (DIV-121) | [the-walkout](../scenes/b2/the-walkout.md) |
 | B2 | **The glue demonstration.** Dracaena's POV at the piste, Harry's from the infirmary door; she touches him a dozen times and every one of them is also an injury (DIV-127, DIV-131) | [the-glue-demonstration](../scenes/b2/the-glue-demonstration.md) |
 | B3 | A regular fixture. She leaves the lap-pillow scene with the skip in her step she has after beating him | [lap-pillow](../scenes/b3/lap-pillow.md) |

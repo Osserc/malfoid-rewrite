@@ -5,7 +5,7 @@ placement:      # tentative: B2 climax, replacing canon's solo descent
 pov: Harry
 characters: [harry-potter, dracaena-malfoy, ron-weasley, ginny-weasley, tom-riddle, gilderoy-lockhart]
 threads: [harry-dracaena, duelling-club, house-unity, sleeping-beauty]
-divergences: [DIV-129, DIV-127, DIV-126, DIV-139, DIV-142, DIV-146, DIV-147, DIV-149, DIV-151, DIV-153, DIV-168]
+divergences: [DIV-129, DIV-127, DIV-126, DIV-139, DIV-142, DIV-146, DIV-147, DIV-149, DIV-151, DIV-153, DIV-168, DIV-189]
 sketch:
 ---
 
@@ -19,7 +19,7 @@ It is also where the villain's plan finishes failing in order (DIV-142), where D
 
 ## Beats
 
-1. **She catches him at the basin.** Not brought, not a captive: she has been hunting him since Halloween and the investigation pays off at the one moment it matters (DIV-146). The wall gives and she steps out triumphant. ***I knew it.*** He explains; she refuses to be sent away. ***"Sure, you can come if you shut up and hurry."*** **He concedes rather than consents**, and she sulks, because she had an argument prepared.
+1. **She catches him at the basin.** Not brought, not a captive: she has been hunting him since Halloween and the investigation pays off at the one moment it matters (DIV-146). *(draft)* The nightingale she left at the lavatory door is what brings her (DIV-189). The wall gives and she steps out triumphant. ***I knew it.*** He explains; she refuses to be sent away. ***"Sure, you can come if you shut up and hurry."*** **He concedes rather than consents**, and she sulks, because she had an argument prepared.
 2. **Four go down: Harry, Dracaena, Ron and Lockhart.** She does not register rooms that have Harry in them, so the extra two cost the scene nothing and supply a comic register it does not otherwise have (DIV-109). **Lockhart is outed by then** — he confessed in his office and Harry disarmed him — **and has lost his bravado**, so the comedy is a deflated smooth talker at wandpoint, not a buffoon (DIV-168).
 3. **The cave-in separates them.** Lockhart grabs Ron's broken wand, Obliviates himself and brings the ceiling down — **our wand law firing rather than a gag** (DIV-126). He is a master Obliviator, so the backfire is the broken wand and nothing else (DIV-168). Ron and Lockhart on one side, Harry and Dracaena on the other.
 4. **The carrier is already down there**, and where she is through what follows is open (Q-164).

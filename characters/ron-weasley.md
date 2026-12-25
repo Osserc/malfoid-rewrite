@@ -82,7 +82,7 @@ Canon default.
 | Book | Start | Turn | End |
 |---|---|---|---|
 | B1 | Playing chess rather than chasing paintings, which is all the establishing the club needs ([painted-life](../scenes/b1/painted-life.md)) | | |
-| B2 | | A Slytherin girl asks whether she can watch him play, and he gives her pointers (DIV-121) | Down the pipe with Harry and Malfoy; the cave-in puts him on the wrong side of the fight, and he digs through and carries his sister out (DIV-129, DIV-149). Teaching Pansy by owl |
+| B2 | | A Slytherin girl asks whether she can watch him play, and he gives her pointers (DIV-121). In spring Pearl eats Scabbers and spits him out; the castle blames Harry, and Ron doesn't (DIV-188, [pearl-and-scabbers](../scenes/b2/pearl-and-scabbers.md)) | Down the pipe with Harry and Malfoy; the cave-in puts him on the wrong side of the fight, and he digs through and carries his sister out (DIV-129, DIV-149). Teaching Pansy by owl |
 | B3 | | *Not you, though, you're one of the good ones* | "Parkinson" has become "Pansy" |
 | B4 | Takes Pansy to the Ball; she restyles his robes (DIV-123) | The falling-out: the glory, and the lie about Dracaena (Q-010) | The second rift: the trunk, the Map, and Harry walking out with her (DIV-063) |
 | B5 | Keeper, and mocked for it (canon). Prefect — a placement, which confirms the lie | Tells Pansy about the Hog's Head, vouches for her in front of the DA, and it tips (DIV-125, Q-156). The final against Ravenclaw: he comes good and Gryffindor win it | Slytherin still take the Cup on aggregate, off the matches Harry missed (DIV-067) |

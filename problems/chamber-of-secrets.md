@@ -770,7 +770,7 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
   - **So *Lucius Malfoy does not know what his own creed was for* stops being a figure of speech.** The doctrine has been sitting on his shelves for generations, unopened. **The house kept it and the family forgot it**, which is the whole of DIV-008's decline in one physical fact.
   - **She has not read them either.** She knows the titles because a Malfoy knows the family's intellectual furniture, and she is twelve and showing off. **Harry's idle question is what sends her to read her own heritage**, and she would die before admitting that is why.
   - **And the sourcing contrast is the texture.** Harry needs a favour from an ice cream man and a special order through contacts. **She walks down a corridor.** *(But Fortescue has expertise she does not: she can name several; he knows which is the right one and can get it. A shopkeeper historian knows the literature better than the heiress knows her own library.)*
-- **It is not the lap pillow's threshold and must not steal it.** That one is the first *touch* while composed; this is the first *gift* with no cruelty in it. **The order helps:** she gives freely in B2, is burned for it in September, and offers the lap pillow anyway. It makes that scene braver.
+- **It is not the lap pillow's threshold and must not steal it.** That one is the first *touch* while composed; this is the first *gift* with no cruelty in it. **The order helps:** she gives freely in B2, is burned for it in October, and offers the lap pillow anyway. It makes that scene braver.
 
 **2 · August 1993, Diagon Alley. Florean Fortescue.** Harry is there a fortnight (canon). **Fortescue is a history buff** — canon has him helping Harry with his Medieval homework over free sundaes — so Harry asks him where to find such books.
 
@@ -815,9 +815,9 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
 
 ### The guardrails on it
 
-- **She concludes nothing in B3.** DIV-041 is settled: the evidence accumulates from B1, **the verdict lands at the World Cup**, and the mechanism is the veela. September 1993 is a **wound she cannot yet name**, never a finding. *After our wonderful performance, he thinks of the Mudblood* is exactly right because it is a sting rather than a conclusion.
-- **The spite has a container, and the bible already built it.** DIV-017 has her doing the Dementor impression herself *that autumn* **and stopping after the remedial Boggart** — *not pity: taste*. **The spiteful stretch runs from late September to the Boggart and ends there.** No new machinery.
-- **And the autumn is not uniformly nasty.** The Potions-servant daydream — *in her head they are a married couple cooking together* — is in the same weeks. **Hurt makes her escalate both registers at once**, the tormenting and the pretexts, which is the character rather than a mood.
+- **She concludes nothing in B3.** DIV-041 is settled: the evidence accumulates from B1, **the verdict lands at the World Cup**, and the mechanism is the veela. October 1993 is a **wound she cannot yet name**, never a finding. *After our wonderful performance, he thinks of the Mudblood* is exactly right because it is a sting rather than a conclusion.
+- **The spite has a container, and the bible already built it.** DIV-017 has her doing the Dementor impression herself *that autumn* **and stopping after the remedial Boggart** — *not pity: taste*. **The spiteful stretch runs from October to the Boggart and ends there.** No new machinery.
+- **And the autumn is not uniformly nasty.** The Potions-servant daydream — *in her head they are a married couple cooking together* — comes just before the sting, and is what thaws her enough to ask *(amended 2026-12-25)*. **After it, hurt makes her escalate both registers at once**, the tormenting and the pretexts, which is the character rather than a mood.
 
 ### The Imperius story
 

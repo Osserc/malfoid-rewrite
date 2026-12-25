@@ -25,7 +25,7 @@ Underneath, never put into words, it's also a twisted way of owning him and humi
 
 Settled, from the author's sketch. The order and wording can still move.
 
-1. Harry takes secret Patronus lessons with Lupin (canon). Dracaena spies on them and reads up on the charm in the library. She wants him to succeed.
+1. Harry takes secret Patronus lessons with Lupin (canon). Dracaena spies on them *(draft: with the Nightingale Charm, a habit left over from B2, DIV-189)* and reads up on the charm in the library. She wants him to succeed.
 2. After another failed lesson she finds him alone, eating chocolate, and opens with a jab about his mother's manners. He tells her flatly that his parents are dead, and shuts down. She knew: to her, being an orphan is an abstract thing, and it made a good jab. She expected him to trade blows with her, and her small "oh" is the teasing already backfiring.
 3. She wants her sparring partner back, so she pushes harder to provoke him into fighting back. She guesses he's struggling with the charm: a Patronus needs a strong, happy memory, so he mustn't have any. The taunt is also the run-up to her offer (*What she's trying to do*). It gets her far more than she bargained for: he explodes before she gets there.
 4. **The outburst.** Harry looms over her and screams what the Dementors make him hear: Voldemort killing his parents, over and over. She's terrified, and for the first time she feels he truly hates her. Kept on purpose: it shows Harry can become unstable, which we can use later (Q-024).

@@ -98,6 +98,8 @@ She never explains the new rule to anyone, including herself. She simply has it 
 
 What else he does with it, and what she does with the debt when he resigns: Q-136.
 
+*(draft, 2026-12-25)* **How he knows Harry is the lever:** he was asleep in the corner of the compartment on 1 September, or seemed to be ([the-menagerie](the-menagerie.md)). Never point at it.
+
 ## Why nobody knows
 
 She took the lesson to brag, and froze, so she has nothing to brag about and says nothing. Lupin is the only other witness, and he keeps it.

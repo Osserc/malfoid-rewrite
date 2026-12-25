@@ -23,6 +23,8 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 
 - Dracaena is back in the cage; her promise is broken. DIV-015
 - *(draft)* **Summer 1996, before the book:** Bellatrix tries to make her master the Unforgivables and fails, and harasses her with Legilimency. Wormtail is asked to hush her wand, finds it already done, and says it was Sirius; so Voldemort learns Harry's is silent too. DIV-020, DIV-181, [dracaena-malfoy](../../characters/dracaena-malfoy.md)
+- *(draft)* **Summer 1996, the Manor:** Pearl hides from *the bad man*, and Dracaena understands her. After that Pearl won't sleep on her any more. DIV-188, DIV-190, Q-030, [pearl](../../characters/pearl.md)
+- *(draft)* **Pearl comes to Harry whenever he calls, for the first time**, and it's the worst possible sign. All he gets out of her is that *Dracaena doesn't sleep well any more.* DIV-188, DIV-163, [pearl](../../characters/pearl.md)
 - Start of term: the hollow weeks. She's distant, only physical with Harry, won't talk, keeps disappearing, and quits the Quidditch team. DIV-015
 - Harry is captain and winning, with her on no team and never opposite him on a pitch again. It's worth nothing to him. DIV-066, DIV-067, [quidditch](../../threads/quidditch.md)
 - First Potions lesson: Harry smells her perfume in the Amortentia, and she knows the potion but doesn't raise her hand. He beats her at the Draught of Living Death using the Prince's notes. She and Hermione both notice his tricks resemble her technique. DIV-011, DIV-045, Q-042, [slughorns-first-lesson](../../scenes/b6/slughorns-first-lesson.md)
