@@ -14,9 +14,8 @@ status: open
 
 - **Parseltongue:** does Harry lose it? Parked by the author, with the children's familiar (L-22, L-23).
 - **Hedwig at the Manor** (L-27): agreed as an idea, not planned out on purpose.
-- **The miniature Horntail** ([inbox](../inbox.md)). *(Claude)* It should stay a model: she had to give up a real dragon in B1 ([norbert](../scenes/b1/norbert.md)), and this is one she can keep. It adds a third line to the menagerie joke.
+- **The miniature Horntail** ([inbox](../inbox.md)). It should stay a model: she had to give up a real dragon in B1 ([norbert](../scenes/b1/norbert.md)), and this is one she can keep. It adds a third line to the menagerie joke.
 - **Scabbers** (L-26) is agreed provisionally.
-- Everything marked *(Claude)*.
 
 ---
 
@@ -46,7 +45,7 @@ On her own, she turns up where somebody is asleep. Called, she comes if she's in
 | August 1994, the World Cup | yes, complaining |
 | Summer 1995, Privet Drive | no |
 | **B6** | **yes, whenever he calls.** Dracaena's dreams have gone bad, and his are the next best thing |
-| B7, on the run | no *(Claude)*: Voldemort is back in his dreams |
+| B7, on the run | no: Voldemort is back in his dreams |
 | B7, after the Manor | she goes back to Dracaena |
 
 - **Harry "has" a "familiar" he can't summon on command,** and thinks she's moody. *(quiet)*
@@ -91,7 +90,7 @@ The second arc of the investigation, after Hallowe'en and Luna. It mostly answer
 2. **Dracaena believes every word.** It's Potter's doing, and she's going to catch it. Long days in the library follow.
 3. **She falls asleep there, with Pearl coiled round her, and Harry is the one who sees.** Pearl tells him she talks in her sleep: *Potter... catch you...* It can be read both ways, and he takes the obvious one (Q-035).
    - **Pearl eats his Chocolate Frog,** her first. The card with Dumbledore on it stays on the table, and Dracaena keeps it as evidence. That's how it ends up on the stand in the Malfoy room (DIV-059).
-   - Pearl is gone when Dracaena wakes. *(Claude)* **Potter isn't:** she finds him hissing beside her, the best evidence she ever gets.
+   - Pearl is gone when Dracaena wakes. **Potter isn't:** she finds him hissing beside her, the best evidence she ever gets.
    - He once asked her whether she was Sleeping Beauty (DIV-009). Here she's asleep with a serpent round her. *(quiet)* The cost: the lake is no longer the first time he sees her asleep (🔒 DIV-005).
 4. **The Nightingale Charm works.** It wakes her one night, and she finally sees the snake: asleep, coiled round her, harmless.
 5. **It's *my* dream snake.** Potter's spy has come over to her side, which makes it a win over him, so she's allowed to keep it (DIV-009).
@@ -108,7 +107,6 @@ The second arc of the investigation, after Hallowe'en and Luna. It mostly answer
 - **Second try: *Cave Weasley*. There are five of them.** It sings for Ginny too, walking the corridors at night. Dracaena blames the twins, gets sick of being woken, and narrows it to *Cave Potter*. **She had the answer in her ears and switched it off,** as she does with Luna's reports. *(quiet)*
 - **Why no teacher does it:** you have to have decided who did it. Sirius in B3 is hidden by Peter's craft (DIV-170).
 - **It fits what's there:** the name goes in like the object in *Accio*, and the Caterwauling Charm is its louder cousin, cat to its bird. *Keeping cave* is also old boarding-school slang for standing lookout for a teacher.
-- *(Claude)* Muggles think it's the nails.
 
 | Night | The nightingale | What she gets |
 |---|---|---|
@@ -120,14 +118,14 @@ More failed attempts only for a scene we really want to write.
 
 - **In B6 Harry does the same to her,** with the Map (DIV-163). *(quiet)*
 - **In the back pocket:** *Cave Umbridge* outside the DA in B5, and Harry asking who she learnt to do that on. It may be useful for other things too. It can't be what warns them of the raid (DIV-125).
-- *(Claude)* She still has the habit in B3, which is how she knows about his lessons with Lupin ([lap-pillow](../sketches/b3/lap-pillow.md)).
+- *(draft)* She still has the habit in B3, which is how she knows about his lessons with Lupin ([lap-pillow](../sketches/b3/lap-pillow.md)).
 
 ### The voices in the walls (L-09)
 
 Pearl hears dreams, so to her everything that sleeps in the castle is a voice. She tells Harry about voices in the walls, he gets his hopes up, and it's *yesss, that one wants more treacle tart!* When one is violent he assumes it's Crabbe. **It's the basilisk, asleep between attacks.**
 
 - **He can tell Ron and Hermione.** It only makes things harder for her, by giving voices in the walls a harmless explanation.
-- *(Claude)* **It's also how she gets there in spring.** Harry needs Pearl to tell him about the treacle tart, but he hears the other voice himself. So that one isn't a dream, and it must be a snake.
+- **It's also how she gets there in spring.** Harry needs Pearl to tell him about the treacle tart, but he hears the other voice himself. So that one isn't a dream, and it must be a snake.
 - **She's the other half of Luna:** both tell an investigator the truth, and both are ignored. *(quiet)*
 - Treacle tart is Harry's favourite, so the dreamer may be him. *(quiet)*
 
@@ -148,7 +146,6 @@ Pearl hears dreams, so to her everything that sleeps in the castle is a voice. S
 - **He's cleared for something untrue and accused for something untrue.** Ron stays, and it's his rat.
 - **What Dracaena makes of the attack on Hermione:** he's losing control of the monster, as expected of Potter. He can't even do the Heir thing right. She's nearly right, since somebody else is holding the leash.
 - **It comes after the hunt.** The castle now knows the snake is alive, so Pansy realises she didn't dream it, and Dracaena covers for Pearl for the first time: it was in Gryffindor Tower, nowhere near them.
-- *(Claude)* Pearl's words: *he has people dreams.* Nonsense in B2, and exactly true in B3.
 - She's the first animal to go for Scabbers, and Crookshanks is the second. *(quiet)*
 
 ### The last duel (L-13) · touches DIV-059
@@ -157,7 +154,7 @@ The end of second year, maybe the very last day. **Dracaena is already winning.*
 
 - **Her secret holds.** To everyone there it's Potter's snake from December. Nobody knows it sleeps in her bed, and nobody writes home on the last day.
 - If it is the last day, she packs that night, and Pearl is in the luggage.
-- *(Claude)* This time the hall laughs. The castle has stopped being afraid of him.
+- This time the hall laughs. The castle has stopped being afraid of him.
 
 ---
 
@@ -181,7 +178,6 @@ Aunt Marge is coming, and Harry needs somewhere to send Hedwig. In canon it's Ro
 - Narcissa has now seen his snake and his owl (Q-039). Lucius has both in the house.
 - **The ownership argument starts itself:** Pearl is Potter's fault when she's a nuisance, and Dracaena's the moment he wants her back.
 - **Keep it light.** In September she still comes to him wanting to talk about the books (DIV-152).
-- *(Claude)* The row is by letter, with Hedwig carrying it. He gets a page of abuse in the pretty hand she otherwise keeps for her mother (DIV-165).
 
 ### The World Cup, and the Malfoy room (L-15, L-16) · touches DIV-041
 
@@ -211,7 +207,7 @@ Aunt Marge is coming, and Harry needs somewhere to send Hedwig. In canon it's Ro
 ## Parked: Parseltongue (L-22, L-23)
 
 - **The bible says nothing.** Rowling has said that Harry loses it with the fragment, but [in a 2007 web chat](https://www.slashfilm.com/1791916/can-harry-potter-speak-snakes-after-deathly-hallows), outside the novels. Our own rule points the same way: what comes from the fragment goes in the forest (DIV-147, Q-024).
-- *(Claude)* He goes on "translating" anyway, and Dracaena knows he's making it up.
+- He goes on "translating" anyway, and Dracaena knows he's making it up.
 - **The children's familiar** depends on it.
 
 ## Struck, not to be proposed again
