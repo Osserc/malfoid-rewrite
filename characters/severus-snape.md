@@ -77,7 +77,7 @@ Canon default. *(draft)* His robe is the only fitted one in the castle: black, a
 |---|---|---|---|
 | B1 | Shows off his pupil at the first Potions lesson (DIV-011); seats Harry next to her to punish him (DIV-056) | | |
 | B2 | Feels Lockhart prying at his mind: hatred rather than contempt, reported to Dumbledore, and sends him flying at the demonstration (DIV-168). Fires at the conjured snake and misses the first time, careful of Lucius's daughter inside the coils ([the-demonstration](../scenes/b2/the-demonstration.md)) | | |
-| B3 | | | |
+| B3 | *(draft, a possible small scene)* Has the Gryffindor match rescheduled over Dracaena's arm, and she thanks her uncle Severus for it (DIV-017) | | |
 | B4 | | | Teaches Dracaena Occlumency over the summer and sees her memories of Harry (DIV-020, Q-043) |
 | B5 | | *(draft)* Harry and Dracaena arrive late to his lesson in each other's robes (DIV-186) | |
 | B6 | | Saves Dracaena from Sectumsempra, his own spell, too late to prevent the scars (DIV-032). Buries the incident, and forbids Harry from going near her on pain of death (DIV-043) | |

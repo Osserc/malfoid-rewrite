@@ -58,7 +58,7 @@ Her house stops laughing over the course of the match (Q-081).
 
 1. **Her team desert her.** She's left alone in the middle of the pitch on her knees, staring at her hands, crying: she tried everything she had, played it straight, and lost anyway.
 2. **He looks back.** Harry is being hauled off by his own side. He sees her there, alone, and it bothers him, because the flying was the best he's had.
-3. **He goes back,** crouches, and holds out his hand — the one wearing her glove. Something close to: *I had a lot of fun playing with you. Can we do it again?*
+3. **He goes back,** calling her *Dracaena* as he runs, crouches, and holds out his hand — the one wearing her glove. Something close to: *I had a lot of fun playing with you. Can we do it again?*
 4. **It mirrors the train.** She offered her hand and he didn't take it, and that refusal is the root of the whole grudge (DIV-009). Carried by her, not by him: she stares at his hand rather than his face, reaches, snatches her own hand back as though she expected to be stung, and only then takes it. Harry stays oblivious throughout, which is better — he doesn't know he's repaying anything.
 5. **She takes it.** She wants to read it as mockery and can't — the smile is too plain for that.
 6. **The race.** He's back on his broom challenging her to one, something daft as the forfeit, and she chases him. They fly off together.
@@ -68,6 +68,7 @@ Her house stops laughing over the course of the match (Q-081).
 ## Must keep
 
 - **The collision is an accident and the clinging is not.** Harry reads both as the same thing; the reader should not.
+- *(draft, 2026-12-26)* **It's the second time in the book he uses her name.** The first is when Buckbeak slashes her ([the-hippogriff-lesson](the-hippogriff-lesson.md)), and she's on the ground both times. Never point at it.
 - He is not being noble. He is happy, and the generosity is a by-product. Conscious kindness would read as pity and she'd throw it back at him.
 - She loses to *him*, and to herself — not to his equipment.
 - The mask goes back on the next morning, colder than ever (DIV-017's reflex), and Harry is confused and a little hurt by it. Nothing between them visibly changes for the rest of the year. Every soft beat at the lake raises the price of that reversal, which is why Hooch interrupts the last one.

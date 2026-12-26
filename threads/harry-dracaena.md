@@ -56,7 +56,9 @@ Why Harry never asks Cho at all: asking Ravenclaw's Seeker first and only then D
 
 **Harry gets the only callback, it is a joke, and it never leaves his head** (Q-155). On his birthday he wrestles the Monster Book shut and thinks of his rival — fondly, alone, without noticing that it is fondly. Weeks later Hagrid tells the class to stroke the spine gently and he has a private laugh at her as a grumpy cat, easy to picture with Crookshanks already on the page. **A joke, not a motif: her animal is the dragon** (DIV-027). Minutes later she gets Buckbeak condemned (DIV-017).
 
-## The books, and the first gift *(settled)* · DIV-152
+## The books, and the first gift *(draft)* · DIV-152
+
+*(author, 2026-12-26)* **Demoted from settled: it's going to change.** A new scene leads up to the books, not described yet (Q-183).
 
 **A chain of six steps from the B2 infirmary to October 1993.** It is how Salazar's creed reaches the reader (DIV-140, DIV-151), and it costs her a great deal.
 
@@ -72,7 +74,7 @@ Why Harry never asks Cho at all: asking Ravenclaw's Seeker first and only then D
    - ***Step three is worse than it looks.*** **She has opinions. She has come to talk about them with him** — she prepared a conversation about her own heritage for the boy who asked. DIV-131's engine exactly, **and it was never about the books.**
    - **The humiliation she feels is being *used*, and she is wrong.** He was not being mean and never thought about it for a second. **Nobody in the chain behaves badly**, which is what keeps it the good kind of cruel. *(Claude's lean: Harry's POV, so the reader is ahead of him.)*
    - **Guardrails.** **She concludes nothing** — October 1993 is a wound she cannot yet name, never a finding, and the verdict still lands at the World Cup by way of the veela (DIV-041). **The spite has the container the bible already built** (DIV-017): the stretch runs from October to the remedial Boggart and ends there. **And the autumn is not uniformly nasty** — the Potions-servant daydream comes just before the sting, and afterwards hurt makes her escalate both registers at once.
-   - **And it is why the play-acting is sustained** (DIV-017): the sting does not cause Buckbeak's condemnation, **it is why she keeps it up when she could have let it drop**, and why she does the Dementor impression in November. If she asked after the sling comes off, both would need another reason.
+   - **It isn't why the sling stays on** *(amended 2026-12-26)*: that's a game, with its own reason (DIV-017). What the hurt adds, the Dementor impression in November included, waits on the rework.
 
 ## The leak *(draft)* · DIV-117
 
@@ -182,8 +184,10 @@ Full entry: DIV-163. **Where these beats fall in the book is the B6 outline sess
 | B2 on | They always watch each other's Quidditch matches, and mark each other on the pitch: with the Snitch cut down to 30, Seekers are each other's job (DIV-066) | [quidditch](quidditch.md) |
 | B3 | Diagon Alley, before term: Lindsay asks after the princess and Harry vents in forensic detail, then will not let her agree with him (DIV-119, DIV-117) | [the-robe-shop](../scenes/b3/the-robe-shop.md) |
 | B3 | *(draft)* The train, 1 September: *is my house a menagerie for you, Potter?* They argue out whose snake Pearl is, and it's a somewhat happy scene. The next day Buckbeak happens (DIV-188, DIV-190) | [the-menagerie](../scenes/b3/the-menagerie.md) |
+| B3 | *(draft)* **Buckbeak slashes her, and he screams her name for the first time.** She stares at him in disbelief (DIV-017) | [the-hippogriff-lesson](../scenes/b3/the-hippogriff-lesson.md) |
+| B3 | *(draft)* **That night he visits her.** *You called my name.* She learns that the arm gets her his attention, and keeps the sling on for weeks as a game (DIV-017) | [you-called-my-name](../scenes/b3/you-called-my-name.md) |
 | B3 | Potions: she makes him her servant and is strangely sweet under the barbs (DIV-017) | [potions-servant](../scenes/b3/potions-servant.md) |
-| B3 | **In September Harry gives her books to Hermione Granger** — the ones she recommended him, which she has been reading with her father. **In October** *(the date is draft)* **she asks him what he thought of them**, and walks away humiliated, by nobody's fault. It is what makes the autumn's spite sustained rather than a tantrum (DIV-152, DIV-017) | |
+| B3 | *(draft, being reworked)* **In September Harry gives her books to Hermione Granger** — the ones she recommended him, which she has been reading with her father. **In October** *(the date is draft)* **she asks him what he thought of them**, and walks away humiliated, by nobody's fault (DIV-152) | |
 | B3 | She stops doing the Dementor impression at him after facing her own Boggart, and never says why. He registers only the absence (DIV-017) | [remedial-boggart](../scenes/b3/remedial-boggart.md) |
 | B3 | The Defence exam: she fails the Boggart in public and he doesn't know what to make of it, between Ron gloating and Hermione digging (DIV-017) | [the-trunk](../scenes/b3/the-trunk.md) |
 | B3 | The slap: he's close enough to see her face and isn't sure what he saw (DIV-069) | [the-slap](../scenes/b3/the-slap.md) |

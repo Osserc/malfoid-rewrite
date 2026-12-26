@@ -36,7 +36,7 @@ They argue out whose snake Pearl is, and find out what she calls them both. **It
 - **The row isn't about the owl.** Harry thinks they ended the year on good terms. Days later she found out he had "killed" Dobby, and she can't say so without admitting she cared (Q-101).
 - **It has to be face to face, with Pearl there:** a letter can't carry a hiss. She can come out of Dracaena's luggage, or out of Harry's wand, since casting is allowed on the train (DIV-181).
 - **She never says *Harry* before the Ball, and this scene is no exception** ([yule-ball](../b4/yule-ball.md)). She can ask sideways: *how do you say your name?*
-- **He's under no such rule.** He'd use hers whenever it comes to him: when Buckbeak slashes her, for example. No scene has to be the first.
+- **He's under no such rule**, but here he says hers only to Pearl, in a hiss. *(amended 2026-12-26)* **The first time he calls her by it is the next day**, when Buckbeak slashes her ([the-hippogriff-lesson](the-hippogriff-lesson.md)). So he shouldn't say it to her in English on the train.
 - **She doesn't ask about the books yet** (DIV-152). She's too angry about the menagerie, and then comes Buckbeak.
 - **Lupin is asleep in the corner** (canon), or seems to be. It could be how he knows, by the end of autumn, that Harry is the lever that works on her ([remedial-boggart](remedial-boggart.md)). Never point at it.
 

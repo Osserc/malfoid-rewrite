@@ -1205,6 +1205,8 @@ She works out that Harry is the Heir, is wrong, and is standing at the basin whe
 
 ### Q-183 · Where the autumn 1993 discovery sits, and whether the reading beat is a scene (DIV-152)
 
+**Reopened 2026-12-26: DIV-152 is back to draft.** The author has a new scene that leads up to the books, still to be described. The answers below hold only until it's in. Whatever replaces them, the hurt over the books no longer has to explain the sling (DIV-017).
+
 Two loose ends on the books chain.
 
 - **Where exactly the discovery sits** between Hermione's birthday on 19 September and the remedial Boggart, which is the far wall of the spiteful stretch (DIV-017). **Answered** *(author, 2026-12-25; the date is draft)*: **October, with the sling still on**, after the Potions bench has thawed her enough to ask. DIV-152, [harry-dracaena](../threads/harry-dracaena.md).
@@ -1481,6 +1483,15 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
   - **Why nobody simply leaves by magic.** The Trace never explained it. *(From memory:)* canon's infiltrated Ministry forbids Apparition, Portkeys and the Floo at that house. A new place needs its own reason.
   - **Why Dobby can't just take him.** He can always go to Harry, and took him from Grimmauld to the Burrow in 1994 (DIV-173). *(Claude's candidate:)* by summer 1997 he is too far gone to carry anybody, and at Christmas he can only because the Manor is still partly his (DIV-050, DIV-179).
 
+### Q-209 · The hippogriff lesson and the night after: what's missing (DIV-017)
+
+**Opened 2026-12-26.** The shape is there ([the-hippogriff-lesson](../scenes/b3/the-hippogriff-lesson.md), [you-called-my-name](../scenes/b3/you-called-my-name.md)). What isn't:
+
+- **What she says to Harry at the paddock.** A backhanded compliment to him that a hippogriff can take personally.
+- **What he answers to *you called my name*.** Not the leak (Q-152).
+- **Whether he ever learns why the sling stayed on**, and when.
+- **Whether the thank-you to Uncle Severus is a scene**, and what he makes of the arm.
+
 ## Answered
 
 ### Q-208 · Snape's memory in B5, now that robes are open (DIV-183, DIV-184) — **answered**
@@ -1635,7 +1646,7 @@ Full beats: [the-chamber](../scenes/b2/the-chamber.md). What is still open from 
 **And then the hippogriff lesson, weeks later.** Hagrid tells the class to stroke the spine gently, and **Harry is already primed**. A private laugh at Dracaena as a grumpy cat — easy to picture, because Crookshanks is on the page by then and a white one superimposes on him with no effort. **Two lines at most, entirely interior, then move on.**
 
 - **It is a joke, not a motif.** Her animal is the dragon, and nothing about the cat is ever built on (DIV-027).
-- **Worth knowing while writing it:** that lesson is where she insults Buckbeak, gets clawed and starts the play-acting that condemns him (DIV-017). **The laugh curdles within minutes.** The text need not point at it.
+- **Worth knowing while writing it:** that lesson is where Buckbeak takes a remark meant for Harry as an insult, she gets clawed, and the play-acting that condemns him starts (DIV-017, *amended 2026-12-26*). **The laugh curdles within minutes.** The text need not point at it.
 
 ### Q-154 · Does the bookshop grab ever surface? (DIV-120, DIV-104)
 
@@ -1902,7 +1913,7 @@ Canon ages stay, so the sketch's young Snape advising Lucius is out. After schoo
 
 ### Q-005 · What makes Dracaena regret Buckbeak? (DIV-003)
 
-She realises her play-acting with the injury gave Lucius the fuel to have Buckbeak executed: a lesson in consequences (DIV-017). Lucius is applying the Malfoy doctrine — pay back more than was done to you, so that nobody else tries ([dracaena-malfoy](../characters/dracaena-malfoy.md)). **She does not reject the rule; she decides it does not apply**: she got what was coming to her, nothing was done to the family, and the creature is not paying for her own idiocy. And she can't stand the thought of Potter beating her at standing by his principles. → [scenes/b3/buckbeak-rescue.md](../scenes/b3/buckbeak-rescue.md)
+She realises her play-acting with the injury gave Lucius the fuel to have Buckbeak executed: a lesson in consequences (DIV-017). *(Amended 2026-12-26:)* **what she regrets is having whipped up the charade as a game, and got an innocent killed.** Lucius is applying the Malfoy doctrine — pay back more than was done to you, so that nobody else tries ([dracaena-malfoy](../characters/dracaena-malfoy.md)). **She does not reject the rule; she decides it does not apply**: she got what was coming to her, nothing was done to the family, and the creature is not paying for her own idiocy. And she can't stand the thought of Potter beating her at standing by his principles. → [scenes/b3/buckbeak-rescue.md](../scenes/b3/buckbeak-rescue.md)
 
 ### Q-090 · Where Harry's irreversibility flaw is tracked (DIV-072, DIV-073, DIV-032)
 

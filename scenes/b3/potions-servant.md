@@ -16,7 +16,7 @@ A first look at her soft side, in front of witnesses, while she's still at her p
 
 ## Beats
 
-1. Pointing to her "injured" arm, she badgers Harry into preparing her ingredients (canon default).
+1. Pointing to her "injured" arm, she badgers Harry into preparing her ingredients (canon default). *(draft, 2026-12-26)* He puts up with it because he feels guilty, and because of Hagrid's job ([you-called-my-name](you-called-my-name.md)).
 2. She turns him into her servant.
 3. The potion isn't coming out right, because he's not much of a potioneer, so she steps in.
 4. She's strangely sweet to him under the barbs. In her head they're a married couple, cooking together.
