@@ -121,24 +121,133 @@ Mama didn't speak, opting to simply look at her daughter fondly.
 
 Dracaena eventually fell asleep, as her mother caressed her hair and sang her to sleep with a hushed melody.
 
+__________________________________
+
+Dracaena suddenly woke with a start to the sound of screaming outside, and she was all alone in the large bed, with Mama nowhere in sight. It was not at all like the raucous shouting that Mama drowned out with her spell. No, this one was frigthened, panicking, as if someone were being attacked. Then, a faraway foor slammed, and Mama came rushing in the room, lighting the chandelier with her wand.
+
+"Get up, Dracy. You need to get dressed. Quickly!"
+
+"Mama? What is going on?"
+
+She looked around, trying to get her bearings. Pearl was nowhere to be seen, most likely having slipped into her own personal realm at the first sign of trouble. For all her size, she was rather cowardly. Then, she sat on the side of the bed, looking at Mama. She must have woken up in a hurry, since she was barefoot, with only a coat over her pyjamas, and her hair was tousled. Mama gave her look, and her lips thinned.
+
+"Where is father?" asked Dracaena, standing up.
+
+Mama gave her a pained smile, and brought a hand to her belly. Dracaena's eyes flicked to it, and suddenly she felt very worried.
+
+"Mama! Did you forget your potion?!" she asked, running up to her.
+
+"I'm not confident I can protect you without him," she said, pointing her wand at her. "Stay still, Dracy."
+
+Mama squinted in great concentration, and started wordlessly waving her wand. Dracaena recognized a few of her draws, but she lost her focus as an armchair bumped gently yet decisively against the back of knees, and she stumbled backward. The seat caught her and cushioned her, and then she watched as her own legs raised gently and her snake slippers flew off, promptly replaced by a pair of sturdy walking boots, attempting to fit themselves on her feet.
+
+"You'll need socks, or you'll have trouble running in those..." muttered Mama.
+
+The boots promptly slid off, and a soft pair of thick socks took their place, wrapping her feet in their safety. Then the boots came back and strapped themselves in firmly. At another flick of Mama's wand Dracaena snapped upright, arms spread wide, and a long, heavy coat came rushing in from the open door, wrapping her, then fastened itself around her torso.
+
+"A hat. They'll notice your hair."
+
+"Who is going to notice my hair?" asked Dracaena with a note of worry, but she was ignored.
+
+Another spell, and a wide-brimmed witch hat flew out of her trunk, landing squarely on Dracaena's head. She was now clad in black from the head to toe, her shins the only visible speck of white. Mama gave her a quick look before nodding, satisfied.
+
+"You're going to have to run, darling. Straigt to the forest, keep your head down and your wand handy. Do you understand?" she asked, levitating the wand to Dracaena's hand.
+
+"Mama, where is father?" asked Dracaena, now gripping her wand tight. She looked down at it, then thin piece of wood only barely jutting out from within the oversized coat. She realised it was one of Mama's.
+
+Her mother did not answer, taking her by the hand instead and dragging her out of the room, her own wand still out. The screams outside were growing louder, and Dracaena now understood that they were mostly cries for help. Was the camp under attack? By whom? Ignoring her small cries of protest, Mama guided her outside their tent, and now the screams hit Dracaena in full, along with the oppressive heat of the roaring fires nearby. She started coughing, feeling her lungs burn due to the dark smoke, before Mama cast a Bubble-Head Charm over both of them.
+
+"Sorry dear, this should last you enough," she apologised, "Now run. Head down, to the forest."
+
+"Mama, wh-what is going on? Where is father?" she asked again for the third time.
+
+Mama grabbed her by the shoulders and leaned down to her.
+
+"Be good for Mama, Dracy," she whispered, giving her a tight hug. "Now go! The forest!"
+
+She made to protest, but the fear in her mother's eyes made her stop. She nodded and turned around.
+
+*The stream. I need to go to the stream.*
+
+Despite having been half-dragged by Potter, she had a clear picture of where to go, and its clearing would have been a good, secluded spot to take a breather in. And maybe... he...
+
+She shook her head. This was not the time to think about Potter, she had to get away from the camp, fast. After a few seconds to get her thoughts in order, she started sprinting to her left, mentally retracing the steps of that afternoon. Keeping her head down as she was told, she had a relatively easy time dodging the other people fleeing until suddenly, a conflagration to her right made her slip and she fell down, hitting her elbow hard on the ground. Hissing, she raised her head only to see that her way had been cut by a fallen tent, now on fire.
+
+*It must have caught a stray spell*, she thought, standing back up. She thanked her lucky star she did not hurt her dominant arm, as the injured elbow started to protest.
+
+Her previous plan now in ruins, she quickly glanced around her, plotting a new course. The smoke was now covering a good portion of the camp, making it hard to see too far ahead. Then came the scream.
+
+It was a high-pitched shriek, that could only come from a very small child. Dracaena turned toward it, and finally saw what everyone had been fleeing.
+
+A faceless crowd of men dressed in pure black, silver masks hiding their likeness, was marching in narrows ranks down the rows of tents, occasionally throwing spells at the shelters from which people were still evacuating. With the tip of their wands illuminated, Dracaena made out a few draws: *incendio*, *petrificus totalus*, *stupefy*... even *colloportus*? Were they *sealing* the tents with their dwellers inside? Did father get trapped in one? Had he been fighting them?
+
+Then she looked up.
+
+Over the small contingent hovered four people, and she recognized the Muggle that was in charge of the camp. The woman must have been his wife, then, and the two small figures their children, a boy and a girl.
+
+Dracaena was strangely drawn to her, looking at her unnaturally long limbs, then she almost threw up when she realized the reason why. The girl's arms and legs had been stretched out, and separated at the joints, which were only held together by a red and gangled skein. She was dancing madly in mid-air, as if strung by invisible threads, her disjointed limbs jerking amidst her cries of pain.
+
+Then Dracaena's eyes moved to her little brother.
+
+He was the one who was held highest, and she could see that his limbs, too, were bent at unnatural angles, almost as if-
+
+A jet of scarlet light came from the crowd, and hit the boy in the upper arm, and rotated it out of its socket. It was almost the same motion she made Potter do, a couple of years ago, in the Chamber... but her musings were interrupted by a loud, hoarse voice nearer to her.
+
+"*Reducto!*"
+
+She instinctively swerved, as if to dodge the spell, only to realise that it was aimed at the tower-tent near her, which started to collapse. She started running and dived at the last second, avoiding the stone dwelling crashing on her. She lay flat on the ground beside it, catching her breath, and caught sight of a pair of boots walking toward her. She drew her breath in and dragged her knees close to her chest, trying to hide the gleaming sloughsilk under Mama's coat, and remained perfectly still. The men were now close enough that she could hear them talk, one of them stopping very close to her, on the other side of the ruins. The boots he was wearing had a strangely familiar embroidery, but there was not enough light for Dracaena to make out more details.
+
+"Not going to chase that one?" asked a gruff voice.
+
+"Bubble-Head charm, can't be a Mudblood," explained the other in a slow, slurred drawl. The mask muffled it, making it harder to parse, "Parents must have been our sort, better leave them alone, you never know."
+
+*Oh, you better. Father will have your heads for this,* she thought, outraged, still hiding behind the rubble.
+
+Her rage was now stronger than fear. She slowly rose, hunched over, and moved to take cover behind a still intact tent, trying to get a better view of her assailants. The one with the voice like gravel was of stockier build, while the other was tall and slender. There weren't many purebloods in Britain that fit that description, and she was sure she could uncovered their identities if she let them talk some more. Then *father* would have made them pay for what they tried to do to her.
+
+A new cry came from the Muggle boy, along with renewed cheering and hooting from the hooded thugs, who were drawing near. What would have had to be Ministry officials tried to break their ranks, but were quickly repelled by the black mass. They were strangely coordinated: the front line deflecting for the casters at the center, and the Ministry forces had to scatter.
+
+"Ol' Macnair still has it in him, huh?" asked the man with the rough speech.
+
+"Hush," said the other, jeering. "The ministry might hear. He'd have to report himself."
+
+"And you'd be imperiused again by breakfast," barked the shorter one.
+
+"Please. At those prices?" a flask clinked against the mask. "I was a victim once. It was ruinously expensive."
+
+Dracaena clenched her fist. *Father* had been cursed, and no one believed him due to people like this one, who clawed their way out of Azkaban on a flimsy defense and plenty of gold. How dare he besmirch father?! Her fury subsided when the taller threw the bottle to the ground, and the other man laughed, bringing her back to reality. The masked gang had now reached thir two brethren, and welcomed them into their fold, the tall one striding solemnly as the circle opened while the other trailed clumsily behind him. Dracaena slinked into the darkness, keeping pace with them, trying to spy for a detail, any that could help her track down at least one of them, while still keeping herself far enough to not be spotted. Another stream of light came from the darkness behind the advancing mob, and hit one of its members in the back. Suddenly, the woman in the air starting falling, and then Dracaena saw it.
+
+The tall man lifted his wand, halted her fall and levitated her again, keeping her upside down. Then came another trailing red light, which lodged itself in the woman's chest and started pulsating ominously, and the woman *shrieked*. But what caught Dracaena's attention was not her. It was the tall man's wand, now illuminated by the curse.
+
+Very long. Smooth. Elm.
+
+It was father's wand.
+
+*Did they get attack him?*, she though, desperately. *Did they steal it from him? Is he hurt?!*
+
+Then the images flashed before her mind.
+
+The boots. The filigree was a silver serpent.
+
+The walk.
+
+The way he'd caught that woman. She had only ever seen it from her practice broom, falling.
+
+Father always caught her.
+
+*Catching up with old friends.*
+
+The tall man turned his head.
+
+*They'll notice your hair.*
+
+She pulled her hat down with both hands, and ran, bitter tears in her eyes.
+
+__________________________________
+
+
 ## Dracaena and Narcissa in their tent
 
-Dracaena is getting ready for bed, Narcissa comes in and silences the room, blocking out the sound of festivities
-Both in their sloughsilk pyjamas
-She notices Pearl (now rather huge) already on the bed, surveying the room
-"How come she's so big?"
-"It's all the Chocolate Frogs Potter gives her"
-Narcissa moves a stool behind Dracaena and starts undoing her hair, with a brush handy
-"Are you still cross with me, Dracy?" playfully
-Dracaena tries her best to appear calm, she goes over the veela lore and how their charm doesn't affect him, and Hermione was right beside him
-She does say "The Mudblood already has my place"
-Narcissa stops brushing her hair for a moment, pondering what she heard, and smiles to herself
-She got the measure of Harry a few hours earlier and knows her daugher has already won, but says nothing
-Once Narcissa is done brushing she tells her it's time to sleep, and sits on the bed
-"Where is father?"
-"He'd rather celebrate with his associates then entertain me, so tonight he'll sleep alone"
-They get under the covers and Pearl slithers around them
--Fast forward-
 Narcissa wakes Dracaena, wand out, tells her to get dressed quickly and to head to the forest
 She's confused and asks for information, "where is father?" Narcissa shuts her down with a "be good for mama, Dracy"
 She obeys and runs off towards the forest, wrapped in a cloak
@@ -154,8 +263,8 @@ The Death Eaters are actually torturing them
 (notable examples: one of the children having his joints snapped, one by one)
 Everyone runs, Ron trips and the trio gets separated from Ginny and the twins
 They meet Dracaena, watching the scene angrily
-There's a spat, Ron accuses Lucius of being among the masked men, Dracaena recites the party line about being Imperiused
-Hermione drags Harry away once things get a bit too heated
+There's a spat, Hermione accuses Lucius of being among the masked men, Dracaena recites the party line about being Imperiused, gets called a Rotbred (name pending)
+Ron drags his friends away once things get a bit too heated
 Harry comes back and asks Dracaena if she wants to come with them
 "I suppose you wouldn't be able to live with yourself if you left a dame all on her own"
 She holds out her hand like her mother did, but Harry tries to grab it instead of kissing it and she gets angrier, but follows anyway
