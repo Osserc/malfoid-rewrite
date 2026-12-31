@@ -327,6 +327,7 @@ A veela's charm has no hold on someone who's already in love. Canon never says e
 - **The married men** in the Top Box: Arthur Weasley and Lucius Malfoy are unmoved too. Who else notices: Q-050.
 - **Fleur's test.** In B4 she turns her charm on Harry to find out whether his heart is taken (DIV-038).
 - **Separate from resonance.** It takes no wand and no sync: it's a limit of the charm, not something two people do.
+- **Not only veela** *(draft, author, 2026-12-31)* · DIV-192. **All false love magic fails on someone already in love.** The veela's charm finds nothing to hold. **A potion makes the drinker ill, much as a poison would:** in B6 Ron eats the chocolates Romilda Vane meant for Harry, and what he has is a reaction, not a crush.
 
 ### Harry's dance *(settled)* · DIV-054
 

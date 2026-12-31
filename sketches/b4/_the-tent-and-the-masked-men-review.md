@@ -18,13 +18,13 @@ status: open   # open until the file is deleted
 2. **It is the whole reason she can't believe herself worth loving**, *"which is better than the nebulous reason we had before, post Buckbeak"*.
 3. **Her father.** *"She'll spend a lot of time denying it, won't come out until post-graveyard, which now makes it so Dracaena has a reason to catch that Harry held her father's name."*
 4. **Hermione's section is the key** to why she hates Dracaena so much and does what she does at the trees. There is *"merit on making Hermione way more hostile"*, so the flight to Sirius stops being her idea.
-5. **Harry reads the books afterwards, because he felt bad for Dracaena**, and it comes out in the ferret aftermath. She complains about being called Rotbred (*"which is rich, coming from her"*) with *not that you'd know what it means*, and he says *I do*. She takes it as *"yet another 'proof' that everything he does is out of general kindness"*.
+5. **Harry reads the books afterwards, because he felt bad for Dracaena**, and it comes out in the ferret aftermath. She complains about being called Rotbred (*"which is rich, coming from her"*) with *not that you'd know what it means*, and he says *I do*. She takes it as *"yet another 'proof' that everything he does is out of general kindness"*. *(2026-12-31: the reading itself probably happens in B3 already.)*
 6. **Rotbred is a weird word found only in niche books.** Ron doesn't know it.
 7. **False love magic fails on a heart already in love, all of it**, on purpose: in B6 Ron has a poison-like reaction to Romilda's chocolates.
 8. **Narcissa ships them openly**, because she is going to be more outspoken in her B4 scenes with Lucius. Her composure is deliberately less than perfect.
 9. **The tent shows a vulnerable side that only her family sees**, for now.
 10. **"Prince" belongs to Dracaena.** Narcissa calls him Harry.
-11. **Harry does not ask what the word means at the trees** (rejected 2026-12-31, because of 5). The author is ready to leave the ending as it is if nothing better turns up.
+11. **Harry does not ask what the word means at the trees** (rejected 2026-12-31, because of 5). The ending stays as it is (T-01).
 
 ---
 
@@ -34,13 +34,13 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 
 | | Item | Kind | State |
 |---|---|---|---|
-| T-01 | Harry comes back: whether anything is added | design | open |
-| T-02 | Rotbred as the root of her self-doubt | 🔒 design | open; direction given (intent 1, 2) |
-| T-03 | The Imperius story ends tonight, not in June 1996 | 🔒 🟠 | open; direction given (intent 3) |
-| T-04 | Harry asks her to fly to Sirius, and Hermione objects | 🔒 🟠 | open; Harry asking is already in the sketch |
-| T-05 | Harry reads the books, and says *I do* | 🔒 design | open; direction given (intent 5) |
-| T-06 | False love magic and a heart in love | 🔒 design | open; direction given (intent 7) |
-| T-07 | Hermione knows he is in love, and keeps it from him | 🔒 🟡 | open |
+| T-01 | Harry comes back: whether anything is added | design | **closed**, nothing added |
+| T-02 | Rotbred as the root of her self-doubt | 🔒 design | **closed** → DIV-191 |
+| T-03 | The Imperius story ends tonight, not in June 1996 | 🔒 🟠 | **closed** → DIV-150 amended |
+| T-04 | Harry asks her to fly to Sirius | 🔒 🟠 | **closed** → DIV-018 amended |
+| T-05 | Harry reads the books, and says *I do* | 🔒 design | **closed** → DIV-152, the-ferret |
+| T-06 | False love magic and a heart in love | 🔒 design | **closed** → DIV-192 |
+| T-07 | Hermione knows he is in love, and keeps it from him | 🔒 🟡 | open, rewritten |
 | T-08 | What Rotbred is, and where both girls read it | 🟡 | open |
 | T-09 | Narcissa's alliance is on the page before the green dress | 🟡 | open |
 | T-10 | The heirloom wand | 🟡 | open |
@@ -56,108 +56,77 @@ Kinds: 🔴 hole/error · 🟠 contradiction/mechanism/dependency · 🟡 loose 
 
 ---
 
-## The one open question in the sketch
+## The ending
 
-### T-01 · Harry comes back: whether anything is added
+### T-01 · Harry comes back: whether anything is added · **closed 2026-12-31**
 
-**The problem.** She goes from *Am I... rotten?* to a grin in about forty lines, and the word is never thought of again. Intent 5 rules out Harry asking about it.
+**Nothing is added.** Claude proposed one thought, that Harry had no idea what the word meant. Struck: *"Right now Dracaena would not notice, focused as she is on Hermione."* The link is already on the page when Harry says *Hermione. Stop it.* *"It's fine that she just sees what she perceives as pity."*
 
-**Claude's proposal: one thought, no dialogue**, after *The boy smiled weakly, rising as well*:
-
-> He wasn't looking at her any differently. Of course he wasn't: he had no idea what the word meant. He'd given those books to Granger without reading a page.
-
-- **It explains the quick recovery.** She is safe with him because he doesn't know what she has just been called.
-- **It sets up *I do*.** *Not that you'd know what it means* is this thought said aloud, and his answer takes the safety away.
-- **It tells the reader where Hermione got the word**: out of Harry's own birthday present (DIV-152).
-- **It needs nothing from Harry**, so his silence reads as ignorance until the ferret.
-
-**Options:** (a) add it, *recommended*; (b) leave the scene as it is, which works.
+It would also have been false: after T-05, Harry knows the word.
 
 ## Conflicts with settled material
 
-### T-02 · Rotbred as the root of her self-doubt 🔒 DIV-095, *What she cannot believe* *(settled)*, the balcony *(settled)*
+### T-02 · Rotbred as the root of her self-doubt 🔒 · **closed 2026-12-31**
 
-**What the bible says.** She can't make herself believe Harry would want her ([dracaena-malfoy](../../characters/dracaena-malfoy.md), *What she cannot believe*), and no cause is given. The stages table has her feeling unworthy at the end of B3. The balcony's *someone like me?* is about September: what she did in the corridor.
+**Accepted.** The World Cup is what she comes from, the ferret is what she does about it, the balcony asks about both.
 
-**What the sketch does.** It supplies the cause. Her settled Want asks what is left of her when the inheritance is stripped away; tonight turns it round: **what if it can't be stripped away, and it's rotten?** She asks *What does this make me?* and minutes later Hermione answers.
+**The end of B3 goes back to draft.** *"For sure she thinks it's over at the World Cup, but maybe she had some hope during the summer; it depends on how B3 ends."* So the stages table no longer has her unworthy, or sure she has lost him, before August 1994.
 
-**Recommendation.** Three strikes instead of one: **the World Cup is what she comes from, the ferret is what she does about it, the balcony asks about both.** The end of B3 keeps *sure she has lost him to Hermione* and gives up *unworthy*.
+**Folded into:** DIV-191 (new, draft) · DIV-095 · dracaena-malfoy (stages table, *What she cannot believe*) · yule-ball · sleeping-beauty · harry-dracaena · b4/outline and canon-delta. **What Harry answers on the balcony** is still *(open)* in yule-ball.
 
-**Guardrails.**
-- **She doesn't stop believing in blood.** She still thinks it decides everything; now it has decided against her. It is not a conversion (DIV-070, DIV-151).
-- **It makes her nastier before it makes her humbler.** It is fuel for the "Mudblood" in the ferret, not an excuse for it: her chapters mustn't explain her hostility away ([style](../../core/style.md)).
-- **What answers it is always something she did**, never something she is: the basilisk, Buckbeak. Never stated.
+### T-03 · The Imperius story ends tonight 🔒 · **closed 2026-12-31**
 
-**What it opens.** What Harry answers on the balcony is still *(open)* in [yule-ball](../../scenes/b4/yule-ball.md), and it now has a sharper question to answer.
+**The settled entry is amended.** Claude's proposal to split it (he marched tonight, he went back in June) is rejected: *"It makes little sense for her not to question the Imperius in general."* The whole story goes tonight, the first war included. She goes on saying it aloud.
 
-**Homes:** dracaena-malfoy (Want, stages table, *What she cannot believe*) · DIV-095 · yule-ball · the-ferret · [sleeping-beauty](../../threads/sleeping-beauty.md) · [harry-dracaena](../../threads/harry-dracaena.md).
+The author notes that it ties into one of the later items. *(Claude's guess: T-12.)*
 
-### T-03 · The Imperius story ends tonight 🔒 DIV-150 *(settled)*
+**Folded into:** DIV-150 · DIV-084 · DIV-047 · dracaena-malfoy, *The Imperius story* · lucius-malfoy (the march is now the third charge, *Arceo* the fourth) · the-missing-name · reveals · timeline.
 
-**What the bible says.** She believes it, and the lie dies around June 1996, within weeks of the Mark.
+### T-04 · Harry asks her to fly to Sirius 🔒 · **closed 2026-12-31**
 
-**What the sketch does.** She recognises her father. She shouts the Imperius line at Hermione with nothing left behind it.
+**The beat is amended: Harry asks.** The rest is for when the author builds the scene.
 
-**What it costs.** The collision with the Mark. And hating Voldemort stops being free at home (DIV-150, DIV-153), two years early.
+**Folded into:** DIV-018 · buckbeak-rescue · b3/outline · hermione-granger · Q-006.
 
-**What it buys.** June 1995. When Harry swallows the "L" ([the-missing-name](../../scenes/b4/the-missing-name.md), DIV-047) she has a reason to know which name it was.
+### T-05 · Harry reads the books, and says *I do* 🔒 · **closed 2026-12-31**
 
-**Recommendation: split it in two.** Tonight she learns **he marched**. She never asks herself about the first war, and the sketch leaves that unasked too. In June she learns **he went back**. DIV-150 survives as the belief she holds until now and the line she keeps reciting after.
+**He probably reads them in B3**, *"no need to twist ourselves into pretzels to fit it in Goblet. It also lets it stew."* A couple of small references after the confrontation the author has in mind: Hermione remarks that it's strange of him to read those books, or Ron does, since Hermione may still be swamped in extra coursework, if we keep it. *I do* stays in the ferret's aftermath.
 
-**Homes:** DIV-150 · dracaena-malfoy, *The Imperius story* · [reveals](../../continuity/reveals.md) (the *Arceo* row's "believes it", plus a new row for the march) · [lucius-malfoy](../../characters/lucius-malfoy.md), where *Arceo* is "the third and heaviest charge" after Dobby and Buckbeak: the march is now the third, and *Arceo* the fourth.
+**So he already knows the word at the trees.** See T-08 and T-15.
 
-### T-04 · Harry asks her to fly to Sirius, and Hermione objects 🔒 DIV-018 *(settled)*
+**Left for the ferret:** whether the complaint comes before or after his verdict. Claude's lean, after, is noted there.
 
-**What the bible says.** The flight is Hermione's idea. **What the sketch does:** Hermione says it was done *at Harry's behest*. It fits 🔒 DIV-003 better than the old version did.
+**Folded into:** DIV-152 (draft) · b3/outline · harry-dracaena · the-ferret · reveals.
 
-**Still to confirm: that Hermione argues against it.** *Claude's proposal:* Dracaena has just confessed to sending the Dementors, so *you want to trust her with Sirius?* is a fair question. Harry overrules her, and it works.
+### T-06 · False love magic and a heart in love 🔒 · **closed 2026-12-31**
 
-**Homes:** DIV-018 · [buckbeak-rescue](../../scenes/b3/buckbeak-rescue.md) (beats 6 and 7, *Must keep*) · [b3/outline](../../books/b3/outline.md) · hermione-granger (B3 row of the arc table) · **Q-006**, answered as "Hermione's idea" *(in chat Claude called it Q-026, which was wrong)*.
+**The rule stands, all of it.** Ron's reaction isn't too big for Ronsy: they are together during B5. *"This is actually a nice treat for Pansy, who has 'proof' Ron is serious (as if the Weasley jumper he got her wasn't proof enough)."*
 
-### T-05 · Harry reads the books, and says *I do* 🔒 the ferret's hospital wing *(settled)*, DIV-152 *(draft, being reworked)*
+Claude's explanation of why a potion harms and a charm doesn't (one is cast at you, the other is inside you) wasn't taken up, and isn't recorded.
 
-**Why it's good.** In October 1993 she came to talk to him about those books and found he had given them away unread. Now he has read them for himself, she has exactly what she wanted that day, **and she files it as pity.**
-
-**Constraints already in the ferret.** The verdict comes after Pomfrey has finished; nothing mends in September; the conversation stays small, awkward and unresolved. *I do* must not soften *hideous*.
-
-**Recommendation on order: verdict first, then the complaint.** She offers Rotbred as her defence, *not that you'd know what it means*, and *I do* takes it away, since he knows what it's like and she said "Mudblood" anyway. It sharpens his real charge, *which one of you is real*.
-
-**Open: where he gets them.** There are about two weeks between the Cup and the ferret, and the first set had to be ordered through Fortescue's contacts.
-- (a) By owl from Fortescue, who has a second set. *Recommended:* they have to be his own.
-- (b) Hermione's copies, borrowed at the Burrow. Easier, but then they're "Granger's", and Hermione knows what he looked up.
-
-**Dependency.** DIV-152 is waiting on the author's new B3 scene (Q-183). This only leans on *he gave them away unread*; if that changes, so does this.
-
-### T-06 · False love magic and a heart in love 🔒 DIV-037 *(settled)*
-
-**What the bible says.** A *veela's charm* has no hold on someone in love. **What the sketch does:** *any and all "counterfeit" love magic was powerless*. **What B6 needs:** not powerless, harmful.
-
-**Claude's proposal, to fit both: a charm is cast at you, a potion is inside you.** The veela's charm finds nothing to hold and slides off. A potion has already been swallowed and has nowhere to go, so the body turns on it. Dracaena knows the half she has seen, so her line stays true and B6 stays a surprise.
-
-**What it buys.** The rule that exposes Harry in B4 exposes Ron in B6, over Pansy.
-
-**To weigh.** [ron-pansy](../../threads/ron-pansy.md) has them becoming official "never earth-shakingly". A potion that makes him ill because he loves her is bigger than that. Play it as comedy that turns, or loosen the line.
-
-**Homes:** a new `DIV`, or DIV-037 widened · [magic](../../setting/magic.md), *The veela charm* · ron-pansy · [b6/outline](../../books/b6/outline.md) · the love potions line in [problems/_index](../../problems/_index.md).
+**Folded into:** DIV-192 (new, draft) · DIV-037 · magic · ron-pansy, DIV-121 and Q-156 (official in B5) · ron-weasley · pansy-parkinson · b6/outline · problems/_index. **What the rule does to Merope and the mead** is T-13.
 
 ### T-07 · Hermione knows he is in love, and keeps it from him 🔒 *What she swallows and what she airs* *(settled)*
 
-**What the sketch settles.** Hermione reads the veela correctly: Harry loves Dracaena. That answers her half of **Q-050**. DIV-041 survives untouched, because she still has no idea Dracaena thinks it's her.
+**What the sketch settles.** Hermione reads the veela correctly: Harry is in love, and it's with Dracaena. That answers her half of **Q-050**. DIV-041 is untouched, because she has no idea Dracaena thinks it's her.
 
-**New: she has a misreading of her own.** *Malfoy must have known too, of course.* She believes Dracaena knows Harry loves her. So from where Hermione stands, everything Dracaena does to him that autumn is done knowingly.
+***Malfoy must have known too, of course.*** From the author: Hermione is sure Dracaena knows what his not reacting means. That is true.
 
-**The gap.** The settled rule is that a danger to Harry is the one thing she always says to his face, and this is the biggest one yet. She needs a reason to keep it back. *Recommended:* one line in her section, that saying it aloud would make it real. She goes on warning him about Malfoy, and never says why it matters.
+**Two things to decide.**
 
-**It improves the ferret.** *You are never going to take Harry* now comes from someone who knows Dracaena already has.
+1. **Does Hermione think Dracaena knows *who*?** Dracaena knows he's in love and has the wrong girl. The line doesn't say what Hermione assumes about that.
+   - (a) **She takes it for granted that Dracaena knows it's her.** *Recommended.* It's obvious to Hermione, so it must be obvious to Malfoy. Then every cruelty that autumn looks deliberate to her, done by a girl who knows he loves her. It gives her hostility a reason and needs no new line.
+   - (b) She isn't sure, and is keeping it from Dracaena too. Then *you are never going to take Harry* is partly a bluff.
+2. **Why doesn't she tell Harry?** She says every danger to his face, and she thinks this is the worst one yet. *Recommended:* because he hasn't noticed. If she tells him he's in love with Malfoy, she does Malfoy's work for her. So she goes on warning him about Malfoy and never says why it matters. The sketch already has *Harry's obliviousness*, so it takes one sentence, or none if the bible holds the reason. *(This replaces Claude's earlier idea, that saying it aloud would make it real.)*
 
-**Homes:** Q-050 · hermione-granger · [reveals](../../continuity/reveals.md), the *Harry is in love* row · the-ferret, beat 1.
+**Homes:** Q-050 · hermione-granger · [reveals](../../continuity/reveals.md), the *Harry is in love* and *veela* rows · the-ferret, beat 1.
 
 ## New material to record
 
 ### T-08 · What Rotbred is, and where both girls read it
 
 - **In the sketch:** from *History of Blood Purity*, whose author held that the pure-blood lines were bound to become stagnant and festering without new blood. Dracaena had scoffed at it.
-- **From the author:** niche. Ron doesn't know it, and neither does Harry yet.
+- **From the author:** niche. Ron doesn't know it. **Harry does by now**, since he read the books in B3 (T-05).
 - **To confirm:** that it's one of the books in DIV-152. Then Dracaena read it with her father, and Hermione got it from Harry.
 - **It is an insult with an argument inside it**, as "Mudblood" was in B1 (DIV-074), and the argument is DIV-035's.
 - **Home:** [society](../../setting/society.md), with the insult under DIV-008 or an entry of its own.
@@ -190,6 +159,8 @@ Elm, very long, refitted for each generation, back to Armand Malfoy. Heirloom wa
 
 Three people go home and each has a piece. Narcissa dodged *Where is father?* three times. Dracaena knows. Lucius may not know she does. Term is about a week away.
 
+**After T-03 it's sharper:** she no longer believes any of the story they've told her, and they don't know that.
+
 **Recommendation: nothing is said.** She simply never asks a fourth time, and Narcissa notices. One line, wherever it lands, or it reads as forgotten.
 
 ### T-13 · Merope, Harry and the mead, under the wider rule
@@ -220,6 +191,7 @@ The slap and the ferret both keep her in the right. This is the one time she isn
 - **The hair.** *Who is going to notice my hair?* is answered by her own hand on the hat.
 - **The Bubble-Head Charm.** Narcissa's care is what makes Lucius spare her.
 - ***So father was alive!*** The proof that he is guilty is the proof that he is safe.
+- **Harry's *Stop it.*** He knows the word (T-05), and nothing on the page says so. She takes his look for pity.
 - **The basilisk.** Harry praises something she did, minutes after a word about what she is. Neither knows.
 - **Hermione files the slurs under "little ways"**, which is how she treats her own injuries (DIV-119).
 - **Her first charge is one she has wrong.** The threat to Hagrid was a bluff, and the text never confirms it ([norbert](../../scenes/b1/norbert.md)).
@@ -246,9 +218,8 @@ The author plans a B3 scene, when the trio learn Buckbeak will be executed, in w
 ### T-18 · Chores, once the items above are closed
 
 - Fill in `scene:` in the sketch, and `sketch:` in the new scene files.
-- [timeline](../../continuity/timeline.md): the march and the row, on the night of the Cup.
-- [reveals](../../continuity/reveals.md): Lucius marched · Hermione knows Harry is in love · Narcissa knows about the afternoon.
-- [b4/outline](../../books/b4/outline.md) and [b4/canon-delta](../../books/b4/canon-delta.md), rows 6 and 8.
+- Done with T-02 and T-03: [timeline](../../continuity/timeline.md), the march in [reveals](../../continuity/reveals.md), [b4/outline](../../books/b4/outline.md), and row 8 of [b4/canon-delta](../../books/b4/canon-delta.md).
+- Still to do: in reveals, Hermione knows Harry is in love (T-07) and Narcissa knows about the afternoon (T-09) · row 6 of the delta.
 - Move the sketches to `mined`.
 
 ## Verified, logged so nobody re-checks

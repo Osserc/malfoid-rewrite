@@ -5,7 +5,7 @@ placement:      # tentative: the first weeks of term, September 1994
 pov: Harry
 characters: [harry-potter, dracaena-malfoy, hermione-granger, ron-weasley, alastor-moody, minerva-mcgonagall]
 threads: [harry-dracaena, house-unity]
-divergences: [DIV-095, DIV-086, DIV-079, DIV-074, DIV-041, DIV-104]
+divergences: [DIV-095, DIV-086, DIV-079, DIV-074, DIV-041, DIV-104, DIV-152, DIV-191]
 sketch:
 ---
 
@@ -45,6 +45,7 @@ Canon's beat, re-aimed. It still delivers the reader's best clue to what is wear
    - **She does not get a pass for being frightened.** What she did was serious whatever was done to her, and the scene must never trade one for the other.
    - **She promises nothing, concedes nothing, and changes nothing she would admit to.** This is a plant, not a turn. She is handed a verdict and carries it, unanswered, for three months — **the promise comes later and must come later** (Q-135).
 11. *(settled)* **And she cannot make the rest of it mean anything.** He carried her. Her account of that is that Potter is decent to everybody and it costs him nothing, so it is not about her — she cannot bring herself to believe he would want someone like her near him ([dracaena-malfoy](../../characters/dracaena-malfoy.md)). The conversation is small, awkward and unresolved, and nothing like the Ball.
+   - *(draft, author, 2026-12-31)* ***I do.*** She complains of being called *Rotbred*, which is rich, coming from her: *not that you'd know what it means*. **He does.** He read the books she once recommended him, and says so (DIV-152, DIV-191). **She files it with the carry:** he felt bad for her, and he's like that with everyone. *(Where it sits against beat 10 is open. Claude's lean: after the verdict, so that it doesn't soften it.)*
 12. *(settled)* **Then she stews, for three months.** She would like to be open with him and cannot make herself do the work, because *I was wrong and I have nothing to give you for it* is being made small on purpose, which is the one thing her pride cannot do ([dracaena-malfoy](../../characters/dracaena-malfoy.md)). **What she carries to the balcony at Christmas is this, unresolved** — *am I allowed to dream, Harry? Someone like me?* is his verdict coming back out of her mouth, three months later ([yule-ball](yule-ball.md)).
 
 ## What it sets up

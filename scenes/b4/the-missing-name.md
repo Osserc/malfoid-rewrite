@@ -22,6 +22,7 @@ sketch: ../../sketches/b4/the-dragons-hoard.md
 3. *(settled)* **She speaks.** Cold, open hostility to the Minister for Magic. She defends Parseltongue as a gift of the old lineages (DIV-008), and when he implies Harry is damaged she says flatly that he is not.
 4. *(settled)* Fudge patronises her: a girl with an understandable affection for the boy.
 5. *(settled)* **The names.** Harry's rage breaks through and he starts listing Death Eaters. Macnair — her head snaps round. Avery, Nott, and then he starts on "L—", catches her face, coughs, and finishes with Crabbe and Goyle. Those are her friends' fathers, and he names them anyway.
+   - **She knows which name it was** *(amended 2026-12-31)*: she has known what her father is since the World Cup (DIV-150, DIV-191).
 6. *(settled)* Fudge dismisses every name as a cleared man. Harry's silence costs him nothing, which is the point.
 7. *(settled)* From there the scene runs as canon: Dumbledore sends out the Order. She gives Harry the last dose herself, and the whole room stays the night.
    - *(draft)* **Sirius changes back in front of the room, as in canon.** Molly and Bill learn here that he is innocent; Dracaena already knows. He agreed in the office, hours earlier, that Harry goes back to Privet Drive, so this carries out in public what was settled in private (DIV-177).

@@ -186,7 +186,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 
 ### DIV-018 · B3 climax: the swarm, the confession, the flight to Sirius
 
-- **Status:** settled
+- **Status:** settled. **Amended 2026-12-31 (author):** the flight to Sirius was Hermione's idea; now Harry asks.
 - **Canon:** The Dementors converge on the lake, drawn by Black. Harry is saved by a Patronus his time-travelling self casts. Then he and Hermione fly Buckbeak to free Sirius.
 - **Ours:**
   - **The lead:** to make room to free Buckbeak, she plants a fake lead with the Ministry that draws the Dementors to the lake (how: Q-025).
@@ -194,7 +194,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **The Patronus:** Harry re-evaluates her. She stole Buckbeak to save him, the lap pillow and her Patronus study weren't jokes, and now she's trying to drive the Dementors off herself: there's something more to this girl. His Patronus drives off the swarm and saves everyone, powered by the memory of the lap-pillow scene. As he casts there's a first flicker of resonance between them (DIV-021): love, however vague, is already there. How it works is open (Q-028).
   - **The confession:** under the Dementors' influence she breaks down sobbing and confesses, unprompted, that the swarm is her fault.
   - **What the swarm shows her:** her Boggart, because it is the worst memory she owns — a fake Harry, met in a classroom two terms earlier, telling her he wishes he'd never met her (DIV-017). She begs it not to leave her, not to ignore her, aloud, at nothing. **She never says his name**, and Harry, fighting a hundred Dementors, has no attention to spare for it: the reader gets everything, he gets noise. It lands just before he casts, so the memory she gave him drives off the thing making her relive losing him.
-  - **Hermione's idea:** ask her to fly Buckbeak to Sirius.
+  - **Harry asks her** to fly Buckbeak to Sirius *(amended 2026-12-31)*.
   - **Why she agrees:** she owes Harry, and knows it. And she's just been thrust into the fairy tale: her prince drove off a horde of demons, for her.
   - **Sirius:** he recognises Narcissa's daughter, and they talk briefly. Maybe the Black family made something good after all, if Narcissa gave birth to a girl this brave.
 - **Note:** This builds on 🔒 DIV-003 without changing it. The canon sequence has to be rebuilt without Time-Turners: Q-003.
@@ -373,10 +373,10 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 
 - **Status:** settled
 - **Canon:** Veela dazzle the men around them. At the 1994 World Cup the mascots have Harry and Ron ready to leap out of the Top Box, and Ron is hopeless around Fleur all year. Canon never says whether love protects against it.
-- **Ours:** A veela's charm has no hold on someone who's already in love. Harry is immune by the World Cup: fresh off the B3 lake, where she saved his godfather, he sees Dracaena again and can't explain to himself why he's happy to. He's in love before he knows it. In B4 Fleur uses the rule to test him (DIV-038). It's veela lore: Fleur knows it, and so does Dracaena, who notices at the World Cup but can't tell who he loves, and assumes it's Hermione (DIV-041). Harry doesn't.
+- **Ours:** A veela's charm has no hold on someone who's already in love. Harry is immune by the World Cup: fresh off the B3 lake, where she saved his godfather, he sees Dracaena again and can't explain to himself why he's happy to. He's in love before he knows it. In B4 Fleur uses the rule to test him (DIV-038). It's veela lore: Fleur knows it, and so does Dracaena, who notices at the World Cup but can't tell who he loves, and assumes it's Hermione (DIV-041). Harry doesn't. It's one case of a wider rule about false love magic (DIV-192).
 - **Why:** proof of Harry's feelings that runs ahead of his own understanding of them, and a way for Fleur to see what he can't say.
 - **Home:** [setting/magic.md](../setting/magic.md)
-- **Ripples:** Q-050 · DIV-038, DIV-041 · [threads/harry-dracaena.md](../threads/harry-dracaena.md) · [continuity/reveals.md](reveals.md)
+- **Ripples:** Q-050 · DIV-038, DIV-041, DIV-192 · [threads/harry-dracaena.md](../threads/harry-dracaena.md) · [continuity/reveals.md](reveals.md)
 
 ### DIV-038 · B4: Fleur and the little basilisk
 
@@ -480,7 +480,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 
 - **Status:** settled
 - **Canon:** In the hospital wing after the Third Task, Harry names Lucius Malfoy among the Death Eaters he saw in the graveyard. Fudge dismisses the names.
-- **Ours:** Harry keeps Lucius's name back, out of concern for Dracaena. She's in the hospital wing during his shouting match with Fudge, and sees him do it. At the end of B4, when Lucius orders her to cut ties with Potter, she throws it back at him: Harry covered for you, so why can't you do it for him, and for me? For Lucius, covering for Potter means deceiving Voldemort, of all people. Dumbledore notices the missing name and welcomes it: he's all about redemption, and this is Harry offering Lucius a chance, out of love for his daughter. It prompts his word to Harry about her tough spot (DIV-046).
+- **Ours:** Harry keeps Lucius's name back, out of concern for Dracaena. She's in the hospital wing during his shouting match with Fudge, and sees him do it. She knows which name it is: she has known what her father is since the World Cup (DIV-150). At the end of B4, when Lucius orders her to cut ties with Potter, she throws it back at him: Harry covered for you, so why can't you do it for him, and for me? For Lucius, covering for Potter means deceiving Voldemort, of all people. Dumbledore notices the missing name and welcomes it: he's all about redemption, and this is Harry offering Lucius a chance, out of love for his daughter. It prompts his word to Harry about her tough spot (DIV-046).
 - **Why:** it calls back her noblesse oblige from B3, when she saved Buckbeak because punishing a creature for her own mistake was beneath a Malfoy (Q-005). A debt of honour has to be repaid. Fudge dismisses the names anyway, so Harry's silence costs little.
 - **Home:** [characters/lucius-malfoy.md](../characters/lucius-malfoy.md)
 - **Ripples:** Q-022, Q-059 (answered), Q-060 (answered) · DIV-003, DIV-013, DIV-040, DIV-046 · [continuity/reveals.md](reveals.md) · [threads/harry-dracaena.md](../threads/harry-dracaena.md)
@@ -1042,7 +1042,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **The amnesty.** Lucius sells the Ministry the charm, as the price of the Imperius story being believed, and it goes into ordinary use as warding. **Macnair comes in with no position at all** — not a liaison, not a department, nothing on paper, because the Ministry has no intention of publicising that its Dementors answer to a man rather than a policy. Officially he is the executioner. What he actually does is the fine work: he is better at *Arceo* than anyone else alive, and gets precision where others get crude herding.
   - **Which makes Fudge wrong, not dishonest.** The Dementors can leave Ministry control any time they care to. They don't, because Azkaban feeds them and the arrangement has been comfortable for fourteen years. He has mistaken a standing offer for a chain, and so has everyone else.
   - **And it explains B3.** Nobody is holding the garrison. There is no leash on the grounds, only an arrangement, and an arrangement does not cover what happens when a thirteen-year-old maims the horde at the lake. Fudge *sics* them: that is a request. Afterwards, wounded and starving, nothing whatsoever is restraining them (DIV-081).
-  - **The delivery is the B4 Pensieve.** Harry watches Karkaroff buy his freedom with names; in the same hearings the shape of Lucius's bargain is said out loud, in passing, in language Harry has no use for yet. **Dracaena does not know.** She has the Imperius story and she believes it.
+  - **The delivery is the B4 Pensieve.** Harry watches Karkaroff buy his freedom with names; in the same hearings the shape of Lucius's bargain is said out loud, in passing, in language Harry has no use for yet. **Dracaena does not know.** She stops believing the Imperius story at the World Cup (DIV-150), but nobody tells her what it cost.
 - **Naming, in-world and ours.** The registers call it the Arceo Charm; in departmental use it is just warding. **The other use has no name**, because naming it would mean admitting to it — so there is no file on it anywhere, which is precisely why it keeps being rediscovered by whoever is willing (DIV-085). "The leash" and "the collar" are *our* shorthand in this bible and must never reach the page.
 - **Why:** it turns Fudge's B5 line from a plot hole into a misapprehension with a date on it; it gives Voldemort's hold on the Dementors a mechanism that is an offer rather than a chain, which is where canon itself ends up; it explains why the Dementors disobey all through B3; and it gives Dracaena's father a third charge sheet, heavier than Dobby and Buckbeak, that she has not read.
 - **Home:** [setting/magic.md](../setting/magic.md) (the spell) · [problems/azkaban.md](../problems/azkaban.md) (the policy) · [characters/lucius-malfoy.md](../characters/lucius-malfoy.md) (the trade)
@@ -1280,11 +1280,11 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **She cannot make the carry mean anything.** Her account is that Potter is decent to everybody and it costs him nothing, so it is not about her; she cannot believe he would want someone like her near him. The conversation is small, awkward and unresolved.
     - **The corridor therefore leaves two debts, and they are paid in different places.** The verdict is answered at the balcony (below). **The carry is answered after the Second Task** (DIV-104), when she finally says out loud that she thinks it meant nothing — and the fact that corrects her is one she has never had: he was furious with her when he picked her up.
   - **Harry does not file it against Moody, and there are two reasons he can get away with that** *(settled)*. **He is angry at her as well**, and the cheapest thing a fourteen-year-old can do with two incompatible feelings is stop looking at them. **And no adult in the castle treats it as a scandal** — Ron thought it was the best thing he had ever seen, McGonagall stopped it, and the man kept his job. Children calibrate off adults. By the time it could matter, it has set as *that is how Moody does things*, and the mentorship is built on top of it (DIV-102).
-  - **The Ball pays it off.** On the balcony at Christmas she asks whether she is allowed to dream — *someone like me* — and calls him Harry for the first time. She is asking about this corridor: he saw exactly what she is, and carried her anyway ([yule-ball](../scenes/b4/yule-ball.md)).
+  - **The Ball pays it off.** On the balcony at Christmas she asks whether she is allowed to dream — *someone like me* — and calls him Harry for the first time. She is asking about this corridor: he saw exactly what she is, and carried her anyway ([yule-ball](../scenes/b4/yule-ball.md)). **And about the World Cup** *(amended 2026-12-31)*: the corridor is what she did, *Rotbred* is what she comes from, and the question is about both (DIV-191).
   - **Crouch's act is worse than canon's and otherwise unchanged** (DIV-086). Harry files the cruelty under *that is how Moody does things*, likes the man anyway, and carries it — and the confession turns it over: the one act of the year Harry had to excuse for him is the only one that was not his.
 - **Why:** canon's beat needs a sneak attack our Dracaena will not make, and a victim whose humiliation Harry is supposed to enjoy. Re-aiming it keeps the clue, keeps her ugly at exactly the point where the romance is most at risk of going soft, and buys the year's largest public gesture and the Ball's central question for nothing. It also puts the first grain of the Ron-and-Hermione rift in September instead of having it arrive in June.
 - **Home:** [scenes/b4/the-ferret.md](../scenes/b4/the-ferret.md)
-- **Ripples:** Q-117, Q-135 · DIV-003, DIV-015, DIV-017, DIV-037, DIV-041, DIV-063, DIV-069, DIV-070, DIV-074, DIV-079, DIV-086, DIV-091, DIV-093, DIV-102, DIV-104 · [characters/minerva-mcgonagall.md](../characters/minerva-mcgonagall.md) [books/b4/canon-delta.md](../books/b4/canon-delta.md) · [continuity/timeline.md](timeline.md) · [characters/hermione-granger.md](../characters/hermione-granger.md)
+- **Ripples:** Q-117, Q-135 · DIV-003, DIV-015, DIV-017, DIV-037, DIV-041, DIV-063, DIV-069, DIV-070, DIV-074, DIV-079, DIV-086, DIV-091, DIV-093, DIV-102, DIV-104, DIV-152, DIV-191 · [characters/minerva-mcgonagall.md](../characters/minerva-mcgonagall.md) [books/b4/canon-delta.md](../books/b4/canon-delta.md) · [continuity/timeline.md](timeline.md) · [characters/hermione-granger.md](../characters/hermione-granger.md)
 
 ### DIV-096 · B4: Harry is given permission to be a soldier, and gets past the sphinx by attacking it
 
@@ -1760,7 +1760,7 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
   - **B5: how it tips, in two halves, and the register each must hold.**
     - **His half is passive and unexamined.** In the Room of Requirement she goes to him for help rather than to anyone else, because he taught her chess, and he notices that he likes it when she smiles after she finally gets something — the same satisfaction he had at twelve. **She is smiling at herself, not at him**, for having got it right: nothing in it may read as ingratiating, because the point is that she did something good for once. **And he is giving somebody something, and the somebody isn't Harry** — a rare affirmation that costs nobody anything. It has to stay that clean on both sides.
     - **Her half is active and frightening, and it is the jumper.** She works out at once what it means that a Weasley asked his mother to knit a Parkinson into the one annual ritual that family has, **and then has to decide what to say about it.** Working up the courage is her next beat, and it is **the second time in her life she has had to say something that costs her everything** — the first being the Duelling Club in B2. The symmetry is the point: he arrives at it without noticing, she arrives at it by being braver than she has ever been.
-  - **It becomes official in B5 or B6** *(author)*, never earth-shakingly, and **they part on a hopeful note before B7**. Q-156.
+  - **It becomes official in B5** *(author, 2026-12-31)*, never earth-shakingly, and **they part on a hopeful note before B7**. Q-156.
   - **B6: both of them lose their best friend to the same couple**, in the same months, from opposite sides — Dracaena shuts Pansy out, and Harry is obsessed with Dracaena all year.
   - **What it fixes.** Ron's file had **Need** and **Lie** open and B1–B3 blank; this is the first thing in the series that is purely his, and it arrives before the prefect badge, which is a *placement* and therefore confirms his lie rather than answering it.
 - **Why:** the thinnest principal in the bible gets an arc that isn't reactive; DIV-008 gets a second case from inside the pureblood camp; the DA entry gets a vouching mechanism that doesn't run through Dracaena (DIV-125); and canon's worst Yule Ball beat gets cut for free (DIV-123).
@@ -2263,16 +2263,18 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 - **Home:** [threads/house-unity.md](../threads/house-unity.md)
 - **Ripples:** Q-098, Q-101, Q-165, Q-182 · DIV-055, DIV-076, DIV-094, DIV-121, DIV-126, DIV-129, DIV-146 · [characters/ron-weasley.md](../characters/ron-weasley.md) · [books/b2/outline.md](../books/b2/outline.md) · [continuity/reveals.md](reveals.md)
 
-### DIV-150 · Dracaena believes her father was Imperiused
+### DIV-150 · Dracaena believes her father was Imperiused, until the World Cup
 
-- **Status:** settled
+- **Status:** settled. **Amended 2026-12-31 (author): the lie ends at the World Cup, not around June 1996.**
 - **Canon:** Draco knows perfectly well what his father was, and is proud of it.
-- **Ours:** **she has the official line and believes it.** Lucius has never corrected it to her, and shielding her from the truth of his past is the same instinct as everything else he does with her (DIV-030, DIV-084).
-  - **It is what makes hating Voldemort free at home.** She does not have to defend her father; in her mind he is a victim. So after the Chamber she can despise the Dark Lord without it costing her anything inside her own house (DIV-153).
-  - **It has a detonation date nobody has set.** Canon outs Lucius publicly as a Death Eater at the Ministry in June 1996, and she is Marked that summer (DIV-015). **The lie dies and the Mark arrives within weeks of each other:** she learns her father chose it, and is then handed the same thing, for his sake. What B5 does with him may move this; the collision is free either way.
-- **Why:** B2 needs her hatred of Voldemort to cost her nothing at home, or it collides with a father she loves and is not afraid of. It also sharpens what the Pensieve and *Arceo* are worth when she eventually has them (Q-109), and it gives B5–B6 a second detonation sitting next to the Mark.
+- **Ours:** **she has the official line and believes it, until August 1994.** Lucius has never corrected it to her, and shielding her from the truth of his past is the same instinct as everything else he does with her (DIV-030, DIV-084).
+  - **Until then it is what makes hating Voldemort free at home.** She does not have to defend her father; in her mind he is a victim. So after the Chamber she can despise the Dark Lord without it costing her anything inside her own house (DIV-153).
+  - **It ends on the night of the World Cup**, when she recognises him in the march (DIV-191). **It is not only the march that goes, it is the whole story**, the first war included *(author: it makes little sense for her not to question it)*.
+  - **She stops believing it and goes on saying it.** She shouts it at Hermione minutes later, and nothing comes out until after the graveyard, when Harry swallows a name and she has a reason to know which (DIV-047).
+  - **What it gives up:** the lie dying within weeks of the Mark, in summer 1996. She is Marked for a father she has known about for two years (DIV-015).
+- **Why:** B2 needs her hatred of Voldemort to cost her nothing at home, or it collides with a father she loves and is not afraid of. Ending it here is what makes DIV-191 cut, and it gives her the means to read Harry's silence in June. It also sharpens what the Pensieve and *Arceo* are worth when she eventually has them (Q-109).
 - **Home:** [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md)
-- **Ripples:** Q-022, Q-030, Q-109 · DIV-015, DIV-030, DIV-084, DIV-143, DIV-153 · [characters/lucius-malfoy.md](../characters/lucius-malfoy.md) · [continuity/reveals.md](reveals.md)
+- **Ripples:** Q-022, Q-030, Q-109 · DIV-015, DIV-030, DIV-047, DIV-084, DIV-143, DIV-153, DIV-191 · [characters/lucius-malfoy.md](../characters/lucius-malfoy.md) · [continuity/reveals.md](reveals.md)
 
 ### DIV-151 · What Dracaena takes out of the Chamber
 
@@ -2307,9 +2309,10 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
      - ***Step three is worse than it looks, and that is the point.*** She has been reading them with her father. **She has opinions. She has come to talk about them with him** — she prepared a conversation about her own heritage for the boy who asked. DIV-131's engine exactly, and it was never about the books.
      - **The humiliation she feels is being *used*, and she is wrong.** He was not being mean and never thought about it for a second. **Nobody in the chain behaves badly**, which is what keeps it the good kind of cruel. *(Claude's lean: Harry's POV, so the reader is ahead of him and he files it with everything else he cannot place about her that year — DIV-071.)*
      - **The guardrails.** **She concludes nothing in B3.** DIV-041 is settled: the evidence accumulates from B1 and the verdict lands at the World Cup, by way of the veela. October 1993 is **a wound she cannot yet name**, never a finding. **The spite has a container the bible already built** — DIV-017 has her doing the Dementor impression herself that autumn and stopping after the remedial Boggart, so **the spiteful stretch runs from October to the Boggart and ends there.** And the autumn is not uniformly nasty: **the Potions-servant daydream comes before the sting, and is the thaw that lets her ask**; after it, **hurt makes her escalate both registers at once.**
+  7. **Afterwards, Harry reads them** *(author, 2026-12-31)*, because he feels bad for her. **A couple of small references in what is left of B3**, no scene: Hermione or Ron remarks that it's odd of him to be reading those. **Then it stews until B4**, when she complains of being called *Rotbred*, *not that you'd know what it means*, and he says ***I do*** (DIV-191, [the-ferret](../scenes/b4/the-ferret.md)). It is exactly what she wanted in October, and she files it as pity.
 - **Why:** the creed has to reach the reader through somebody who would actually read it, and the nerd who reads *Hogwarts: A History* is the obvious candidate. **The better reason it is books at all:** the old houses keep their own unwritten (DIV-126), and the purebloods buried the creed out of shame, **so the surviving account is the hostile one** — a heresy preserved in the records of its suppressors. **A Muggle-born reconstructing a blood cult's lost theology from the writings of its enemies** is the exact shape of Q-100's method, planted two books early as a reading habit, for nothing. And it is DIV-041's fourth animus and the nastiest: **every other piece of evidence is Hermione doing things to Harry, and this is the first time Harry does something for Hermione**, with Dracaena's own gift, rerouted.
 - **Home:** [threads/harry-dracaena.md](../threads/harry-dracaena.md)
-- **Ripples:** Q-016, Q-100, Q-183 (the date answered) · DIV-003, DIV-008, DIV-009, DIV-017, DIV-030, DIV-041, DIV-052, DIV-070, DIV-071, DIV-119, DIV-126, DIV-131, DIV-140, DIV-151, DIV-188 · [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) · [characters/lucius-malfoy.md](../characters/lucius-malfoy.md) · [characters/hermione-granger.md](../characters/hermione-granger.md) · [scenes/b3/potions-servant.md](../scenes/b3/potions-servant.md) · [continuity/timeline.md](timeline.md)
+- **Ripples:** Q-016, Q-100, Q-183 (the date answered) · DIV-003, DIV-008, DIV-009, DIV-017, DIV-030, DIV-041, DIV-052, DIV-070, DIV-071, DIV-119, DIV-126, DIV-131, DIV-140, DIV-151, DIV-188, DIV-191 · [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) · [characters/lucius-malfoy.md](../characters/lucius-malfoy.md) · [characters/hermione-granger.md](../characters/hermione-granger.md) · [scenes/b3/potions-servant.md](../scenes/b3/potions-servant.md) · [continuity/timeline.md](timeline.md)
 
 ### DIV-153 · Dracaena hates Voldemort from the age of twelve
 
@@ -2902,3 +2905,27 @@ Entry format: **Status** · **Canon** (what the original does, in our own words)
 - *(To check against the books, from memory: that Dumbledore follows the Parseltongue in both Gaunt memories in B6.)*
 - **Home:** [setting/magic.md](../setting/magic.md) (how it works) · [threads/harry-dracaena.md](../threads/harry-dracaena.md) (the beats)
 - **Ripples:** Q-024, Q-096, Q-176 · DIV-008, DIV-016, DIV-022, DIV-147, DIV-167, DIV-188 · [the-menagerie](../scenes/b3/the-menagerie.md) · [charity-burbage](../scenes/b7/charity-burbage.md) · [the-translation](../scenes/b7/the-translation.md) · [characters/harry-potter.md](../characters/harry-potter.md) · [books/b5/outline.md](../books/b5/outline.md) · [books/b7/outline.md](../books/b7/outline.md) · [continuity/timeline.md](timeline.md) · [continuity/reveals.md](reveals.md)
+
+### DIV-191 · B4: the march, and *Rotbred*
+
+- **Status:** draft
+- **Canon:** on the night of the final the Death Eaters torment a Muggle family. The trio run into Draco at the edge of the wood, enjoying himself. He taunts Hermione, and won't say whether his father is in the crowd.
+- **Ours:** **the trio find Dracaena at the trees, and she isn't gloating.** Minutes earlier she recognised her father in the march, and the Imperius story ended for her (DIV-150).
+  - **She has just asked herself *what does this make me?*, and Hermione answers.** She calls her *Rotbred*: a niche insult out of old books about blood, for a line gone rotten from marrying in. Ron has never heard it.
+  - **It is rooted in her own worldview** *(author)*. If she is what she inherited, and her father was a willing servant of Voldemort, was she ruined from the start? **This is why she can't believe herself worth loving**, and it runs to the balcony (DIV-095).
+  - **Harry tells Hermione to stop. He knows the word** (DIV-152), and nobody says so: Dracaena is too busy with Hermione to notice, and all she sees in him is pity. It comes out after the ferret, with *I do*.
+  - **Then he comes back for her**, and praises something she did rather than something she is.
+- **Why:** she needs a reason to feel unworthy of him, and the bible had only a nebulous one, left over from Buckbeak. This one uses her beliefs instead of arguing with them.
+- **Home:** [characters/dracaena-malfoy.md](../characters/dracaena-malfoy.md) (*What she cannot believe*)
+- **Ripples:** Q-016, Q-109, Q-183 · DIV-008, DIV-035, DIV-041, DIV-047, DIV-070, DIV-074, DIV-095, DIV-150, DIV-151, DIV-152 · [the-ferret](../scenes/b4/the-ferret.md) · [yule-ball](../scenes/b4/yule-ball.md) · [the-missing-name](../scenes/b4/the-missing-name.md) · [characters/hermione-granger.md](../characters/hermione-granger.md) · [characters/lucius-malfoy.md](../characters/lucius-malfoy.md) · [threads/sleeping-beauty.md](../threads/sleeping-beauty.md) · [threads/harry-dracaena.md](../threads/harry-dracaena.md) · [books/b4/canon-delta.md](../books/b4/canon-delta.md) · [continuity/timeline.md](timeline.md) · [continuity/reveals.md](reveals.md)
+
+### DIV-192 · False love magic fails on someone in love
+
+- **Status:** draft
+- **Canon:** love potions work on anyone. In B6 Ron eats the chocolates Romilda Vane meant for Harry, is besotted with her until Slughorn cures him, and is poisoned by the mead in the same chapter.
+- **Ours:** **no counterfeit love magic takes on a heart already in love.** The veela's charm is one case (DIV-037). **A potion does harm:** in B6 the chocolates make Ron ill, much as a poison would, because he is with Pansy and loves her.
+  - **It is a treat for Pansy** *(author)*: she has proof that he's serious, as if the Weasley jumper weren't proof enough.
+  - **Dracaena knows half of it.** At the World Cup she thinks of the rule as false love magic being *powerless*. That it can hurt you is news in B6.
+- **Why:** one rule exposes Harry in B4 and Ron in B6.
+- **Home:** [setting/magic.md](../setting/magic.md)
+- **Ripples:** Q-156 · DIV-037, DIV-038, DIV-045, DIV-121 · [threads/ron-pansy.md](../threads/ron-pansy.md) · [books/b6/outline.md](../books/b6/outline.md) · [problems/_index.md](../problems/_index.md)

@@ -28,6 +28,7 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - At the World Cup he says out loud, to Ron and Hermione, that it's no wonder Dracaena is pretty — and is certain he only thought it. DIV-117
 - Then he meets Narcissa, calls her a queen, and charms her flat by accident. She has a lark at her husband's and her daughter's expense, and her alliance with Harry starts there. Arthur warns him to be careful, and he has no idea what of. DIV-116, [the-top-box](../../scenes/b4/the-top-box.md)
 - Then the veela come on, and they don't touch Harry: he's already in love without knowing it. DIV-037
+- *(draft)* **The night of the Cup.** Dracaena recognises her father among the masked men and stops believing the Imperius story. At the trees Hermione calls her *Rotbred*; Harry comes back for her. It is the root of *someone like me*. DIV-191, DIV-150
 - *(draft)* **The Dark Mark is cast with Ron's wand.** Harry guards his own. Ron is innocent, and it is his name in front of his father's colleagues. DIV-181, Q-010
 - Before the Ball, Narcissa sends Lindsay Madison to Hogsmeade with a dress of her own choosing. Not the one Dracaena asked for. DIV-115, DIV-040, [the-fitting](../../scenes/b4/the-fitting.md)
 - Harry never asks Cho, and Cho is nothing to anybody. Dracaena saw the veela leave him cold and has decided the girl is Hermione, who is always next to him. DIV-041

@@ -134,6 +134,7 @@ Summer 1994 is draft throughout (DIV-172 to DIV-176, [sirius-black](../character
 - **Summer 1994**: Lupin comes to Grimmauld. Harry and Sirius take Buckbeak home to the Forest on a camping trip; Remus finds out afterwards. DIV-172, DIV-176
 - **1994-08, days before the World Cup**: the scar at Grimmauld, on the night of the Riddle House murder, with Sirius in the next room. Sirius writes to Dumbledore. Then Dobby Apparates Harry into the Burrow, the second visit Kreacher misses. DIV-172, DIV-173
 - **1994-08, the World Cup, before the final**: Harry takes Dracaena off under the Cloak to thank her for saving Sirius, and she works out he was framed. He shows her the silenced wand, and Pearl comes out of it. DIV-175, DIV-188
+- **1994-08, the night of the Cup, the march** *(draft)*: Dracaena recognises her father among the masked men, and the Imperius story ends for her. At the trees Hermione calls her *Rotbred*. DIV-150, DIV-191
 - **1994-08, the night of the Cup** *(draft)*: the Dark Mark is cast with Ron's wand. The Trace reports it, and Ron is innocent. DIV-181
 - **1994-08, the day after the Cup**: Harry and Sirius talk the Dark Mark over on the mirror. Harry stays at the Burrow until term. DIV-173, DIV-174
 - **1994-08**: Quidditch World Cup. The veela don't touch Harry: he's already in love without knowing it. Dracaena notices, and assumes it's Hermione, who is sitting with him. Arthur and Lucius are unmoved too. DIV-037, DIV-041, Q-050

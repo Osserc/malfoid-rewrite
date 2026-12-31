@@ -821,6 +821,8 @@ Canon's Riddle counts the bite as his win regardless: the snake is dead, the ven
 
 ### The Imperius story
 
+*(Amended since, 2026-12-31: she stops believing it at the World Cup, not in 1996. DIV-150 has the current version.)*
+
 **Dracaena believes her father was Imperiused** *(author's decision)*. It is the official line, he has never corrected it to her, and shielding her from the truth of his past is the same instinct as everything else he does with her (DIV-030, DIV-084).
 
 - **It is what makes hating Voldemort free at home.** She does not have to defend her father; in her mind he is a victim. So after the Chamber she can despise the Dark Lord without it costing her anything inside her own house.

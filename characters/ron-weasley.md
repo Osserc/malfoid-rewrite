@@ -86,7 +86,7 @@ Canon default.
 | B3 | | *Not you, though, you're one of the good ones* | "Parkinson" has become "Pansy" |
 | B4 | Takes Pansy to the Ball; she restyles his robes (DIV-123) | The falling-out: the glory, and the lie about Dracaena (Q-010) | The second rift: the trunk, the Map, and Harry walking out with her (DIV-063) |
 | B5 | Keeper, and mocked for it (canon). Prefect — a placement, which confirms the lie | Tells Pansy about the Hog's Head, vouches for her in front of the DA, and it tips (DIV-125, Q-156). The final against Ravenclaw: he comes good and Gryffindor win it | Slytherin still take the Cup on aggregate, off the matches Harry missed (DIV-067) |
-| B6 | Harry is obsessed with Dracaena all year and Pansy has been shut out by her; he vents to her and she has nobody to vent to | Comes into his own as a Keeper (canon) | Gryffindor take the Cup, with Harry out for the final (Q-057) |
+| B6 | Harry is obsessed with Dracaena all year and Pansy has been shut out by her; he vents to her and she has nobody to vent to. *(draft)* Romilda's chocolates make him ill instead of besotted (DIV-192) | Comes into his own as a Keeper (canon) | Gryffindor take the Cup, with Harry out for the final (Q-057) |
 | B7 | | Leaves the tent (canon) | Comes back through the Deluminator, straight into the Malfoy Manor raid, and fights beside Harry (DIV-051). Sees Dracaena as a liability: she can't Apparate, and Harry would stay behind with her (DIV-054) |
 
 ## Secrets

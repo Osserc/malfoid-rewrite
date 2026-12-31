@@ -116,7 +116,7 @@ She wears her hair in a bob. **She is not made pretty at any point.** There is n
 | B3 | Quillpals | Starts noticing the arithmetic (DIV-093); Lupin hands her a shaking Dracaena and she doesn't ask | "Parkinson" has become "Pansy" |
 | B4 | The missing badge won't go away (DIV-093) | **The Yule Ball on Ron's arm.** She restyles his robes, adds her flair, and is praised for something for the first time (DIV-123) | Christmas: *show me, show me* — and she refuses to touch the jumper, because it is perfect |
 | B5 | Ron tells her about the Hog's Head | **Joins the DA on his word, ahead of Dracaena** (DIV-125) | **Molly makes her a jumper.** She works out what it means, and has to decide what to say (Q-156) |
-| B6 | | Asks Dracaena what is wrong, and is shut out | |
+| B6 | | Asks Dracaena what is wrong, and is shut out | *(draft)* Romilda's chocolates make Ron ill, which proves he's in love (DIV-192) |
 | B7 | | **Refuses the evacuation** (DIV-055) | Fights, alongside Slughorn |
 
 ## Secrets

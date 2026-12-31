@@ -1036,11 +1036,11 @@ The gag starts in B1, at Norbert's crate, with no romance in it, and its most eg
 
 *Partly answered:* **B5, in the Room of Requirement.** She gravitates to Ron for help rather than to anyone else, because he taught her chess, and he steps in without being asked. He notices that he likes it when she smiles after she finally gets something — the same satisfaction he had at twelve, named three years late. Harry and Dracaena, over their own melodrama at last, tease the pair of them about it.
 
-*Also answered (author):* **it becomes official, in B5 or B6**, and **they part on a hopeful note before B7** — before the Horcrux hunt takes him out of the castle. It never needs to be earth-shaking; the register stays small throughout.
+*Also answered (author; the year on 2026-12-31):* **it becomes official in B5**, and **they part on a hopeful note before B7** — before the Horcrux hunt takes him out of the castle. It never needs to be earth-shaking; the register stays small throughout.
 
 *Also answered: it tips in two halves, and they are not symmetrical.* **His** is passive and unexamined — the Room of Requirement, her smiling at herself for having got something right, and him noticing he likes it. **Hers** is active and frightening — **the jumper**: Molly knits her one at Ron's asking, she works out immediately what it means, and working up the courage to say something back is her next beat. **The second time in her life she has to say a thing that costs her everything**, the first being the Duelling Club in B2. He arrives without noticing; she arrives by being braver than she has ever been. DIV-121
 
-Open: which of the two years the official moment lands in, and how the parting is staged. The constraint stands either way — no beat in it may rhyme with a Harry and Dracaena beat (DIV-121).
+Open: how the parting is staged. The constraint stands either way — no beat in it may rhyme with a Harry and Dracaena beat (DIV-121).
 
 ### Q-157 · What does the locket say to Ron? (DIV-124, DIV-051)
 
@@ -1816,7 +1816,7 @@ The charge never settled into him, so nothing is missing — no flatness, no slu
 - **It was a defensive spell, and a decent one** — a way of making Dementors want to be elsewhere. That it began as a kindness is the whole point.
 - **There is no second spell.** Macnair did not curse anything and nothing was altered. *Arceo* means both *ward off* and *shut in*, and Dark Magic runs on intent, so the same charm gives orders to anyone who means it that way. He was the first to mean it; Umbridge is the second (DIV-085).
 - **The Ministry bought the charm from Lucius** as the price of the Imperius story, and took Macnair in under the same settlement with no position and nothing on paper.
-- **Delivery:** the B4 Pensieve, alongside Karkaroff. Dracaena has only the Imperius story.
+- **Delivery:** the B4 Pensieve, alongside Karkaroff. Dracaena has only the Imperius story, and stops believing it at the World Cup (DIV-150).
 
 Struck: Bellatrix (a weapon, not a researcher), and a new character (a slot spent on backstory).
 
@@ -1927,7 +1927,7 @@ He feels for them and offers the only thing he has — he'll come back and visit
 
 ### Q-006 · How does she know to bring Buckbeak to Sirius? (DIV-003)
 
-It's Hermione's idea. She agrees because she owes Harry, having just confessed the swarm was her fault, and because her prince just drove off a horde of demons for her. → DIV-018
+Harry asks her *(amended 2026-12-31; it was Hermione's idea)*. She agrees because she owes him, having just confessed the swarm was her fault, and because her prince just drove off a horde of demons for her. → DIV-018
 
 ### Q-012 · Two casters, one wand (DIV-006, DIV-007)
 

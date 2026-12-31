@@ -5,7 +5,7 @@ placement: Christmas night, 1994
 pov:
 characters: [harry-potter, dracaena-malfoy]
 threads: [harry-dracaena, sleeping-beauty]
-divergences: [DIV-004, DIV-013, DIV-019, DIV-041, DIV-095, DIV-174]
+divergences: [DIV-004, DIV-013, DIV-019, DIV-041, DIV-095, DIV-174, DIV-191]
 ---
 
 # The Yule Ball
@@ -41,6 +41,7 @@ What happens when he follows her out. **The leading candidate for beat 4** — t
 - **She asks: *Am I allowed to dream, Harry? Someone like me?*** It is not modesty and it is not fishing. She means it as a question of fact, and she is the only person in the castle who would ask it of herself in those terms.
 - **It is the first time she uses his given name**, and neither of them remarks on it. Everything before this is *Potter*.
 - **What she is asking about is September** — the corridor where she drew on Hermione Granger in front of him, and the hospital bed where he told her what she did was hideous (DIV-095, [the-ferret](the-ferret.md)). **She has carried that for three months without answering it**, because answering it means saying she was wrong with nothing to offer for it, and her pride has no way to do that ([dracaena-malfoy](../../characters/dracaena-malfoy.md)). The question is whether a person who does that gets to have this — and it is his own verdict coming back out of her mouth.
+- **And about the World Cup** *(amended 2026-12-31)*: *someone like me* is also what she comes from, since the night she recognised her father and was called *Rotbred* (DIV-191). September is what she did about it.
 - **Nothing is promised here either.** The promise about his friends comes after, once she has given herself permission; putting it in this conversation would turn her question into an undertaking (Q-135).
 - **It is the other half of the year's symmetry.** He gives her permission to want him; she gives him permission to want to win (DIV-089, Q-128). Each does it once, neither notices, and this is her half.
 - *(open)* What he answers, and how it runs into the kiss.

@@ -79,9 +79,10 @@ One gesture, three times, and the third one hurts because of the first two:
 | B5 | Ron tells her about the Hog's Head, which is how a Slytherin comes to know the time and place of Hermione's secret meeting. Pansy works up to asking Dracaena to come with her; Dracaena has known for a week, from Potter (DIV-125) | |
 | B5 | **His half of the tipping point.** In the Room of Requirement she gravitates to Ron for help rather than to anyone else, because he taught her chess, and he steps in without being asked. He notices that he likes it when she smiles after she finally gets something — **the same satisfaction he had at twelve, named three years late**. **She is smiling at herself, not at him**, for having got it right; nothing in it is ingratiating. **And he is giving somebody something, and the somebody isn't Harry** (Q-156) | |
 | B5 | **Her half: the jumper.** Molly makes her one. **She gets the implications immediately** — Ron asked his mother to knit a Parkinson into the family's one annual ritual — and then has to decide what to do about it. **Working up the courage to say something is her next character beat**, and it is the second time in her life she has had to say a thing that costs her everything (the first being the Duelling Club, B2) | |
-| B5–B6 | **It becomes official**, in one of those two years, and never earth-shakingly. **They part on a hopeful note before B7** (Q-156) | |
+| B5 | **It becomes official** *(author, 2026-12-31)*, never earth-shakingly. **They part on a hopeful note before B7** (Q-156) | |
 | B5 | Harry and Dracaena, over their own melodrama at last, tease the pair of them about it | |
 | B6 | Dracaena shuts Pansy out along with everybody else, somewhere around the poisoning. Ron vents to Pansy about Harry, who is obsessed with Dracaena all year — **a payoff of DIV-163 rather than an addition to it**: Harry spends the year chasing her, confides in them, and is shut down. **Both sidekicks lose their best friend to the same couple in the same months, from opposite sides** | |
+| B6 | *(draft)* Ron eats the chocolates Romilda Vane meant for Harry, and they make him ill instead of besotted: false love magic fails on someone in love. **Pansy has her proof that he's serious**, as if the jumper weren't enough (DIV-192) | |
 | B7 | Pansy refuses the evacuation and fights (DIV-055). Her family is not why | [final-duel](../scenes/b7/final-duel.md) |
 
 ## Setups → payoffs
@@ -95,4 +96,4 @@ One gesture, three times, and the third one hurts because of the first two:
 
 ## Open
 
-Q-156 (which year it becomes official, and how the parting is staged) · Q-159 (the Parkinsons) · where the jumper lands, B4 or B5 · whether Ron's indiscretion about the Hog's Head is deliberate or careless · who makes him realise he can just ask her to the Ball ([the-dress-robes](../scenes/b4/the-dress-robes.md))
+Q-156 (how the parting is staged) · Q-159 (the Parkinsons) · where the jumper lands, B4 or B5 · whether Ron's indiscretion about the Hog's Head is deliberate or careless · who makes him realise he can just ask her to the Ball ([the-dress-robes](../scenes/b4/the-dress-robes.md))
