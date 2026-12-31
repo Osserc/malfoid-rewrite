@@ -46,7 +46,7 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - Balthier Thynne and Nola Laurel, fifth-year Slytherins, come on the page: he tells Harry not to be ashamed of fainting, and he watches the siege with the fire that killed his father in his head. DIV-082, [house-unity](../../threads/house-unity.md)
 - *(draft)* Hermione drops Muggle Studies, and Dracaena calls it conceding defeat. DIV-012
 - *(draft)* Dobby tells Harry, at length and at speed, about the first meal he has ever eaten: Molly's cooking at the Burrow over the summer, cooked by hand, for him. Harry cannot work out why it matters so much. Out of the yoke and fed, Dobby looks better than he ever has, and Harry asks whether he has got taller — which is the first sign he is dying. DIV-076, DIV-050, Q-102
-- *(draft)* Dracaena finds Dobby alive at Hogwarts, which by everything she knows is impossible, and he tells her he is glad Harry freed him because her father was a horrible master. She cannot take it, and ruminates on it for months. It is the first half of the case against her father; Buckbeak is the second. Q-098, Q-101, DIV-076
+- *(draft)* **The day the trio learn Buckbeak will be executed, Dracaena learns it too, and in an argument with Harry she finds out Dobby is alive**, which by everything she knows is impossible. He tells her he is glad Harry freed him because her father was a horrible master. She cannot take it, and ruminates on it for weeks. It is the first half of the case against her father; Buckbeak is the second, on the same day. The slap comes after it. Q-098, Q-101, DIV-076
 
 ## Acts
 

@@ -219,11 +219,13 @@ The "keeping tabs on Potter" cover only holds if she hands over something. What 
 
 *Partly answered:* the strategy is Lucius's own. He comes up with it at the end of B4, in a scene the author has in mind: he orders her to cut ties with Potter, she adamantly refuses (throwing Harry's silence about him back at him, DIV-047), and he resigns himself to protecting her from herself (DIV-040). In B5 he tells Voldemort he has planted his daughter as a spy (DIV-013, DIV-020).
 
-*Partly answered:* what sets the confrontation off. She defends Harry to Fudge's face in the hospital wing, in front of witnesses, and it gets back to her father (DIV-058). By then Lucius has her ribbon in his pocket from the graveyard (DIV-057) and has found the two of them asleep on the train, so the order to cut ties comes from a man who already knows he has lost. The scene is the carriage ride home, with Narcissa there.
+*Partly answered:* what sets the confrontation off. She defends Harry to Fudge's face in the hospital wing, in front of witnesses, and it gets back to her father (DIV-058). By then Lucius has her ribbon in his pocket from the graveyard (DIV-057) and has found the two of them asleep on the train, so the order to cut ties comes from a man who already knows he has lost. The scene is the carriage ride home, with Narcissa there. *(draft, author, 2026-12-31)* **Dracaena brings up the march in it:** she saw him at the World Cup, and has kept it for ten months (DIV-191).
 
 ### Q-023 · Her B6 attempts (DIV-011, DIV-015)
 
 Canon Draco's attempts (the cursed necklace, the poisoned mead) are clumsy, which shows his heart isn't in it. She's competent and has lost faith. Does she try in earnest, sabotage herself without admitting it, or fail for other reasons? The mead nearly killing Ron sits here.
+
+*(2026-12-31)* **In canon the mead comes in the same chapter as Romilda's chocolates**, and ours make Ron ill (DIV-192). Two poisonings in one morning have to be planned, or the second reads as a repeat. *(Claude's candidate:)* everybody blames the first for the second.
 
 *Partly answered:* she goes along with the plot in despair and panic, to at least save her parents (DIV-015). The attempts themselves are still open. Her mastery of Potions (DIV-031) makes a botched poisoning harder to explain away.
 
@@ -298,7 +300,7 @@ A few weeks into B6 she breaks up with Harry, brutally enough to lead in the end
 
 - **Narcissa.** *Answered:* she isn't in the forest. She and Lucius defected at Christmas and are at Hogwarts for the battle (DIV-052), so canon's lie goes. Harry needs none: he's still in the in-between (DIV-048).
 - **Bellatrix.** *Partly answered:* Lucius and Narcissa fight her (DIV-053). Who finishes her: Q-066.
-- **Lucius, and the Slytherins**, who in canon are sent away before the battle. In canon Voldemort takes Lucius's wand at the start of B7. Lucius is at Hogwarts for the battle (DIV-052): with what wand?
+- **Lucius, and the Slytherins**, who in canon are sent away before the battle. In canon Voldemort takes Lucius's wand at the start of B7. Lucius is at Hogwarts for the battle (DIV-052): with what wand? *(draft)* The one he loses is a nine-hundred-year-old heirloom (DIV-193).
 - **Neville's hat.** Does Dracaena step in while the hat burns on his head? If the sword takes in the hat's fire (a proposal in [final-duel](../scenes/b7/final-duel.md)), the burning stays.
 
 ### Q-033 · The dead of the Battle of Hogwarts (DIV-025)
@@ -352,6 +354,7 @@ Still open:
 - **Harry's ally.** It shows in B4, when she confirms Lucius's suspicions before the Ball and plays Harry's advocate (DIV-040). Where else? Candidates: the brooms and the books (DIV-010), the end-of-B4 strategy (DIV-013, Q-022), her B7 lie (Q-032).
 - *Partly answered (DIV-120):* **she first sees Harry at Flourish & Blotts in B2**, on the floor without his glasses, while she is prising her husband off Arthur Weasley — he never sees her. The alliance itself starts two years later at the World Cup (DIV-116).
 - *Further answered (DIV-130):* **the gap is the letters.** Dracaena has always written home in two versions, one for each parent, **and both parents read both.** From the bookshop onward Narcissa is reading them for one name — beside a husband reading the same pages and seeing a feud — and saying nothing. That is the whole of her B2–B4 and it needs no further staging than the one scene in B2. **Still open:** whether anything else shows in B3, and whether she ever writes back about him.
+- *And at the World Cup* **(draft, 2026-12-31, DIV-191)**: **Dracaena sees the alliance before Lucius does**, in the tent that night ([the-tent](../scenes/b4/the-tent.md)). December is the first time it shows to him.
 - *And in B3* **(draft, 2026-12-25, DIV-188)**: **she finds the Lullasp in the summer of 1993**, asks its name, and reads the rest off the stammering ([naming-pearl](../scenes/b3/naming-pearl.md)). If Hedwig comes to stay that August, she has seen his snake and his owl.
 - **Who cast the curse**, and were they caught? A Death Eater still at large could resurface after Voldemort's return.
 - **Does Dracaena know** why she's an only child? Tracked in [reveals.md](reveals.md).
@@ -399,9 +402,9 @@ The veela dazzle Ron and half the stadium, and leave Harry cold.
 *Partly answered:*
 - **Dracaena** notices. She knows the rule, so she knows he's in love, but she has no way of knowing it's with her. She assumes it's Hermione, who is sitting with him (DIV-041).
 - **The married men.** The rule makes a test of every man in the Top Box. Arthur Weasley and Lucius Malfoy are unmoved.
+- **Hermione** *(draft, author, 2026-12-31)* works out that it's Dracaena, assumes Dracaena has worked it out too, and tells nobody (DIV-191, [hermione-granger](../characters/hermione-granger.md)).
 
 Still open:
-- **Hermione.** She's more perceptive, and might already work something out — which would be its own joke, since she is the girl Dracaena has just decided he is in love with (DIV-041).
 - **Narcissa.** She's in the Top Box too. Does she notice, and is it where her "of course it's him" comes from ([the-green-dress](../scenes/b4/the-green-dress.md))?
 - **A joke.** Some *other* husband in the box gives himself away. Who?
 
@@ -656,11 +659,11 @@ Harry and Dracaena live at Malfoy Manor and Kreacher restores it. Open:
 
 She knows what dismissal does. So in B2 Potter did not steal her family's elf, he killed him — and by her own code that is both theft and cruelty, and under our rules she is right about the second.
 
-Then Dobby keeps turning up alive for years, and she is the only person in the world positioned to notice that this is impossible. Open: when she notices, what she makes of it, whether she ever asks him, and whether it is part of why she can bring herself to ask him a favour in summer 1995 (DIV-065).
+Then Dobby keeps turning up alive for years, and she is the only person in the world positioned to notice that this is impossible. **When she notices is answered** *(author, 2026-12-31)*: B3, the day she learns of Buckbeak's execution, in an argument with Harry (Q-101). Open: what she makes of it, whether she ever asks him, and whether it is part of why she can bring herself to ask him a favour in summer 1995 (DIV-065).
 
 **The week is now built** *(DIV-129, DIV-146, DIV-149)*. She fights the basilisk at his side, saves his life, and tells the whole castle about it — **and in the same week he kills her family's elf.** The best and the worst thing Potter has ever done to her, in that order. Her own reckoning of what an apology is worth makes it worse rather than better: by her rules nothing is settled by being said, and **there is nothing he could do that would restore an elf** (DIV-154).
 
-**The "better master" scene** *(settled, unplaced)* · DIV-077. In B4, in the weeks after the Second Task, she tells Harry that providing for his own elf is his responsibility and that he had better be a better master at it — noblesse oblige, and the only advice anyone gives all year that would keep an elf alive. He has never used the word in his life: not master, friend (DIV-076). And she is lecturing him about an elf she believes he killed, which she cannot raise without admitting she cared, so the real subject of the scene is the thing neither of them says. Open: where exactly it sits, whether Hermione is in the room for it, and how it stops short of the question.
+**The "better master" scene** *(settled, unplaced)* · DIV-077. In B4, in the weeks after the Second Task, she tells Harry that providing for his own elf is his responsibility and that he had better be a better master at it — noblesse oblige, and the only advice anyone gives all year that would keep an elf alive. He has never used the word in his life: not master, friend (DIV-076). And she is lecturing him about an elf who ought to have died when he freed him, and she can't ask how he didn't without admitting she cared, so the real subject of the scene is the thing neither of them says. Open: where exactly it sits, whether Hermione is in the room for it, and how it stops short of the question.
 
 **Then she watches Winky die** ([the-kitchens](../scenes/b4/the-kitchens.md), DIV-077), which no pureblood ever does. The stories she was raised on say the elf goes away; it is a suicide over eight months. She makes no argument of it and does not change sides (Q-083), and it is still why she can end up backing Hermione's method quietly, decades later (Q-100). Her noblesse oblige towards him — he is her retinue, and a lady treasures her retinue — is settled ([dracaena-malfoy](../characters/dracaena-malfoy.md)).
 
@@ -716,16 +719,16 @@ It is the whole political payload, and it cuts both ways on purpose.
 - **The order matters.** Admiration first, then the elf. It reverses her violently and explains the state B3 opens in — milking an injury, getting a hippogriff condemned, and then regretting it (DIV-003, DIV-017, Q-005).
 - **She liked Dobby,** in her own way: he was her retinue and a lady treasures her retinue, and he smuggled her sweets against her father's wishes ([dracaena-malfoy](../characters/dracaena-malfoy.md), [narcissa-malfoy](../characters/narcissa-malfoy.md)). So this is a loss, not just an insult.
 
-**The B3 encounter** *(direction, not written)*. She sees Dobby alive at Hogwarts, which by everything she knows is impossible (Q-098), and confronts Harry or Dobby or both.
+**The B3 encounter** *(direction, not written)*. *(author, 2026-12-31)* **It is the same day she learns of Buckbeak's execution, and it comes out in an argument with Harry.** Dobby is alive, which by everything she knows is impossible (Q-098).
 
 - **Dobby tells her he is glad Harry freed him, because her father was a horrible master.** A bound elf could not say that; the sentence itself is evidence of something she has no category for.
-- **She cannot accept it there.** Taking it would mean Potter was right and her father was the villain. She walks away with the grievance intact and ruminates on it for months.
+- **She cannot accept it there.** Taking it would mean Potter was right and her father was the villain. She walks away with the grievance intact and ruminates on it for weeks.
 - **It is the second piece of the same case.** B3 already turns her against her father over Buckbeak — a creature in her care destroyed by him. Dobby is the first piece, planted a year earlier, and the two together are what she is actually weighing. Where exactly it lands in B3, and whether it is its own scene, is open.
 - **Nothing resolves.** To Harry the elf is free and happy; to her he is a year dead and standing in the corridor. The gap never closes, and she cannot ask about it without admitting she cared.
 
 **Before it comes the train** *(draft, 2026-12-25, DIV-188)*. On 1 September she has it out with Harry over Pearl and Hedwig ([the-menagerie](../scenes/b3/the-menagerie.md)), and **the row isn't about the owl.** He thinks they ended the year on good terms, and she can't mention the elf without admitting she cared.
 
-**What she is doing in B2 is now planned** (DIV-146), so the only thing still waiting on the book is where in B3 the Dobby encounter sits.
+**What she is doing in B2 is now planned** (DIV-146), and the day of the Dobby encounter is fixed. What is still open is the scene itself: whether Dobby is there to say his line, and what the argument is about.
 
 ### Q-110 · Can remorse mend what the Dark Arts crack? (DIV-080, Q-027)
 
@@ -955,6 +958,7 @@ Open: where in the window it sits, and what it looks like.
 - **The window** runs from the balcony (Christmas) to the end of the year. [the-little-basilisk](../scenes/b4/the-little-basilisk.md), three days after the Second Task, shows her catching "Mudblood" and turning it into "muffin head" — which works either as the promise already in force or as the quiet habit she formed in September, so it does not pin the date.
 - **Claude's lean: after the Second Task**, which is what seals the permission the Ball gave (🔒 DIV-005, [dracaena-malfoy](../characters/dracaena-malfoy.md)). She has been claimed in public by then and has nothing left to protect, which is the cheapest moment in the book for her to concede anything.
 - **The quietest candidate is the kitchens** ([the-kitchens](../scenes/b4/the-kitchens.md)), where she and Hermione stand in the same room and watch Winky die. No declaration required.
+- **It may be mutual** *(author, 2026-12-31)*: she stops using *Mudblood* and Hermione drops *Rotbred* (Q-210).
 - **It must be small.** A Malfoy does not make speeches about reform, and the beat is a sentence at most.
 - **It is not the March conversation**, which sits nearby and is about the carry and about Moody, not about Hermione ([which-one-is-real](../scenes/b4/which-one-is-real.md), DIV-104). The two must not be collapsed: one is her being reassured, the other is her conceding something.
 - **It is made to Harry, about his friends, and Hermione is never told** — not then and not later. If she apologised to Hermione in B4, Shell Cottage would have nothing left to do, and Shell Cottage is where Hermione becomes a person to her, by way of a debt rather than a change of heart (DIV-077, Q-096).
@@ -1491,6 +1495,17 @@ Canon gives Harry two victims from her two attempts: **Katie Bell, a stranger, a
 - **What he answers to *you called my name*.** Not the leak (Q-152).
 - **Whether he ever learns why the sling stayed on**, and when.
 - **Whether the thank-you to Uncle Severus is a scene**, and what he makes of the arm.
+
+### Q-210 · When Hermione drops *Rotbred*, and whether she ever apologises (DIV-191)
+
+From the World Cup on Hermione answers *Mudblood* with *Rotbred*, freely. Harry stops her once, at the trees, and leaves it there.
+
+*Partly answered (author, 2026-12-31):*
+- **Harry doesn't take it up with her any time soon**, and not before the ferret.
+- **If it comes late enough it can be mutual:** Dracaena stops using *Mudblood* and Hermione drops *Rotbred*. That would put it with Dracaena's own promise, after the Ball (Q-135).
+- **She doesn't apologise before Dracaena does** (B7, DIV-138), and even then she might not. It depends on how far she has got over it.
+
+Open: where it sits, and how it squares with Q-135, where Dracaena's promise is made to Harry and Hermione is never told. *(Claude's candidate:)* two promises, each made to Harry, and neither girl hears about the other's.
 
 ## Answered
 

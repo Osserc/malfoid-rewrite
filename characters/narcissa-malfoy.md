@@ -6,7 +6,7 @@ status: draft
 
 **Role:** Dracaena's mother, her "mama" and her model of love. Soured on the Death Eaters, and Harry's ally inside the house.
 **Canon baseline:** Narcissa Malfoy, née Black. Anything not overridden follows canon.
-**Changes from canon:** DIV-116, DIV-120, DIV-010, DIV-030, DIV-031, DIV-040, DIV-052, DIV-053, DIV-060, DIV-064, DIV-130, DIV-131, DIV-155
+**Changes from canon:** DIV-116, DIV-120, DIV-010, DIV-030, DIV-031, DIV-040, DIV-052, DIV-053, DIV-060, DIV-064, DIV-130, DIV-131, DIV-155, DIV-191
 
 ## Core
 
@@ -29,7 +29,9 @@ status: draft
 
 ## Harry
 
-*(settled)* Her souring makes her Harry's ally inside the house. She understands what it means to be in love, and Harry is hardly a bad match for a Malfoy: almost a pure-blood, with a pure-blood father. Rowling's own essay on the Malfoy family says they avoided marrying within the small pure-blood pool, and half-bloods turn up throughout their family tree. It first shows in B4. Before the Yule Ball she picks out a dress to go with Harry, confirms Lucius's suspicions and plays Harry's advocate, and Lucius reluctantly sees her point ([the-green-dress](../scenes/b4/the-green-dress.md), DIV-040). Where else it shows: Q-039.
+*(settled)* Her souring makes her Harry's ally inside the house. She understands what it means to be in love, and Harry is hardly a bad match for a Malfoy: almost a pure-blood, with a pure-blood father. Rowling's own essay on the Malfoy family says they avoided marrying within the small pure-blood pool, and half-bloods turn up throughout their family tree. It first shows in B4. *(draft, 2026-12-31)* **Dracaena sees it first**, in their tent on the night of the World Cup: she calls him Harry, knows the two of them slipped away that afternoon, and answers *the Mudblood already has my place* with *does she?* ([the-tent](../scenes/b4/the-tent.md)). **Lucius sees it in December.** Before the Yule Ball she picks out a dress to go with Harry, confirms Lucius's suspicions and plays Harry's advocate, and Lucius reluctantly sees her point ([the-green-dress](../scenes/b4/the-green-dress.md), DIV-040). *(draft, author, 2026-12-31)* **That scene gets much heavier**, and she is more outspoken with Lucius all through B4. Where else it shows: Q-039.
+
+*(draft)* **She isn't unassailable.** In the tent her smile falters when Dracaena says she is *not there yet*, and there is worry under *are you still cross with me?*. Later that night she is plainly afraid, and still thinks of socks.
 
 ## The diary, and what she does with it *(settled)* · DIV-155
 
@@ -117,7 +119,7 @@ The World Cup is where she goes to work on it. Harry calls her a queen and she s
 | B1 | Sends Dobby for Dracaena's Muggle books, asked for in front of Lucius, who lets it go because she wants it (DIV-010) | | |
 | B2 | **August: her husband tells her what the errand is and she accepts it** — some Mudblood will pay the price, and Dracaena is spared (DIV-155). At Flourish & Blotts she breaks up the brawl before it comes to blows, teases Lucius in front of the whole shop, and takes her first look at Harry Potter, who never sees her (DIV-120) | From then on she reads her daughter's letters for one name — the warm version, which her husband also reads and takes for swagger (DIV-130) | After the glue demonstration she hands him her copy for a laugh, and when the word *siblings* lands she answers his guilt with her whole body (DIV-030, DIV-131) |
 | B3 | Summer 1993: finds a Lullasp in her daughter's bed, is delighted, and asks its name. The stammering over where it came from tells her the rest (DIV-188, [naming-pearl](../scenes/b3/naming-pearl.md)) | *(draft)* In September her daughter writes that she'll have Potter at her beck and call: one more confirmation that the girl is a little devil, and that he is somehow special ([you-called-my-name](../scenes/b3/you-called-my-name.md)). Gives Dracaena the password to the Malfoy room (DIV-060) | |
-| B4 | Finally introduced to Harry at the World Cup, two years after the bookshop (DIV-120); is charmed flat, and has a lark at her husband's and her daughter's expense (DIV-116) | Plays Harry's advocate before the Ball, and sends Lindsay Madison to Hogsmeade with a dress of her own choosing (DIV-040, DIV-115) | |
+| B4 | Finally introduced to Harry at the World Cup, two years after the bookshop (DIV-120); is charmed flat, and has a lark at her husband's and her daughter's expense (DIV-116). *(draft)* That night she gets Dracaena out of the camp alone, and afterwards tears into Lucius for marching (DIV-191) | Plays Harry's advocate before the Ball, *(draft)* and tells Lucius he will not break his daughter's heart, and sends Lindsay Madison to Hogsmeade with a dress of her own choosing (DIV-040, DIV-115) | |
 | B5 | | | |
 | B6 | | | |
 | B7 | | Defects with Lucius during the Manor raid, when her daughter turns (DIV-052). Sees Dobby's true form without understanding it (DIV-050). Recovers at Shell Cottage, where Dracaena brews her medicine | At Hogwarts for the battle, not in the forest: no lie (DIV-052). Fights her sister Bellatrix with Lucius (DIV-053) |

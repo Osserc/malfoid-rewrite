@@ -2,11 +2,11 @@
 status: draft
 book: 4
 placement: The Top Box, Quidditch World Cup, August 1994
-pov: Harry
+pov: Harry; Hermione for the veela
 characters: [harry-potter, narcissa-malfoy, lucius-malfoy, dracaena-malfoy, ron-weasley, hermione-granger, arthur-weasley]
 threads: [harry-dracaena, sleeping-beauty]
-divergences: [DIV-116, DIV-117, DIV-120, DIV-037]
-sketch:
+divergences: [DIV-116, DIV-117, DIV-120, DIV-037, DIV-191]
+sketch: ../../sketches/b4/the-world-cup-final.md
 ---
 
 # The Top Box
@@ -41,6 +41,7 @@ Comedy throughout. Nothing in it is played for weight.
     - The credit goes to Lucius, from the last man who would want to give it.
     - **Arthur is half wrong:** he thinks Harry was charming another man's wife. Ron and Hermione heard the leak and know who it was about. Harry learns nothing.
 11. **Then the veela**, in the same hour (DIV-037). The boy nothing can touch is undone by nothing at all. They don't touch Arthur or Lucius either, which proves Arthur's line minutes after he says it. Never pointed at.
+    - *(draft, 2026-12-31)* **This part is Hermione's**, and the sketch has it. She is holding Harry's arm, sees that he feels nothing, and knows what it means and who it is. She catches Dracaena glaring at her, white-knuckled, and glares back. What she makes of it: [hermione-granger](../../characters/hermione-granger.md), *What she thinks is going on in B4*.
 
 ## Must keep
 
@@ -49,6 +50,11 @@ The leak from the stands, the *regaling me with tales* line, the bait about her 
 **Narcissa stays the hunter.** If she reads as a mirror for a compliment aimed past her at her daughter, the scene is wrong.
 
 **And the smile is Dracaena's win.** Her mother takes the hand-kiss and does not take the smile, because it was her daughter's first and it is still working. Dracaena sulks about the hand with no idea she has already beaten her at the only thing that counted. **Never stated, by anyone, ever.**
+
+*(draft)* **Never point at these, in Hermione's part:**
+- The same hand on Harry's arm is read by two girls, and each is sure the other has won.
+- She files the slurs under "little ways", which is how she treats her own injuries.
+- Her first charge is one she has wrong. The threat to Hagrid was a bluff ([norbert](../b1/norbert.md)).
 
 ## Open
 

@@ -85,7 +85,7 @@ She is in the room when Winky goes, and it is where her class's account of elves
 **Before: "a better master."** In the weeks after the Second Task she works out how Harry keeps the elf he took from her family — which is to say that he has never once thought about it — and tells him flatly that providing for his own elf is his responsibility and he had better be a better master at it. Noblesse oblige, the code she was raised in, and in the short term **she is entirely right**: it is the only advice anyone gives all year that would keep an elf alive.
 
 - **He has never used the word.** Not master: friend, since the corridor (DIV-076). She uses it because every elf alive does and it is the only vocabulary she has (DIV-075). They are arguing about different things and neither notices.
-- **She is lecturing him about an elf she believes he killed.** She has known since B3 that Dobby is somehow alive and has no idea how, and she cannot raise it without admitting she cared (Q-098, Q-101). What the scene is really about is the thing neither of them will say.
+- **She is lecturing him about an elf who ought to be dead.** She has known since B3 that Dobby is somehow alive, and has no idea how. She still can't say that she cared (Q-098, Q-101). What the scene is really about is the thing neither of them will say.
 - **The joke underneath it.** He has been keeping Dobby lavishly for two years, by accident, out of a vault he never thinks about — and is, that very month, feeding a second elf without knowing it.
 - **And it sets Hermione off,** since from the other chair this is the Death Eater's daughter arguing for better masters rather than none. Both of them are right about different timescales and neither can act on the other's.
 

@@ -428,6 +428,7 @@ Open: how the balance shifts in B6–B7, and what keeps her a person rather than
 - **Until then it is what makes hating Voldemort free at home.** She does not have to defend her father; **in her mind he is a victim.** So after the Chamber she can despise the Dark Lord without it costing her anything inside her own house.
 - **It ends on the night of the World Cup**, when she recognises him in the march by his boots, his walk, his wand and the way he catches a falling woman (DIV-191). **The whole story goes, not only the march:** she questions the first war too *(author)*.
 - **She stops believing it and goes on saying it.** She shouts it at Hermione minutes later. Nothing comes out until after the graveyard, when Harry swallows the "L" and she knows which name it was (DIV-047, [the-missing-name](../scenes/b4/the-missing-name.md)).
+- *(draft, author, 2026-12-31)* **At home she says nothing and avoids him.** Her mother sees why at once, and he doesn't. She brings it up herself in June ([lucius-malfoy](lucius-malfoy.md), *The march*).
 
 ## Restoration, not apology *(settled)* · DIV-154
 
@@ -452,13 +453,13 @@ Then Dobby keeps turning up alive, for years, and she is the only person in the 
 
 **The B2 whiplash** *(settled)* · Q-101, DIV-129, DIV-146. She is not a bystander in the Chamber: **she kills the basilisk with him and he does not survive the night without her** — and then learns he has carelessly killed her household's elf. **The best and the worst thing Potter has ever done to her, in the same week and in that order.** It is B1 inverted — there she reached for friendship and made things worse; here *he* does the damage, meaning well — and it explains the state she is in when B3 opens.
 
-**The B3 encounter** *(open)* · Q-101. She finds Dobby alive at the castle, and he tells her he is glad Harry freed him, because her father was a horrible master. A bound elf could not say that. She cannot take it there — accepting it means Potter was right and her father was the villain — so she walks off with the grievance intact and chews on it for months. It is the first half of the case against her father, and Buckbeak is the second.
+**The B3 encounter** *(the day is fixed, the rest open)* · Q-101. *(author, 2026-12-31)* **She learns what became of Dobby on the day she learns of Buckbeak's execution, in an argument with Harry.** He is alive at the castle, and he tells her he is glad Harry freed him, because her father was a horrible master. A bound elf could not say that. She cannot take it there — accepting it means Potter was right and her father was the villain — so she walks off with the grievance intact and chews on it for weeks. It is the first half of the case against her father, and Buckbeak is the second. **Both land on the same day.** The march is the third piece (DIV-191).
 
 ## Winky, and the better master *(settled)* · DIV-077, Q-098
 
 In B4 she tells Harry that providing for his own elf is his responsibility and that he had better be a better master at it. Noblesse oblige — a lady treasures her retinue — and the only advice anyone gives all year that would actually keep an elf alive. He has never used the word in his life: not master, friend (DIV-076). They are arguing about different things and neither of them notices.
 
-She is also lecturing him about an elf she believes he killed, and cannot say so without admitting she cared (Q-098).
+She is also lecturing him about an elf who ought to have died when he freed him. She has known since B3 that he didn't, and still can't say that she cared (Q-098).
 
 **Then she watches Winky die,** in the kitchens, with Harry, Ron, Hermione and Dobby ([the-kitchens](../scenes/b4/the-kitchens.md)). No pureblood ever does this. The stories her house passed down say a dismissed elf *goes away*; what she sees is a suicide carried out over eight months in a warm room, which is far worse than the thing she was told, and which nobody told her because nobody has ever watched.
 

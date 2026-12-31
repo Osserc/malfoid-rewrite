@@ -27,6 +27,16 @@ No divergence is needed for any of this — it is a reading of canon Hermione, a
 
 **How it shows in B1** *(settled; amended 2026-12-20)*. **She is overprotective of him from the start**, homework beside her included, **and the Mirror escalates it rather than beginning it.** After he lets slip about the Mirror and the nightmares she sticks to him like glue — she will not let him copy her work, she makes him do it beside her so she can catch his mistakes, and she feeds him — and to her the nightmares are proof she was right. **She keeps a notebook of what he eats.** It is no secret, it is on the page before Norbert (Q-198), and now that he plays Quidditch she uses it as ammunition. *(Draft)* She has asked her parents, who are dentists, for advice, and they might know a nutritionist. **She is the big sister, overbearing and nothing like a girlfriend.** He finds it unbearable because it makes him feel weak, and **he is not grateful**: he does as he is told because he picks his battles. When Dracaena calls her a Mudblood in front of him she says nothing about it afterwards, because the sister does not bring her own injuries to the boy she is looking after (DIV-074).
 
+### What she thinks is going on in B4 *(draft)* · DIV-191
+
+*(author, 2026-12-31)* When the veela leave Harry cold she sees that he's in love, and with whom. **She is sure Malfoy has come to the same conclusion, and she's wrong:** Dracaena thinks it's Hermione (DIV-041).
+
+- **She reads everything Dracaena does by that light.** An insult aimed at Hermione is Malfoy staking her territory. Cruelty to Harry is what Malfoy is, and how she has always behaved. **If anything, it's all going according to plan, and Harry is her chew toy.**
+- **She doesn't tell Harry**, because there is no good way to tell someone that he didn't react to the veela, so he must be in love with Malfoy. She doubles down on keeping the two of them apart. It's what she has always done, only meaner.
+- **She starts using *Rotbred* freely.** She isn't taking the abuse sitting down any more. She still doesn't bring her own injuries to Harry: she answers Dracaena to her face, in kind.
+- **Her case is long and mostly sound:** Norbert, Buckbeak, the Dementors. The slurs she files under "little ways". The good acts she explains away, since the flight to Sirius was *at Harry's behest*. **What galls her most is that Harry forgave Malfoy as soon as she cried.** She thinks the tears were false. They weren't.
+- When she drops the word, and whether she ever apologises: Q-210.
+
 ## Krum, and the one correct reading *(draft)* · DIV-124
 
 **Canon's endgame is cut: she and Ron never happen, and Krum is where she ends up.** Canon supplies most of it already — they correspond, he is willing to wait, and he turns up at the wedding.
@@ -102,7 +112,7 @@ Hers is the win. The noble houses buried their own shame so completely that nobo
 | B1 | Outdone by Dracaena in the first Potions lesson (DIV-011) | The troll (canon). Overprotective of Harry from the start, and after the Mirror she appoints herself his keeper, notebook and all; her research turns up the Dessendres, and in the corridor she is called a Mudblood for the first time and says nothing — until Harry asks what it means, and she says through tears that the Book let her in (DIV-073, DIV-074, DIV-182) | |
 | B2 | Flourish & Blotts: she checks Harry over in public, is called his Mudblood girlfriend for it, and charges Dracaena Malfoy (DIV-120, DIV-118). Devoted to Lockhart, and for once it is earned: the books are true accounts and the lessons are good (DIV-168) | Petrified in spring, and the castle splits over whether Harry did it (DIV-142) | Lockhart was a fraud: **wrong about the man and right about the books** (DIV-168) |
 | B3 | Takes Muggle Studies | Drops it (DIV-012). Slaps Dracaena over the jeer at Hagrid, and is right to: she sees the jeer and nothing else (DIV-069) | The lake (DIV-018) |
-| B4 | *(draft)* Calls Dracaena *Rotbred* on the night of the World Cup (DIV-191). Provokes her into drawing on her in the first week, and watches Harry carry her attacker to the hospital wing (DIV-095). Founds S.P.E.W. (canon) | Learns early, from Harry and from Dobby, what freeing an elf does. Winky dies in front of her, with Dracaena there, and her dislike of Crouch settles into hatred (DIV-077) | The second rift: she backs Ron's confrontation on the train, then concedes they were too overprotective — and notices Dracaena didn't acknowledge them at all (DIV-063) |
+| B4 | *(draft)* Works out at the World Cup that Harry loves Dracaena, and thinks Dracaena knows. Calls her *Rotbred* that night and goes on using it (DIV-191). Provokes her into drawing on her in the first week, and watches Harry carry her attacker to the hospital wing (DIV-095). Founds S.P.E.W. (canon) | Learns early, from Harry and from Dobby, what freeing an elf does. Winky dies in front of her, with Dracaena there, and her dislike of Crouch settles into hatred (DIV-077) | The second rift: she backs Ron's confrontation on the train, then concedes they were too overprotective — and notices Dracaena didn't acknowledge them at all (DIV-063) |
 | B5 | | Tracks down the elf conspiracy across the year: the hole in the record, never the deed (DIV-075) | The history, and no remedy |
 | B6 | | Notices Harry's new tricks resemble Dracaena's technique (Q-042) | |
 | B7 | | Plans the Malfoy Manor raid with Harry and Dobby (DIV-049). Reads Dobby's true form for the Malfoys when nobody else can (DIV-050). Treats Dracaena with kid gloves ([apparate-dancing](../scenes/b7/apparate-dancing.md)). Invents the sealing spell that preserves Narcissa's medicine, and is finally apologised to for B6 (DIV-138) | After the war, her method: Kreacher at the Manor (DIV-078, Q-100) |
@@ -113,4 +123,4 @@ Tracked in [continuity/reveals.md](../continuity/reveals.md).
 
 ## Open questions
 
-Q-002, Q-028, Q-042, Q-050–Q-052, Q-093, Q-094, Q-099, Q-100
+Q-002, Q-028, Q-042, Q-050–Q-052, Q-093, Q-094, Q-099, Q-100, Q-210

@@ -1,6 +1,6 @@
 ---
-status: raw
-scene:
+status: mined
+scene: [../../scenes/b4/the-tent.md, ../../scenes/b4/the-masked-men.md]
 written:
 used_in:
 ---

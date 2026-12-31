@@ -28,7 +28,11 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - At the World Cup he says out loud, to Ron and Hermione, that it's no wonder Dracaena is pretty — and is certain he only thought it. DIV-117
 - Then he meets Narcissa, calls her a queen, and charms her flat by accident. She has a lark at her husband's and her daughter's expense, and her alliance with Harry starts there. Arthur warns him to be careful, and he has no idea what of. DIV-116, [the-top-box](../../scenes/b4/the-top-box.md)
 - Then the veela come on, and they don't touch Harry: he's already in love without knowing it. DIV-037
-- *(draft)* **The night of the Cup.** Dracaena recognises her father among the masked men and stops believing the Imperius story. At the trees Hermione calls her *Rotbred*; Harry comes back for her. It is the root of *someone like me*. DIV-191, DIV-150
+- *(draft)* **Hermione reads the veela right:** Harry loves Dracaena. She thinks Malfoy knows it too and is toying with him, so she sets out to keep them apart, and tells nobody. DIV-191, Q-050
+- *(draft)* **That night, in the Malfoys' tent:** Dracaena decides it's Granger he loves, and Narcissa, who knows better, brushes her hair. DIV-041, Q-039, [the-tent](../../scenes/b4/the-tent.md)
+- *(draft)* **The night of the Cup.** Dracaena recognises her father among the masked men and stops believing the Imperius story. At the trees Hermione calls her *Rotbred*; Harry comes back for her. It is the root of *someone like me*. DIV-191, DIV-150, [the-masked-men](../../scenes/b4/the-masked-men.md)
+- *(draft)* **The week before term:** Dracaena avoids her father. Narcissa has it out with him, out of her hearing, and he never notices that his daughter knows. DIV-191
+- *(draft)* **From then on Hermione answers *Mudblood* with *Rotbred*.** Harry doesn't take it up with her before the ferret. Q-210
 - *(draft)* **The Dark Mark is cast with Ron's wand.** Harry guards his own. Ron is innocent, and it is his name in front of his father's colleagues. DIV-181, Q-010
 - Before the Ball, Narcissa sends Lindsay Madison to Hogsmeade with a dress of her own choosing. Not the one Dracaena asked for. DIV-115, DIV-040, [the-fitting](../../scenes/b4/the-fitting.md)
 - Harry never asks Cho, and Cho is nothing to anybody. Dracaena saw the veela leave him cold and has decided the girl is Hermione, who is always next to him. DIV-041
@@ -49,7 +53,7 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - Why there is a fourth champion at all: the 1994 committee took the corpses out, lethal is the yield, and three champions in a de-lethalised Tournament will not make a pot worth burning. Voldemort needs a fourth contributor and the Goblet will only be Confounded once, so the slot is a requirement and Potter in it is the indulgence — which also makes Moody's teaching part of the base plan, since the pot now rests partly on a boy. DIV-087, DIV-086, DIV-105, [triwizard](../../setting/triwizard.md)
 - *(draft)* Sirius plants the idea of asking Dracaena to the Ball, on the two-way mirror, which Harry has used all year to talk to him. DIV-019, DIV-174
 - *(draft)* On one of the trio's visits to the hut, Hagrid learns where Buckbeak has been, Dracaena's part in it, and so that Sirius is innocent; his reaction carries 1981. DIV-176
-- Before the Ball, Dracaena's owls home tip off Lucius, and Narcissa takes Harry's side. DIV-040, [the-green-dress](../../scenes/b4/the-green-dress.md)
+- Before the Ball, Dracaena's owls home tip off Lucius, and Narcissa takes Harry's side. *(draft)* The march is behind the row: he should be protecting his daughter from his "friends", not from Potter. DIV-040, DIV-191, [the-green-dress](../../scenes/b4/the-green-dress.md)
 - 🔒 Harry asks Dracaena to the Yule Ball and she accepts: the turning point. DIV-004, DIV-013, [yule-ball](../../scenes/b4/yule-ball.md)
 - *(draft)* The row that ends the evening is Hermione at Ron, over Pansy — not jealousy, but because Pansy is Dracaena's friend and three years of quillpals have been grating on her. **Harry gets a version of it too**, since to her his girl is a danger to him and keeping him alive is her job (DIV-119). DIV-123
 - Ron takes Pansy Parkinson, after somebody points out that he could; canon's fallback ask of Hermione is cut. She says yes before she remembers his robes, then **improves** them herself — restyled and given her own flair, not patched, since a pureblood does not patch — and Ron is ecstatic at being spared the humiliation. The first thing she has ever made that anybody was glad of. *And imagine mother's face when she hears we went together*, conspiratorially. She teases Dracaena about having landed the purer suitor, which by the creed's own arithmetic is true. DIV-123, [the-dress-robes](../../scenes/b4/the-dress-robes.md)
@@ -79,7 +83,7 @@ _Open._ Mirrored in [core/themes.md](../../core/themes.md).
 - The last nights of term: Harry's night terrors, her failed potion, the Malfoy room and her lap. He finds her hoard. DIV-059, DIV-060, DIV-061, [the-malfoy-room](../../scenes/b4/the-malfoy-room.md)
 - The train home: the winnings dressed as an investment, her idea (DIV-062); the second rift with Ron and Hermione (DIV-063); Lucius finds them asleep and declines to see it. [the-train-home](../../scenes/b4/the-train-home.md)
 - End of the year: Dumbledore, who noticed the missing name and welcomes it, tells Harry she's in a very tough spot, with her father a Death Eater. DIV-046, DIV-047
-- End of the year: Lucius orders Dracaena to cut ties with Harry. She refuses: Harry covered for him, so why can't he do it for Harry? He comes up with the "keeping tabs on Potter" strategy, in a scene the author has in mind. DIV-013, DIV-040, DIV-047, Q-022
+- End of the year: Lucius orders Dracaena to cut ties with Harry. She refuses: Harry covered for him, so why can't he do it for Harry? *(draft)* She brings up the march as well (DIV-191). He comes up with the "keeping tabs on Potter" strategy, in a scene the author has in mind. DIV-013, DIV-040, DIV-047, Q-022
 - Over the summer she writes to him, and Dobby carries the letters. DIV-065
 
 ## Acts

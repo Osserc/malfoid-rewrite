@@ -15,6 +15,8 @@ sketch:
 
 Canon's version is a straight laugh: Draco is vile about Hagrid and Hermione hits him. Ours keeps the laugh for everyone except Harry, who is standing close enough to see her face. The first faint alarm bell before the final (DIV-069), and the one scene where her guilt over Buckbeak is visible before she acts on it (DIV-003, DIV-017).
 
+*(author, 2026-12-31)* **She comes to it already shaken.** On the day she learned of the execution she also found out, arguing with Harry, that Dobby is alive (Q-101).
+
 ## Beats
 
 1. **The appeal is lost** and Hagrid is in pieces over it.

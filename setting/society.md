@@ -38,6 +38,11 @@ The ideologues have an actual point. What it is, and where it turns into Voldemo
 - **The dilemma.** Muggle-borns are the only inflow slowing the decline, and they're weaker on average. Where the ideologues' answer turns suicidal: Q-048.
 - **And the grievance with the most teeth isn't about blood at all** *(settled)* · DIV-126. Wands made magic teachable, and anything teachable can be regulated — one school, one licensed wandmaker, a registry, the Trace, Apparition licences, the Floo Network connected and disconnected at the Ministry's pleasure. The measure of a witch stopped being what she is and became what she was issued, and whoever issues it owns her. Written out in [magic](magic.md); it is the strongest version of DIV-008 and feeds Q-016.
 
+*(draft)* **The insult that runs the other way: *Rotbred*** · DIV-191. *(author, 2026-12-31)* A pure-blood line gone rotten from marrying in. It comes from *History of Blood Purity*, whose author held that without new blood the pure-blood families were bound to become a stagnant, festering, incestuous stock.
+- **It's niche.** You have to read old books to know it. Ron Weasley, a pure-blood, never has.
+- **It has an argument inside it**, as *Mudblood* had in B1 (DIV-074): the lines really are thinning, and new blood really is the only inflow (DIV-035).
+- **The book is one of the titles Dracaena gave Harry** (DIV-152). She read it with her father, and scoffed. Hermione had it from Harry for her birthday. Harry read it himself afterwards.
+
 ## Population and economy *(draft)* · DIV-035
 
 Wizarding Britain is small and shrinking. The figures are illustrative: something like seventy pupils a year in peacetime, and lifespans of well over a century, give roughly ten thousand people. Canon's single institutions (one school, one bank, one hospital, one newspaper, one prison, one licensed wandmaker) are what a community that size looks like: a market town scattered across a country, with Diagon Alley as its high street. Ollivander making about a hundred wands a year is right for forty to eighty eleven-year-olds; the unlicensed trade under him is small and off the books (DIV-169).
