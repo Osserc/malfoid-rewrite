@@ -47,14 +47,3 @@ Then she takes Dracaena by hand and they walk away, Harry waves goodbye to Draca
 Bill/Charlie and the twins tease him about Narcissa
 "Sure left an impression with your little stunt yesterday"
 Arthur gets them quickly to the Portkey area and back at the Burrow
-
-## Back at the Burrow (consider splitting it into its own sketch)
-
-Molly greets them all, as canon
-Breakfast and Rita Skeeter
-Harry excuses himself, trying to get some quiet time for the Mirror
-This time he beckons for Ron and Hermione to follow
-In the shed they talk to Sirius, Ron and Hermione learn of the scar there
-Sirius inquires more deeply, and is then impressed by Harry's nerves of steel
-The conversation lulls a bit, Ron proposes Quidditch
-Hermione objects, Sirius says "great idea Ron, nothing like some good exercise to get your mind off things. Go have fun!"
