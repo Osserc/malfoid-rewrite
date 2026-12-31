@@ -76,7 +76,7 @@ Harry had chosen Dracaena Malfoy.
 
 The vilest person in Hogwarts, and possibly in the entire world.
 
-From threatening to have Hagrid fired with the Norbert incident, to causing Buckbeak's attempted execution, and even tipping the Dementors to their position at the end of last year! And these were just the serious charges. If she had to dredge up all the awful little ways in which Malfoy had tred to make their lives hell, she could have filled a whole book. There were the slurs, the pranks, the rumors, her tormenting Harry... the one good thing Malfoy did was saving Buckbeak eventually, and bringing him to Sirius. And even then, the former was her cleaning up her own mess, and the latter was she did at Harry's behest.
+From threatening to have Hagrid fired with the Norbert incident, to causing Buckbeak's attempted execution, and even tipping the Dementors to their position at the end of last year! And these were just the serious charges. If she had to dredge up all the awful little ways in which Malfoy had tried to make their lives hell, she could have filled a whole book. There were the slurs, the pranks, the rumours, her tormenting Harry... the one good thing Malfoy did was saving Buckbeak eventually, and bringing him to Sirius. And even then, the former was her cleaning up her own mess, and the latter she did at Harry's behest. And worst, Harry *forgave* her, as soon as he saw her crocodile tears!
 
 "The stadium seems to have appreciated your gold, kind Leprechauns!" roared Bagman, "And now, let's welcome the stars of the show! Allow me to start with the Bulgarian team!"
 

@@ -277,9 +277,7 @@ She took off her hat and thrust it into the coat's pocket, then unbuttoned the c
 
 *What does this make me?*
 
-She spent her whole life proud of where she came from, her ancestry, and how it all made her better than anyone else. And now she discovered that... that...
-
-Another lurch, but this time nothing came up from her empty stomach. Feeling the burning bile bubbling her throat she bent down, coughing and sputtering.
+Another lurch, but this time nothing came up from her empty stomach. Feeling the burning bile bubbling up her throat, she bent down, coughing and sputtering.
 
 Once the fit was over she straightened up, looking at the night sky, and she started laughing.
 
@@ -289,27 +287,27 @@ It was a weak, pained, desperate sound.
 
 "Is that Malfoy?!"
 
-Dracaena froze. She remembered Mama's remark about her hair, and frantically took out the pointed hat from her pockets and pressed it on her head, lowering the brim as to hide her face.
+Dracaena froze. She remembered Mama's remark about her hair, and frantically took out the pointed hat from her pocket and pressed it on her head, lowering the brim so as to hide her face.
 
-Only then did she turn toward the source of the voice, and she startled.
+Only then did she turn towards the source of the voice, and she started.
 
-It was him. Harry Potter, runnig toward her with his wand out, its tip shining brightly against the dark. She felt her chest swell with emotion, before she noticed Weasley behind him, as well as *the Mudblood*. It must have been Weasley who called her out, she thought, having some faces to help her place it. They were now all standing a short distance away from her, Weasley the only one without his wand.
+It was him. Harry Potter, running towards her with his wand out, its tip shining brightly against the dark. She felt her chest swell with emotion, before she noticed Weasley behind him, as well as *the Mudblood*. It must have been Weasley who had called out, she thought, now that she had some faces to help her place it. They were now all standing a short distance away from her, Weasley the only one without his wand.
 
-"Dracaena, are you all right?" Harry asked in a worried tone, "We were separated from the others and we heard a laugh, we thought someone was in danger."
+"Dracaena, are you all right?" Harry asked in a worried tone. "We were separated from the others and we heard a laugh, we thought someone was in danger."
 
-"Oh please Harry," sneered Granger, "Isn't it obvious?"
+"Oh please, Harry," sneered Granger. "Isn't it obvious?"
 
-The Muggle-born girl marched angrily toward them, planting herself between her and Potter. Dracaena could see the fury in her eyes from below the hat's brim.
+Granger marched angrily towards them, planting herself between her and Potter. Dracaena could see the fury in her eyes from below the hat's brim.
 
-"Who else would *laugh* at this disgusting spectacle but her?" she declared, disgust clear in her voice. "It wouldn't be the first time."
+"Who else would *laugh* at this revolting spectacle but her?" she declared, disgust clear in her voice. "It wouldn't be the first time."
 
 Potter looked at Granger in disbelief, while Weasley quickly joined up with her and grabbed her by one arm, trying to contain her as the girl levelled her wand at Dracaena's face, blinding her.
 
-"I bet your father is in there, isn't he? Helping crush the bones of innocent children?" she accused her, "Why, he must be having the time of his life, reminiscing about the good old days under You-Know-Who!"
+"I bet your father is in there, isn't he? Helping crush the bones of innocent children?" she accused her. "Why, he must be having the time of his life, reminiscing about the good old days under You-Know-Who!"
 
 Dracaena desperately searched her mind for a comeback while shielding her eyes from the magical light, but nothing would come to her. All she could muster was the same line she was always told when she asked Mama about what happened during the war.
 
-"F-Father is- *was* under the Imperius Curse!" she stammered, her feeble voice carrying a hint of desperation, "He was forced into it! He has already been cleared!"
+"F-Father is- *was* under the Imperius Curse!" she stammered, her feeble voice carrying a hint of desperation. "He was forced into it! He has already been cleared!"
 
 "He and the rest of his Death Eater friends!" laughed Granger. "What a coincidence!"
 
@@ -317,37 +315,37 @@ Dracaena desperately searched her mind for a comeback while shielding her eyes f
 
 "Your father was more than happy to have Buckbeak killed for his *Rotbred* daughter! Imagine what he would do for his *master*!"
 
-The word *Rotbred* hit Dracaena like a Stunning spell, and she recoiled. She remembered well that section of *History of Blood Purity*, and how she scoffed at the author's silly little opinion that the pure blood families were destined to become a stagnating, festering and incestuous stock, without the influx of fresh new blood.
+The word *Rotbred* hit Dracaena like a Stunning Spell, and she recoiled. She remembered well that section of *History of Blood Purity*, and how she had scoffed at the author's silly little opinion that the pure-blood families were destined to become a stagnating, festering and incestuous stock, without the influx of fresh new blood.
 
 But now... she felt her skin crawl.
 
 *Am I... rotten?* she thought, wrapping her arms around herself, trembling. *Tainted?*
 
-"Hermione," she heard Potter say, and the blinding light was now off her face, "Stop it."
+"Hermione," she heard Potter say, and the blinding light was now off her face. "Stop it."
 
-"Harry!" shouted Granger, scandalized, "She's in on this! Look at her! Clad in black from head to toe! She knew about this!"
+"Harry!" shouted Granger, scandalised, "She's in on this! Look at her! Clad in black from head to toe! She knew about this!"
 
-Dracaena peered up at him from beneath the brim of the hat, her eyes watery. As soon as their eyes met, however, she looked away. She didn't like the glimmer of pity he saw in his emerald orbs, as if he were apologising to her on behalf of Granger.
+Dracaena peered up at him from beneath the brim of the hat, her eyes watery. As soon as their eyes met, however, she looked away. She didn't like the glimmer of pity she saw in his green eyes, as if he were apologising to her on behalf of Granger.
 
 But most of all... she did not want him to see her like this.
 
-"Let's go", muttered Weasley, dragging Granger away with both hands.
+"Let's go," muttered Weasley, dragging Granger away with both hands.
 
 "I'm not done, Ron!" protested Granger angrily.
 
-"Yes you are," declared Weasley firmly. "Come, Harry."
+"Yes, you are," declared Weasley firmly. "Come, Harry."
 
-She saw Potter hesitate, his eyes going between her and his friends a few times, before he turned around, following Weasley. Dracaena watchem disappear into the woods, Granger still shrieking, and then her knees gave out and she crumpled to the ground, crouching, her head buried in her crossed arms, still limply holding her wand. Then came the sobs. The tears she fought so hard to hold back were now flowing freely, and she fruitlessly tried to wipe them away by rubbing her eyes agaisnt the sleeves of her oversized coat.
+She saw Potter hesitate, his eyes going between her and his friends a few times, before he turned around, following Weasley. Dracaena watched them disappear into the woods, Granger still shrieking, and then her knees gave out and she crumpled to the ground, crouching, her head buried in her crossed arms, still limply holding her wand. Then came the sobs. The tears she had fought so hard to hold back were now flowing freely, and she fruitlessly tried to wipe them away by rubbing her eyes against the sleeves of her oversized coat.
 
-The look of commiseration in Potter's eyes was still haunting her as she cried, alone, at the edge of the forest, that she didn't even notice a ray of light coming toward her from the depths of the wood. Nor did she hear the sound of twigs and leaves crumpling underneath the coming footsteps, and the rustle of clothes as someone crouched down in front of her.
+The look of commiseration in Potter's eyes haunted her so much as she cried, alone, at the edge of the forest, that she didn't even notice a ray of light coming towards her from the depths of the wood. Nor did she hear the sound of twigs and leaves crumpling underneath the coming footsteps, and the rustle of clothes as someone crouched down in front of her.
 
 "Are you all right?"
 
-Dracaena startled and fell backwards, then she gave a loud gasp as she realised it was Potter who spoke.
+Dracaena started and fell backwards, then she gave a loud gasp as she realised it was Potter who had spoken.
 
 "P-P-Potter?! What are you d-doing here?!" she sputtered, flailing as she tried to stand up.
 
-"I am not going to leave you here on your own" the boy smiled weakly, raising as well.
+"I am not going to leave you here on your own." The boy smiled weakly, rising as well.
 
 "W-what do you care about that, anyway?"
 
@@ -359,10 +357,10 @@ Dracaena startled and fell backwards, then she gave a loud gasp as she realised 
 
 Dracaena's eyes went wide at Potter's statement. A part of her thought that this was a tactic, something he cooked up to get her to follow him. It looked exactly like the kind of compliment she would have paid someone to get them to do her bidding. Yet... this was Harry Potter, the boy who couldn't even resist calling a married woman a queen and kissing her hand. She wanted to believe him so badly...
 
-Still shaken, but having regained a modicum of confidence, she held out her hand to him, palm down, as she saw Mama do earlier in the evening.
+Still shaken, but having regained a modicum of confidence, she held out her hand to him, palm down, as she had seen Mama do earlier in the evening.
 
-"I suppose you wouldn't be able to live with yourself if you left a dame all on her own," she stated, her voice still quivering a bit.
+"I suppose you wouldn't be able to live with yourself if you left a damsel all on her own," she stated, her voice still quivering a bit.
 
-Her hopes of getting even with Mama were however dashed when Potter did not bend down to kiss her hand, and instead reached out with his own. Miffed, Dracaena batted it away with a sneer, and started walking toward the woods, with a very confused Potter in her wake.
+Her hopes of getting even with Mama were, however, dashed when Potter did not bend down to kiss her hand, and instead reached out with his own. Miffed, Dracaena batted it away with a sneer, and started walking towards the woods, with a very confused Potter in her wake.
 
 She did, however, feel a grin forming on her lips.
