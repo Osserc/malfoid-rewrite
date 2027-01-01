@@ -247,7 +247,7 @@ __________________________________
 
 She had no idea how far she had run, only that it must have been quite a way given her shortness of breath when she finally stopped, half bent against a tree, with a metallic taste in her mouth. Mama's Bubble-Head Charm was long gone.
 
-She rested her back against the hard bark, and slid down. Her mind went back to the scene she had witnessed at the camp, when the tall wizard had revealed his wand and levitated the Muggle woman. She had known that wand her entire life.
+She rested her back against the hard bark, and slid down, holding her sore elbow against her stomach. Her mind went back to the scene she had witnessed at the camp, when the tall wizard had revealed his wand and levitated the Muggle woman. She had known that wand her entire life.
 
 It was a family heirloom, dating back hundreds of years, and father was extremely proud of how each new generation of Malfoys had the wand refitted for its new owner, and how all of them, without fail, bonded with it perfectly. Father was always proud of the wand's history, dating all the way back to when the family first came to the islands, at the request of William the Conqueror. She grew up with tales of the legendary Armand Malfoy wielding the same wand in battle, side by side with the ancient king.
 
@@ -365,7 +365,7 @@ Slowly, she felt the knot in her throat start to come undone, and a warm, fuzzy 
 
 "I'm not conceding the basilisk kill, though," Potter said, with a cheeky grin. "You know that was mine."
 
-She did not dignify his remark with an answer, opting instead to jab his ribs with her fingers, eliciting another laugh from him.
+She did not dignify his remark with an answer, opting instead to jab his ribs with her fingers, eliciting another laugh from him. Her elbow made her regret it immediately, and she ducked her head so the brim would hide her wince.
 
 "Shall we go, then?"
 
