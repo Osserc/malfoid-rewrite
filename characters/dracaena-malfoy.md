@@ -349,7 +349,7 @@ The morning after the Third Task, Harry says he should have pulled out of the To
   - **She does not stop believing in blood.** She still thinks it decides everything; now it has decided against her. It is not a conversion (DIV-070, DIV-151).
   - **It makes her nastier before it makes her humbler.** It is fuel for the corridor in September, never an excuse for it.
   - **Three steps:** the World Cup is what she comes from, the ferret is what she does about it (DIV-095), and the balcony asks about both.
-  - **What answers it is always something she did**, never something she is: *Ron and Hermione did not fight a basilisk with me*, minutes after the word. Never stated.
+  - **What answers it is always something she did**, never something she is: *you are the second best duellist I know*, minutes after the word. Never stated.
 - **It is the exact mirror of his blindness.** He has no framework in which a Malfoy means any of it ([harry-potter](harry-potter.md)); she has no framework in which she is wantable. Both of them are looking straight at the evidence and both have the wrong filing system, which is the engine of the whole thing and the reason it takes until the Ball.
 - **It is why the carry confuses her** rather than delighting her, and why the small, awkward conversation that follows it does not resolve anything (DIV-095).
 - **And it is what the balcony is for.** *Am I allowed to dream, Harry? Someone like me?* is this, asked out loud, three months later ([yule-ball](../scenes/b4/yule-ball.md)).
