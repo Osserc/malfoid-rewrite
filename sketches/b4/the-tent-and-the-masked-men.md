@@ -345,22 +345,52 @@ Dracaena started and fell backwards, then she gave a loud gasp as she realised i
 
 "P-P-Potter?! What are you d-doing here?!" she sputtered, flailing as she tried to stand up.
 
-"I am not going to leave you here on your own." The boy smiled weakly, rising as well.
+"I... don't want to leave you here on your own." The boy smiled weakly, rising as well.
 
-"W-what do you care about that, anyway?"
+"I don't need your *charity*, Potter," she spat. "You think I can't look out for myself?!"
 
 "Well, actually... I was hoping you'd come with us," he said, shuffling his feet.
 
 "Are you out of your mind, Potter?!" she said, suddenly very angry. "I'm not going anywhere near Granger-"
 
-"I would feel safer with you around," he interrupted her. "Ron and Hermione did not fight a basilisk with me."
+"I would feel safer with you around," he interrupted her. Then he added, with a wry smile, "After all, you are the second best duellist I know."
 
-Dracaena's eyes went wide at Potter's statement. A part of her thought that this was a tactic, something he cooked up to get her to follow him. It looked exactly like the kind of compliment she would have paid someone to get them to do her bidding. Yet... this was Harry Potter, the boy who couldn't even resist calling a married woman a queen and kissing her hand. She wanted to believe him so badly...
+"*Second* best?!" she shrieked, feeling her cheeks burning. "Shall I remind you that I'm up one against you?!"
 
-Still shaken, but having regained a modicum of confidence, she held out her hand to him, palm down, as she had seen Mama do earlier in the evening.
+"Not for long, after all the practice I've had this summer," he smirked.
+
+"Oh, you'll regret this, I swear to-" she started, but then she stopped dead as Potter erupted in a fit of laughter. Only it wasn't the derisive kind of cackle she expected. It was the warm one, the one they had shared after their own final, ony a few months before...
+
+Slowly, she felt the knot in her throat start to come undone, and a warm, fuzzy feeling take its place. She smiled. Then she grinned. Then, she simply laughed alongside him. It was a high trill, out of place against the distant screams still coming from the camp. Then, their seconds of shared joy came to an end, both looking each other in the eyes.
+
+"Better?" he asked.
+
+She nodded. It was a small, almost shy gesture.
+
+"I'm not conceding the basilisk kill, though," Potter said, with a cheeky grin. "You know that was mine."
+
+She did not dignify his remark with an answer, opting instead to jab his ribs with her fingers, eliciting another laugh from him.
+
+"Shall we go, then?"
+
+Dracaena looked at him bashfully from under her hat's brim. A part of her could not help but think that this had all been a tactic, something he cooked up to get her to cheer up and follow him. And yet... this was Harry Potter, the boy who couldn't even resist calling a married woman a queen and kissing her hand. She wanted to believe him so badly...
+
+Still shaken, but having regained a fair bit of confidence, she held out her hand to him, palm down, as she had seen Mama do earlier in the evening.
 
 "I suppose you wouldn't be able to live with yourself if you left a damsel all on her own," she stated, her voice still quivering a bit.
 
-Her hopes of getting even with Mama were, however, dashed when Potter did not bend down to kiss her hand, and instead reached out with his own. Miffed, Dracaena batted it away with a sneer, and started walking towards the woods, with a very confused Potter in her wake.
+Her hopes of getting even with Mama were, however, dashed when Potter did not bend down to kiss her hand, and instead reached out with his own. Miffed, Dracaena batted it away with a sneer, and started walking towards the woods, leaving a very confused Potter in her wake.
 
-She did, however, feel a grin forming on her lips.
+Then she stopped, put her wand in her other hand and held her right arm out.
+
+"What are you waiting for, a formal invitation?"
+
+Within a second, Potter was her at her side, sliding his arm through hers.
+
+"Seriously, you'll have to learn some manners one of these days..." she grumbled.
+
+"Would you teach me?" he asked, beaming down at her.
+
+She did not answer.
+
+But she did lean against him a bit more, squeezing his arm against her.
