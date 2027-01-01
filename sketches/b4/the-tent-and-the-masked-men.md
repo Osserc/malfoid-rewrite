@@ -357,15 +357,11 @@ Dracaena started and fell backwards, then she gave a loud gasp as she realised i
 
 "*Second* best?!" she shrieked, feeling her cheeks burning. "Shall I remind you that I'm up one against you?!"
 
-"Not for long, after all the practice I've had this summer," he smirked.
+"Not for long, after all the practice I've had this summer."
 
-"Oh, you'll regret this, I swear to-" she started, but then she stopped dead as Potter erupted in a fit of laughter. Only it wasn't the derisive kind of cackle she expected. It was the warm one, the one they had shared after their own final, ony a few months before...
+"Oh, you'll regret this, I swear to-" she started, but then she stopped dead as Potter erupted in a fit of laughter. Only it wasn't the derisive kind of cackle she expected. It was the warm one, the one they had shared after their own final, only a few months before...
 
-Slowly, she felt the knot in her throat start to come undone, and a warm, fuzzy feeling take its place. She smiled. Then she grinned. Then, she simply laughed alongside him. It was a high trill, out of place against the distant screams still coming from the camp. Then, their seconds of shared joy came to an end, both looking each other in the eyes.
-
-"Better?" he asked.
-
-She nodded. It was a small, almost shy gesture.
+Slowly, she felt the knot in her throat start to come undone, and a warm, fuzzy feeling take its place. She smiled. Then she grinned. Then, she simply laughed alongside him. It was a high trill, out of place against the distant screams still coming from the camp. As their laughter finally subsided, they stood still, looking each other in the eyes.
 
 "I'm not conceding the basilisk kill, though," Potter said, with a cheeky grin. "You know that was mine."
 
@@ -375,7 +371,7 @@ She did not dignify his remark with an answer, opting instead to jab his ribs wi
 
 Dracaena looked at him bashfully from under her hat's brim. A part of her could not help but think that this had all been a tactic, something he cooked up to get her to cheer up and follow him. And yet... this was Harry Potter, the boy who couldn't even resist calling a married woman a queen and kissing her hand. She wanted to believe him so badly...
 
-Still shaken, but having regained a fair bit of confidence, she held out her hand to him, palm down, as she had seen Mama do earlier in the evening.
+She nodded. It was a small, almost shy gesture. Then, still shaken, but having regained a fair bit of confidence, she held out her hand to him, palm down, as she had seen Mama do earlier in the evening.
 
 "I suppose you wouldn't be able to live with yourself if you left a damsel all on her own," she stated, her voice still quivering a bit.
 
@@ -385,7 +381,7 @@ Then she stopped, put her wand in her other hand and held her right arm out.
 
 "What are you waiting for, a formal invitation?"
 
-Within a second, Potter was her at her side, sliding his arm through hers.
+Within a second, Potter was at her side, sliding his arm through hers.
 
 "Seriously, you'll have to learn some manners one of these days..." she grumbled.
 
